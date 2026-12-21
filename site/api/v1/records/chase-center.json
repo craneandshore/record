@@ -643,6 +643,36 @@
     "relation": "tracked",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "Golden State Cider has a taproom at Thrive City, 640 Terry A Francois Boulevard. Chase Center announced a July 31, 2026 opening, and KSRO reported it open on August 4, 2026.",
+    "source": "Chase Center, Thrive City Announces the Addition of Golden State Cider (https://www.chasecenter.com/news/thrive-city-announces-golden-state-cider-20260722/); KSRO (https://www.ksro.com/2026/08/04/golden-state-cider-opens-new-taproom-at-san-franciscos-chase-center/); Golden State Cider, San Francisco Taproom (https://drinkgoldenstate.com/pages/san-francisco-taproom)",
+    "sources": [
+     {
+      "title": "Chase Center, Thrive City Announces the Addition of Golden State Cider (https://www.chasecenter.com/news/thrive-city-announces-golden-state-cider-20260722/); KSRO (https://www.ksro.com/2026/08/04/golden-state-cider-opens-new-taproom-at-san-franciscos-chase-center/); Golden State Cider, San Francisco Taproom (https://drinkgoldenstate.com/pages/san-francisco-taproom)"
+     }
+    ],
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "mission_bay_chase_center",
+     "slug": "chase-center",
+     "name": "Chase Center",
+     "permalink": "https://craneandshore.org/parcels/chase-center/",
+     "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [
@@ -1007,6 +1037,29 @@
     }
    },
    {
+    "slug": "golden-state-cider-thrive-city",
+    "name": "Golden State Cider (Thrive City)",
+    "category": "food and drink",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.chasecenter.com/news/thrive-city-announces-golden-state-cider-20260722/; https://www.ksro.com/2026/08/04/golden-state-cider-opens-new-taproom-at-san-franciscos-chase-center/; https://www.chasecenter.com/vendor/golden-state-cider/; https://drinkgoldenstate.com/pages/san-francisco-taproom",
+    "unit_or_address": "640 Terry A Francois Blvd (Thrive City)",
+    "record": {
+     "id": "mission_bay_chase_center",
+     "slug": "chase-center",
+     "name": "Chase Center",
+     "permalink": "https://craneandshore.org/parcels/chase-center/",
+     "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
     "slug": "golden-state-shop",
     "name": "Golden State Shop",
     "category": "retail goods",
@@ -1151,7 +1204,7 @@
     "status": "closed",
     "opened": null,
     "closed": null,
-    "source": "https://chasecenter.com/news/mission-bay-wine-bar-at-thrive-city-now-open-20230131/; https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html",
+    "source": "https://chasecenter.com/news/mission-bay-wine-bar-at-thrive-city-now-open-20230131/; https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html; https://www.petergranoff.com/p/mission-bay-wine-bar",
     "unit_or_address": "Thrive City plaza",
     "record": {
      "id": "mission_bay_chase_center",

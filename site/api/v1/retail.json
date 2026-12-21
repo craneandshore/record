@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 57,
+ "count": 58,
  "retail": [
   {
    "slug": "via-aurelia",
@@ -589,8 +589,31 @@
    "status": "closed",
    "opened": null,
    "closed": null,
-   "source": "https://chasecenter.com/news/mission-bay-wine-bar-at-thrive-city-now-open-20230131/; https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html",
+   "source": "https://chasecenter.com/news/mission-bay-wine-bar-at-thrive-city-now-open-20230131/; https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html; https://www.petergranoff.com/p/mission-bay-wine-bar",
    "unit_or_address": "Thrive City plaza",
+   "record": {
+    "id": "mission_bay_chase_center",
+    "slug": "chase-center",
+    "name": "Chase Center",
+    "permalink": "https://craneandshore.org/parcels/chase-center/",
+    "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   }
+  },
+  {
+   "slug": "golden-state-cider-thrive-city",
+   "name": "Golden State Cider (Thrive City)",
+   "category": "food and drink",
+   "status": "open",
+   "opened": null,
+   "closed": null,
+   "source": "https://www.chasecenter.com/news/thrive-city-announces-golden-state-cider-20260722/; https://www.ksro.com/2026/08/04/golden-state-cider-opens-new-taproom-at-san-franciscos-chase-center/; https://www.chasecenter.com/vendor/golden-state-cider/; https://drinkgoldenstate.com/pages/san-francisco-taproom",
+   "unit_or_address": "640 Terry A Francois Blvd (Thrive City)",
    "record": {
     "id": "mission_bay_chase_center",
     "slug": "chase-center",
