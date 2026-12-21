@@ -33,7 +33,7 @@
   "positions": [],
   "address": "1090 Dr. Maya Angelou Lane and 1089 3rd St",
   "address_sources": [],
-  "summary": "WORKac's 8-story commercial building on Parcel B, with Breakthrough Properties assisting on the life-science real estate (SF YIMBY, 2022) and marketed as Class A office/life science after its June 2023 TCO. It houses the district's blackwater recycling plant and has since leased to the Golden State Warriors (71,000 sq ft, October 2024), Coinbase (150,000 sq ft, 2025) and Nvidia (45,000 sq ft, reported November 2025). A July 21, 2026 report (publication date) says Grey's Florals is set to open a store inside MNT Studio's space at 1090 Dr. Maya Angelou Lane in August 2026 (an announced, expected date; no opening is confirmed).",
+  "summary": "WORKac's 8-story commercial building on Parcel B, with Breakthrough Properties assisting on the life-science real estate (SF YIMBY, 2022) and marketed as Class A office/life science after its June 2023 TCO. It houses the district's blackwater recycling plant and has since leased to the Golden State Warriors (71,000 sq ft, October 2024), Coinbase (150,000 sq ft, 2025) and Nvidia (45,000 sq ft, reported November 2025). Grey's Florals opened a shop inside MNT Studio's space at 1090 Dr. Maya Angelou Lane in August 2026, according to the florist's own About page.",
   "summary_sources": [
    "src-port-2023-10",
    "src-port-2024-04",
@@ -41,7 +41,8 @@
    "src-mfa-2024-10",
    "src-sfstandard-2025-11",
    "src-trd-2025-05",
-   "src-whatnow-2026-07"
+   "src-whatnow-2026-07",
+   "src-greys-about"
   ],
   "shape": {
    "kind": "parcel",
@@ -971,7 +972,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "status",
+    "kind_label": "Status",
+    "text": "Grey's Florals opened its first shop inside MNT Studio's Mission Rock space, at 1090 Dr. Maya Angelou Lane, in August 2026, according to the florist's own site. The record had shown it as announced.",
+    "source": "Grey's Florals, About (https://greysflorals.com/about)",
+    "sources": [
+     {
+      "title": "Grey's Florals, About (https://greysflorals.com/about)"
+     }
+    ],
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "8719C003",
+     "slug": "building-b",
+     "name": "Building B",
+     "permalink": "https://craneandshore.org/parcels/building-b/",
+     "api": "https://craneandshore.org/api/v1/records/building-b.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -1019,7 +1051,7 @@
    "Images: no 'before' photo is hosted (the parcel is part of the Seawall Lot 337 surface parking lot that Mission Rock replaces; no source read says when parking use ended) and no rendering is hosted because the architects' renderings are not openly licensed; they are reachable through the architect sources listed here.",
    "When Nvidia's lease commences: The Real Deal (Nov 21, 2025) says only that it 'is slated to occupy 45,000 square feet'; no commencement date appears in any source read.",
    "Loeb & Loeb's pages (an undated experience page and a news item dated May 27, 2025) describe a 150,000 sq ft Building B lease for 'a leading cryptocurrency company' without naming Coinbase in their text (the name appears only in the experience page's URL). The Real Deal (May 28, 2025, citing the San Francisco Business Times) names Coinbase for 150,000 sq ft at Building B.",
-   "MNT Studio is shown as open because its own Mission Rock page says 'CLASS SCHEDULE IS NOW LIVE' and that classes can be bought with a membership, two-week trial or class credit packages (page read 2026-10-12). The page gives no opening date and no 'now open' statement, and no news report or post-opening source has been read, so the studio's opening date is unknown. Grey's Florals' August 2026 opening inside MNT's space has not been confirmed.",
+   "MNT Studio is shown as open because its own Mission Rock page says 'CLASS SCHEDULE IS NOW LIVE' and that classes can be bought with a membership, two-week trial or class credit packages (page read 2026-10-12). The page gives no opening date and no 'now open' statement, and no news report or post-opening source has been read, so the studio's opening date is unknown. Grey's Florals' own About page says 'In August 2026, she opened the first Grey's Florals shop, tucked inside MNTSTUDIO's Mission Rock location'; it gives the month, not the day.",
    "A business registration for Fort Point Physical Therapy at 1090 Dr Maya Angelou Ln Ste E exists since 2026-07-03 (DataSF Registered Business Locations; the same owner registered a second location at 290 Division St Fl 2 the same day); no source read shows the clinic open, so it is not listed as a tenant. A booking page on Jane App lists a 'LuxFit' location at 1090 Dr Maya Angelou Ln with a contact email at fortpointpt.com, and LuxFit's own page mentions physical therapy services without naming the clinic; neither gives an opening date.",
    "Flour + Water Pizza Shop's opening date: PMQ Pizza (April 9, 2025) says the company 'has opened' the shop, while Appetito (published 11:00 AM EDT on April 14, 2025, before the shop's 11:30 a.m. opening hour in Pacific time) says it 'has landed at Mission Rock' and gives no opening date. The sources do not agree on a day, so only April 2025 is shown.",
    "Board of Supervisors approvals in 2018: the Notice of Determination and the Port's October 2023 memo date the Board's affirmation of the EIR certification to March 6, 2018 (Resolution 33-18 per the Port), but the Port's September 2019 report says the Board \"approved the Project\" on February 13, 2018 and its recitals also cite Resolution 33-18 for the Development Agreement approval in February 2018; this record shows only the March 6 EIR action.",
@@ -1307,6 +1339,13 @@
     "accessed": "2026-10-13"
    },
    {
+    "id": "src-greys-about",
+    "title": "About Grey's Florals (opened inside MNT Studio's Mission Rock location in August 2026; 1090 Dr. Maya Angelou Ln, Suite B, C, D)",
+    "publisher": "Grey's Florals (the business's own page)",
+    "url": "https://greysflorals.com/about",
+    "accessed": "2026-12-21"
+   },
+   {
     "id": null,
     "title": "nibbi.com/projects/mission-rock-building-b",
     "url": "https://www.nibbi.com/projects/mission-rock-building-b/"
@@ -1327,14 +1366,14 @@
   "last_verified": "2026-09-24",
   "tenants": [
    {
-    "slug": "greys-florals",
-    "name": "Grey's Florals",
-    "category": "retail goods",
-    "status": "announced",
-    "opened": null,
+    "slug": "flour-water-pizza-shop",
+    "name": "Flour + Water Pizza Shop",
+    "category": "food and drink",
+    "status": "open",
+    "opened": "2025-04",
     "closed": null,
-    "source": "https://whatnow.com/san-francisco/retail/greys-florals-to-open-in-mission-rock/",
-    "unit_or_address": "1090 Dr Maya Angelou Ln (inside MNT Studio)",
+    "source": "https://appetitomagazine.com/news/flour-water-pizza-shop-opens-at-mission-rock-in-san-francisco; https://www.pmq.com/one-of-san-franciscos-hottest-pizza-brands-opens-standalone-quick-service-shop/; https://visitoffice.com/news/flour-water-pizza-shop-enters-mission-rock; https://www.fwpizzashop.com/mission-rock",
+    "unit_or_address": "1090 Dr Maya Angelou Ln",
     "record": {
      "id": "8719C003",
      "slug": "building-b",
@@ -1350,14 +1389,14 @@
     }
    },
    {
-    "slug": "flour-water-pizza-shop",
-    "name": "Flour + Water Pizza Shop",
-    "category": "food and drink",
+    "slug": "greys-florals",
+    "name": "Grey's Florals",
+    "category": "retail goods",
     "status": "open",
-    "opened": "2025-04",
+    "opened": "2026-08",
     "closed": null,
-    "source": "https://appetitomagazine.com/news/flour-water-pizza-shop-opens-at-mission-rock-in-san-francisco; https://www.pmq.com/one-of-san-franciscos-hottest-pizza-brands-opens-standalone-quick-service-shop/; https://visitoffice.com/news/flour-water-pizza-shop-enters-mission-rock; https://www.fwpizzashop.com/mission-rock",
-    "unit_or_address": "1090 Dr Maya Angelou Ln",
+    "source": "https://greysflorals.com/about; https://whatnow.com/san-francisco/retail/greys-florals-to-open-in-mission-rock/",
+    "unit_or_address": "1090 Dr. Maya Angelou Ln, Suite B, C, D (inside MNT Studio)",
     "record": {
      "id": "8719C003",
      "slug": "building-b",

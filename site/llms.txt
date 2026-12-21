@@ -218,11 +218,12 @@ Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
 - [The Stack (Unit 3 smokestack)](https://craneandshore.org/parcels/the-stack-unit-3-smokestack/): Existing; entertainment; Potrero Station; approximate shape
 - [Waterfront Park](https://craneandshore.org/parcels/waterfront-park/): Planned; park; Potrero Station; approximate shape
 
-## Glossary (104 terms)
+## Glossary (105 terms)
 
 Every acronym and term of art the site uses, expanded on first use and listed in full at [/glossary/](https://craneandshore.org/glossary/); also published as [data/glossary.csv](https://github.com/craneandshore/record/blob/main/data/glossary.csv) in the public data repository.
 
 - **ADA** (Americans with Disabilities Act): A federal civil-rights law that protects people with disabilities in many areas of public life, with published accessibility Design Standards.
+- **ADV** (Form ADV (Uniform Application for Investment Adviser Registration)): The form investment advisers file with the Securities and Exchange Commission; it lists the firm's principal office and the other offices where it does business.
 - **AFDM** (Auxiliary Floating Dry Dock, Medium): A US Navy type designation for a medium-sized floating dry dock, like the vessel now known as the Eureka Dry Dock.
 - **AIA** (American Institute of Architects): A national professional association for architects; some record pages cite its design awards.
 - **AMI** (Area Median Income): The median income for the region: half of households earn more, half less. Below-market-rate homes limit household income by reference to it.

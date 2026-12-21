@@ -281,6 +281,36 @@
     "relation": "tracked",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "The Yard Gym lists a Mission Bay gym at 236 King Street and is taking sign-ups, with no classes scheduled yet. A city permit for interior work on a new fitness center at that address was issued on September 28, 2026. It is shown as announced, not open.",
+    "source": "The Yard Gym, Mission Bay (https://theyardgym.com/locations/mission-bay); DataSF, Building Permits, permit 202609218417 (https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609218417)",
+    "sources": [
+     {
+      "title": "The Yard Gym, Mission Bay (https://theyardgym.com/locations/mission-bay); DataSF, Building Permits, permit 202609218417 (https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609218417)"
+     }
+    ],
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [
@@ -363,6 +393,29 @@
   "has_record_file": true,
   "last_verified": "2026-10-12",
   "tenants": [
+   {
+    "slug": "the-yard-gym-mission-bay",
+    "name": "The Yard Gym Mission Bay",
+    "category": "fitness",
+    "status": "announced",
+    "opened": null,
+    "closed": null,
+    "source": "https://theyardgym.com/locations/mission-bay; https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609218417",
+    "unit_or_address": "236 King St (the gym's own page, which asks visitors to register interest and lists no classes; building permit 202609218417, issued Sep 28, 2026, for interior work for a new fitness center; assignment to The Beacon is Crane & Shore's own mapping)",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
    {
     "slug": "lucky-strike-san-francisco",
     "name": "Lucky Strike San Francisco",

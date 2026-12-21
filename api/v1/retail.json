@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 56,
+ "count": 57,
  "retail": [
   {
    "slug": "via-aurelia",
@@ -218,11 +218,11 @@
    "slug": "greys-florals",
    "name": "Grey's Florals",
    "category": "retail goods",
-   "status": "announced",
-   "opened": null,
+   "status": "open",
+   "opened": "2026-08",
    "closed": null,
-   "source": "https://whatnow.com/san-francisco/retail/greys-florals-to-open-in-mission-rock/",
-   "unit_or_address": "1090 Dr Maya Angelou Ln (inside MNT Studio)",
+   "source": "https://greysflorals.com/about; https://whatnow.com/san-francisco/retail/greys-florals-to-open-in-mission-rock/",
+   "unit_or_address": "1090 Dr. Maya Angelou Ln, Suite B, C, D (inside MNT Studio)",
    "record": {
     "id": "8719C003",
     "slug": "building-b",
@@ -859,6 +859,29 @@
    }
   },
   {
+   "slug": "the-yard-gym-mission-bay",
+   "name": "The Yard Gym Mission Bay",
+   "category": "fitness",
+   "status": "announced",
+   "opened": null,
+   "closed": null,
+   "source": "https://theyardgym.com/locations/mission-bay; https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609218417",
+   "unit_or_address": "236 King St (the gym's own page, which asks visitors to register interest and lists no classes; building permit 202609218417, issued Sep 28, 2026, for interior work for a new fitness center; assignment to The Beacon is Crane & Shore's own mapping)",
+   "record": {
+    "id": "mission_bay_the_beacon",
+    "slug": "the-beacon",
+    "name": "The Beacon",
+    "permalink": "https://craneandshore.org/parcels/the-beacon/",
+    "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   }
+  },
+  {
    "slug": "insomnia-cookies-strata",
    "name": "Insomnia Cookies",
    "category": "food and drink",
@@ -1230,11 +1253,11 @@
    "slug": "monograph-capital-advisors",
    "name": "Monograph Capital Advisors",
    "category": "office lobby or other",
-   "status": "announced",
+   "status": "open",
    "opened": null,
    "closed": null,
-   "source": "https://therealdeal.com/san-francisco/2026/01/27/vc-firm-joins-pier-70-in-significant-office-lease",
-   "unit_or_address": "1070 Maryland St Ste 295 per DataSF business registration (The Real Deal reports a 2024 lease)",
+   "source": "https://reports.adviserinfo.sec.gov/reports/ADV/315988/PDF/315988.pdf; https://therealdeal.com/san-francisco/2026/01/27/vc-firm-joins-pier-70-in-significant-office-lease",
+   "unit_or_address": "1070 Maryland St Ste 295 (listed in the firm's Form ADV of Oct 29, 2026 as an office where it conducts advisory business; its principal office is in Fort Worth, Texas; The Real Deal reports a 2024 lease)",
    "record": {
     "id": "4114010",
     "slug": "historic-building-12",
