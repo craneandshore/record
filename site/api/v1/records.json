@@ -4980,7 +4980,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Via Aurelia's listing now also cites a January 9, 2026 San Francisco Standard article that names it among Mission Rock's established restaurants.",
+     "source": "San Francisco Standard, Jan 9, 2026 (https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/)",
+     "sources": [
+      {
+       "title": "San Francisco Standard, Jan 9, 2026 (https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8719A008",
+      "slug": "building-g",
+      "name": "Building G",
+      "permalink": "https://craneandshore.org/parcels/building-g/",
+      "api": "https://craneandshore.org/api/v1/records/building-g.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -5435,7 +5466,7 @@
      "status": "open",
      "opened": "2025-09",
      "closed": null,
-     "source": "https://hoodline.com/2025/09/che-fico-team-huge-waterfront-spot-via-aurelia-155-tasting-menus-tableside-theatrics-oracle-park-views/; https://www.ktvu.com/news/sfs-via-aurelia-restaurant-latest-open-fast-growing-mission-rock-development",
+     "source": "https://hoodline.com/2025/09/che-fico-team-huge-waterfront-spot-via-aurelia-155-tasting-menus-tableside-theatrics-oracle-park-views/; https://www.ktvu.com/news/sfs-via-aurelia-restaurant-latest-open-fast-growing-mission-rock-development; https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/",
      "unit_or_address": "300 Toni Stone Xing (Visa Building G ground floor)",
      "record": {
       "id": "8719A008",
@@ -18701,7 +18732,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Dropbox is no longer listed as an open tenant here. The Real Deal reported in March 2026 that Dropbox plans to leave the building entirely, and Hoodline reported in April 2026 that Dropbox is taking a building at 50 Hawthorne St for its new headquarters. No source says the move is complete, so Dropbox is not shown here either way.",
+     "source": "The Real Deal, Mar 16, 2026 (https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/); Hoodline, Apr 16, 2026 (https://hoodline.com/2026/04/dropbox-nabs-full-south-fidi-tower-as-decagon-muscles-into-soma/)",
+     "sources": [
+      {
+       "title": "The Real Deal, Mar 16, 2026 (https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/); Hoodline, Apr 16, 2026 (https://hoodline.com/2026/04/dropbox-nabs-full-south-fidi-tower-as-decagon-muscles-into-soma/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8727008",
+      "slug": "the-exchange-on-16th",
+      "name": "The Exchange on 16th",
+      "permalink": "https://craneandshore.org/parcels/the-exchange-on-16th/",
+      "api": "https://craneandshore.org/api/v1/records/the-exchange-on-16th.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [],
    "open_questions": [
     "Month of the Dropbox lease: Allen Matkins (item dated 11.16.17) says \"Dropbox signed a 15-year lease for the entire 736,000 square foot office campus at The Exchange on 16th\" without a month; the October 2017 month comes from Kilroy's Q3 2017 supplemental report filed with the SEC, which refused access on 2026-10-12 and was not read. No source read says the retail space (about 14,000 sq ft) is Dropbox's.",
@@ -18710,7 +18772,7 @@
     "Architect and general contractor not found in any source read.",
     "The Business Wire page for the October 2017 lease announcement could not be read (access refused); the lease facts come from Kilroy's SEC filings instead.",
     "The new-construction permit is recorded under block 8727 lot 005 in the Department of Building Inspection data and the building address was later assigned to lot 008 (permit M887587); the lot relationship is not explained in any source read.",
-    "Whether Dropbox still occupies 1800 Owens St is not settled. The Real Deal (2026-03-16) says Dropbox 'is now planning to vacate the building entirely, the San Francisco Business Times reported' and calls the complex the 'former Dropbox headquarters complex'; Hoodline (2026-04-16, citing the Business Times) says Dropbox is taking the whole 50 Hawthorne building for its new headquarters. DataSF still shows a Dropbox registration at 1800 Owens St from 2019-05-30 with no end date, and a Dropbox, Inc. registration at 50 Hawthorne St from 2026-07-01. A registration is not evidence that a company is present, and no source read says the move is complete.",
+    "Whether Dropbox still occupies 1800 Owens St is not settled. The Real Deal (2026-03-16) says Dropbox 'is now planning to vacate the building entirely, the San Francisco Business Times reported' and calls the complex the 'former Dropbox headquarters complex'; Hoodline (2026-04-16, citing the Business Times) says Dropbox is taking the whole 50 Hawthorne building for its new headquarters. DataSF still shows a Dropbox registration at 1800 Owens St from 2019-05-30 with no end date, and a Dropbox, Inc. registration at 50 Hawthorne St from 2026-07-01. A registration is not evidence that a company is present, and no source read says the move is complete. Until a source settles it, Dropbox is not shown as a tenant of this building.",
     "Sources differ on whether 2019-09-19 marks completion. DataSF records new-construction permit 201409045458 as completed that day, which is a permit closeout, not an opening date. The Real Deal (May 18, 2022; https://therealdeal.com/san-francisco/2022/05/18/former-dropbox-hq-in-mission-bay-turned-into-750k-sf-of-life-sciences-labs/) is reported to say the development was 'completed by Kilroy in 2018'; that page could not be read (access refused), so the quote is unverified. Kilroy's Q3 2019 report is the other source. Sources give different completion years, and no source read dates the opening."
    ],
    "sources": [
@@ -18791,29 +18853,6 @@
      "closed": null,
      "source": "https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/",
      "unit_or_address": "1800 Owens St (the cited report gives approximately 280,000 square feet of office space, with no floors or unit numbers)",
-     "record": {
-      "id": "8727008",
-      "slug": "the-exchange-on-16th",
-      "name": "The Exchange on 16th",
-      "permalink": "https://craneandshore.org/parcels/the-exchange-on-16th/",
-      "api": "https://craneandshore.org/api/v1/records/the-exchange-on-16th.json"
-     },
-     "site": {
-      "slug": "mission-bay",
-      "name": "Mission Bay",
-      "short": "Mission Bay",
-      "url": "https://craneandshore.org/sites/mission-bay/"
-     }
-    },
-    {
-     "slug": "dropbox",
-     "name": "Dropbox",
-     "category": "office lobby or other",
-     "status": "open",
-     "opened": null,
-     "closed": null,
-     "source": "https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/",
-     "unit_or_address": "1800 Owens St (the cited report says Dropbox is planning to vacate the building entirely; DataSF still lists a Dropbox registration here with no end date)",
      "record": {
       "id": "8727008",
       "slug": "the-exchange-on-16th",
@@ -21171,7 +21210,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Uber is no longer listed as a closed tenant of 1515 3rd St. Reports from 2023 and 2026 say OpenAI leases or subleases the building from Uber, but none says Uber has left, so Uber is not shown here as open or closed.",
+     "source": "San Francisco Standard, Oct 27, 2023 (https://sfstandard.com/2023/10/27/openai-uber-headquarters-mission-bay/); The Real Deal, Mar 16, 2026 (https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/)",
+     "sources": [
+      {
+       "title": "San Francisco Standard, Oct 27, 2023 (https://sfstandard.com/2023/10/27/openai-uber-headquarters-mission-bay/); The Real Deal, Mar 16, 2026 (https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8721029",
+      "slug": "uber-headquarters-at-1515-3rd-st",
+      "name": "Uber Headquarters at 1515 3rd St",
+      "permalink": "https://craneandshore.org/parcels/uber-headquarters-at-1515-3rd-st/",
+      "api": "https://craneandshore.org/api/v1/records/uber-headquarters-at-1515-3rd-st.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/wikimedia_1515_third_street_2025.jpg",
@@ -21189,7 +21259,7 @@
     }
    ],
    "open_questions": [
-    "Whether Uber still occupies 1515 3rd St is not settled by any source read. Uber's FY2025 annual report (Form 10-K, fiscal year ended December 31, 2025) gives its principal executive offices as '1725 3rd Street, San Francisco, California 94158' and says in Note 6 (Leases): 'We own two adjacent office buildings, Mission Bay 1 & 2'; it does not name 1515 3rd St or say that Uber left it. The Real Deal (2023-10-29) reported that Uber 'has leased two of the four buildings of its Mission Bay headquarters' to OpenAI and 'will continue to occupy the remaining buildings on its campus'. DataSF Registered Business Locations (read 2026-10-12) still lists 'Uber Technologies Inc' at 1515 3rd St with a location start date of 2020-06-25 and no end date, while a registration for Portier LLC (owner Uber Technologies, Inc.) at 1515 3rd St ends 2023-12-31. These are a 2023 lease report, a headquarters address and business registrations; none is a source written after an Uber move-out, so the tenant list's 'closed' for Uber at 1515 is an inference that has not been confirmed.",
+    "Whether Uber still occupies 1515 3rd St is not settled by any source read. Uber's FY2025 annual report (Form 10-K, fiscal year ended December 31, 2025) gives its principal executive offices as '1725 3rd Street, San Francisco, California 94158' and says in Note 6 (Leases): 'We own two adjacent office buildings, Mission Bay 1 & 2'; it does not name 1515 3rd St or say that Uber left it. The Real Deal (2023-10-29) reported that Uber 'has leased two of the four buildings of its Mission Bay headquarters' to OpenAI and 'will continue to occupy the remaining buildings on its campus'. DataSF Registered Business Locations (read 2026-10-12) still lists 'Uber Technologies Inc' at 1515 3rd St with a location start date of 2020-06-25 and no end date, while a registration for Portier LLC (owner Uber Technologies, Inc.) at 1515 3rd St ends 2023-12-31. These are a 2023 lease report, a headquarters address and business registrations; none is a source written after an Uber move-out, so the tenant list's 'closed' for Uber at 1515 is an inference that has not been confirmed. Later reports say OpenAI leases or subleases the building from Uber, without saying whether Uber has left: the San Francisco Standard (2023-10-27) says 'OpenAI is leasing out two buildings from its Mission Bay headquarters—1455 and 1515 Third St.', and The Real Deal (2026-03-16) says OpenAI 'has subleased two buildings from Uber at 1455 and 1515 Third Street'. Until a source says Uber has left, Uber is not shown as a tenant of this building, open or closed.",
     "Uber's FY2022 annual report, which a September 2026 entry in the beta change log cited as giving 1515 3rd Street as its principal executive offices, could not be read (the SEC's site refused access) and is not relied on here.",
     "OpenAI's occupancy of 1515 3rd St is not dated, and the tenant list's 'announced' is a 2023 expected state: the San Francisco Standard (2023-10-27) says OpenAI is leasing the two buildings and 'will be taking over' the space. Later reports speak of OpenAI's footprint without naming a building as occupied: the San Francisco Standard (2026-02-26) says OpenAI 'now occupies more than 1 million square feet in San Francisco’s Mission Bay neighborhood'; Hoodline (2026-01-09) says the company 'controls about 486,600 square feet through a sublease it picked up from Uber at 1455 and 1515 Third Street'; The Real Deal (2026-03-16) says OpenAI 'in recent years has subleased two buildings from Uber at 1455 and 1515 Third Street'. The DataSF registration for OpenAI at 1515 3rd St (location start 2024-12-09) is a registration date, not an opening date.",
     "No source read gives a groundbreaking date or an opening or move-in month; the Department of Building Inspection completed date (2021-04-01) is a permit closeout date, the Assessor gives 2021 as year built and ArchDaily lists the project year as 2022.",
@@ -21314,29 +21384,6 @@
      "opened": null,
      "closed": null,
      "source": "https://sfstandard.com/2023/10/27/openai-uber-headquarters-mission-bay/",
-     "unit_or_address": "1515 3rd St",
-     "record": {
-      "id": "8721029",
-      "slug": "uber-headquarters-at-1515-3rd-st",
-      "name": "Uber Headquarters at 1515 3rd St",
-      "permalink": "https://craneandshore.org/parcels/uber-headquarters-at-1515-3rd-st/",
-      "api": "https://craneandshore.org/api/v1/records/uber-headquarters-at-1515-3rd-st.json"
-     },
-     "site": {
-      "slug": "mission-bay",
-      "name": "Mission Bay",
-      "short": "Mission Bay",
-      "url": "https://craneandshore.org/sites/mission-bay/"
-     }
-    },
-    {
-     "slug": "uber",
-     "name": "Uber",
-     "category": "office lobby or other",
-     "status": "closed",
-     "opened": null,
-     "closed": null,
-     "source": "https://s23.q4cdn.com/407969754/files/doc_events/2026/May/04/2025-Annual-Report.pdf",
      "unit_or_address": "1515 3rd St",
      "record": {
       "id": "8721029",
@@ -23675,7 +23722,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The coffee shop at 201 Berry St is now spelled Philz Coffee, as the company spells its own name.",
+     "source": "Philz Coffee locations (https://www.philzcoffee.com/locations)",
+     "sources": [
+      {
+       "title": "Philz Coffee locations (https://www.philzcoffee.com/locations)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8708110",
+      "slug": "mission-bay-branch-library",
+      "name": "Mission Bay Branch Library",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-branch-library/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-branch-library.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/owner_20260923_102716.jpg",
@@ -23693,7 +23771,7 @@
    ],
    "open_questions": [
     "Crane & Shore's own field photos are shown on this record. Its summary is limited to what its cited source was re-read to confirm on 2026-09-27; fuller details shown in this record's map notes (developer, architect, unit count, year built) were left out where that source didn't state them. Not yet researched: no costs or facts.",
-    "Phil'z Coffee at 201 Berry St: DataSF Registered Business Locations gives a registration start of 2007-04-01, which is not an opening date, and no source found dates the opening; the tenant's own locations page (philzcoffee.com/locations) lists the Berry St store as of 2026-09-29.",
+    "Philz Coffee at 201 Berry St: DataSF Registered Business Locations gives a registration start of 2007-04-01, which is not an opening date, and no source found dates the opening; the tenant's own locations page (philzcoffee.com/locations) lists the Berry St store as of 2026-09-29.",
     "The Assessor parcel this record is joined to (8708110) is listed at 201 Berry St, with a 2005 year built, while the library is at 960 4th St. DBI's permits filed under 960 4th St show only house-number and street-space permits, but permits under the parcel's address 201 Berry St (block 8708, lot 006 when filed, before the lots were renumbered) cover the library: 200208093627 (new construction of a 7-story building with 140 dwelling units, office, library, retail and parking; completed 2007-03-08) and 200407088299 (interior improvement of shell space \\\"to create branch library\\\", issued 2005-04-19, status expired with no completion date). The permits' completion dates are for the building or are absent, and the library's own stated opening (July 8, 2006) falls between them; the date shown as the opening is the library's."
    ],
    "sources": [
@@ -23738,13 +23816,13 @@
      "url": "https://data.sf.gov/resource/wv5m-vpq2.json"
     }
    ],
-   "notes": "Mission Bay Branch Library, 960 4th St -- San Francisco Public Library branch, 7,499 sq ft, 1 story on the Assessor roll (the library is on the ground floor of a seven-story mixed-use building per SFPL), built 2005 (DataSF Assessor Historical Secured Property Tax Roll: property class 'LIBRARY', year built 2005). Block/lot 8708110 confirmed against DataSF's Assessor parcels (address number 960, street 04TH ST); the Assessor tax roll's own property location for this block/lot reads '201 BERRY ST', a different street address from the library's 4th St address (Phil'z Coffee is registered at that same 201 Berry St address).",
+   "notes": "Mission Bay Branch Library, 960 4th St -- San Francisco Public Library branch, 7,499 sq ft, 1 story on the Assessor roll (the library is on the ground floor of a seven-story mixed-use building per SFPL), built 2005 (DataSF Assessor Historical Secured Property Tax Roll: property class 'LIBRARY', year built 2005). Block/lot 8708110 confirmed against DataSF's Assessor parcels (address number 960, street 04TH ST); the Assessor tax roll's own property location for this block/lot reads '201 BERRY ST', a different street address from the library's 4th St address (Philz Coffee is registered at that same 201 Berry St address).",
    "has_record_file": true,
    "last_verified": "2026-10-10",
    "tenants": [
     {
      "slug": "philz-coffee",
-     "name": "Phil'z Coffee",
+     "name": "Philz Coffee",
      "category": "food and drink",
      "status": "open",
      "opened": null,
@@ -25210,7 +25288,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The garage's entrance location was removed because its only source, a parking listing, is no longer online. The designer's project page, still cited, describes the structure but does not say where its entrance is.",
+     "source": "Watry Design, 1470 Owens Parking Structure (https://watrydesign.com/project/1470-owens-parking-structure)",
+     "sources": [
+      {
+       "title": "Watry Design, 1470 Owens Parking Structure (https://watrydesign.com/project/1470-owens-parking-structure)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8709019",
+      "slug": "1470-owens-street",
+      "name": "1470 Owens Street",
+      "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+      "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -25482,14 +25591,9 @@
      "publisher": "DBI (Building Permits)",
      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201909181910",
      "accessed": "2026-09-26"
-    },
-    {
-     "id": null,
-     "title": "parkchirp.com/facilities/1470-owens-parking",
-     "url": "https://parkchirp.com/facilities/1470-owens-parking/"
     }
    ],
-   "notes": "1470 Owens Street -- a parking structure serving multiple UCSF Mission Bay life-science buildings and the adjacent Kaiser Permanente Mission Bay Medical Offices, designed by Watry Design (its project page lists the owner only as 'Developer'; no source read names the garage's owner); garage entrance on Nelson Rising Street off Owens St (ParkChirp). Features a green-wall security screen and 25 EV charging spaces (per the designer's own project page); ParkChirp lists it as a parking facility. Identified by Crane & Shore during a map review of open ground between already-mapped sites. DataSF's Assessor data (dataset wv5m-vpq2) lists blklot 8709019 at 1470 Owens St; this record uses the real Assessor parcel boundary (the DataSF Building Footprints layer has no captured footprint at all for this parcel, likely a parking-structure gap in that dataset).",
+   "notes": "1470 Owens Street -- a parking structure serving multiple UCSF Mission Bay life-science buildings and the adjacent Kaiser Permanente Mission Bay Medical Offices, designed by Watry Design (its project page lists the owner only as 'Developer'; no source read names the garage's owner). Features a green-wall security screen and 25 EV charging spaces (per the designer's own project page). Identified by Crane & Shore during a map review of open ground between already-mapped sites. DataSF's Assessor data (dataset wv5m-vpq2) lists blklot 8709019 at 1470 Owens St; this record uses the real Assessor parcel boundary (the DataSF Building Footprints layer has no captured footprint at all for this parcel, likely a parking-structure gap in that dataset).",
    "has_record_file": true,
    "last_verified": "2026-09-26",
    "tenants": [],
@@ -39417,9 +39521,25 @@
        "date": "2026-08-07",
        "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
        "overview": true
+      },
+      {
+       "id": "src-port-10b-2026-11",
+       "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+       "accessed": "2026-12-21",
+       "date": "2026-11-06"
+      },
+      {
+       "id": "src-port-minutes-2026-11-10",
+       "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/media/11686/download?inline",
+       "accessed": "2026-12-21",
+       "date": "2026-11-10"
       }
      ],
-     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
      "origin": "record",
      "category": "coming_up",
      "category_label": "Coming up",
@@ -39453,6 +39573,36 @@
      ],
      "category": "milestone",
      "category_label": "Milestone",
+     "record": {
+      "id": "pier70_b",
+      "slug": "pier-70-parcel-b",
+      "name": "Pier 70 Parcel B",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-b/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-b.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The note on the 2042 outside date now says the Port Commission extended the Phase 1 down market delay on November 10, 2026, to the earlier of the development agreement amendments taking effect or June 26, 2027. It also uses the Port's own words for Phase 1: its August 2026 report says construction of Phase 1 vertical projects and parks has not moved forward.",
+     "source": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "pier70_b",
       "slug": "pier-70-parcel-b",
@@ -42622,7 +42772,7 @@
     },
     {
      "amount_usd": 3000000,
-     "what": "Baker Street Foundation donation for the playgrounds and dog run, most of which the San Francisco Parks Alliance mismanaged before closing in 2025 (CBS report; the Port then shifted internal funds)",
+     "what": "Baker Street Foundation donation for the playgrounds and dog run; CBS News reported in December 2025 that most of it \"had been mismanaged\" by the San Francisco Parks Alliance, which closed in 2025, and that the Alliance said it used most of the donated money to pay staff; the Port then shifted funds within its budget",
      "date": "2025-12",
      "approximate": true,
      "sources": [
@@ -43283,7 +43433,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The entry for the Baker Street Foundation's $3 million donation now reports CBS News's account as CBS's: in December 2025 CBS reported that most of the donation had been mismanaged by the San Francisco Parks Alliance, which closed in 2025, and that the Alliance said it used most of the money to pay staff. The Port then shifted funds within its budget.",
+     "source": "CBS News Bay Area, Dec 13, 2025 (https://www.cbsnews.com/sanfrancisco/news/san-franciscos-crane-cove-park-opens-after-delays-scandal/)",
+     "sources": [
+      {
+       "title": "CBS News Bay Area, Dec 13, 2025 (https://www.cbsnews.com/sanfrancisco/news/san-franciscos-crane-cove-park-opens-after-delays-scandal/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "pier70_crane_cove_park",
+      "slug": "crane-cove-park",
+      "name": "Crane Cove Park",
+      "permalink": "https://craneandshore.org/parcels/crane-cove-park/",
+      "api": "https://craneandshore.org/api/v1/records/crane-cove-park.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/pier70/wikimedia_crane_cove_park_2023.jpg",
@@ -45009,9 +45190,25 @@
        "date": "2026-08-07",
        "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
        "overview": true
+      },
+      {
+       "id": "src-port-10b-2026-11",
+       "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+       "accessed": "2026-12-21",
+       "date": "2026-11-06"
+      },
+      {
+       "id": "src-port-minutes-2026-11-10",
+       "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/media/11686/download?inline",
+       "accessed": "2026-12-21",
+       "date": "2026-11-10"
       }
      ],
-     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
      "origin": "record",
      "category": "coming_up",
      "category_label": "Coming up",
@@ -45031,7 +45228,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The note on the 2033 outside date now says the Port Commission extended the Phase 1 down market delay on November 10, 2026, to the earlier of the development agreement amendments taking effect or June 26, 2027. It also uses the Port's own words for Phase 1: its August 2026 report says construction of Phase 1 vertical projects and parks has not moved forward.",
+     "source": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "pier70_pks",
+      "slug": "pier-70-parcel-k-south-pks",
+      "name": "Pier 70 Parcel K South (PKS)",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-k-south-pks/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-k-south-pks.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/pier70_d4d_fig_6_4_2_building_height.jpg",
@@ -45122,6 +45350,22 @@
      "date": "2026-08-07",
      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
      "overview": true
+    },
+    {
+     "id": "src-port-10b-2026-11",
+     "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+     "accessed": "2026-12-21",
+     "date": "2026-11-06"
+    },
+    {
+     "id": "src-port-minutes-2026-11-10",
+     "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/media/11686/download?inline",
+     "accessed": "2026-12-21",
+     "date": "2026-11-10"
     },
     {
      "id": "src-port-9b-2017",
@@ -47405,9 +47649,25 @@
        "date": "2026-08-07",
        "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
        "overview": true
+      },
+      {
+       "id": "src-port-10b-2026-11",
+       "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+       "accessed": "2026-12-21",
+       "date": "2026-11-06"
+      },
+      {
+       "id": "src-port-minutes-2026-11-10",
+       "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/media/11686/download?inline",
+       "accessed": "2026-12-21",
+       "date": "2026-11-10"
       }
      ],
-     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
      "origin": "record",
      "category": "coming_up",
      "category_label": "Coming up",
@@ -47441,6 +47701,36 @@
      ],
      "category": "milestone",
      "category_label": "Milestone",
+     "record": {
+      "id": "pier70_c1",
+      "slug": "pier-70-parcel-c1",
+      "name": "Pier 70 Parcel C1",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-c1/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-c1.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The note on the 2033 outside date now says the Port Commission extended the Phase 1 down market delay on November 10, 2026, to the earlier of the development agreement amendments taking effect or June 26, 2027. It also uses the Port's own words for Phase 1: its August 2026 report says construction of Phase 1 vertical projects and parks has not moved forward.",
+     "source": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "pier70_c1",
       "slug": "pier-70-parcel-c1",
@@ -51033,9 +51323,25 @@
        "date": "2026-08-07",
        "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
        "overview": true
+      },
+      {
+       "id": "src-port-10b-2026-11",
+       "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+       "accessed": "2026-12-21",
+       "date": "2026-11-06"
+      },
+      {
+       "id": "src-port-minutes-2026-11-10",
+       "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/media/11686/download?inline",
+       "accessed": "2026-12-21",
+       "date": "2026-11-10"
       }
      ],
-     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+     "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
      "origin": "record",
      "category": "coming_up",
      "category_label": "Coming up",
@@ -51069,6 +51375,36 @@
      ],
      "category": "milestone",
      "category_label": "Milestone",
+     "record": {
+      "id": "pier70_e1",
+      "slug": "pier-70-parcel-e1",
+      "name": "Pier 70 Parcel E1",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e1/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e1.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The note on the 2033 outside date now says the Port Commission extended the Phase 1 down market delay on November 10, 2026, to the earlier of the development agreement amendments taking effect or June 26, 2027. It also uses the Port's own words for Phase 1: its August 2026 report says construction of Phase 1 vertical projects and parks has not moved forward.",
+     "source": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "pier70_e1",
       "slug": "pier-70-parcel-e1",
@@ -51356,7 +51692,7 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "Phase 1 rental-apartment parcel at 185 Maryland Street (Block 4116 Lot 008), 50,875 sq ft, entitled for about 280 units with 20% below-market-rate, with a 2021 SF YIMBY post crediting its design to Kennerly Architecture and Planning. Its 2020 appraisal ($5 million against an $11.3 million DDA threshold) and a second below-threshold appraisal in 2021 triggered the down-market delay that has stalled Phase 1; the Port's proposed 2026 amendments would have the developer elect whether to exercise its E2 option immediately after the amendments are approved, the first of the Phase 1 deadlines the Port's report lists.",
+   "summary": "Phase 1 rental-apartment parcel at 185 Maryland Street (Block 4116 Lot 008), 50,875 sq ft, entitled for about 280 units with 20% below-market-rate, with a 2021 SF YIMBY post crediting its design to Kennerly Architecture and Planning. Its 2020 appraisal ($5 million against an $11.3 million DDA threshold) and a second below-threshold appraisal in 2021 triggered the down-market delay, which has tolled the developer's Phase 1 deadlines since June 2021 and which the Port Commission extended on November 10, 2026 to the earlier of the DDA amendments' effective date or June 26, 2027. The Port's August 2026 report says construction of Phase 1 vertical projects and parks \"has not moved forward\"; the Port's proposed 2026 amendments would have the developer elect whether to exercise its E2 option immediately after the amendments are approved, the first of the Phase 1 deadlines the Port's report lists.",
    "summary_sources": [
     "src-port-12b-2020",
     "src-port-11a-2026",
@@ -52694,6 +53030,36 @@
      ],
      "category": "milestone",
      "category_label": "Milestone",
+     "record": {
+      "id": "pier70_e2",
+      "slug": "pier-70-parcel-e2-block",
+      "name": "Pier 70 Parcel E2 (block)",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e2-block/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e2-block.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The summary now says the down market delay this parcel's appraisals triggered has paused the developer's Phase 1 deadlines since June 2021, and that the Port Commission extended it on November 10, 2026 to June 26, 2027 at the latest. It quotes the Port's August 2026 report that construction of Phase 1 vertical projects and parks has not moved forward, in place of our own word, stalled.",
+     "source": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 11A staff report, Aug 7, 2026 (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf); Port of San Francisco, Item 10B staff report, Nov 6, 2026, Resolution No. 26-55 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "pier70_e2",
       "slug": "pier-70-parcel-e2-block",
@@ -86240,7 +86606,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The AT&T store at 236 King St is shown as closed because AT&T's own San Francisco store directory, read in December 2026, lists no store at that address. No source gives a closing date.",
+     "source": "AT&T store directory, San Francisco (https://www.att.com/stores/california/san-francisco/)",
+     "sources": [
+      {
+       "title": "AT&T store directory, San Francisco (https://www.att.com/stores/california/san-francisco/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_the_beacon",
+      "slug": "the-beacon",
+      "name": "The Beacon",
+      "permalink": "https://craneandshore.org/parcels/the-beacon/",
+      "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/owner_20260928_114517.jpg",
@@ -86374,8 +86771,8 @@
      "status": "closed",
      "opened": null,
      "closed": null,
-     "source": "https://www.yelp.com/biz/at-and-t-san-francisco-5",
-     "unit_or_address": "236 King St (assignment to The Beacon is Crane & Shore's own mapping; not stated by the source)",
+     "source": "https://www.att.com/stores/california/san-francisco/; DataSF Registered Business Locations (g8m3-pdis)",
+     "unit_or_address": "236 King St (registered there as AT&T Mobility; no store at this address is listed in AT&T's San Francisco store directory, read December 2026, and no source gives a closing date; assignment to The Beacon is Crane & Shore's own mapping)",
      "record": {
       "id": "mission_bay_the_beacon",
       "slug": "the-beacon",
@@ -97377,7 +97774,68 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Market Hall is no longer listed as a closed tenant, because no source we could read says whether it is open or closed.",
+     "source": "Crane & Shore editorial review",
+     "sources": [
+      {
+       "title": "Crane & Shore editorial review"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_channel",
+      "slug": "channel-mission-bay",
+      "name": "Channel Mission Bay",
+      "permalink": "https://craneandshore.org/parcels/channel-mission-bay/",
+      "api": "https://craneandshore.org/api/v1/records/channel-mission-bay.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Gus's Community Market now also cites the store's own weekly ad for May 28 to June 3, 2026, which lists its Mission Bay store at 1101 4th St.",
+     "source": "Gus's Community Market weekly ad, May 28 to June 3, 2026 (https://gussmarket.com/wp-content/uploads/2026/05/GussMarket_Weekly-5.28.26-1.pdf)",
+     "sources": [
+      {
+       "title": "Gus's Community Market weekly ad, May 28 to June 3, 2026 (https://gussmarket.com/wp-content/uploads/2026/05/GussMarket_Weekly-5.28.26-1.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_channel",
+      "slug": "channel-mission-bay",
+      "name": "Channel Mission Bay",
+      "permalink": "https://craneandshore.org/parcels/channel-mission-bay/",
+      "api": "https://craneandshore.org/api/v1/records/channel-mission-bay.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -97457,7 +97915,8 @@
     "This parcel's own DataSF Assessor 'year_property_built' field is blank in every roll year checked -- unlike most other Mission Bay buildings checked, the Assessor does not give a direct construction year for this parcel.",
     "Several real-estate listing aggregators (Zillow, Trulia, Apartments.com) state the building was 'built in 2013,' which is consistent with the Assessor's value trend, but these pages could not be checked and their exact wording is not confirmed, so that claim is not used as a citation here.",
     "The building's developer (DOB Mission Bay LP) and the LaHue and Associates/UDR project pages already cited for this record do not themselves give an opening date, and no other source found confirms the opening year.",
-    "The Market Hall's opening year is not shown. Crane & Shore's earlier retail list gave 2016, which rested on a Yelp listing that could not be read (access refused again on 2026-10-12). Tablehopper (2014-06-10, relaying Eater) reported it as planned for the ground floor of the Channel Mission Bay building at 185 Channel St. at 4th St., with the restaurateur hoping \"to open around Labor Day\" 2014 (an expected date, written before any opening); an earlier note cited an SFist item of 2014-06-09 for this, which could not be found again. No source read states when it opened or closed, so its closed status also rests on the unread Yelp listing. Gus's Community Market's own site (src-gus-mission-bay) lists a Mission Bay Market at 1101 4th St, \"Located at 4th and Channel\", read 2026-09-29 and again on 2026-10-12."
+    "The Market Hall's opening year is not shown. Crane & Shore's earlier retail list gave 2016, which rested on a Yelp listing that could not be read (access refused again on 2026-10-12). Tablehopper (2014-06-10, relaying Eater) reported it as planned for the ground floor of the Channel Mission Bay building at 185 Channel St. at 4th St., with the restaurateur hoping \"to open around Labor Day\" 2014 (an expected date, written before any opening); an earlier note cited an SFist item of 2014-06-09 for this, which could not be found again. No source read states when it opened or closed, so its closed status also rests on the unread Yelp listing. Gus's Community Market's own site (src-gus-mission-bay) lists a Mission Bay Market at 1101 4th St, \"Located at 4th and Channel\", read 2026-09-29 and again on 2026-10-12.",
+    "No source read says whether The Market Hall, earlier listed at 1101 4th St, is open or closed, so it is not shown as a tenant."
    ],
    "sources": [
     {
@@ -97544,31 +98003,8 @@
      "status": "open",
      "opened": "2018-12-26",
      "closed": null,
-     "source": "https://www.cbsnews.com/sanfrancisco/news/sons-open-mission-bay-gus-grocery-store-to-honor-dad; https://gussmarket.com/locations/mission-bay-market/",
+     "source": "https://www.cbsnews.com/sanfrancisco/news/sons-open-mission-bay-gus-grocery-store-to-honor-dad; https://gussmarket.com/locations/mission-bay-market/; https://gussmarket.com/wp-content/uploads/2026/05/GussMarket_Weekly-5.28.26-1.pdf",
      "unit_or_address": "1101 4th St (at 4th and Channel)",
-     "record": {
-      "id": "mission_bay_channel",
-      "slug": "channel-mission-bay",
-      "name": "Channel Mission Bay",
-      "permalink": "https://craneandshore.org/parcels/channel-mission-bay/",
-      "api": "https://craneandshore.org/api/v1/records/channel-mission-bay.json"
-     },
-     "site": {
-      "slug": "mission-bay",
-      "name": "Mission Bay",
-      "short": "Mission Bay",
-      "url": "https://craneandshore.org/sites/mission-bay/"
-     }
-    },
-    {
-     "slug": "market-hall-mission-bay",
-     "name": "The Market Hall",
-     "category": "grocery",
-     "status": "closed",
-     "opened": null,
-     "closed": null,
-     "source": "https://www.yelp.com/biz/the-market-hall-san-francisco",
-     "unit_or_address": "1101 4th St (Channel Mission Bay ground floor)",
      "record": {
       "id": "mission_bay_channel",
       "slug": "channel-mission-bay",
@@ -122690,7 +123126,98 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Siren Cafe & Bar is no longer listed as a closed tenant. Its only source, Thrive City's February 2025 announcement, describes a pop-up planned to run through the end of March 2025, and no source says when it closed.",
+     "source": "Chase Center, Feb 12, 2025 (https://chasecenter.com/news/thrive-city-announces-siren-cafe-and-bar-20250212/)",
+     "sources": [
+      {
+       "title": "Chase Center, Feb 12, 2025 (https://chasecenter.com/news/thrive-city-announces-siren-cafe-and-bar-20250212/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_chase_center",
+      "slug": "chase-center",
+      "name": "Chase Center",
+      "permalink": "https://craneandshore.org/parcels/chase-center/",
+      "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Mission Bay Wine Bar's closure now cites KRON, which reported on March 19, 2024 that Mission Bay Wine & Cheese was closing its Thrive City location immediately.",
+     "source": "KRON4, Mar 19, 2024 (https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html)",
+     "sources": [
+      {
+       "title": "KRON4, Mar 19, 2024 (https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_chase_center",
+      "slug": "chase-center",
+      "name": "Chase Center",
+      "permalink": "https://craneandshore.org/parcels/chase-center/",
+      "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Dumpling Time's 2020 opening now also cites tablehopper's February 11, 2020 report that the restaurant was open at Thrive City; the earlier source announced the opening in advance.",
+     "source": "tablehopper, Feb 11, 2020 (https://www.tablehopper.com/chatterbox/shake-shack-and-indie-superette-open-in-cow-hollow-dumpling-time-at-chase-center/)",
+     "sources": [
+      {
+       "title": "tablehopper, Feb 11, 2020 (https://www.tablehopper.com/chatterbox/shake-shack-and-indie-superette-open-in-cow-hollow-dumpling-time-at-chase-center/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_chase_center",
+      "slug": "chase-center",
+      "name": "Chase Center",
+      "permalink": "https://craneandshore.org/parcels/chase-center/",
+      "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/wikimedia_chase_center_exterior_2019.jpg",
@@ -122773,7 +123300,8 @@
     "As of 2026-09-29: the first photo (exterior, taken 2019-07-27) shows the arena under construction, before the 2019-09-06 opening milestone, so it fits none of the image categories used here; it keeps the 'now' category pending a decision. The interior photo (2019-12-27) was re-tagged 'completed' (within a year after opening). Chase Center's Thrive City tenant list was read on its live page on 2026-09-29 ('Open Now'); tenants not on it (Siren, b8ta, Mission Bay Wine Bar) have not been re-confirmed open.",
     "b8ta is listed as closed on the strength of the chain's closure: Wikipedia says b8ta 'closed its last retail stores in the United States on February 18, 2022'. The page does not mention Thrive City or Chase Center, and no source read places a b8ta store at Thrive City or gives its opening or closing date; the location shown for it is therefore not stated. DataSF has a registration for 'B8ta, Inc.' at 1699 3rd St from 2019-10-09, which is a registration and which no source read ties to Thrive City.",
     "Parking at Chase Center: the approximately 950-space count comes from Wikipedia, citing a 2016 City bid document; it is a planned count, not a verified as-built one.",
-    "Tenants of the adjacent towers (1655 and 1725 3rd St): see the Uber Mission Bay 3 & 4 record for details and for Uber's 2023 sublease marketing of 1725 3rd St."
+    "Tenants of the adjacent towers (1655 and 1725 3rd St): see the Uber Mission Bay 3 & 4 record for details and for Uber's 2023 sublease marketing of 1725 3rd St.",
+    "Siren Cafe & Bar was announced by Thrive City on February 12, 2025 as a pop-up that would operate \"through the end of March\" (Chase Center news post); no source read says when it closed, so it is not shown as a tenant."
    ],
    "sources": [
     {
@@ -123001,7 +123529,7 @@
      "status": "open",
      "opened": "2020",
      "closed": null,
-     "source": "https://sfist.com/2020/01/31/dumpling-time-to-open-new-location-at-chase-center/; https://www.chasecenter.com/thrive-city/; DataSF Registered Business Locations (g8m3-pdis)",
+     "source": "https://sfist.com/2020/01/31/dumpling-time-to-open-new-location-at-chase-center/; https://www.tablehopper.com/chatterbox/shake-shack-and-indie-superette-open-in-cow-hollow-dumpling-time-at-chase-center/; https://www.chasecenter.com/thrive-city/; DataSF Registered Business Locations (g8m3-pdis)",
      "unit_or_address": "191 Warriors Way Ste 101 (Thrive City)",
      "record": {
       "id": "mission_bay_chase_center",
@@ -123185,31 +123713,8 @@
      "status": "closed",
      "opened": null,
      "closed": null,
-     "source": "https://chasecenter.com/news/mission-bay-wine-bar-at-thrive-city-now-open-20230131/; https://www.yelp.com/biz/mission-bay-wine-bar-thrive-city-san-francisco-2",
+     "source": "https://chasecenter.com/news/mission-bay-wine-bar-at-thrive-city-now-open-20230131/; https://www.yahoo.com/news/acclaimed-wine-bar-close-2-211104436.html",
      "unit_or_address": "Thrive City plaza",
-     "record": {
-      "id": "mission_bay_chase_center",
-      "slug": "chase-center",
-      "name": "Chase Center",
-      "permalink": "https://craneandshore.org/parcels/chase-center/",
-      "api": "https://craneandshore.org/api/v1/records/chase-center.json"
-     },
-     "site": {
-      "slug": "mission-bay",
-      "name": "Mission Bay",
-      "short": "Mission Bay",
-      "url": "https://craneandshore.org/sites/mission-bay/"
-     }
-    },
-    {
-     "slug": "siren-cafe-and-bar",
-     "name": "Siren Cafe & Bar",
-     "category": "food and drink",
-     "status": "closed",
-     "opened": null,
-     "closed": null,
-     "source": "https://chasecenter.com/news/thrive-city-announces-siren-cafe-and-bar-20250212/",
-     "unit_or_address": "Thrive City",
      "record": {
       "id": "mission_bay_chase_center",
       "slug": "chase-center",
@@ -126016,7 +126521,7 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "A long-stalled Port of San Francisco redevelopment of Piers 38 and 40, led by San Francisco Waterfront Partners III, LLC (SFWP); the Port's April 2026 memo calls Pacific Waterfront Partners an SFWP affiliate, while the Port's project page names Pacific Waterfront Partners as the negotiating party. The original Exclusive Negotiating Agreement (dated March 12, 2021) expired on March 15, 2023, and the Port's April 2026 memo says the developer is out of compliance with it because of missed Performance Dates. In April 2026 the Port Commission settled a related back-rent dispute and adopted an Amended and Restated ENA giving the developer a 12-month \"Evaluation Period\" to rework the project's scope and financing. The Registry SF reported on August 12, 2026 (publication date) that the piers \"are being offered for long-term lease to major credit tenants\"; that listing is not a lease or a Port-approved deal. No lease, term sheet or CEQA review is in place as of this record's last_verified date.",
+   "summary": "A proposed Port of San Francisco redevelopment of Piers 38 and 40, led by San Francisco Waterfront Partners III, LLC (SFWP); the Port's April 2026 memo calls Pacific Waterfront Partners an SFWP affiliate, while the Port's project page names Pacific Waterfront Partners as the negotiating party. The original Exclusive Negotiating Agreement (dated March 12, 2021) expired on March 15, 2023, and the Port's April 2026 memo says the developer is out of compliance with it because of missed Performance Dates. In April 2026 the Port Commission settled a related back-rent dispute and adopted an Amended and Restated ENA giving the developer a 12-month \"Evaluation Period\" to rework the project's scope and financing. The Registry SF reported on August 12, 2026 (publication date) that the piers \"are being offered for long-term lease to major credit tenants\"; that listing is not a lease or a Port-approved deal. No lease, term sheet or CEQA review is in place as of this record's last_verified date.",
    "summary_sources": [
     "src-sfport-item9b-2026-04",
     "src-registrysf-2026-08"
@@ -126294,7 +126799,38 @@
      "relation": "adjacent"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The summary no longer calls this a long-stalled project, and an open question that described the developer's record in stronger terms than the Port does was removed. The Port's April 2026 staff report says the developer is out of compliance with the 2021 negotiating agreement because of missed Performance Dates, and the summary keeps that wording.",
+     "source": "Port of San Francisco, Calendar Item 9B staff report, April 24, 2026 (https://www.sfport.com/sites/default/files/2026-04/item_9b_piers_38_and_40_amended_ena_and_related_settlement_agreements.docx.pdf)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Calendar Item 9B staff report, April 24, 2026 (https://www.sfport.com/sites/default/files/2026-04/item_9b_piers_38_and_40_amended_ena_and_related_settlement_agreements.docx.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "piers_38_40",
+      "slug": "piers-38-and-40",
+      "name": "Piers 38 & 40",
+      "permalink": "https://craneandshore.org/parcels/piers-38-and-40/",
+      "api": "https://craneandshore.org/api/v1/records/piers-38-and-40.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "adjacent",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/piers_38_40_habs.jpg",
@@ -126311,7 +126847,6 @@
     "No Port Commission agenda item after 2026-04-28 was found; the 12-month Evaluation Period runs to approximately April 2027 with an interim Schedule of Performance due before then -- worth a periodic re-check rather than treating April 2026 as the final word.",
     "No current, authoritative square footage or cost figure exists for the project as of this record's last_verified date: the 2022 estimates are explicitly being re-evaluated under the 2026 Amended ENA.",
     "No public official's or community/maritime-advocacy group's position on the 2026 Amended ENA or settlement specifically has been found and sourced (all community-input coverage found dates to the 2020 RFP era).",
-    "Given the project's history of default and its ongoing, unresolved Evaluation Period, its ultimate outcome is genuinely uncertain -- this record treats it as an active but fragile project worth continued tracking, not a settled one.",
     "Who authorized the August 2026 marketing listing for Piers 38 & 40, and how it relates to the Port's Evaluation Period, is not stated in the readable part of The Registry SF's article (the rest is behind a paywall).",
     "Developer of Piers 38 and 40: the Port's Calendar Item 9B memo (April 28, 2026) names San Francisco Waterfront Partners III, LLC (SFWP) and calls Pacific Waterfront Partners (PWP) an SFWP affiliate; the Port's project page (undated) and the San Francisco Chronicle (June 2, 2022) name Pacific Waterfront Partners as the developer.",
     "2022 scope and cost: as last formally endorsed in 2022 and never executed, the scheme had approximately 215,000 sq ft office, up to 20,000 sq ft retail and approximately 130,000 sq ft public access/open space. The San Francisco Chronicle (June 2, 2022) gave a cost estimate of approximately $536 million; The Real Deal (July 14, 2022) said the developer \"now estimates it will cost $528 million\", up from an \"initial estimate\" of $383 million (no date given for that earlier estimate). These are estimates, not costs incurred, and are explicitly under review (\"value engineering\", \"scope reduction\") under the 2026 Amended ENA, so they are not current."

@@ -251,7 +251,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The AT&T store at 236 King St is shown as closed because AT&T's own San Francisco store directory, read in December 2026, lists no store at that address. No source gives a closing date.",
+    "source": "AT&T store directory, San Francisco (https://www.att.com/stores/california/san-francisco/)",
+    "sources": [
+     {
+      "title": "AT&T store directory, San Francisco (https://www.att.com/stores/california/san-francisco/)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/owner_20260928_114517.jpg",
@@ -385,8 +416,8 @@
     "status": "closed",
     "opened": null,
     "closed": null,
-    "source": "https://www.yelp.com/biz/at-and-t-san-francisco-5",
-    "unit_or_address": "236 King St (assignment to The Beacon is Crane & Shore's own mapping; not stated by the source)",
+    "source": "https://www.att.com/stores/california/san-francisco/; DataSF Registered Business Locations (g8m3-pdis)",
+    "unit_or_address": "236 King St (registered there as AT&T Mobility; no store at this address is listed in AT&T's San Francisco store directory, read December 2026, and no source gives a closing date; assignment to The Beacon is Crane & Shore's own mapping)",
     "record": {
      "id": "mission_bay_the_beacon",
      "slug": "the-beacon",

@@ -210,7 +210,7 @@
    },
    {
     "amount_usd": 3000000,
-    "what": "Baker Street Foundation donation for the playgrounds and dog run, most of which the San Francisco Parks Alliance mismanaged before closing in 2025 (CBS report; the Port then shifted internal funds)",
+    "what": "Baker Street Foundation donation for the playgrounds and dog run; CBS News reported in December 2025 that most of it \"had been mismanaged\" by the San Francisco Parks Alliance, which closed in 2025, and that the Alliance said it used most of the donated money to pay staff; the Port then shifted funds within its budget",
     "date": "2025-12",
     "approximate": true,
     "sources": [
@@ -871,7 +871,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The entry for the Baker Street Foundation's $3 million donation now reports CBS News's account as CBS's: in December 2025 CBS reported that most of the donation had been mismanaged by the San Francisco Parks Alliance, which closed in 2025, and that the Alliance said it used most of the money to pay staff. The Port then shifted funds within its budget.",
+    "source": "CBS News Bay Area, Dec 13, 2025 (https://www.cbsnews.com/sanfrancisco/news/san-franciscos-crane-cove-park-opens-after-delays-scandal/)",
+    "sources": [
+     {
+      "title": "CBS News Bay Area, Dec 13, 2025 (https://www.cbsnews.com/sanfrancisco/news/san-franciscos-crane-cove-park-opens-after-delays-scandal/)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_crane_cove_park",
+     "slug": "crane-cove-park",
+     "name": "Crane Cove Park",
+     "permalink": "https://craneandshore.org/parcels/crane-cove-park/",
+     "api": "https://craneandshore.org/api/v1/records/crane-cove-park.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/pier70/wikimedia_crane_cove_park_2023.jpg",
