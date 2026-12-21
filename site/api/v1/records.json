@@ -8897,7 +8897,28 @@
      "batch": null
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/pier70/owner_20261220_c8be9a9c.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/pier70/owner_20261220_c8be9a9c.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_c8be9a9c.jpg"
+    },
+    {
+     "path": "data/manual/images/pier70/owner_20261220_0b62362e.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/pier70/owner_20261220_0b62362e.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_0b62362e.jpg"
+    }
+   ],
    "open_questions": [
     "Construction cost of the Building 12 rehabilitation itself: not stated anywhere; only the $237.4M Phase 1 total (Oct 2022) and the $150M infrastructure Notice of Completion figure exist.",
     "Whether the 66-year Building 12 lease has been executed, and its date: the DDA sets the trigger, but the Port documents read (Item 11A dated August 7, 2026, and the Commission minutes of July 8, 2025 and August 11, 2026) do not mention a Building 12 lease approval. Item 11A says the Developer \"has also signed leases with two venture capital firms for the entire third-floor office space\", which does not say whether the Port lease exists. Other Commission agendas from 2018 to 2026 were not searched.",
@@ -10690,6 +10711,16 @@
      "appeal": 5,
      "appeal_note": "Sunlit ground-level corner rendering with active street life, cyclists and a retail-lined ground floor -- reads cleanly and communicates the design well at any size.",
      "url": "https://craneandshore.org/assets/img/potrero_block7b_rendering_2021.jpg"
+    },
+    {
+     "path": "data/manual/images/potrero/owner_20261220_a5312cf3.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/potrero/owner_20261220_a5312cf3.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_a5312cf3.jpg"
     }
    ],
    "open_questions": [
@@ -12707,7 +12738,18 @@
      "batch": null
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_426dda5d.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_426dda5d.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_426dda5d.jpg"
+    }
+   ],
    "open_questions": [
     "Whether the final parcel map has been recorded: the CEQA Notice of Exemption covers only the tentative map, and DataSF's parcels layer showed lots 8711029A and 8711029B (active) and no new lots for Block 4-East on 2026-10-12, so the Phase I and Phase II lots do not yet exist as separate Assessor parcels.",
     "Affordability figures differ across sources and are not reconciled: the April 2026 CEQA Notice of Exemption says all residential units other than manager units \"will be dedicated to lower-income households (earning no more than 70% of Area Median Income\" (HUD and TCAC basis); the September 2024 ENA staff memo says 30-80% of AMI as defined by MOHCD, with a subset up to 95% MOHCD AMI; the developer's own project site (mb4e.com, undated, and mentioning a July 1, 2026 event) says 35% to approximately 95% of the area's median income. The binding restriction will be the TCAC regulatory agreements, which the Notice of Exemption says are to be recorded before building permits; no recorded agreement was found.",
@@ -16467,6 +16509,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_d97814d1.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_d97814d1.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_d97814d1.jpg"
     }
    ],
    "open_questions": [
@@ -17184,6 +17237,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_5cb371d5.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_5cb371d5.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_5cb371d5.jpg"
     }
    ],
    "open_questions": [
@@ -20586,7 +20650,30 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_ea061cc2.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_ea061cc2.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_ea061cc2.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_f2d74faa.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_f2d74faa.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_f2d74faa.jpg"
+    }
+   ],
    "open_questions": [
     "Parcel 8721035 first appears on the Assessor roll for 2023 with the same location as lot 8721033 (rolls to 2022) and a lot area of 38,459 sq ft; the permits are filed under lot 033. No source read explains the lot merger, so the permit and 2021 year-built evidence is attached to this record through the shared 1455 3rd St address.",
     "The map note's 486,600 sq ft combined OpenAI sublease figure and 'largest SF office lease since 2018' (The Real Deal) could not be read (access refused); the San Francisco Standard says only 'nearly a half-million square feet' and 'largest office lease in San Francisco since 2018'.",
@@ -21251,6 +21338,17 @@
      "appeal": 4,
      "appeal_note": "Corner view of the glass-and-timber-fin building at 1515 Third Street from across the intersection -- sharp, whole, and identified by street number in the file's own description.",
      "url": "https://craneandshore.org/assets/img/wikimedia_1515_third_street_2025.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_0d665caa.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_0d665caa.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_0d665caa.jpg"
     }
    ],
    "open_questions": [
@@ -22433,7 +22531,18 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_46fb35db.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_46fb35db.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_46fb35db.jpg"
+    }
+   ],
    "open_questions": [
     "No post-opening source was read: the March 2016 opening rests on Potrero View's February 2016 announcement ('opens next month'), the permit closeout and the Assessor year built. Kaiser's own facility page redirected in a loop and could not be read.",
     "The STUDIOS Architecture project page (cited in the map note for architect, 220,000 sq ft, Whiting-Turner, LEED Platinum and the purchase by Kaiser) was not found when requested, so architect, contractor, LEED rating and the sale are not recorded here.",
@@ -22856,6 +22965,16 @@
      "license_note": "Taken by Pierre Rohel on 2026-09-30; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
      "caption": "Corner building with white metal cladding and patterned window screens, with a Bank of America at street level.",
      "url": "https://craneandshore.org/assets/img/owner_20260930_155817.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_07987ab4.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_07987ab4.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_07987ab4.jpg"
     }
    ],
    "open_questions": [
@@ -23422,6 +23541,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_fc4f6d81.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_fc4f6d81.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_fc4f6d81.jpg"
     }
    ],
    "open_questions": [
@@ -69474,6 +69603,16 @@
      "appeal": 5,
      "appeal_note": "A labeled 3D aerial illustration of the whole 21-acre site's land-use framework -- blocks, streets and open space in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
      "url": "https://craneandshore.org/assets/img/d4d_p23_land_use_framework.jpg"
+    },
+    {
+     "path": "data/manual/images/potrero/owner_20261220_1cf0fb60.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/potrero/owner_20261220_1cf0fb60.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_1cf0fb60.jpg"
     }
    ],
    "open_questions": [
@@ -72919,6 +73058,16 @@
      "appeal": 5,
      "appeal_note": "A labeled 3D aerial illustration of the whole 21-acre site's land-use framework -- blocks, streets and open space in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
      "url": "https://craneandshore.org/assets/img/d4d_p23_land_use_framework.jpg"
+    },
+    {
+     "path": "data/manual/images/potrero/owner_20261220_e3129768.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/potrero/owner_20261220_e3129768.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_e3129768.jpg"
     }
    ],
    "open_questions": [
@@ -84423,6 +84572,39 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_11162be9.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_11162be9.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_11162be9.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_ea7ad9b9.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_ea7ad9b9.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_ea7ad9b9.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_7c167cdd.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_7c167cdd.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_7c167cdd.jpg"
     }
    ],
    "open_questions": [
@@ -84746,6 +84928,66 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_5a09c443.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_5a09c443.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_5a09c443.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_2799cd81.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_2799cd81.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_2799cd81.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_19788bd3.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_19788bd3.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_19788bd3.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_98cab71b.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_98cab71b.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_98cab71b.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_b8e64310.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_b8e64310.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_b8e64310.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_dc6ad08b.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_dc6ad08b.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_dc6ad08b.jpg"
     }
    ],
    "open_questions": [
@@ -85060,6 +85302,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_c5f03305.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_c5f03305.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_c5f03305.jpg"
     }
    ],
    "open_questions": [
@@ -86407,7 +86660,18 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_fa90bf20.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_fa90bf20.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_fa90bf20.jpg"
+    }
+   ],
    "open_questions": [
     "The schedule differs between sources and is not resolved: Rec and Park's project page gives \"Construction begins, Late 2028\" and \"Open to the Public, Early 2030\" but also says the remaining parks \"are anticipated to be complete by 2028\", and slide 9 of OCII's November 14, 2024 update reads \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\". All of these are expected dates.",
     "Which interim use on P15 started when is not settled: OCII's November 2024 timeline (slide 9) gives \"MB Commons interim use pilots begin on P13 (2016), P15 (2017), P12 (2018)\" and names no uses. Hoodline, published August 20, 2018, reports \"San Francisco's first outdoor mini-golf course, Stagecoach Greens, is now open at 1379 4th St. in Mission Bay\"; no source written after the event was found for the opening of Parklab Gardens, so it has no opening date here.",
@@ -88258,7 +88522,19 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_85b64e82.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_85b64e82.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_85b64e82.jpg"
+    }
+   ],
    "open_questions": [
     "No source read names Madrone together with the 435 China Basin St permit: the link rests on Bosa's 'two connected 16-storey towers', the 16-story permit, and the 2012 Assessor year-built grouping of the 420 and 480 Mission Bay Blvd N and 435 China Basin St lots. The Department of Building Inspection permit 201509036096 for 420 Mission Bay Blvd N describes the work as \"(a.k.a. 435 china basin street)\".",
     "The 2012 date is the Assessor year built, not an opening month; no sales or move-in announcement was found.",
@@ -89276,7 +89552,29 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_79a9caf7.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_79a9caf7.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_79a9caf7.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_ed6ea717.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_ed6ea717.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_ed6ea717.jpg"
+    }
+   ],
    "open_questions": [
     "No primary opening date: the Assessor's 2008 is a year; DBI's permit sign-off is 2010-01-19; the Chronicle article of March 22, 2009 is the earliest dated report read.",
     "Phase question: SocketSite (July 2010) called a 318-unit 'Radiance West' the 'Phase Two' at 325 China Basin, while Bosa's own page names the later 16-storey towers 'Madrone' and DBI's 16-story, 319-unit permit is at 435 China Basin (completed 2014-11-12; a second DBI permit there, 201205170704, completed 2014-10-27, states 'to correct record and document unit count as 329 units', so DBI's own data gives both 319 and 329). This dossier covers only the 99-unit building; whether the map's footprint includes any of that later phase is not established by anything read.",
@@ -89681,6 +89979,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_585733bd.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_585733bd.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_585733bd.jpg"
     }
    ],
    "open_questions": [
@@ -90614,6 +90922,26 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_192845d0.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_192845d0.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_192845d0.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_45420ffb.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_45420ffb.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_45420ffb.jpg"
     }
    ],
    "open_questions": [
@@ -91036,6 +91364,37 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_4e4d29c2.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_4e4d29c2.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_4e4d29c2.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_4fc95937.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_4fc95937.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_4fc95937.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_31cbc96c.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_31cbc96c.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_31cbc96c.jpg"
     }
    ],
    "open_questions": [
@@ -91364,6 +91723,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_790dd8d4.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_790dd8d4.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_790dd8d4.jpg"
     }
    ],
    "open_questions": [
@@ -91690,6 +92059,26 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_7dae7bd0.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_7dae7bd0.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_7dae7bd0.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_7e230afc.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_7e230afc.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_7e230afc.jpg"
     }
    ],
    "open_questions": [
@@ -92047,6 +92436,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_55223d5d.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_55223d5d.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_55223d5d.jpg"
     }
    ],
    "open_questions": [
@@ -92451,6 +92851,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_7a9c5f8f.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_7a9c5f8f.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_7a9c5f8f.jpg"
     }
    ],
    "open_questions": [
@@ -92831,6 +93242,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_2dadb338.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_2dadb338.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_2dadb338.jpg"
     }
    ],
    "open_questions": [
@@ -93192,6 +93613,36 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_28f8fa62.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_28f8fa62.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_28f8fa62.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_479fb808.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_479fb808.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_479fb808.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_11286da7.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_11286da7.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_11286da7.jpg"
     }
    ],
    "open_questions": [
@@ -93398,7 +93849,18 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_dd7c2df7.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_dd7c2df7.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_dd7c2df7.jpg"
+    }
+   ],
    "open_questions": [
     "When was the Community Center Garage built, and is it a multi-level structure? UCSF's parking page (undated) offers parking at 1625 Owens St, and the city's address point is inside the outline, but no source read dates its construction or opening. A 2021 DBI permit record on the lot lists an existing public parking garage of 8 stories (see below).",
     "STRUCTURE QUESTION: the May 2000 Regents item describes an interim parking lot beside the community center, to be replaced by a parking structure in a later phase. In UCSF's June 12, 2025 Mission Bay CAC figure (an image) the label 'COMMUNITY CENTER GARAGE (21A)' sits beside a flat, building-less parcel with a parking symbol, where it was viewed by eye, not as text. The map label alone does not settle whether a structure stands there. DBI permit 202111081961 (filed 2021-11-08, 1625 Owens St, block 8709 lot 011) records \"existing_use\": \"prkng garage/public\" and \"number_of_existing_stories\": \"8\", which indicates a multi-story public parking garage, but its description is of telecommunications equipment, not of the garage, and no source read gives a construction date. The geometry file's rooftop-deck reading comes from the project's own satellite review and is not corroborated by a document.",
@@ -93900,6 +94362,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_b4145272.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_b4145272.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_b4145272.jpg"
     }
    ],
    "open_questions": [
@@ -94562,6 +95034,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_6c4caf40.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_6c4caf40.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_6c4caf40.jpg"
     }
    ],
    "open_questions": [
@@ -94883,6 +95366,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_01251eb4.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_01251eb4.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_01251eb4.jpg"
     }
    ],
    "open_questions": [
@@ -95234,6 +95727,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_c3531715.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_c3531715.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_c3531715.jpg"
     }
    ],
    "open_questions": [
@@ -95509,6 +96012,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_dc9c581e.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_dc9c581e.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_dc9c581e.jpg"
     }
    ],
    "open_questions": [
@@ -97449,6 +97962,17 @@
      "license_note": "Taken by Pierre Rohel on 2026-09-30; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
      "caption": "Orange-brown building on 4th Street with a \"sunshine dogs club\" sign over a covered entry.",
      "url": "https://craneandshore.org/assets/img/owner_20260930_155823.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_0eea9eb9.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_0eea9eb9.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_0eea9eb9.jpg"
     }
    ],
    "open_questions": [
@@ -99209,6 +99733,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_eb2dff6d.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_eb2dff6d.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_eb2dff6d.jpg"
     }
    ],
    "open_questions": [
@@ -102527,6 +103061,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_99e05edd.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_99e05edd.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_99e05edd.jpg"
     }
    ],
    "open_questions": [
@@ -103861,6 +104406,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_bf255a13.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_bf255a13.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_bf255a13.jpg"
     }
    ],
    "open_questions": [
@@ -105185,6 +105740,56 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_df910104.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_df910104.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_df910104.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_ba2f9e09.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_ba2f9e09.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_ba2f9e09.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_c40ce789.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_c40ce789.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_c40ce789.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_8e90a8ae.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_8e90a8ae.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_8e90a8ae.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_1650acf2.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_1650acf2.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_1650acf2.jpg"
     }
    ],
    "open_questions": [
@@ -106210,6 +106815,39 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_5eaa3f7e.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_5eaa3f7e.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_5eaa3f7e.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_0905905a.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_0905905a.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_0905905a.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_56482042.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_56482042.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_56482042.jpg"
     }
    ],
    "open_questions": [
@@ -107800,6 +108438,17 @@
      "appeal": 4,
      "appeal_note": "A closer view of the building's distinctive gabled end wall rising above the street trees.",
      "url": "https://craneandshore.org/assets/img/owner_20260923_103520.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_23528c80.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_23528c80.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_23528c80.jpg"
     }
    ],
    "open_questions": [
@@ -108070,6 +108719,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_de2621c0.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_de2621c0.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_de2621c0.jpg"
     }
    ],
    "open_questions": [
@@ -108345,6 +109005,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_cc9ed9a4.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_cc9ed9a4.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_cc9ed9a4.jpg"
     }
    ],
    "open_questions": [
@@ -108672,6 +109343,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_7dc1c5b2.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_7dc1c5b2.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_7dc1c5b2.jpg"
     }
    ],
    "open_questions": [
@@ -110827,7 +111508,19 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_2406dd82.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_2406dd82.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_2406dd82.jpg"
+    }
+   ],
    "open_questions": [
     "No source found states when Block 18A research space will be built, by whom, or how large: UCSF's June 2025 deck lists the use and says it has no building plans at Mission Bay right now.",
     "Whether the temporary shuttle yard of 2016-2018 is still the block's use in 2026 is not stated in any document read.",
@@ -111047,7 +111740,19 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_73d4e039.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_73d4e039.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_73d4e039.jpg"
+    }
+   ],
    "open_questions": [
     "No project, developer, architect, design or schedule for Block 18B was found in any source read. The only text read is a one-line list entry in the UCSF presentation.",
     "The slide's map labels (including the 'future parking garage' label this record's notes mention) are part of the slide image; only the slide's text list was read as text, and only that list is cited here.",
@@ -111400,7 +112105,19 @@
    "costs": [],
    "milestones": [],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_491f3df0.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_491f3df0.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_491f3df0.jpg"
+    }
+   ],
    "open_questions": [
     "Is a childcare building standing on Block 18C today? A childcare center is registered and addressed here, and UCSF names a childcare center as 18C's near-term use while still counting the block as undeveloped, but no source read gives the building's footprint or says when it was built or opened.",
     "An earlier note that the center had been 'operating since 2006' was not found on either Bright Horizons page read; no opening or construction date for the center was found.",
@@ -111802,6 +112519,26 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_36bdcc7f.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_36bdcc7f.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_36bdcc7f.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_a96c87eb.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_a96c87eb.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_a96c87eb.jpg"
     }
    ],
    "open_questions": [
@@ -115460,7 +116197,30 @@
      "batch": null
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_7d491a39.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_7d491a39.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_7d491a39.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_ddfaac2f.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_ddfaac2f.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_ddfaac2f.jpg"
+    }
+   ],
    "open_questions": [
     "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read.",
     "The schematic design is undated; its one dated item is a plan sheet of June 23, 2006, so the 'existing' conditions it describes are as of an unknown (probably 2000s) date. The only dated source that shows a Huffaker Park in use is Hoodline, April 6, 2018 (\"getting involved at nearby Huffaker Park\"), which does not say where the park is and does not mention the community garden; no source read dates the garden. The February 10, 2022 Citizens Advisory Committee overview deck could not be read (connection reset) and is not cited.",
@@ -117179,6 +117939,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261101_7ccf6aec.jpg",
+     "kind": "now",
+     "taken": "2026-11-01",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_7ccf6aec.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261101_7ccf6aec.jpg"
     }
    ],
    "open_questions": [
@@ -118446,6 +119217,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_06798f38.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_06798f38.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_06798f38.jpg"
     }
    ],
    "open_questions": [
@@ -118769,6 +119550,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_da5e0b25.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_da5e0b25.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_da5e0b25.jpg"
     }
    ],
    "open_questions": [
@@ -119841,6 +120632,36 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_d6cabcc8.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_d6cabcc8.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_d6cabcc8.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_71ed7ea1.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_71ed7ea1.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_71ed7ea1.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261220_4d12950d.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_4d12950d.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261220_4d12950d.jpg"
     }
    ],
    "open_questions": [
@@ -120206,6 +121027,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_e9f2167f.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_e9f2167f.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_e9f2167f.jpg"
     }
    ],
    "open_questions": [
@@ -121354,6 +122185,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_1476e145.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_1476e145.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_1476e145.jpg"
     }
    ],
    "open_questions": [
@@ -121675,6 +122516,16 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_b5d2ee5f.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_b5d2ee5f.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_b5d2ee5f.jpg"
     }
    ],
    "open_questions": [
@@ -123535,6 +124386,17 @@
      "appeal": 5,
      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
      "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_3bd04b20.jpg",
+     "kind": "now",
+     "taken": "2026-10-27",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_3bd04b20.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_3bd04b20.jpg"
     }
    ],
    "open_questions": [
@@ -124529,7 +125391,28 @@
     }
    ],
    "changes": [],
-   "images": [],
+   "images": [
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_4930d266.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_4930d266.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_4930d266.jpg"
+    },
+    {
+     "path": "data/manual/images/mission_bay/owner_20261027_57c2b9e9.jpg",
+     "kind": "now",
+     "credit": "Pierre Rohel / Crane & Shore",
+     "license": "cc-by",
+     "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_57c2b9e9.jpg",
+     "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+     "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+     "url": "https://craneandshore.org/assets/img/owner_20261027_57c2b9e9.jpg"
+    }
+   ],
    "open_questions": [
     "Uber's SEC EDGAR company record lists 1725 3rd Street as its business address (read 2026-09-29), though a May 2023 SF Standard report said that specific building had never been occupied by Uber and was being marketed for sublease -- current occupancy is genuinely unclear and not resolved here.",
     "DataSF business-registration data lists Uber-related registrations at the two towers' addresses (Bon Appetit @ Uber, a cafeteria service, on many floors of both 1655 and 1725 3rd St, and Uber Freight Holding Corporation at 1725 3rd St), not yet researched or added as facts. A Mercedes-Benz garage registration appears at 99 Warriors Way, in the arena block, not at either tower address. A registration is not evidence of occupancy.",

@@ -126,6 +126,15 @@
       ],
       "appeal": 5,
       "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20261027_e9f2167f.jpg",
+      "kind": "now",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_e9f2167f.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
     }
   ],
   "sources": [

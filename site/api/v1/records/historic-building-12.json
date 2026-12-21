@@ -1014,7 +1014,28 @@
     "batch": null
    }
   ],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/pier70/owner_20261220_c8be9a9c.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/pier70/owner_20261220_c8be9a9c.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261220_c8be9a9c.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70/owner_20261220_0b62362e.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/pier70/owner_20261220_0b62362e.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261220_0b62362e.jpg"
+   }
+  ],
   "open_questions": [
    "Construction cost of the Building 12 rehabilitation itself: not stated anywhere; only the $237.4M Phase 1 total (Oct 2022) and the $150M infrastructure Notice of Completion figure exist.",
    "Whether the 66-year Building 12 lease has been executed, and its date: the DDA sets the trigger, but the Port documents read (Item 11A dated August 7, 2026, and the Commission minutes of July 8, 2025 and August 11, 2026) do not mention a Building 12 lease approval. Item 11A says the Developer \"has also signed leases with two venture capital firms for the entire third-floor office space\", which does not say whether the Port lease exists. Other Commission agendas from 2018 to 2026 were not searched.",

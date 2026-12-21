@@ -67,7 +67,18 @@
       ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20261101_2406dd82.jpg",
+      "kind": "now",
+      "taken": "2026-11-01",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_2406dd82.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    }
+  ],
   "sources": [
     {
       "id": "src-ucsf-cac-2025",

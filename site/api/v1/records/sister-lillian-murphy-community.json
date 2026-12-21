@@ -250,6 +250,17 @@
     "appeal": 4,
     "appeal_note": "A closer view of the building's distinctive gabled end wall rising above the street trees.",
     "url": "https://craneandshore.org/assets/img/owner_20260923_103520.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_23528c80.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_23528c80.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_23528c80.jpg"
    }
   ],
   "open_questions": [

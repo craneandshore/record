@@ -141,7 +141,18 @@
     "Architect not found in any source read (an architect named in earlier notes was withdrawn).",
     "Bosa's page was read as extracted text and does not give a completion year for Madrone."
   ],
-  "images": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20261027_85b64e82.jpg",
+      "kind": "now",
+      "taken": "2026-10-27",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_85b64e82.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    }
+  ],
   "last_verified": "2026-10-10",
   "permits": [
     {

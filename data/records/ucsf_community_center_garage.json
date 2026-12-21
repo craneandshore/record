@@ -48,7 +48,17 @@
       ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20261220_dd7c2df7.jpg",
+      "kind": "now",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_dd7c2df7.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    }
+  ],
   "sources": [
     {
       "id": "src-ucsf-btc-parking",

@@ -277,7 +277,18 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261220_46fb35db.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_46fb35db.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261220_46fb35db.jpg"
+   }
+  ],
   "open_questions": [
    "No post-opening source was read: the March 2016 opening rests on Potrero View's February 2016 announcement ('opens next month'), the permit closeout and the Assessor year built. Kaiser's own facility page redirected in a loop and could not be read.",
    "The STUDIOS Architecture project page (cited in the map note for architect, 220,000 sq ft, Whiting-Turner, LEED Platinum and the purchase by Kaiser) was not found when requested, so architect, contractor, LEED rating and the sale are not recorded here.",

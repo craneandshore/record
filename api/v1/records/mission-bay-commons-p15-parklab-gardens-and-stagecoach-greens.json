@@ -344,7 +344,18 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261027_fa90bf20.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_fa90bf20.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261027_fa90bf20.jpg"
+   }
+  ],
   "open_questions": [
    "The schedule differs between sources and is not resolved: Rec and Park's project page gives \"Construction begins, Late 2028\" and \"Open to the Public, Early 2030\" but also says the remaining parks \"are anticipated to be complete by 2028\", and slide 9 of OCII's November 14, 2024 update reads \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\". All of these are expected dates.",
    "Which interim use on P15 started when is not settled: OCII's November 2024 timeline (slide 9) gives \"MB Commons interim use pilots begin on P13 (2016), P15 (2017), P12 (2018)\" and names no uses. Hoodline, published August 20, 2018, reports \"San Francisco's first outdoor mini-golf course, Stagecoach Greens, is now open at 1379 4th St. in Mission Bay\"; no source written after the event was found for the opening of Parklab Gardens, so it has no opening date here.",

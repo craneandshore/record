@@ -259,7 +259,29 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261027_79a9caf7.jpg",
+    "kind": "now",
+    "taken": "2026-10-27",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_79a9caf7.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261027_79a9caf7.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20261027_ed6ea717.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_ed6ea717.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261027_ed6ea717.jpg"
+   }
+  ],
   "open_questions": [
    "No primary opening date: the Assessor's 2008 is a year; DBI's permit sign-off is 2010-01-19; the Chronicle article of March 22, 2009 is the earliest dated report read.",
    "Phase question: SocketSite (July 2010) called a 318-unit 'Radiance West' the 'Phase Two' at 325 China Basin, while Bosa's own page names the later 16-storey towers 'Madrone' and DBI's 16-story, 319-unit permit is at 435 China Basin (completed 2014-11-12; a second DBI permit there, 201205170704, completed 2014-10-27, states 'to correct record and document unit count as 329 units', so DBI's own data gives both 319 and 329). This dossier covers only the 99-unit building; whether the map's footprint includes any of that later phase is not established by anything read.",

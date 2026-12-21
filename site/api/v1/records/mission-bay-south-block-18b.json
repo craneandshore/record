@@ -96,7 +96,19 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_73d4e039.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_73d4e039.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_73d4e039.jpg"
+   }
+  ],
   "open_questions": [
    "No project, developer, architect, design or schedule for Block 18B was found in any source read. The only text read is a one-line list entry in the UCSF presentation.",
    "The slide's map labels (including the 'future parking garage' label this record's notes mention) are part of the slide image; only the slide's text list was read as text, and only that list is cited here.",

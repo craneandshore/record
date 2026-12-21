@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 52,
+ "count": 54,
  "changes": [
   {
    "date": "2026-12-21",
@@ -1490,6 +1490,44 @@
    ],
    "category": "correction",
    "category_label": "Correction",
+   "record": null,
+   "site": null,
+   "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "53 street-level photos of Mission Bay taken by Crane & Shore were added to 36 records, 29 of which had no photo of their own. Most were taken on Oct 27 or Nov 1, 2026; for 23 of them the camera's date was lost, and they were taken on or before Oct 27, 2026. Licence plates and faces are blurred. Each photo is published under CC BY 4.0.",
+   "source": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+   "sources": [
+    {
+     "title": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
+   "record": null,
+   "site": null,
+   "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "31 more street-level photos taken by Crane & Shore were added to 22 records in Mission Bay, Pier 70 and Potrero, 15 of which had no photo of their own. The camera's date was lost for all of them; they were taken on or before Dec 20, 2026. Licence plates and faces are blurred. Each photo is published under CC BY 4.0.",
+   "source": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+   "sources": [
+    {
+     "title": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
    "record": null,
    "site": null,
    "relation": null,

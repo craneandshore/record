@@ -405,7 +405,30 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_ea061cc2.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_ea061cc2.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_ea061cc2.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_f2d74faa.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_f2d74faa.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_f2d74faa.jpg"
+   }
+  ],
   "open_questions": [
    "Parcel 8721035 first appears on the Assessor roll for 2023 with the same location as lot 8721033 (rolls to 2022) and a lot area of 38,459 sq ft; the permits are filed under lot 033. No source read explains the lot merger, so the permit and 2021 year-built evidence is attached to this record through the shared 1455 3rd St address.",
    "The map note's 486,600 sq ft combined OpenAI sublease figure and 'largest SF office lease since 2018' (The Real Deal) could not be read (access refused); the San Francisco Standard says only 'nearly a half-million square feet' and 'largest office lease in San Francisco since 2018'.",

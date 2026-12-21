@@ -791,7 +791,18 @@
     "batch": null
    }
   ],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261220_426dda5d.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_426dda5d.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261220_426dda5d.jpg"
+   }
+  ],
   "open_questions": [
    "Whether the final parcel map has been recorded: the CEQA Notice of Exemption covers only the tentative map, and DataSF's parcels layer showed lots 8711029A and 8711029B (active) and no new lots for Block 4-East on 2026-10-12, so the Phase I and Phase II lots do not yet exist as separate Assessor parcels.",
    "Affordability figures differ across sources and are not reconciled: the April 2026 CEQA Notice of Exemption says all residential units other than manager units \"will be dedicated to lower-income households (earning no more than 70% of Area Median Income\" (HUD and TCAC basis); the September 2024 ENA staff memo says 30-80% of AMI as defined by MOHCD, with a subset up to 95% MOHCD AMI; the developer's own project site (mb4e.com, undated, and mentioning a July 1, 2026 event) says 35% to approximately 95% of the area's median income. The binding restriction will be the TCAC regulatory agreements, which the Notice of Exemption says are to be recorded before building permits; no recorded agreement was found.",

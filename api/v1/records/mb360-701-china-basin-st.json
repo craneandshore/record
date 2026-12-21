@@ -215,6 +215,17 @@
     "license_note": "Taken by Pierre Rohel on 2026-09-30; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
     "caption": "Orange-brown building on 4th Street with a \"sunshine dogs club\" sign over a covered entry.",
     "url": "https://craneandshore.org/assets/img/owner_20260930_155823.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_0eea9eb9.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_0eea9eb9.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_0eea9eb9.jpg"
    }
   ],
   "open_questions": [

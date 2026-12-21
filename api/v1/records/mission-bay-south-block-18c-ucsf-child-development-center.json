@@ -87,7 +87,19 @@
   "costs": [],
   "milestones": [],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_491f3df0.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_491f3df0.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_491f3df0.jpg"
+   }
+  ],
   "open_questions": [
    "Is a childcare building standing on Block 18C today? A childcare center is registered and addressed here, and UCSF names a childcare center as 18C's near-term use while still counting the block as undeveloped, but no source read gives the building's footprint or says when it was built or opened.",
    "An earlier note that the center had been 'operating since 2006' was not found on either Bright Horizons page read; no opening or construction date for the center was found.",

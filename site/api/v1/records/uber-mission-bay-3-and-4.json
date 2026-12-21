@@ -274,7 +274,28 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261027_4930d266.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_4930d266.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261027_4930d266.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20261027_57c2b9e9.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_57c2b9e9.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261027_57c2b9e9.jpg"
+   }
+  ],
   "open_questions": [
    "Uber's SEC EDGAR company record lists 1725 3rd Street as its business address (read 2026-09-29), though a May 2023 SF Standard report said that specific building had never been occupied by Uber and was being marketed for sublease -- current occupancy is genuinely unclear and not resolved here.",
    "DataSF business-registration data lists Uber-related registrations at the two towers' addresses (Bon Appetit @ Uber, a cafeteria service, on many floors of both 1655 and 1725 3rd St, and Uber Freight Holding Corporation at 1725 3rd St), not yet researched or added as facts. A Mercedes-Benz garage registration appears at 99 Warriors Way, in the arena block, not at either tower address. A registration is not evidence of occupancy.",

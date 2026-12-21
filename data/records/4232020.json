@@ -542,6 +542,15 @@
       "license_note": "Under SB 1214, SF Planning only posts an applicant's full architectural drawings online if the applicant didn't instead submit a reduced massing-diagram-only set for public distribution; when the full drawings are posted, as here in the published Design Review Approval packet, the applicant's permission for public posting is deemed granted and the Department 'shall not be subject to any restrictions on the copying or distribution' of them. Read 2026-09-18.",
       "appeal": 5,
       "appeal_note": "Sunlit ground-level corner rendering with active street life, cyclists and a retail-lined ground floor -- reads cleanly and communicates the design well at any size."
+    },
+    {
+      "path": "data/manual/images/potrero/owner_20261220_a5312cf3.jpg",
+      "kind": "now",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/potrero/owner_20261220_a5312cf3.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
     }
   ],
   "sources": [

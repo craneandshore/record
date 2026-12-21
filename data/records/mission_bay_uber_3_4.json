@@ -87,7 +87,26 @@
       ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20261027_4930d266.jpg",
+      "kind": "now",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_4930d266.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20261027_57c2b9e9.jpg",
+      "kind": "now",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_57c2b9e9.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on or before 2026-10-27 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    }
+  ],
   "sources": [
     {
       "id": "src-commercialsearch-2020",

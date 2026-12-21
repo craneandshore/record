@@ -223,7 +223,19 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261101_2406dd82.jpg",
+    "kind": "now",
+    "taken": "2026-11-01",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_2406dd82.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261101_2406dd82.jpg"
+   }
+  ],
   "open_questions": [
    "No source found states when Block 18A research space will be built, by whom, or how large: UCSF's June 2025 deck lists the use and says it has no building plans at Mission Bay right now.",
    "Whether the temporary shuttle yard of 2016-2018 is still the block's use in 2026 is not stated in any document read.",

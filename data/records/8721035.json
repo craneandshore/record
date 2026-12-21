@@ -265,6 +265,27 @@
     "Completion year: sources give different dates of different kinds. The Department of Building Inspection shows new-construction permit 201508245071 complete on 2021-04-01 (permit completion event; DataSF i98e-djp9, filed under lot 033); the Assessor roll for lot 033 (2022 roll) gives year built 2021 (Assessor year built; parcel 8721035's own 2023 to 2025 rolls give none); ArchDaily's project page says 'Completed in 2022' (completion year for the two-building project). The page shows the 2021-04 and 2022 entries side by side, each labeled by kind; no source read reconciles them.",
     "Whether OpenAI occupies 1455 3rd St, and since when, is not settled by any source read. Its status here is 'announced', the 2023 expected state from lease reports (the San Francisco Standard, 2023-10-27, says OpenAI 'will be taking over' the space). Later reports speak of OpenAI's footprint without naming a building as occupied: the San Francisco Standard (2026-02-26) says OpenAI 'now occupies more than 1 million square feet in San Francisco’s Mission Bay neighborhood'; Hoodline (2026-01-09) says the company 'controls about 486,600 square feet through a sublease it picked up from Uber at 1455 and 1515 Third Street'; The Real Deal (2026-03-16) says OpenAI 'in recent years has subleased two buildings from Uber at 1455 and 1515 Third Street'. DataSF Registered Business Locations lists OpenAI registrations at 1455 3rd St starting 2022-12-28 and 2024-03-05; those are registration dates, not opening dates."
   ],
-  "images": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20261101_ea061cc2.jpg",
+      "kind": "now",
+      "taken": "2026-11-01",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_ea061cc2.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20261101_f2d74faa.jpg",
+      "kind": "now",
+      "taken": "2026-11-01",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_f2d74faa.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    }
+  ],
   "last_verified": "2026-10-10"
 }

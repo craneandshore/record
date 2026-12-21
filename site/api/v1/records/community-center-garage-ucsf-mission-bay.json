@@ -125,7 +125,18 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261220_dd7c2df7.jpg",
+    "kind": "now",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_dd7c2df7.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261220_dd7c2df7.jpg"
+   }
+  ],
   "open_questions": [
    "When was the Community Center Garage built, and is it a multi-level structure? UCSF's parking page (undated) offers parking at 1625 Owens St, and the city's address point is inside the outline, but no source read dates its construction or opening. A 2021 DBI permit record on the lot lists an existing public parking garage of 8 stories (see below).",
    "STRUCTURE QUESTION: the May 2000 Regents item describes an interim parking lot beside the community center, to be replaced by a parking structure in a later phase. In UCSF's June 12, 2025 Mission Bay CAC figure (an image) the label 'COMMUNITY CENTER GARAGE (21A)' sits beside a flat, building-less parcel with a parking symbol, where it was viewed by eye, not as text. The map label alone does not settle whether a structure stands there. DBI permit 202111081961 (filed 2021-11-08, 1625 Owens St, block 8709 lot 011) records \"existing_use\": \"prkng garage/public\" and \"number_of_existing_stories\": \"8\", which indicates a multi-story public parking garage, but its description is of telecommunications equipment, not of the garage, and no source read gives a construction date. The geometry file's rooftop-deck reading comes from the project's own satellite review and is not corroborated by a document.",

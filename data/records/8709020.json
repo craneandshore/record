@@ -145,7 +145,17 @@
     "Kaiser's sale price and date, and the construction start date, are not stated in any source read.",
     "Stories: Potrero View (2016-02), the 2013 altered site permit (201308083838, reduced from 10 to 9 stories) and the interior fit-out permit (201312194614, a 9-story shell) say nine; the Assessor roll cited here gives number_of_stories 10.0 for parcel 8709020 (DataSF wv5m-vpq2, roll year 2022). The difference is not resolved; the 10 may reflect the original design or a counting convention."
   ],
-  "images": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20261220_46fb35db.jpg",
+      "kind": "now",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261220_46fb35db.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on or before 2026-12-20 (uploaded from the phone's gallery that day; the upload did not keep the camera's date); published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
+    }
+  ],
   "last_verified": "2026-10-10",
   "permits": [
     {

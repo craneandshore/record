@@ -330,7 +330,19 @@
    }
   ],
   "changes": [],
-  "images": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20261027_85b64e82.jpg",
+    "kind": "now",
+    "taken": "2026-10-27",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_85b64e82.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-10-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "url": "https://craneandshore.org/assets/img/owner_20261027_85b64e82.jpg"
+   }
+  ],
   "open_questions": [
    "No source read names Madrone together with the 435 China Basin St permit: the link rests on Bosa's 'two connected 16-storey towers', the 16-story permit, and the 2012 Assessor year-built grouping of the 420 and 480 Mission Bay Blvd N and 435 China Basin St lots. The Department of Building Inspection permit 201509036096 for 420 Mission Bay Blvd N describes the work as \"(a.k.a. 435 china basin street)\".",
    "The 2012 date is the Assessor year built, not an opening month; no sales or move-in announcement was found.",

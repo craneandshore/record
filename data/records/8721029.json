@@ -278,6 +278,16 @@
       "caption": "An office building at 1515 Third Street in the Mission Bay neighborhood of San Francisco, California, June 2025",
       "appeal": 4,
       "appeal_note": "Corner view of the glass-and-timber-fin building at 1515 Third Street from across the intersection -- sharp, whole, and identified by street number in the file's own description."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20261101_0d665caa.jpg",
+      "kind": "now",
+      "taken": "2026-11-01",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261101_0d665caa.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-11-01; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'."
     }
   ],
   "last_verified": "2026-10-10"
