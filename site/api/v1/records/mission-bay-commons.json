@@ -1,0 +1,257 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_commons",
+  "slug": "mission-bay-commons",
+  "name": "Mission Bay Commons",
+  "permalink": "https://craneandshore.org/parcels/mission-bay-commons/",
+  "api": "https://craneandshore.org/api/v1/records/mission-bay-commons.json",
+  "names": [
+   "Mission Bay Commons"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A roughly two-acre lawn and green space at 450 Mission Bay Boulevard South in Mission Bay (per SF Rec & Park's facility page), part of the city's Mission Bay Parks system; the San Francisco Recreation and Park Department assumed management and maintenance on July 1, 2023 (SF Rec & Park). OCII's November 14, 2024 timeline gives opening years for the eastern Commons segments (P16 in 2010, P17 in 2002), but which of the two is this lawn is not confirmed, so no opening date is stated for it.",
+  "summary_sources": [
+   "src-sfrecpark-commons"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "HIGH CONFIDENCE -- real, community-surveyed OSM polygon tagged with the Mission Bay Parks system's own missionbayparks.com URL for this facility. Covers only this one mapped lot (roughly the Mission Bay Blvd. lawn/plaza between the Radiance and Nektar/Bayer buildings); the wider Mission Bay Commons interim-use area further west (Spark Social SF, Stagecoach Greens, the soccer field) is a separate, still-interim installation tracked as its own record below (Parklab Gardens & Mission Bay Commons interim area) pending the Future Parks Project. These are expected dates, not events, and the sources differ: SF Rec & Park's project page gives an estimated schedule of design mid-2026, construction beginning late 2028 and opening to the public early 2030, yet the same page says the remaining parks 'are anticipated to be complete by 2028'; OCII's Nov 14, 2024 CAC update lists 'Transfer to SF Rec Park and Park (end of 2028, upon completion)'. No source reconciles the 2028 and early-2030 completion dates.",
+    "digitized_from": "OpenStreetMap (way 48569996, leisure=park, missionbayparks.com)"
+   }
+  },
+  "centroid": {
+   "lon": -122.387646,
+   "lat": 37.770983
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2010",
+    "date_label": "~2010",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Park P16 opens -- one of the completed eastern segments (P16 and P17) of the Mission Bay Commons strip in OCII's Nov 2024 CAC update legend, labelled \"Completed\" at the east end of the strip on its map; which of the two this record's mapped lawn is, is not confirmed. OCII's November 14, 2024 timeline says \"P16 opens - Mission Bay Commons (2010)\" (and \"1st Mission Bay parks open ... at Mission Bay Commons P17 (2002)\"). An EPA media advisory dated November 4, 2011 (an announcement of a tour, not an opening) calls P16 \"another recently completed Mission Bay park\" and \"the newest segment of the Mission Bay Commons Park system\", funded partly by a DTSC brownfields grant",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-epa-2011-p16",
+      "title": "San Francisco Creates New \"Green\" Project at Mission Bay Community with Stimulus, Private Funding (Nov 4, 2011) -- names only Park P16, not P17, and says \"recently completed,\" not \"dedicated\"",
+      "publisher": "US Environmental Protection Agency (archived press release)",
+      "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/f331b33bcc8cb8cf8525793e00531a9a.html",
+      "date": "2011-11-04",
+      "accessed": "2026-09-22"
+     },
+     {
+      "id": "src-ocii-cac-2024-11",
+      "title": "Mission Bay Future Parks, November 14, 2024 | CAC Update (legend: P16 and P17 Mission Bay Commons, Completed)",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2024-11-14",
+      "url": "https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf",
+      "accessed": "2026-09-29"
+     }
+    ],
+    "source": "US Environmental Protection Agency (archived press release), 2011-11-04; Office of Community Investment and Infrastructure (OCII), 2024-11-14",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_commons",
+     "slug": "mission-bay-commons",
+     "name": "Mission Bay Commons",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Dated events found: SF Rec & Park's July 1, 2023 assumption of management from OCII (a management transfer, not a construction-completion date, so not used as a completion milestone), and the opening years in OCII's November 14, 2024 timeline (P16 in 2010, P17 in 2002; see the milestone). Which of P16 and P17 is this lawn is not confirmed, so no opening date is stated for the lawn itself.",
+   "As of 2026-09-22, OCII's own Nov 2024 CAC map places labels P16 and P17 specifically at the east end of the Mission Bay Commons strip, matching this record's own mapped lawn -- resolving which OCII labels apply here, versus the P11/P12/P13/P15 labels used for the separate, still-interim area further west (the Mission Bay Commons, Parcels P12, P13 and P15 record). The only dated source found (a Nov 2011 EPA press release) names just P16, not P17, and says the park was \"recently completed\" rather than giving a construction date or a dedication date -- so the milestone above is deliberately narrower than that OCII grouping might suggest.",
+   "The Future Parks Project that will rebuild the interim western parcels has expected dates that differ: SF Rec & Park's project page gives construction beginning late 2028 and opening to the public early 2030, yet also says the remaining parks 'are anticipated to be complete by 2028', and OCII's November 14, 2024 update lists 'Transfer to SF Rec Park and Park (end of 2028, upon completion)'. All three are expected dates, not events.",
+   "The EPA release (2011-11-04) is a media advisory for a tour, names P16 only and has no location; the opening years (P16 2010, P17 2002) come from slide 9 of OCII's Nov 14, 2024 deck, whose timeline lists them, and the location of P16 and P17 comes from that deck's legend. This record's mapped shape leaves the P-number unconfirmed, so the milestone is stated about the eastern Commons segments, not this exact lawn."
+  ],
+  "sources": [
+   {
+    "id": "src-sfrecpark-commons",
+    "title": "Parks and Facilities • Mission Bay Commons",
+    "publisher": "San Francisco Recreation and Park Department (sfrecpark.org)",
+    "url": "https://sfrecpark.org/Facilities/Facility/Details/Mission-Bay-Commons-455",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-epa-2011-p16",
+    "title": "San Francisco Creates New \"Green\" Project at Mission Bay Community with Stimulus, Private Funding (Nov 4, 2011) -- names only Park P16, not P17, and says \"recently completed,\" not \"dedicated\"",
+    "publisher": "US Environmental Protection Agency (archived press release)",
+    "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/f331b33bcc8cb8cf8525793e00531a9a.html",
+    "date": "2011-11-04",
+    "accessed": "2026-09-22"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-ocii-cac-2024-11",
+    "title": "Mission Bay Future Parks, November 14, 2024 | CAC Update (legend: P16 and P17 Mission Bay Commons, Completed)",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2024-11-14",
+    "url": "https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/48569996",
+    "url": "https://www.openstreetmap.org/way/48569996"
+   },
+   {
+    "id": null,
+    "title": "missionbayparks.com/commons.php",
+    "url": "https://missionbayparks.com/commons.php"
+   },
+   {
+    "id": null,
+    "title": "en.wikipedia.org/wiki/Mission_Bay,_San_Francisco",
+    "url": "https://en.wikipedia.org/wiki/Mission_Bay,_San_Francisco"
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
+    "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project"
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/DocumentCenter/View/25986/20250429-PRESENTATION-Workshop-3",
+    "url": "https://sfrecpark.org/DocumentCenter/View/25986/20250429-PRESENTATION-Workshop-3"
+   }
+  ],
+  "notes": "Part of Mission Bay's parks system; open by fall 2010 per Wikipedia's Mission Bay article. OCII's Nov 2024 CAC update cites the 1998 'Design for Development' goals for the Mission Bay Commons as a whole, but no cited source states that this lot was completed as part of the original 1998 plan.",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.3893314,
+      37.7707235
+     ],
+     [
+      -122.3865785,
+      37.7708875
+     ],
+     [
+      -122.3865987,
+      37.7709753
+     ],
+     [
+      -122.3866251,
+      37.7710711
+     ],
+     [
+      -122.3866532,
+      37.7711603
+     ],
+     [
+      -122.386686,
+      37.7712444
+     ],
+     [
+      -122.3893645,
+      37.7710789
+     ],
+     [
+      -122.3893314,
+      37.7707235
+     ]
+    ]
+   ]
+  }
+ }
+}

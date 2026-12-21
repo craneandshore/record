@@ -1,0 +1,81 @@
+{
+  "record_id": "mission_bay_block_22",
+  "names": [
+    "Mission Bay South Block 22 (park)"
+  ],
+  "summary": "A landscaped lawn with trees on Mission Bay South's plan Block 22; not a formally named park in any source checked. Crane & Shore's own satellite review found no building footprint on the site, and a September 2026 on-site visit by Crane & Shore confirmed it is already a completed small park rather than still-planned open space, correcting an earlier satellite-only assessment. No source read confirms a name or date for it; UCSF's June 2025 presentation map labels a park 'KORET QUAD (22)' on its North Campus, but whether that is this block is unconfirmed (see open questions).",
+  "summary_sources": [
+    "src-geom-block22"
+  ],
+  "milestones": [],
+  "costs": [],
+  "facts": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center, Geospatial Enterprise Operations Branch) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22 and 2026-09-29. The USDA export URL returned a 504 on 2026-09-29, so the 2024-05-20 flight date was not re-read.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-geom-block22",
+      "title": "Mapping log for this record's shape",
+      "publisher": "Crane & Shore public data repository",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    }
+  ],
+  "open_questions": [
+    "No source read confirms a name or completion date for this park (UCSF's June 2025 presentation map labels a park 'KORET QUAD (22)'; see below); the only evidence of its being built is Crane & Shore's own satellite-imagery review and its September 2026 on-site confirmation that it is already built -- not a substitute for a dated public-record source, so no completion milestone is asserted here.",
+    "Not clear whether this block corresponds to any of OCII's lettered/numbered open-space plan parcels (P1-P27) tracked elsewhere in this project; no such label was found for it in any source checked.",
+    "Possible identity, not confirmed: UCSF's June 12, 2025 CAC presentation (p.3 map, 'MAP UPDATED: DECEMBER 2024', read directly 2026-09-29) labels a park 'KORET QUAD (22)' in the North Campus, and OCII's Nov 14, 2024 'Mission Bay Future Parks' CAC update (p.2 map) is reported to label a completed park 'Koret Quad' in this block's position, and Wikipedia's Mission Bay article lists Koret Quad among parks complete by fall 2010. Whether this block is Koret Quad still needs to be confirmed before the record is renamed or its 'complete' status is sourced to that map; until then the status rests only on Crane & Shore's September 2026 site visit.",
+    "No source gives a completion date; no source read dates the park."
+  ],
+  "last_verified": "2026-10-10"
+}

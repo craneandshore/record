@@ -1,0 +1,473 @@
+{
+  "record_id": "mission_bay_chase_center",
+  "names": [
+    "Chase Center",
+    "Golden State Warriors Arena"
+  ],
+  "summary": "An 18,064-to-19,500-seat arena for the Golden State Warriors (NBA) and Golden State Valkyries (WNBA, since 2025), anchoring an 11-acre, privately financed mixed-use development in Mission Bay with 580,000 sq ft of office/lab space (February 2025 press reports disagree on who leases the adjacent towers: The Real Deal says Uber and the Warriors each lease office space there, Commercial Observer says both buildings are 100 percent leased to Uber), 100,000 sq ft of retail (Wikipedia's figure; Chase Center's Thrive City page describes retail stores and restaurants \"in the surrounding district of Chase Center\" and gives no area) and a 35,000 sq ft public plaza; designed by MANICA Architecture with Gensler (interiors), built by a Mortenson/Clark Construction joint venture, and opened September 6, 2019. On May 19, 2026 the OCII Commission adopted a sixth amendment to the Mission Bay South Signage Master Plan, raising character heights and awning-sign flexibility for the event center sign program and mixed-use retail.",
+  "summary_sources": [
+    "src-wikipedia-chase",
+    "src-constrdive-2019",
+    "src-trd-2025-uber",
+    "src-co-2025-uber",
+    "src-chasecenter-thrive",
+    "src-watch-ocii-commission-2"
+  ],
+  "milestones": [
+    {
+      "date": "2014-04",
+      "text": "Golden State Warriors announce that terms have been reached with Salesforce to purchase land for the ~12-acre Mission Bay site (announced April 22, 2014; the team \"purchased an option on the private property in 2014\" and announced it had \"formally acquired\" the site on October 12, 2015)",
+      "sources": [
+        "src-nba-warriors-2014",
+        "src-nba-warriors-2015"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2017-01-17",
+      "status": "under_construction",
+      "text": "Official groundbreaking on Chase Center",
+      "sources": [
+        "src-wikipedia-chase"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2019-09-06",
+      "status": "complete",
+      "text": "Chase Center opens with a concert by Metallica and the San Francisco Symphony; the Warriors first play there on October 5, 2019 (preseason)",
+      "sources": [
+        "src-wikipedia-chase"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2020-09",
+      "text": "Chase Center achieves LEED Gold certification (Building Design and Construction: New Construction), one of few major US sports venues to do so",
+      "sources": [
+        "src-esassoc-2020"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2025-02-14",
+      "text": "The Real Deal reports that Uber and the Golden State Warriors each lease office space in the adjacent Mission Bay 3 & 4 towers (1655 & 1725 3rd St) for their headquarters",
+      "sources": [
+        "src-trd-2025-uber"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2020-07",
+      "text": "SF Board of Supervisors approves a separate, Warriors-proposed hotel/condo/retail complex (129-room hotel, 21 condos, ~25,000 sf retail) next to Chase Center at the northeast corner of the arena (Bisnow, July 2020); the article says the Warriors had not said when they hope to start construction, and no later status was found. Its relationship to this parcel (8722025) is not confirmed -- see open questions. Not treated as this record's own status: Chase Center itself opened in 2019 and remains complete regardless of this separate, unconfirmed proposal.",
+      "sources": [
+        "src-bisnow-2020"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2025-05-16",
+      "text": "The Golden State Valkyries (WNBA expansion team) make their WNBA debut on May 16, 2025 (Wikipedia); the SF Chronicle reported in December 2024 that the first regular-season game was scheduled for Chase Center against the Los Angeles Sparks",
+      "sources": [
+        "src-sfchron-2024",
+        "src-wikipedia-valkyries"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2016-07-18",
+      "text": "California Superior Court upholds the subsequent Environmental Impact Report certified by OCII for the Warriors Arena Project, in litigation filed by the Mission Bay Alliance against OCII, the City and others",
+      "sources": [
+        "src-watch-ocii-commission"
+      ],
+      "expected": false
+    },
+    {
+      "date": "2026-05-19",
+      "text": "OCII Commission adopts Resolution No. 14-2026, approving a Sixth Amendment to the Mission Bay South Signage Master Plan that increases character heights and awning-sign flexibility for mixed-use retail and for the Event Center Sign Program at the Warriors event center on Blocks 29-32 (adopted 4-0 with one absence)",
+      "sources": [
+        "src-watch-ocii-commission-2"
+      ],
+      "expected": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 1400000000,
+      "what": "Press-reported cost of Chase Center, with no stated scope or breakdown: Construction Dive, August 6, 2019 (completion): \"the $1.4 billion Chase Center\". Other figures are reported (Construction Dive, February 2019: $1.5 billion; Wikipedia: \"$1 billion investment\"), see open questions",
+      "date": "2019",
+      "approximate": true,
+      "sources": [
+        "src-constrdive-2019"
+      ],
+      "kind": "development",
+      "scope": "record"
+    }
+  ],
+  "facts": [
+    {
+      "key": "address",
+      "value": "1 Warriors Way (Mission Bay South Blocks 29-32)",
+      "sources": [
+        "src-wikipedia-chase",
+        "src-watch-ocii-commission-2"
+      ]
+    },
+    {
+      "key": "developer",
+      "value": "Golden State Warriors ownership (privately financed)",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "architect",
+      "value": "MANICA Architecture (design architect); Kendall/Heaton Associates (architect of record)",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "interior_designer",
+      "value": "Gensler",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "general_contractor",
+      "value": "Mortenson Construction and Clark Construction Group, joint venture",
+      "sources": [
+        "src-constrdive-2019"
+      ]
+    },
+    {
+      "key": "structural_engineer",
+      "value": "Magnusson Klemencic Associates",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "landscape_architect",
+      "value": "SWA Group (designed the 35,000 sq ft public plaza)",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "gross_sqft",
+      "value": "~900,000 (Wikipedia's infobox 'field size' figure); the article separately lists 580,000 sf of office/lab and 100,000 sf of retail",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "seating_capacity",
+      "value": "18,064 (basketball); up to 19,500 (concerts)",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "NBA/WNBA arena (Warriors, Valkyries) plus office/lab, Thrive City retail and restaurants, a public plaza and a parking facility (about 950 spaces planned)",
+      "sources": [
+        "src-wikipedia-chase",
+        "src-chasecenter-thrive"
+      ]
+    },
+    {
+      "key": "leed",
+      "value": "LEED Gold (Building Design and Construction: New Construction), achieved about a year after opening",
+      "sources": [
+        "src-esassoc-2020"
+      ]
+    },
+    {
+      "key": "energy",
+      "value": "100% renewable electricity via CleanPowerSF's SuperGreen program",
+      "sources": [
+        "src-sfpuc-clean"
+      ]
+    },
+    {
+      "key": "tenants",
+      "value": "Sources differ on the adjacent Mission Bay 3 & 4 office towers (Uber alone, or Uber and the Warriors)",
+      "sources": [
+        "src-trd-2025-uber",
+        "src-co-2025-uber"
+      ]
+    },
+    {
+      "key": "naming_rights",
+      "value": "Named under a naming-rights deal with JPMorgan Chase",
+      "sources": [
+        "src-wikipedia-chase"
+      ]
+    },
+    {
+      "key": "teams",
+      "value": "Golden State Warriors (NBA, since 2019) and Golden State Valkyries (WNBA, since 2025)",
+      "sources": [
+        "src-wikipedia-chase",
+        "src-sfchron-2024"
+      ]
+    },
+    {
+      "key": "signage_approval",
+      "value": "As of July 2016, OCII expected the Warriors to seek approval of a comprehensive signage package in coming months",
+      "sources": [
+        "src-watch-ocii-commission"
+      ]
+    },
+    {
+      "key": "port_parking_license",
+      "value": "Port Commission agenda of May 9, 2023: proposed License 17036 with GSW Arena, LLC, for game and event-day parking around Chase Center",
+      "sources": [
+        "src-watch-port-commission"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_chase_center_exterior_2019.jpg",
+      "kind": "now",
+      "taken": "2019-07-27",
+      "credit": "Gregory Varnum, \"Chase Center - July 2019 (7980)\", via Wikimedia Commons; CC BY-SA 4.0; downscaled to 1280 px (a Wikimedia thumbnail derivative)",
+      "license": "cc-by-sa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chase_Center_-_July_2019_(7980).jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Chase_Center_-_July_2019_(7980).jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY-SA 4.0, credited 'Own work' by Gregory Varnum. Read 2026-09-19.",
+      "appeal": 4,
+      "appeal_note": "The building's distinctive glass facade with the reflected Chase logo, clearly identifiable and colorful at card size."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_chase_center_interior_2019.jpg",
+      "kind": "completed",
+      "taken": "2019-12-27",
+      "credit": "Américo Toledano, \"San Francisco - Chase Center 001\", via Wikimedia Commons; CC BY-SA 4.0; downscaled to 1280 px (a Wikimedia thumbnail derivative)",
+      "license": "cc-by-sa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Chase_Center_001.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Chase_Center_001.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY-SA 4.0, credited 'Own work' by Américo Toledano. Read 2026-09-19.",
+      "appeal": 3,
+      "appeal_note": "Shows the arena bowl full during a Warriors game, but a busy, detailed wide shot that reads less clearly at small card size than the exterior photo."
+    },
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, aerial view, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the uploader Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-wikipedia-chase",
+      "title": "Chase Center",
+      "publisher": "Wikipedia (secondary; cites primary/press sources -- spot-check individual claims against its own citations before treating as authoritative)",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-constrdive-2019",
+      "title": "Mortenson-Clark JV completes $1.4B Chase Center on schedule",
+      "publisher": "Construction Dive (trade press)",
+      "date": "2019-08-06",
+      "url": "https://www.constructiondive.com/news/mortenson-clark-jv-completes-14b-chase-center-on-schedule/560364/",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-officesnapshots-2022",
+      "title": "Uber Mission Bay Headquarters - San Francisco",
+      "publisher": "Office Snapshots (secondary design press)",
+      "date": "2022-01-24",
+      "url": "https://officesnapshots.com/2022/01/24/uber-mission-bay-headquarters-san-francisco/",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-constrdive-2019-02",
+      "title": "NBA's Warriors propose hotel, condos at $1.5B Chase Center",
+      "publisher": "Construction Dive",
+      "date": "2019-02-15",
+      "url": "https://www.constructiondive.com/news/nbas-warriors-propose-hotel-condos-at-15b-chase-center/548438/",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-nba-warriors-2014",
+      "title": "Warriors make play for Mission Bay (announcement that terms have been reached with salesforce.com to purchase land)",
+      "publisher": "Golden State Warriors",
+      "date": "2014-04-22",
+      "url": "https://www.nba.com/warriors/news/warriors-make-play-mission-bay",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-nba-warriors-2015",
+      "title": "Warriors Formally Purchase Mission Bay Site",
+      "publisher": "Golden State Warriors",
+      "date": "2015-10-12",
+      "url": "https://www.nba.com/warriors/news/mission-bay-site-purchase-20151012",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-socketsite-2020-09",
+      "title": "Warriors Hotel and Condo Project by the Numbers (and Dates)",
+      "publisher": "SocketSite",
+      "date": "2020-09-14",
+      "url": "https://socketsite.com/archives/2020/09/warriors-hotel-and-condo-development-by-the-numbers-and-dates.html",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-esassoc-2020",
+      "title": "Chase Center Achieves LEED Gold Certification and Receives Award",
+      "publisher": "Environmental Science Associates (project consultant, own material)",
+      "date": "2020-09",
+      "url": "https://esassoc.com/news-and-ideas/2020/09/chase-center-achieves-leed-gold-certification-and-receives-award/",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-sfpuc-clean",
+      "title": "Chase Center: An All-Star in Sustainability",
+      "publisher": "SFPUC / CleanPowerSF",
+      "url": "https://www.sfpuc.gov/about-us/news/chase-center-all-star-sustainability",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-sfchron-2024",
+      "title": "Valkyries' inaugural schedule set, play season opener at Chase Center on May 16",
+      "publisher": "San Francisco Chronicle",
+      "date": "2024-12",
+      "url": "https://www.sfchronicle.com/sports/article/valkyries-2025-schedule-set-play-season-19952861.php",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-bisnow-2020",
+      "title": "Warriors Megaproject On Ex-Salesforce Site Gets OK",
+      "publisher": "Bisnow (real-estate trade press)",
+      "date": "2020-07",
+      "url": "https://www.bisnow.com/san-francisco/news/mixed-use/warriors-earn-approval-for-arena-adjacent-housing-hotel-mixed-use-project-105386",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-watch-ocii-commission",
+      "title": "Minutes%207192016.pdf",
+      "publisher": "OCII Commission",
+      "url": "https://sfocii.org/files/minutes/2026-09/Minutes%207192016.pdf",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-port-commission",
+      "title": "Port Commission - May 09, 2023",
+      "publisher": "Port Commission",
+      "url": "https://sanfrancisco.granicus.com/AgendaViewer.php?view_id=92&clip_id=43619",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-ocii-commission-2",
+      "title": "20260519_OCII%20Minutes.pdf",
+      "publisher": "OCII Commission",
+      "url": "https://sfocii.org/files/2026-07/20260519_OCII%20Minutes.pdf",
+      "accessed": "2026-09-24",
+      "date": "2026-05-19"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-trd-2025-uber",
+      "title": "Warriors, Uber, Alexandria bag $500M loan for office complex",
+      "publisher": "The Real Deal",
+      "date": "2025-02-14",
+      "url": "https://therealdeal.com/san-francisco/2025/02/14/warriors-uber-alexandria-bag-500m-loan-for-office-complex/",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-chasecenter-thrive",
+      "title": "Thrive City | Chase Center",
+      "publisher": "Chase Center (Golden State Warriors, own site)",
+      "url": "https://www.chasecenter.com/thrive-city/",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-wikipedia-valkyries",
+      "title": "Golden State Valkyries",
+      "publisher": "Wikipedia (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Golden_State_Valkyries",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-co-2025-uber",
+      "title": "Uber’s Global HQ in San Francisco Nets $500M Refi",
+      "publisher": "Commercial Observer",
+      "date": "2025-02-11",
+      "url": "https://commercialobserver.com/2025/02/ubers-global-hq-san-francisco-nets-500m-refi-golden-state-warriors/",
+      "accessed": "2026-10-12"
+    }
+  ],
+  "details": [
+    {"text": "Signage approval at Chase Center, source wording: as of July 2016, OCII expected the Golden State Warriors to return to the Commission in coming months for approval of a comprehensive signage package, with an accompanying update on SBE, local hire, art and design.", "sources": ["src-watch-ocii-commission"]},
+    {"text": "Port parking license, source wording: the Port Commission agenda of May 9, 2023 included proposed License 17036 with GSW Arena, LLC, for white, yellow and metered parking spaces on game and special event dates located in and around Chase Center.", "sources": ["src-watch-port-commission"]}
+  ],
+  "open_questions": [
+    "Chase Center's cost is reported at different figures, and none gives a scope or breakdown. $1.4B: Construction Dive, August 6, 2019 (\"the $1.4 billion Chase Center\", at substantial completion), Bisnow, July 28, 2020 (\"its privately financed, $1.4B arena\") and Wikipedia's infobox (marked citation needed). $1.5B: Construction Dive, February 15, 2019, headlined \"NBA's Warriors propose hotel, condos at $1.5B Chase Center\", whose text refers to \"its $1.5 billion Chase Center arena project\". $1B: Wikipedia's text (\"With a $1 billion investment\", marked citation needed). Neither Construction Dive article says why its figure differs, so the $1.4 billion shown here is one press figure, not a reconciled cost. A $1.3B alternate figure attributed to a Warriors executive had no support in its cited source and was removed on 2026-09-29.",
+    "Who leases the adjacent office towers: The Real Deal (2025-02-14) says \"The Warriors and Uber each leases office space at the property for their headquarters\"; Commercial Observer (2025-02-11) says \"two adjacent office properties 100 percent leased to Uber\". Neither was checked against a lease record or a primary source. An earlier '20-year lease', '~4,000 employees' and '145 parking spaces' claim was removed on 2026-09-29 because no readable source states it.",
+    "The Warriors-proposed hotel/condo/retail complex is described by Bisnow (July 28, 2020) as \"next to their home arena\" and by SocketSite (September 14, 2020, tagged \"Blocks 29-32\") as replacing the existing three-story retail building on the northeast corner of the Chase Center site; no source read gives its own block or lot, so whether it falls within parcel 8722025 or on a distinct parcel is not confirmed. SocketSite also reports that a later amendment would allow up to 230 hotel rooms and no condos. No source read says whether it has been built or started.",
+    "No primary Port of San Francisco or OCII page dedicated specifically to Chase Center was found (as a privately financed project, it may not have one); the only agency-level source found was SFPUC/CleanPowerSF's sustainability write-up.",
+    "No openly licensed image was found; recommend linking rather than hosting until one is confirmed.",
+    "No opening date found for The Sarap Shop (1 Warriors Way): checked its own Thrive City vendor page for a firm date; retail_confirmed.csv's own opened field is also blank.",
+    "As of 2026-09-29: the first photo (exterior, taken 2019-07-27) shows the arena under construction, before the 2019-09-06 opening milestone, so it fits none of the image categories used here; it keeps the 'now' category pending a decision. The interior photo (2019-12-27) was re-tagged 'completed' (within a year after opening). Chase Center's Thrive City tenant list was read on its live page on 2026-09-29 ('Open Now'); tenants not on it (Siren, b8ta, Mission Bay Wine Bar) have not been re-confirmed open.",
+    "b8ta is listed as closed on the strength of the chain's closure: Wikipedia says b8ta 'closed its last retail stores in the United States on February 18, 2022'. The page does not mention Thrive City or Chase Center, and no source read places a b8ta store at Thrive City or gives its opening or closing date; the location shown for it is therefore not stated. DataSF has a registration for 'B8ta, Inc.' at 1699 3rd St from 2019-10-09, which is a registration and which no source read ties to Thrive City.",
+    "Parking at Chase Center: the approximately 950-space count comes from Wikipedia, citing a 2016 City bid document; it is a planned count, not a verified as-built one.",
+    "Tenants of the adjacent towers (1655 and 1725 3rd St): see the Uber Mission Bay 3 & 4 record for details and for Uber's 2023 sublease marketing of 1725 3rd St."
+  ],
+  "last_verified": "2026-09-29"
+}

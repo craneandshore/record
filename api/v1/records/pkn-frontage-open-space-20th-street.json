@@ -1,0 +1,370 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "pier70_pkn_frontage_plaza",
+  "slug": "pkn-frontage-open-space-20th-street",
+  "name": "PKN Frontage Open Space (20th Street)",
+  "permalink": "https://craneandshore.org/parcels/pkn-frontage-open-space-20th-street/",
+  "api": "https://craneandshore.org/api/v1/records/pkn-frontage-open-space-20th-street.json",
+  "names": [
+   "20th Street Plaza"
+  ],
+  "search_aliases": [
+   "PKN Frontage Open Space (20th Street)"
+  ],
+  "site": {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/"
+  },
+  "status": "planned",
+  "status_label": "Planned",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "The roughly half-acre '20th Street Plaza' of the D4D open-space network (Section 3.10), the landscaped entry plaza on Parcel K North's 20th Street frontage at Illinois Street, designed as the gateway from Dogpatch to the Historic Core with an entry plaza, seating terrace and planted garden. The Port's Item 9B staff report (2017) lists constructing the 20th/Illinois St. Plaza among the Parcel K North buyer's obligations, and the Port's Parcel K North page says the project will include a 20th St/Illinois St Plaza; no source found reports it built (the Port's Parcel K North page schedule stops at 2020-2021 design and permitting).",
+  "summary_sources": [
+   "src-d4d",
+   "src-port-9b-2017",
+   "src-port-pkn"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 4110009 (1,365 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. Until 2026-10-13 this record showed a bounding-box trace of the Pier 70 Design for Development's Figure 3.3.1 (an illustrative, non-dimensioned plan) trimmed to the real 20th Street centerline; 72% of that outline lies inside the lot and it covered 57% of the lot. No document read names lot 4110009 as the plaza (the Port's plaza parcel is described in Port Resolution 17-52 as a parcel still to be subdivided); the lot is used because it holds most of the earlier drawing (72%), at the owner's direction, and the Design for Development's own name for the space is '20th Street Plaza' (Section 3.10, about 0.5 acre), so the lot's edges are not the plaza's designed edges. The lot is zoned Pier 70 Mixed Use (P70-MU) and was mapped 2019-03-14.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4110009 (mapped 2019-03-14; active); the earlier outline came from: Pier 70 Design for Development, Figure 3.3.1 - Illustrative Open Space Plan (p.51).",
+    "why_no_real_parcel": "This record now uses Assessor lot 4110009; see the accuracy note for why that lot is used.",
+    "regulatory_context": "Part of the Pier 70 D4D's Open Space Network: Section 3.10 '20th Street Plaza', approximately 0.5 acre, an entry plaza with a seating terrace and planted garden along Parcel K North's 20th Street frontage (Figures 3.10.1-3.10.5), shown on Figure 3.3.1 as landscaped open space. Port Item 9B (2017) lists the 20th Street Plaza among the infrastructure obligations retained for the adjacent Illinois Street Parcels."
+   }
+  },
+  "centroid": {
+   "lon": -122.387069,
+   "lat": 37.760407
+  },
+  "facts": [
+   {
+    "key": "d4d_section",
+    "value": "3.10 '20th Street Plaza', zone 6 of the eight public open spaces in Figure 3.4.1",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "area_acres",
+    "value": "approximately 0.5 (D4D Section 3.4)",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "components",
+    "value": "Entry plaza at 20th and Illinois (interpretive signage, wayfinding, possibly a cafe along 20th Street), seating terrace and planted garden",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "design_intent",
+    "value": "'simple and not detract from the presence of Buildings 101 and 113-116'",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "delivered_by",
+    "value": "Parcel K North buyer (a TMG Partners and Presidio Bay Ventures joint venture), as a public benefit (Port Item 9B)",
+    "sources": [
+     "src-port-9b-2017",
+     "src-port-pkn"
+    ]
+   },
+   {
+    "key": "maintenance_funding",
+    "value": "Port Item 9B's 2017 list of areas maintained with Parcel K North and Hoedown Yard special taxes does not name this plaza",
+    "sources": [
+     "src-port-9b-2017"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2017-08-24",
+    "date_label": "Aug 24, 2017",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "SF Planning Commission adopts the Pier 70 Special Use District Design for Development (D4D) by Resolution No. 19980; the Port Commission's Item 9B staff report from the same period (approvals adopted Sept 26, 2017) names the '20th Street Plaza' among the Illinois Street Parcels' infrastructure obligations alongside Michigan Street and Irish Hill Park",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2017-09-22",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "pier70_pkn_frontage_plaza",
+     "slug": "pkn-frontage-open-space-20th-street",
+     "name": "PKN Frontage Open Space (20th Street)",
+     "permalink": "https://craneandshore.org/parcels/pkn-frontage-open-space-20th-street/",
+     "api": "https://craneandshore.org/api/v1/records/pkn-frontage-open-space-20th-street.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017-09-26",
+    "date_label": "Sep 26, 2017",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission meeting at which Resolution 17-52 was scheduled for adoption; its recitals state the Port 'intends to vacate an approximately 12' portion of Michigan Street ... and then subdivide the resulting merged parcel into four new parcels: the Plaza Parcel, Parcel K North, the 21st Street right-of-way extension parcel, and Parcel K South' (the recitals state an intent; this record has not read a source showing the subdivision was carried out)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2017-09-22",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_pkn_frontage_plaza",
+     "slug": "pkn-frontage-open-space-20th-street",
+     "name": "PKN Frontage Open Space (20th Street)",
+     "permalink": "https://craneandshore.org/parcels/pkn-frontage-open-space-20th-street/",
+     "api": "https://craneandshore.org/api/v1/records/pkn-frontage-open-space-20th-street.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2019-11-13",
+    "date_label": "Nov 13, 2019",
+    "status": null,
+    "status_label": null,
+    "text": "Planning's Parcel K North design approval covers the vertical improvement; the Port's project page says the project 'will also include a 20th St/Illinois St Plaza and improvements to Michigan St.'",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-pln-pkn-2019",
+      "title": "Approval of the schematic design of Parcel PK North of the Pier 70 Mixed-Use Development (Case 2019-017002PHA), letter to TMG Partners",
+      "publisher": "SF Planning Department",
+      "url": "https://www.sfport.com/sites/default/files/PLN%20Approval%20PKN%202019-017002PHA_For%20Website.pdf",
+      "accessed": "2026-09-17",
+      "date": "2019-11-22",
+      "note": "Approval effective as of November 13, 2019 per the letter; conditions include a parking maximum of 147 spaces and no fewer than 145 bicycle spaces."
+     },
+     {
+      "id": "src-port-pkn",
+      "title": "Pier 70 - Parcel K North project page",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/projects-programs/pier-70-parcel-k-north",
+      "accessed": "2026-10-13",
+      "note": "The page states no publication or last-updated date, so none is recorded here.",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning Department, 2019-11-22; Port of San Francisco",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_pkn_frontage_plaza",
+     "slug": "pkn-frontage-open-space-20th-street",
+     "name": "PKN Frontage Open Space (20th Street)",
+     "permalink": "https://craneandshore.org/parcels/pkn-frontage-open-space-20th-street/",
+     "api": "https://craneandshore.org/api/v1/records/pkn-frontage-open-space-20th-street.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/pier70_d4d_fig_3_4_1_open_space_zones.jpg",
+    "kind": "document",
+    "taken": "2022-04-26",
+    "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 3.4.1 'Overview of Public Spaces', p.52",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/media/8123/download?inline=",
+    "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "positioning",
+    "appeal": 2,
+    "appeal_note": "An overview key plan of the whole open-space network with small numbered call-outs and a column of body text -- the diagram itself is too small and busy to carry a card.",
+    "url": "https://craneandshore.org/assets/img/pier70_d4d_fig_3_4_1_open_space_zones.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70_d4d_fig_3_10_1_20th_street_plaza.jpg",
+    "kind": "document",
+    "taken": "2022-04-26",
+    "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 3.10.1 'Illustrative 20th Street Plaza Plan', p.71 (the figure carries no author credit; the D4D's project team is listed on its credits page)",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/media/8123/download?inline=",
+    "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "illustrative",
+    "appeal": 2,
+    "appeal_note": "An illustrative 20th Street Plaza plan that is compact and surrounded by a large amount of blank page space, so it reads thin and small at card size.",
+    "url": "https://craneandshore.org/assets/img/pier70_d4d_fig_3_10_1_20th_street_plaza.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+    "kind": "rendering",
+    "scope": "site",
+    "taken": "2022-04-26",
+    "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022), Figure 1.1.2, p.5",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/media/8123/download?inline=",
+    "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+    "license_note": "A Port of San Francisco / SF Planning planning document (the Pier 70 Special Use District Design for Development), approved by the Planning Commission on Aug 24, 2017 (Resolution 19980, per Port Item 9B) and published by the Port at its own domain; treated as a public-record planning document. Read 2026-09-22.",
+    "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+    "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+    "focus": [
+     0.2,
+     0.28,
+     0.45,
+     0.45
+    ],
+    "appeal": 5,
+    "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
+    "url": "https://craneandshore.org/assets/img/d4d_p5_site_context.jpg"
+   }
+  ],
+  "open_questions": [
+   "The D4D name '20th Street Plaza' is recorded in this record's map notes, but the record's title is still the placeholder 'PKN Frontage Open Space (20th Street)', which also serves as its identifier and page address; a rename has not yet been decided.",
+   "Whether the 'Plaza Parcel' created in 2017 was conveyed with Parcel K North or retained by the Port, and who will build the plaza if the PKN building stays unbuilt, is not stated in the retrieved documents.",
+   "No basis for an expected-completion date was found: this plaza is delivered by the Parcel K North buyer, whose own building has no target date (see the Parcel K North record's open questions), and no separate schedule for the plaza itself was found, so this record stays undated.",
+   "Maintenance funding for the 20th Street plaza: CFD special taxes from Parcel K North and the Hoedown Yard were projected in 2017 to fund maintenance of Irish Hill Park, Michigan Street, Crane Cove Park and other areas north of 20th Street; Port Item 9B does not name the 20th Street Plaza among them."
+  ],
+  "sources": [
+   {
+    "id": "src-d4d",
+    "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+    "publisher": "Port of San Francisco / SF Planning (planning document; project team SITELAB urban studio)",
+    "url": "https://www.sfport.com/media/8123/download?inline=",
+    "accessed": "2026-09-17",
+    "date": "2022-04-26",
+    "note": "292-page PDF. Figure 6.4.2 (p.155) gives per-parcel height maxima; Sections 3.4-3.13 the open-space zones; S6.6.1 the historic buildings to be rehabilitated.",
+    "overview": true
+   },
+   {
+    "id": "src-pln-pkn-2019",
+    "title": "Approval of the schematic design of Parcel PK North of the Pier 70 Mixed-Use Development (Case 2019-017002PHA), letter to TMG Partners",
+    "publisher": "SF Planning Department",
+    "url": "https://www.sfport.com/sites/default/files/PLN%20Approval%20PKN%202019-017002PHA_For%20Website.pdf",
+    "accessed": "2026-09-17",
+    "date": "2019-11-22",
+    "note": "Approval effective as of November 13, 2019 per the letter; conditions include a parking maximum of 147 spaces and no fewer than 145 bicycle spaces."
+   },
+   {
+    "id": "src-port-9b-2017",
+    "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+    "accessed": "2026-09-17",
+    "date": "2017-09-22",
+    "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan.",
+    "overview": true
+   },
+   {
+    "id": "src-port-pkn",
+    "title": "Pier 70 - Parcel K North project page",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/projects-programs/pier-70-parcel-k-north",
+    "accessed": "2026-10-13",
+    "note": "The page states no publication or last-updated date, so none is recorded here.",
+    "overview": true
+   }
+  ],
+  "notes": "Added 2026-09-16 along with this site's other previously untracked open spaces -- see the accuracy caveat.",
+  "has_record_file": true,
+  "last_verified": "2026-09-20",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.387408643,
+      37.760468876
+     ],
+     [
+      -122.387236452,
+      37.760479049
+     ],
+     [
+      -122.386677298,
+      37.760512081
+     ],
+     [
+      -122.386659497,
+      37.760322147
+     ],
+     [
+      -122.386700894,
+      37.760319702
+     ],
+     [
+      -122.387390839,
+      37.760278942
+     ],
+     [
+      -122.387408643,
+      37.760468876
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,356 @@
+{
+  "record_id": "8710006",
+  "names": [
+    "Block 12 West",
+    "385 Channel St"
+  ],
+  "summary": "Block 12 West -- the 1.6-acre parcel that OCII's August 2026 presentation calls the last remaining development parcel in Mission Bay South (listed as vacant land in the 2015 property management plan) -- is the subject of an MOU between OCII and landowner FOCIL-MB LLC to subdivide the site into a roughly 1.16-acre, ~265-unit 100%-affordable project (up to 90 ft) and a roughly 0.43-acre, ~270-unit market-rate project with inclusionary affordable units (up to 250 ft); on October 6, 2026 the OCII Commission voted to adopt Resolution No. 23-2026, authorizing the MOU (agenda item 5(c); five commissioners voted yes per the minutes). The MOU is only a first step: the minutes record the Executive Director saying the Commission was \"just agreeing to talk\" and was \"in the beginning of the planning process\".",
+  "summary_sources": [
+    "src-ocii-cac-2026",
+    "src-mb-lrpmp-2015",
+    "src-ocii-agenda-0901",
+    "src-ocii-agenda-1006",
+    "src-ocii-res-23-2026",
+    "src-ocii-minutes-1006"
+  ],
+  "milestones": [
+    {
+      "date": "2015-12",
+      "status": "planned",
+      "text": "The Successor Agency's Approved Long-Range Property Management Plan for Mission Bay lists Block 12 West (APN 8710-006, 'Northeast corner of Channel Street and Mission Bay Drive') among the Mission Bay South 'Affordable Housing Parcels' the Developer (then Catellus, now FOCIL-MB) is obligated to contribute under the 1998 Owner Participation Agreement -- establishing the parcel as a designated future affordable-housing development site years before the 2023 environmental-consultant solicitation or the 2026 subdivision MOU",
+      "sources": [
+        "src-mb-lrpmp-2015"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-08-13",
+      "date_kind": "observed",
+      "status": "planned",
+      "text": "OCII staff presentation prepared for the August 13, 2026 Mission Bay Citizens Advisory Committee meeting on the proposed Block 12 West MOU and affordable-housing RFP; it states 'No entitlements remain under Mission Bay Plan Documents' and lays out the preliminary subdivision (no record of the meeting itself, such as minutes or an agenda, was found)",
+      "sources": [
+        "src-ocii-cac-2026"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2023-06-08",
+      "text": "OCII presents a proposed personal services contract with ICF Consulting for environmental review to study increasing the bulk, density and height limits on Blocks 4 East and 12 West, in a June 8, 2023 presentation (the OCII staff memo says it went to the Mission Bay Citizens Advisory Committee at its June 8, 2023 meeting); the deck lists June 20, 2023 as the planned OCII Commission hearing. The OCII staff memo for Agenda Item 5(d), Meeting of November 7, 2023, asks the Commission to authorize the contract with ICF Jones & Stokes, Inc. in an amount not to exceed $440,817 (ICF was the sole respondent to a limited bid); no source read states when or whether the Commission voted. Planning work on this parcel therefore predates the 2026 MOU by several years",
+      "sources": [
+        "src-ocii-2023-env",
+        "src-ocii-focil-memo"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-10-06",
+      "event": "ocii-mbs-block12w-mou-2026",
+      "status": "planned",
+      "text": "OCII Commission scheduled to consider authorizing the Block 12 West MOU with FOCIL-MB (about 265 affordable and 270 market-rate units; Resolution No. 23-2026) at its October 6, 2026 meeting. The August 13, 2026 CAC deck had targeted September 2026; the item was not on the September 1 agenda and the September 15 meeting was cancelled. The outcome is the next milestone.",
+      "sources": [
+        "src-ocii-agenda-1006",
+        "src-ocii-cancel-0915",
+        "src-ocii-cac-2026",
+        "src-ocii-res-23-2026"
+      ],
+      "expected": true,
+      "approximate": false
+    },
+    {
+      "date": "2026-10-06",
+      "event": "ocii-mbs-block12w-mou-2026",
+      "text": "OCII Commission adopts Resolution No. 23-2026, authorizing a Memorandum of Understanding with FOCIL-MB, LLC for Block 12 West (agenda item 5(c)). The minutes of the October 6, 2026 meeting record that \"it was voted by five commissioners\" that the resolution \"be adopted\" (p. 5; printed in capitals, given here in normal case). The minutes' own heading for the item (p. 4) and the resolution itself print No. 23-2026; only the adoption line prints 22-2026. This is the vote on the MOU, not an entitlement or a start of construction.",
+      "sources": [
+        "src-ocii-minutes-1006",
+        "src-ocii-res-23-2026",
+        "src-ocii-agenda-1006"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2019-05-17",
+      "text": "DBI demolition permit 201712055462, to 'demolish 1 story storage bldg' at 385 Channel, is recorded as complete (filed Dec 5, 2017; approved Feb 16, 2018; issued Feb 22, 2018), clearing the one-story warehouse structure from the parcel",
+      "sources": [
+        "src-watch-dbi-building-permits-3"
+      ],
+      "expected": false
+    },
+    {
+      "date": "2018-02-22",
+      "text": "Demolition permit 201712055462 issued for the one-story warehouse structure on the parcel (the permit's issue date; the start of demolition work is not dated in the permit record)",
+      "sources": [
+        "src-watch-dbi-building-permits-3",
+        "src-datasf-permits-385channel"
+      ],
+      "expected": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 179000,
+      "what": "Demolition of a one-story storage building at 385 Channel under DBI permit 201712055462 (estimated and revised cost both $179,000)",
+      "kind": "permit_valuation",
+      "sources": [
+        "src-watch-dbi-building-permits-3"
+      ],
+      "date": "2017-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "key": "address",
+      "value": "385 Channel St (Mission Bay South Block 12 West; APN 8710-006)",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-mb-lrpmp-2015",
+        "src-ocii-cac-2026"
+      ]
+    },
+    {
+      "key": "parcel_size_total",
+      "value": "1.6 acres",
+      "sources": [
+        "src-ocii-cac-2026"
+      ]
+    },
+    {
+      "key": "affordable_parcel",
+      "value": "~1.16 acres, ~265 units, up to 90 ft height (preliminary, subject to change)",
+      "sources": [
+        "src-ocii-cac-2026"
+      ]
+    },
+    {
+      "key": "market_rate_parcel",
+      "value": "~0.43 acres, ~270 units with an inclusionary affordable requirement, up to 250 ft height (preliminary, subject to change)",
+      "sources": [
+        "src-ocii-cac-2026"
+      ]
+    },
+    {
+      "key": "current_use",
+      "value": "Unknown: no source states it (the December 2015 plan classified it 'Vacant Lot/Land')",
+      "sources": [
+        "src-mb-lrpmp-2015",
+        "src-datasf-permits-385channel"
+      ]
+    },
+    {
+      "key": "landowner",
+      "value": "FOCIL-MB LLC (controlled by Farallon Capital Management; successor-in-interest to Mission Bay master developer Catellus Development Corp), obligated to contribute parcels to OCII for affordable housing",
+      "sources": [
+        "src-ocii-focil-memo",
+        "src-mb-lrpmp-2015"
+      ]
+    },
+    {
+      "key": "developer",
+      "value": "Not yet selected for either half of the split parcel; OCII references a forthcoming RFP for the affordable-housing half",
+      "sources": [
+        "src-ocii-cac-2026"
+      ]
+    },
+    {
+      "key": "address_assignment",
+      "value": "Address 385 Channel created for Mission Bay block 8710, lot 006 via over-the-counter alterations permit M401947, issued June 17, 2013",
+      "sources": [
+        "src-watch-dbi-building-permits-4"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural; the Commons user page User:Firstcultural gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-permits-385channel",
+      "title": "Building Permits: permits 201306179714 and 201712055462 (385 Channel St, block 8710 lot 006), with description, existing use, filed, issued, completed and cost fields",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?$where=permit_number%20in('201306179714','201712055462')",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-ocii-cac-2026",
+      "title": "Mission Bay South Block 12 West Memorandum of Understanding and Request for Proposals for Affordable Housing (CAC presentation slides)",
+      "publisher": "OCII (primary city agency document, presented to the Mission Bay CAC)",
+      "date": "2026-08-13",
+      "url": "https://sfocii.org/files/2026-08/Item%202%20-%20MBS%2012%20West%20MOU%20and%20RFP.pdf",
+      "accessed": "2026-09-18",
+      "overview": true
+    },
+    {
+      "id": "src-ocii-agenda-0901",
+      "title": "OCII Commission Agenda, September 1, 2026 (does not include a Block 12 West MOU item)",
+      "publisher": "OCII (primary city agency document)",
+      "date": "2026-09-01",
+      "url": "https://sfocii.org/files/agenda/2026-08/20260901_Agenda.pdf",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-ocii-focil-memo",
+      "title": "OCII memo referencing the FOCIL-MB / Blocks 4E and 12W ICF contract",
+      "publisher": "OCII (primary city agency document)",
+      "url": "https://sfocii.org/sites/default/files/inline-files/MEMO_MBS%20Blks%204E%2012W%20ICF%20Contract.pdf",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-mb-lrpmp-2015",
+      "title": "Mission Bay North and South, Approved Long-Range Property Management Plan (Successor Agency to the Redevelopment Agency of the City and County of San Francisco), Attachment A: DOF Tracking Sheet for Mission Bay",
+      "publisher": "Successor Agency to the SF Redevelopment Agency (predecessor to OCII); primary city agency document",
+      "date": "2015-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/02%20Mission%20Bay.pdf",
+      "accessed": "2026-09-20",
+      "overview": true
+    },
+    {
+      "id": "src-ocii-2023-env",
+      "title": "Environmental Review Services for Blocks 4E and 12W",
+      "publisher": "OCII (primary city agency procurement memo)",
+      "date": "2023-06-08",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Item%202%20MBS%20Environmental%20Consultant%20Affordable%20Housing%20Sites%206.8.23.pdf",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "Permit 201811307166 (complete) -- 385 Channel",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201811307166",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-2",
+      "title": "Permit 201306179714 (expired) -- 385 Channel",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201306179714",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-3",
+      "title": "Permit 201712055462 (complete) -- 385 Channel",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201712055462",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "Permit M401947 (issued) -- 385 Channel",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=M401947",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-ocii-agenda-1006",
+      "title": "OCII Commission Agenda, October 6, 2026 (item 5(c), Block 12 West MOU, Resolution No. 23-2026)",
+      "publisher": "OCII (primary city agency document)",
+      "date": "2026-10-06",
+      "url": "https://sfocii.org/files/agenda/2026-10/20261006_Agenda_6.pdf",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-ocii-cancel-0915",
+      "title": "OCII Commission cancellation notice, September 15, 2026 meeting",
+      "publisher": "OCII (primary city agency document)",
+      "date": "2026-09",
+      "url": "https://sfocii.org/files/cancellation/2026-09/20260915_Agenda%20-%20Cancellation_0.pdf",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-ocii-res-23-2026",
+      "title": "OCII Commission Resolution No. 23-2026 (copy headed 'Adopted October 6, 2026'; certification line unsigned; PDF created October 5, 2026), Block 12 West MOU with FOCIL-MB, LLC",
+      "publisher": "OCII (primary city agency document)",
+      "date": "2026-10-06",
+      "url": "https://sfocii.org/files/inline-files/2026023.pdf",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "src-ocii-minutes-1006",
+      "title": "OCII Commission minutes of the regular meeting of October 6, 2026 (item 5(c), Block 12 West MOU; PDF created Oct 14, 2026)",
+      "publisher": "OCII (primary city agency document)",
+      "date": "2026-10-06",
+      "url": "https://sfocii.org/files/minutes/2026-10/20261006_OCII%20Minutes.pdf",
+      "accessed": "2026-10-18"
+    }
+  ],
+  "details": [
+    {"text": "Vote on the Block 12 West MOU, from the minutes of the OCII Commission meeting of October 6, 2026 (p. 5, printed in capitals; given here in normal case): \"Adoption: it was voted by five commissioners that Resolution No. 22-2026, authorizing a Memorandum of Understanding with FOCIL-MB, LLC for the potential development of Mission Bay South Block 12 West allowing for an approximately 265-unit affordable housing project and a 270-unit market rate project with inclusionary affordable units; Mission Bay South Redevelopment Project Area, be adopted.\" The item heading (p. 4) reads \"(Discussion and Action) (Resolution No. 23-2026)\". The minutes also say Executive Director Kaslofsky \"stated that he agreed with Commissioner Shaddix, that they were just agreeing to talk and that they were in the beginning of the planning process\", and that there would be more formal approvals, \"including the Owner Participation Agreement, which might require an amendment, and the Redevelopment Plan, which might require an amendment\" (p. 5).", "sources": ["src-ocii-minutes-1006", "src-ocii-res-23-2026"]},
+    {"text": "Landowner of Block 12 West: FOCIL-MB's obligation to contribute parcels to OCII for affordable housing is under Owner Participation Agreements.", "sources": ["src-ocii-focil-memo", "src-mb-lrpmp-2015"]}
+  ],
+  "open_questions": [
+    "No named developer was found for either half of the split parcel; OCII's presentation references a forthcoming RFP for the affordable-housing half only.",
+    "No firm entitlement timeline beyond 'environmental review, late 2026' was found; subsequent steps (Owner Participation Agreement amendment, Redevelopment Plan amendment, Design for Development, Blocks 11-12 Major Phase application, subdivision map) are listed only as an ordered sequence with no dates. The only dated term is the MOU's own: it expires on the earlier of two years after its effective date and the completion of those steps (MOU attached to Resolution No. 23-2026, section 2).",
+    "No press coverage (SF Chronicle, SF Standard, Mission Local, Potrero View, YIMBY) of the 2026 MOU proposal was found; all substantive detail traces back to OCII's own documents, so this remains a thin, single-source record pending independent coverage.",
+    "No cost, budget or subsidy figures for developing Block 12 West were found in any source reviewed. The only dollar figure read is a not-to-exceed amount of $440,817 in an OCII staff memo (Agenda Item 5(d), Meeting of November 7, 2023) for a consultant's environmental review of Blocks 4 East and 12 West together, which is a contract ceiling, not a project cost.",
+    "No construction-start or completion date has been found for either half of the subdivided parcel, and no expected-completion milestone has been added (as of 2026-09-20): the only whole-plan-area date in OCII's own documents is the Mission Bay South Redevelopment Plan's own 30-year administrative term (Ordinance No. 335-98, effective from Nov 2, 1998), which sets when OCII's authority under the Plan ends, not when a project actually gets built -- using it as a stand-in for a construction-buildout target would misrepresent an undeveloped, still-unentitled parcel as complete in about two years. It stays on the timeline's open-ended 2038+ placeholder until a real entitlement/construction schedule exists.",
+    "As of 2026-09-29, the site's current use is not stated in any source read (the OCII deck does not describe it; the 2015 plan says 'Vacant Lot/Land'); the earlier 'surface parking lot' wording had no source and was removed. The OCII CAC agenda link previously cited is no longer available (page not found); no record of the August 13, 2026 meeting itself was found.",
+    "The minutes print the Block 12 West resolution number two ways: the item heading on p. 4 reads \"(Resolution No. 23-2026)\", as do the October 6, 2026 agenda and the resolution itself (\"Resolution No. 23-2026, Adopted October 6, 2026\", in capitals), but the adoption line on p. 5 reads \"Resolution No. 22-2026\" (in capitals), the number the minutes also print for item 5(b), the Mission Bay North refunding bonds. This record uses No. 23-2026. The minutes' opening quorum call lists Commissioner Hakimi as absent, yet they record Commissioner Hakimi moving and voting on items later in the meeting; the vote on item 5(c) is recorded as five yes votes. The minutes are a PDF created October 14, 2026 and posted on OCII's public-meetings page; whether the Commission has yet approved them is not stated in the sources read.",
+    "Current use of Block 12 West: DBI permits at 385 Channel describe a warehouse or storage building on the parcel: permit 201306179714 (filed 2013-06-17, \"demolition of portion of building (warehouse\", status expired) and permit 201712055462 (filed 2017-12-05, \"demolish 1 story storage bldg\", recorded complete 2019-05-17), so a building may have stood there in 2015 despite the December 2015 Long-Range Property Management Plan's 'Vacant Lot/Land' classification. No source read observes the demolition itself."
+  ],
+  "last_verified": "2026-10-18",
+  "permits": [
+    {
+      "permit_number": "201811307166",
+      "permit_type": "otc alterations permit",
+      "description": "DBI over-the-counter alterations permit 201811307166 -- an AT&T modification to a temporary site (remove and replace 6 existing antennas with 6 new antennas, install 6 new RRUs and other small equipment) -- filed Nov 30, 2018, issued Dec 20, 2019, and recorded complete",
+      "completed_date": "2020-01-10",
+      "valuation": 37000,
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ]
+    },
+    {
+      "permit_number": "201306179714",
+      "permit_type": "otc alterations permit",
+      "description": "DBI issued over-the-counter alterations permit 201306179714 at 385 Channel for \"demolition of portion of building (warehouse)\" with a reported cost of $120,000; the permit was filed June 17, 2013, approved and issued July 12, 2013, and its status was later recorded as expired as of October 20, 2017",
+      "issued_date": "2013-07-12",
+      "valuation": 120000,
+      "sources": [
+        "src-watch-dbi-building-permits-2"
+      ]
+    }
+  ]
+}

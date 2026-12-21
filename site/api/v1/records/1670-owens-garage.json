@@ -1,0 +1,279 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "ucsf_1670_owens_garage",
+  "slug": "1670-owens-garage",
+  "name": "1670 Owens Garage",
+  "permalink": "https://craneandshore.org/parcels/1670-owens-garage/",
+  "api": "https://craneandshore.org/api/v1/records/1670-owens-garage.json",
+  "names": [
+   "1670 Owens Garage"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "parking",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A parking garage at 1670 Owens Street in Mission Bay (Assessor class 'Garages (Commercial)', 7 stories on the roll; DBI permit 200801243180 describes a 6-story, 823-space garage), completed 2010 per the DBI permit (completed 2010-01-29) and the Assessor's year built. No UCSF announcement was found; UCSF operation, the location opposite Kaiser Permanente Mission Bay and a C Street entrance are not confirmed by any source read.",
+  "summary_sources": [
+   "src-datasf-permit-1670owens",
+   "src-datasf-assessor-8709022"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8709022 (8,009 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. Until 2026-10-12 this record showed the surveyed building footprint (OpenStreetMap (way 46263441, 1670 Owens St)); 100% of that outline lies inside the lot and it covered 57% of the lot. The Assessor secured roll gives lot 8709022 (1670 Owens St) class 'Garages (Commercial)', year built 2010, 7 stories, with a College/University exemption in the 2025 roll. Neither cited source (OSM, the Mission Bay TMA rates page) says the garage is UCSF-owned.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8709022 (mapped 2010-01-12; active); the earlier outline came from: OpenStreetMap (way 46263441, 1670 Owens St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.394639,
+   "lat": 37.76727
+  },
+  "facts": [
+   {
+    "key": "capacity",
+    "value": "823 spaces (DBI permit description: 'erect 6 stories parking garage (823 spaces)')",
+    "sources": [
+     "src-datasf-permit-1670owens"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 52800000,
+    "what": "SF Department of Building Inspection permit #200801243180's revised construction-cost valuation for the 6-story, 823-space parking garage (the permit's initial filed estimate was $17,900,000); no UCSF or Regents primary source names a cost for this garage",
+    "date": "2010-01",
+    "kind": "construction",
+    "scope": "record",
+    "approximate": true,
+    "sources": [
+     "src-datasf-permit-1670owens"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2010-01-29",
+    "date_label": "Jan 29, 2010",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "DBI recorded the garage's construction permit (6 stories, 823 spaces) complete on 2010-01-29; the Assessor roll gives 2010 as the year built (PropertyShark, the aggregator first cited, also says 2010 but could not be read in the audit)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-1670owens",
+      "title": "Building Permits: permit #200801243180 (1670 Owens St, block 8709 lot 009), filed 2008-01-24, \"erect 6 stories parking garage (823 spaces)\", completed 2010-01-29",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200801243180",
+      "accessed": "2026-09-23"
+     },
+     {
+      "id": "src-datasf-assessor-8709022",
+      "title": "Assessor Historical Secured Property Tax Rolls (parcel 8709022, 1670 Owens St: Garages (Commercial), year built 2010, 7 stories)",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8709022",
+      "accessed": "2026-09-29"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DataSF / SF Office of the Assessor-Recorder",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "ucsf_1670_owens_garage",
+     "slug": "1670-owens-garage",
+     "name": "1670 Owens Garage",
+     "permalink": "https://craneandshore.org/parcels/1670-owens-garage/",
+     "api": "https://craneandshore.org/api/v1/records/1670-owens-garage.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center, Geospatial Enterprise Operations Branch) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22 and 2026-09-29.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+    "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Correction (2026-09-29): 1670 Owens is on the Assessor secured roll as parcel 8709022 (Garages (Commercial), year built 2010, 7 stories, with a College/University exemption in the 2025 roll), so an Assessor parcel exists; the DBI permit for the garage (200801243180) was filed on block 8709 lot 009 and is complete (2010-01-29). No UCSF announcement or Regents document dating this specific garage was found; the earlier note that the year built comes only from PropertyShark and that UCSF land is not on the secured roll no longer holds for this parcel.",
+   "Searched UC Regents Committee on Grounds and Buildings agenda items for an Owens Street parking structure matching this garage's 823 spaces and found none that names 1670 Owens. The Regents' November 2003 item for the separate Mission Bay Building 23B Parking Structure (Block 23) describes \"a nine-level parking structure containing 822 parking spaces in Phase 1 with another 52 surface spaces, for a total of 874 spaces\" and 253,993 gsf, statistics close to this garage's; no source read links that item to 1670 Owens, so the two are not tied together here. WRNS Studio's \"Mission Bay Parking Structure\" project page (\"seven-story, 1,420-space parking structure\", completion 2009, \"Located next to the Chase Center and UCSF\") was considered but not used: its capacity and floor count do not match this garage's, and the page gives no street address. It is left unlinked rather than guessed.",
+   "Capacity: DBI's permit description says 823 spaces (now recorded as a fact); parking aggregators' ~820 figure agrees.",
+   "No architect or design-build team was identified for this specific address.",
+   "Another candidate was checked and ruled out (2026-09-22). UCSF's William J. Rutter Community Center (Block 21B, architect Ricardo Legorreta with MBT/Perkins+Will, per a May 2000 Regents design-approval item and Forell/Elsesser's own project page) has its own, separately-addressed parking garage -- confirmed via UCSF-affiliated contact pages and parking directories to be at 1625 Owens St, not this record's 1670 Owens St. These are two distinct structures a few hundred feet apart; the Rutter Center's own garage material does not apply to this record."
+  ],
+  "sources": [
+   {
+    "id": "src-propertyshark-1670owens",
+    "title": "1670 Owens St, San Francisco, CA 94158 -- Property Details (year built 2010, 7 stories, 1.98-acre lot)",
+    "publisher": "PropertyShark",
+    "url": "https://www.propertyshark.com/mason/Property/75338434/1670-Owens-St-San-Francisco-CA-94158/",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permit-1670owens",
+    "title": "Building Permits: permit #200801243180 (1670 Owens St, block 8709 lot 009), filed 2008-01-24, \"erect 6 stories parking garage (823 spaces)\", completed 2010-01-29",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200801243180",
+    "accessed": "2026-09-23"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-datasf-assessor-8709022",
+    "title": "Assessor Historical Secured Property Tax Rolls (parcel 8709022, 1670 Owens St: Garages (Commercial), year built 2010, 7 stories)",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8709022",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-regents-2003-11-bldg23b",
+    "title": "Item for action, Mission Bay Building 23B Parking Structure (Regents Committee on Grounds and Buildings and Committee on Finance, joint meeting of November 19, 2003): \"a nine-level parking structure containing 822 parking spaces in Phase 1\"",
+    "publisher": "Regents of the University of California",
+    "date": "2003-11-06",
+    "url": "https://regents.universityofcalifornia.edu/regmeet/nov03/4gf.pdf",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-wrns-mission-bay-parking",
+    "title": "Mission Bay Parking Structure (\"This seven-story, 1,420-space parking structure\")",
+    "publisher": "WRNS Studio",
+    "url": "https://wrnsstudio.com/projects/mission-bay-parking-structure/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/46263441",
+    "url": "https://www.openstreetmap.org/way/46263441"
+   },
+   {
+    "id": null,
+    "title": "missionbaytma.org/parking-facilities-rates",
+    "url": "https://www.missionbaytma.org/parking-facilities-rates/"
+   }
+  ],
+  "notes": "DBI permit 200801243180 (filed 2008-01-24, completed 2010-01-29) describes 'erect 6 stories parking garage (823 spaces)' (read 2026-10-12); the 823 spaces are the permit's figure, and no other source for the space count was read.",
+  "has_record_file": true,
+  "last_verified": "2026-09-22",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.394249922,
+      37.766894868
+     ],
+     [
+      -122.394056379,
+      37.76674046
+     ],
+     [
+      -122.39449113,
+      37.766714256
+     ],
+     [
+      -122.395536625,
+      37.767548325
+     ],
+     [
+      -122.395120631,
+      37.767876923
+     ],
+     [
+      -122.395044983,
+      37.767816574
+     ],
+     [
+      -122.39498691,
+      37.767862444
+     ],
+     [
+      -122.394010816,
+      37.767083737
+     ],
+     [
+      -122.394249922,
+      37.766894868
+     ]
+    ]
+   ]
+  }
+ }
+}

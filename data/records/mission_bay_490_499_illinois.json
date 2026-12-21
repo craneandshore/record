@@ -1,0 +1,300 @@
+{
+  "record_id": "mission_bay_490_499_illinois",
+  "names": [
+    "409/499 Illinois Street",
+    "490/499 Illinois Street",
+    "499 Illinois Street",
+    "409 Illinois Street",
+    "Mission Bay Education Center and Dental Clinics"
+  ],
+  "summary": "Two buildings tracked as one record, their mapped footprints sharing DataSF Building Footprints id SF3940003: 499 Illinois Street (the southern footprint), a 6-story biotechnology building (its structural engineer describes a 500,000 sq ft center in two buildings) completed 2008 and owned by Alexandria (SF Standard: \"long-time landlord Alexandria Properties\") until UCSF bought it; and 409 Illinois Street (the northern footprint), which SF Standard says was bought from the same landlord together with 499 Illinois St for $767,000,000 (closing on December 17, 2025) and which UCSF plans to renovate into a new School of Dentistry and a shared education center for students in dentistry, medicine, nursing, pharmacy and physical therapy (the university's project title is Mission Bay Education Center and Dental Clinics). UC filed a Notice of Exemption on May 7, 2026 for an \"Advanced Work Phase\" of site preparation, and American School & University (September 8, 2026) says \"Early construction activities are underway\". That magazine reports a completion date targeted for late 2029; SF Standard reports the building is expected to be ready for occupants in the first quarter of 2029. The City's 2006 building permit #200607186938 lists both 409 and 499 Illinois St and shows status \"complete\" with a completed date of 2009-04-06 (a permit closure date; the permit does not say what stands at 409 today). SF Standard says 409 \"will get a 'gut remodel,'\" while \"only minor work is needed at the other building\"; no source read dates the start of the main renovation. The record's status, complete, rests on the 2008 completion of 499 and the 2009 permit closure for both addresses; the 409 renovation is not complete, and the \"under construction\" milestone below is an expected one that rests on the early work only. UCSF's Valley Center for Vision at 490 Illinois St is a separate record, across Illinois St.",
+  "summary_sources": [
+    "src-datasf-eas-409-499-illinois",
+    "src-datasf-499illinois",
+    "src-sgh-499illinois",
+    "src-sfstandard-2025-12",
+    "src-ceqanet-2025120825",
+    "src-asumag-2026",
+    "src-datasf-permit-499-illinois",
+    "src-ceqanet-2026050271",
+    "src-constructiondive-2026-08"
+  ],
+  "milestones": [
+    {
+      "date": "2006-07-18",
+      "status": "planned",
+      "text": "SF Dept. of Building Inspection permit #200607186938 filed to erect the 6-story medical research and biotechnical research facility at 499 Illinois St",
+      "sources": [
+        "src-datasf-permit-499-illinois"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2008",
+      "status": "complete",
+      "text": "499 Illinois Street completed.",
+      "sources": [
+        "src-datasf-499illinois",
+        "src-sgh-499illinois"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2025-12-17",
+      "text": "The University of California (named as buyer in its own CEQA notice; SF Standard says UCSF) buys 409 Illinois St and 499 Illinois St together from \"long-time landlord Alexandria Properties\" (SF Standard) for $767,000,000; SF Standard says the school \"closed on Dec. 17\": approximately 525,421 rentable sq ft on 3.6 acres with a 587-space shared garage. UC's own CEQA Notice of Exemption for the acquisition (Class 1, Existing Facilities) was posted the next day.",
+      "sources": [
+        "src-sfstandard-2025-12",
+        "src-ceqanet-2025120825"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-05-07",
+      "text": "UC files a separate CEQA Notice of Exemption for an \"Advanced Work Phase\" at 409/499 Illinois St -- site preparation and make-ready construction elements ahead of the main renovation, also a Class 1 exemption.",
+      "sources": [
+        "src-ceqanet-2026050271"
+      ]
+    },
+    {
+      "date": "2026",
+      "status": "under_construction",
+      "text": "Early construction work is under way and the main renovation of 409 Illinois St is expected to begin in 2026: 261,117 gross sq ft to be converted into a new home for UCSF's School of Dentistry and a shared education center for students in dentistry, medicine, nursing, pharmacy and physical therapy (UC's project title: Mission Bay Education Center and Dental Clinics). American School & University (2026-09-08) says \"renovation work expected to begin in 2026\" and \"Early construction activities are underway\" while final design is completed; Suffolk (contractor) and CO Architects (architect) were selected via progressive design-build (Construction Dive, published September 1, 2026, citing an August 27 announcement). No source read dates the start of the main renovation. This milestone is expected, not confirmed, and is for 409 Illinois St only: the record's status (complete) rests on the 2008 completion of 499 and the 2009 permit closure, not on this renovation.",
+      "sources": [
+        "src-asumag-2026",
+        "src-constructiondive-2026-08"
+      ],
+      "expected": true,
+      "approximate": true
+    },
+    {
+      "date": "2029",
+      "status": "complete",
+      "text": "Completion of the new School of Dentistry and education center at 409 Illinois St is expected in 2029. American School & University magazine (2026-09-08) reports a completion date targeted for late 2029; SF Standard (2025-12-17) instead reports that construction is expected to take about three years and the building to be ready for occupants in the first quarter of 2029",
+      "sources": [
+        "src-asumag-2026",
+        "src-sfstandard-2025-12"
+      ],
+      "expected": true,
+      "approximate": true,
+      "basis": "record"
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 90000000,
+      "what": "Estimated construction cost, 499 Illinois St (per its own 2006 building permit)",
+      "date": "2006",
+      "approximate": true,
+      "sources": [
+        "src-datasf-permit-499-illinois"
+      ],
+      "kind": "construction",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 767000000,
+      "what": "Purchase price paid by the University of California (UCSF) for 409 Illinois St and 499 Illinois St together, from Alexandria Properties (per SF Standard)",
+      "date": "2025-12",
+      "approximate": false,
+      "sources": [
+        "src-sfstandard-2025-12"
+      ],
+      "kind": "land_or_lease",
+      "scope": "record"
+    }
+  ],
+  "facts": [
+    {
+      "key": "architect",
+      "value": "409 Illinois St renovation (Mission Bay Education Center and Dental Clinics): CO Architects, with Suffolk as design-build contractor.",
+      "sources": [
+        "src-asumag-2026"
+      ]
+    },
+    {
+      "key": "gross_sqft",
+      "value": "Sources differ (about 470,000 to 525,421 sq ft for both buildings)",
+      "sources": [
+        "src-sgh-499illinois",
+        "src-datasf-permit-499-illinois",
+        "src-sfstandard-2025-12"
+      ]
+    },
+    {
+      "key": "developer",
+      "value": "Unknown; 499 Illinois St was owned by Alexandria, which sold it to UC in December 2025",
+      "sources": [
+        "src-fierce-2013-499illinois",
+        "src-sfstandard-2025-12"
+      ]
+    },
+    {
+      "key": "blklot",
+      "value": "Assessor lots 3940003 (409 Illinois St), 3940004 (499 Illinois St) and 3940005 (409 to 499 Illinois St), all active and sharing one outline",
+      "sources": [
+        "src-datasf-parcels-2026-09-28"
+      ]
+    },
+    {
+      "key": "address",
+      "value": "409 and 499 Illinois St: the City's address points (DataSF Addresses, IDs 701368 and 680852) fall inside the northern and southern footprints respectively.",
+      "sources": [
+        "src-datasf-eas-409-499-illinois"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, aerial view, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the uploader Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-499illinois",
+      "title": "Assessor Historical Secured Property Tax Rolls (blklot 3940004, 499 Illinois St): year_property_built 2008",
+      "publisher": "DataSF",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=3940004",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-sgh-499illinois",
+      "title": "499 Illinois Street",
+      "publisher": "Simpson Gumpertz & Heger (project engineer)",
+      "url": "https://www.sgh.com/project/499-illinois-street/",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-datasf-permit-499-illinois",
+      "title": "Building Permits: permit #200607186938 (499 Illinois St, block 3940 lot 001 at filing), filed 2006-07-18, \"to erect medical research and biotechnical research facility (6 stories)\", completed 2009-04-06, estimated cost $90,000,000",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200607186938",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-sfstandard-2025-12",
+      "title": "UCSF drops $767 million to expand its Mission Bay campus",
+      "publisher": "San Francisco Standard",
+      "date": "2025-12-17",
+      "url": "https://sfstandard.com/2025/12/17/ucsf-drops-767-million-expand-its-mission-bay-campus/",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-ceqanet-2025120825",
+      "title": "Acquisition of 409 Illinois Street and 499 Illinois Street, San Francisco (SCH #2025120825)",
+      "publisher": "University of California, via California CEQAnet Web Portal",
+      "date": "2025-12-18",
+      "url": "https://ceqanet.lci.ca.gov/2025120825",
+      "accessed": "2026-09-28"
+    },
+    {
+      "id": "src-ceqanet-2026050271",
+      "title": "Advanced Work Phase, Mission Bay Education Center and Dental Clinics project (SCH #2026050271)",
+      "publisher": "University of California, via California CEQAnet Web Portal",
+      "date": "2026-05-07",
+      "url": "https://ceqanet.lci.ca.gov/2026050271",
+      "accessed": "2026-09-28"
+    },
+    {
+      "id": "src-asumag-2026",
+      "title": "UCSF selects Suffolk, CO Architects for 261,000-sq-ft Mission Bay education and dental center",
+      "publisher": "American School & University",
+      "url": "https://www.asumag.com/planning-design/renovation/press-release/55403432/ucsf-selects-suffolk-co-architects-for-261000-square-foot-mission-bay-education-and-dental-center",
+      "accessed": "2026-09-28",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "src-constructiondive-2026-08",
+      "title": "Suffolk wins $278M California university dental school project",
+      "publisher": "Construction Dive",
+      "date": "2026-09-01",
+      "url": "https://www.constructiondive.com/news/suffolk-wins-california-university-dental-school-project/829259/",
+      "accessed": "2026-09-28"
+    },
+    {
+      "id": "src-datasf-parcels-2026-09-28",
+      "title": "Parcels - Active and Retired, block 3940: lots 3940001 (retired), 3940003, 3940004 and 3940005",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/acdm-wktn.json?block_num=3940",
+      "accessed": "2026-10-11"
+    },
+    {
+      "id": "src-fierce-2013-499illinois",
+      "title": "Alexandria's 499 Illinois Street in Mission Bay, San Francisco, Signs Anchor 97,700 Rentable Square Foot Lease with Leading Mid-Cap Life Science Company",
+      "publisher": "Alexandria Real Estate Equities (company press release, via FierceBiotech)",
+      "date": "2013-05-28",
+      "url": "https://www.fiercebiotech.com/biotech/alexandria-s-499-illinois-street-mission-bay-san-francisco-signs-anchor-97-700-rentable",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-datasf-eas-409-499-illinois",
+      "title": "DataSF Addresses (EAS): 499 Illinois St (address ID 680852, point -122.38778544, 37.76598214) and 409 Illinois St (701368, point -122.38781226, 37.76649526), both parcel 3940001",
+      "publisher": "City and County of San Francisco (DataSF)",
+      "url": "https://data.sf.gov/resource/3mea-di5p.json?street_name=ILLINOIS",
+      "accessed": "2026-10-10"
+    }
+  ],
+  "details": [
+    {"text": "Owner of 499 Illinois St: Alexandria's 2013 release calls it 'Alexandria's 499 Illinois Street'; SF Standard reports its sale to UC in December 2025.", "sources": ["src-fierce-2013-499illinois", "src-sfstandard-2025-12"]},
+    {"text": "Assessor lots for 409 and 499 Illinois St: DataSF Parcels (read 2026-10-11) shows lots 3940003, 3940004 and 3940005 added by a recording dated 2009-06-04, with the parcel geography added 2009-08-19. Lot 3940001, which the 2006 building permit used for 499 Illinois St, is retired (recorded drop date 2009-06-04, geography dropped 2009-08-19).", "sources": ["src-datasf-parcels-2026-09-28"]}
+  ],
+  "open_questions": [
+    "This record combines two footprints that share one DataSF Building Footprints id (SF3940003): 499 Illinois St (south) and 409 Illinois St (north). It was formerly named '490/499 Illinois Street' and also carried UCSF's Valley Center for Vision at 490 Illinois St, which is the building across Illinois St on block 33 and now has its own record (corrected 2026-10-10).",
+    "Exact month/day of the 2008 completion of 499 Illinois St is not sourced, only the year.",
+    "The 2006 construction permit's own block/lot for 499 Illinois St (block 3940, lot 001) differs from the lots the Assessor now uses (lot 3940004, addressed 499 Illinois St, and lot 3940005, addressed 409 to 499 Illinois St). DataSF shows lot 3940001 as retired, with a recorded drop date of 2009-06-04, so the permit used a lot that has since been dropped; the address, biotechnical/medical-research-facility description, 6 stories, and $90M cost all line up with this parcel, so this is treated as the same building under a later lot number, not a different building. The permit's own completion sign-off (2009-04-06) also runs slightly later than the Assessor's 2008 year, which may reflect a lag between substantial completion and permit closeout.",
+    "2026-09-28: exact month/day for 409 Illinois St's 2026 renovation start, and the completion date within 2029, are not given by any source found: American School & University magazine (2026-09-08) says 'a completion date targeted for late 2029', while SF Standard (2025-12-17) says construction 'is expected to take about three years and be ready for occupants in the first quarter of 2029'. No project cost is shown because the one source is inconsistent with itself: Construction Dive (published September 1, 2026) says in its headline and text that the project \"will cost approximately $278 million, per a prequalification notice on the project from the university\", while the page's own project box lists \"Value: $287 million\". Neither is a contract amount, and the source does not say whether either covers construction alone or the whole project. No source read gives an SF Planning case number for this renovation; CEQAnet's notices list the University of California as the agency, and no source read says whether local planning review applies. DataSF Parcels, read 2026-10-11, lists three active lots on block 3940 with Illinois St addresses: lot 3940003 (409 Illinois St), lot 3940004 (499 Illinois St) and lot 3940005 (409 to 499 Illinois St), all with the same outline and all recorded as added on 2009-06-04. Lot 3940001, which the 2006 permit used, is retired. No source read says which lot the Assessor treats as 499 Illinois St's own or why three active lots share one outline.",
+    "No source read says who developed 499 Illinois St. SF Standard (2025-12-17) says UCSF's clinics, labs and offices leased space at 499 Illinois 'for more than a decade' and occupied 90% of the building before buying it.",
+    "Size of 409 and 499 Illinois St: 499 Illinois St has six stories per its 2006 DBI permit (its structural engineer, SGH, describes two five-story buildings over two levels of parking). SGH describes a 500,000 sq ft center in two buildings; SF Standard (2025) says 409 and 499 together add up to 470,000 sq ft; UC's own December 2025 acquisition filing gives about 525,421 rentable sq ft for 409 and 499 combined, on 3.6 acres with a 587-space shared garage. 409 Illinois St's renovation into the School of Dentistry / Interprofessional Education Center is 261,117 gross sq ft."
+  ],
+  "last_verified": "2026-10-11"
+}

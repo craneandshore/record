@@ -1,0 +1,233 @@
+{
+  "record_id": "ucsf_genentech_hall",
+  "names": [
+    "Genentech Hall"
+  ],
+  "summary": "UCSF's first Mission Bay building, opened in 2003 at 600 16th St, housing programs in structural and chemical biology, molecular, cell and developmental biology, and the Molecular Design Institute.",
+  "summary_sources": [
+    "src-tradeline-2003",
+    "src-ucsf-history-1990s",
+    "src-osm-genentech",
+    "src-gladstone-history"
+  ],
+  "milestones": [
+    {
+      "date": "1999-03",
+      "status": "planned",
+      "text": "UC Regents approve an amendment to the capital-improvement budget and a funding plan for the $222.4 million estimated project cost, and approve the environmental documentation and design, for the 'UC Hall Seismic Replacement, Mission Bay' project (Building 24) -- believed to be this building based on matching gross square footage (433,828 gsf) and programs (structural/chemical biology, molecular/cell/developmental biology), per a January 2000 Regents item recounting the March 1999 action; site preparation began October 1999 and steel-frame construction began December 1999, per the same January 2000 item",
+      "sources": [
+        "src-ucregents-2000-01-mb-update"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2003",
+      "status": "complete",
+      "text": "Genentech Hall opens, UCSF's first Mission Bay building (UCSF's history page gives 2003; Gladstone's history says UCSF's first Mission Bay building opened in 2003); the January month rests on a Tradeline page that could not be re-read",
+      "sources": [
+        "src-ucsf-history-1990s",
+        "src-gladstone-history",
+        "src-tradeline-2003"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 222400000,
+      "what": "Estimated project cost ($222.4 million) for which the UC Regents approved a funding plan in March 1999, with an amendment to the capital-improvement budget, for 'UC Hall Seismic Replacement, Mission Bay' (Building 24) -- believed to be this building based on matching gross square footage (433,828 gsf) and programs, per the January 2000 Regents item that recounts the March 1999 action; the March 1999 item itself does not use the 'Genentech Hall' name",
+      "date": "1999-03",
+      "kind": "development",
+      "scope": "record",
+      "approximate": true,
+      "sources": [
+        "src-ucregents-2000-01-mb-update"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "key": "address",
+      "value": "600 16th St",
+      "sources": [
+        "src-osm-genentech"
+      ]
+    },
+    {
+      "key": "architect",
+      "value": "SmithGroup",
+      "sources": [
+        "src-clark-genentech"
+      ]
+    },
+    {
+      "key": "general_contractor",
+      "value": "Clark Construction",
+      "sources": [
+        "src-clark-genentech"
+      ]
+    },
+    {
+      "key": "gross_sqft",
+      "value": "400,000-435,000 (sources vary)",
+      "sources": [
+        "src-tradeline-2003",
+        "src-ucsf-history-1990s",
+        "src-clark-genentech"
+      ]
+    },
+    {
+      "key": "stories",
+      "value": "5",
+      "sources": [
+        "src-tradeline-2003",
+        "src-clark-genentech"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "Structural and chemical biology, molecular, cell and developmental biology, the Molecular Design Institute, Center for Advanced Technology, library, auditorium and commercial space",
+      "sources": [
+        "src-ucsf-history-1990s"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/ucsf_regents_2008_byers_genentech.jpg",
+      "kind": "now",
+      "scope": "area",
+      "credit": "Byers Hall (left) and Genentech Hall (right), UCSF Mission Bay campus; \"UCSF Medical Center at Mission Bay,\" presentation to the UC Regents Committee on Grounds and Buildings, September 2008, \"Architectural Context\" slide",
+      "license": "public-record",
+      "source_url": "https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf#page=13",
+      "license_evidence": "https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf",
+      "license_note": "Slide from the presentation attached to the UC Regents Committee on Grounds and Buildings' September 2008 meeting item approving the UCSF Medical Center at Mission Bay -- a public governing board's meeting record. Read 2026-09-19. The presentation is dated September 2008; the photograph's own date is not stated.",
+      "caption": "Byers Hall and Genentech Hall",
+      "source_crop": "python3 src/extract_pdf_figure.py https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf 13 data/manual/images/mission_bay/ucsf_regents_2008_byers_genentech.jpg --rect 0.5985,0.0745,0.9371,0.3137",
+      "focus": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "appeal": 4,
+      "appeal_note": "Dusk campus shot with Genentech Hall's larger stone-and-glass massing at right filling most of the frame, next to Byers Hall, across a well-lit landscaped lawn."
+    },
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, aerial view, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the uploader Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-tradeline-2003",
+      "title": "UCSF Mission Bay Genentech Hall Now Open",
+      "publisher": "Tradeline Inc. (trade press)",
+      "date": "2003-02",
+      "url": "https://www.tradelineinc.com/news/2003-2/ucsf-mission-bay-genentech-hall-now-open",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-ucsf-history-1990s",
+      "title": "1990-2009",
+      "publisher": "A History of UCSF (UCSF-affiliated historical archive)",
+      "url": "https://history.library.ucsf.edu/1990.html",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-clark-genentech",
+      "title": "UCSF Mission Bay Campus Genentech Hall",
+      "publisher": "Clark Construction (general contractor, own material)",
+      "url": "https://www.clarkconstruction.com/our-work/projects/ucsf-mission-bay-campus-genentech-hall",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-osm-genentech",
+      "title": "Genentech Hall (OpenStreetMap way 135103725)",
+      "publisher": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/135103725",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-ucregents-2008-09-pp",
+      "title": "\"UCSF Medical Center at Mission Bay,\" presentation to the UC Regents Committee on Grounds and Buildings, September 2008 (design, site plan and financial-plan approval item)",
+      "publisher": "The Regents of the University of California",
+      "date": "2008-09",
+      "url": "https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf",
+      "accessed": "2026-09-19",
+      "overview": true
+    },
+    {
+      "id": "src-ucregents-2000-01-mb-update",
+      "title": "Update on the Development at Mission Bay, San Francisco Campus (Office of the President item for joint meeting of the Committee on Grounds and Buildings and Committee on Finance, January 19, 2000)",
+      "publisher": "The Regents of the University of California",
+      "date": "2000-01",
+      "url": "https://regents.universityofcalifornia.edu/regmeet/jan00/3a.pdf",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ucsf-cac-2025-06",
+      "title": "UCSF Mission Bay Development Overview, Mission Bay CAC Meeting, June 12, 2025 (Item 2; map updated December 2024)",
+      "publisher": "UCSF, via OCII",
+      "date": "2025-06-12",
+      "url": "https://sfocii.org/sites/default/files/2025-06/Item%202%20-%20UCSF%20Mission%20Bay%20Development%20Overview.pdf",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-gladstone-history",
+      "title": "Our History",
+      "publisher": "Gladstone Institutes",
+      "url": "https://gladstone.org/about/history",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "open_questions": [
+    "Exact opening day and month are not sourced: UCSF's history page and Gladstone give the year 2003 only. A first-researcher-moved-in anecdote (Jan 8, 2003) and a February 2003 trade-press \"now open\" piece are not readable (the trade-press page returns access refused), so the opening is recorded at year level, approximate; no official UCSF dedication date was found.",
+    "Square footage varies 400,000-435,000 sq ft across sources; not resolved to one authoritative figure.",
+    "No openly licensed image was found; none is hosted here.",
+    "Images: the only photograph found of Genentech Hall is undated beyond appearing in a September 2008 UC Regents presentation slide (shared with its neighbor); its exact capture date isn't confirmed. No site plan or architectural rendering specific to this building was found in a public-record source.",
+    "As of 2026-09-21, the March 1999 Regents budget/design approval for 'UC Hall Seismic Replacement, Mission Bay (Building 24)' is identified as this building's likely earlier stage, via a January 2000 Regents item that recounts it and gives 433,828 gsf (matching this record's own 400,000-435,000 range). The March 1999 item itself was not retrieved directly; the January 2000 item's own recap is the source used.",
+    "As of 2026-09-29, the Tradeline article (source of 'January 2003', 'first Mission Bay building' and the five stories) could not be re-checked; UCSF's history page confirms only the 2003 opening and 'more than 400,000 gross square feet', and Clark gives '435,000-square-foot, five-story' (sidebar: 415,000). The earlier '303-acre campus' wording was dropped: 303 acres is the whole Mission Bay redevelopment area, while UCSF's history and Clark describe a 43-acre campus. The 2008 Regents slide dates the presentation, not the photograph, so the image's 'taken' date was removed."
+  ],
+  "last_verified": "2026-10-12"
+}

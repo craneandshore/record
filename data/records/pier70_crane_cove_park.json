@@ -1,0 +1,561 @@
+{
+  "record_id": "pier70_crane_cove_park",
+  "names": [
+    "Crane Cove Park"
+  ],
+  "summary": "Seven-acre Port of San Francisco waterfront park on the former shipyard shoreline between 19th and Mariposa Streets east of Illinois Street, built around historic Slipway 4 and a stabilized historic gantry crane, with a pocket beach and lawn, as a Blue Greenway waterfront park. Planned from 2011, its main park-improvements contract ($17.8 million, one of five contracts that delivered the park) was awarded to Gordon N. Ball in November 2018; it opened September 30, 2020, and the Port's draft FY2024-33 capital plan (May 2023) gives $36.7 million as the total cost of the entire project, including 19th and Georgia Street and Building 49 work finished in July 2021. The playgrounds and dog run followed on December 12, 2025.",
+  "summary_sources": [
+    "src-port-capital-plan-2024",
+    "src-ccp-2018-11",
+    "src-port-ccp-play-2025",
+    "src-ccp-2018-09"
+  ],
+  "milestones": [
+    {
+      "date": "1997",
+      "text": "Park first envisioned in the Port's Waterfront Land Use Plan; later carried in the 2010 Pier 70 Preferred Master Plan and 2012 Blue Greenway Planning and Design Guidelines",
+      "sources": [
+        "src-ccp-2018-09"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2011-06-14",
+      "text": "Port Commission calendar lists a request to award the master planning and preliminary design contract (June 14, 2011; AECOM, selected competitively); initial estimate about $30 million for the whole park, with $10 million secured from the 2008 Parks GO Bond (the cited hearing index could not be read when this was checked, so the award itself is confirmed only by the 2018 report's statement that the Commission approved a contract with AECOM)",
+      "sources": [
+        "src-ccp-docs",
+        "src-ccp-2018-09"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2014-07",
+      "text": "Park design approved by the City's Waterfront Design Advisory Committee and the BCDC Design Review Board",
+      "sources": [
+        "src-ccp-2015-10"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2015-10-13",
+      "text": "Port Commission approves the Crane Cove Park project and the fourth and final sale of 2008 Clean and Safe Neighborhood Parks GO Bonds ($8,695,000); estimated total project cost $31,475,904; Phase I to deliver about five acres of an eventual ten-acre park",
+      "sources": [
+        "src-ccp-2015-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2016-09-13",
+      "text": "Port Commission hearing on staff's request to authorize award of Contract 2740 (Crane Cove Park Surcharge and Site Preparation) to Shimmick Construction Company for $4,110,000 plus a 10% contingency, a total not to exceed $4,521,000 (staff memo dated Sept 8, 2016; the Port's project page lists the request under Sept 13, 2016 and the authorization to award as 2016; the vote itself is not shown in the sources read); construction through this contract started in November 2016 and was complete by the time of the November 2018 award memo, and the project page dates site preparation complete to 2017",
+      "sources": [
+        "src-ccp-2016-09",
+        "src-ccp-docs",
+        "src-ccp-2018-11",
+        "src-ccp-port-page"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017-08-24",
+      "text": "Bids opened for the park improvements contract (No. 2781) all significantly exceed the engineer's estimate and are rejected",
+      "sources": [
+        "src-ccp-2018-11"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-09-11",
+      "text": "Port Commission meeting hears an informational report (staff memo dated Sept 7, 2018): $9.3 million spent to date, $36.6 million total budget across five bid packages, Phase I only",
+      "sources": [
+        "src-ccp-2018-09",
+        "src-ccp-2018-11"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-11-13",
+      "text": "Resolution 18-61 awards Contract 2812 (Park Improvements and 19th St Parking Lot) to Gordon N. Ball, Inc. for $17,845,000 plus a 10% contingency; park then scheduled to open at the beginning of 2020 (it opened on September 30, 2020)",
+      "sources": [
+        "src-ccp-2018-11",
+        "src-port-capital-plan-2024"
+      ],
+      "expected": false,
+      "approximate": false,
+      "status": "under_construction"
+    },
+    {
+      "date": "2019-01",
+      "text": "Park construction begins",
+      "sources": [
+        "src-nbc-2020-10"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2019",
+      "text": "Hazardous materials abatement completed (Port project page timeline)",
+      "sources": [
+        "src-ccp-port-page"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2020-09-30",
+      "text": "Crane Cove Park opens to the public",
+      "sources": [
+        "src-port-capital-plan-2024"
+      ],
+      "expected": false,
+      "approximate": false,
+      "status": "complete"
+    },
+    {
+      "date": "2020-10-01",
+      "text": "Opening reported: seven acres, pocket beach, lawn, engineered for up to 28 inches of sea level rise",
+      "sources": [
+        "src-nbc-2020-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2021-07",
+      "text": "19th and Georgia Street construction, the Building 49 core-and-shell retrofit and the permanent public restrooms completed",
+      "sources": [
+        "src-port-capital-plan-2024"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2025-12-12",
+      "text": "Port opens the Rigger's Yard and Tot Lot play areas and the off-leash dog run, after the San Francisco Parks Alliance's fundraising fell short and the Port redirected Southern Waterfront Beautification Fund money",
+      "sources": [
+        "src-port-ccp-play-2025",
+        "src-cbs-2025-12"
+      ],
+      "expected": false,
+      "approximate": false,
+      "status": "complete"
+    },
+    {
+      "date": "2020-12-08",
+      "text": "Port Commission consent item 10B: retroactive authorization to modify Construction Contract No. 2812, Crane Cove Park Improvements and 19th St. Parking Lot, to extend the substantial and final completion date",
+      "sources": [
+        "src-watch-port-commission-2"
+      ],
+      "expected": false
+    },
+    {
+      "date": "2022-04-12",
+      "text": "Port Commission consent calendar lists a request to authorize Port staff to modify Construction Contract No. 2814R, Crane Cove Park Building 49 Re-bid, to increase the contract amount \"not to exceed an additional $565,000\" (agenda only; the vote and any resulting modification are not shown in the source read)",
+      "sources": [
+        "src-watch-port-commission"
+      ],
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 36700000,
+      "what": "Total cost of the entire Crane Cove Park project, funded by $25.9 million from the 2008 and 2012 Parks Bonds and $10.8 million in grants and Port sources",
+      "date": "2023-05",
+      "approximate": false,
+      "sources": [
+        "src-port-capital-plan-2024"
+      ],
+      "kind": "infrastructure",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 17845000,
+      "what": "Contract 2812 (park improvements and 19th St parking lot) awarded to Gordon N. Ball, Inc.; total authorization $19,629,500 with 10% contingency",
+      "date": "2018-11-13",
+      "approximate": false,
+      "sources": [
+        "src-ccp-2018-11"
+      ],
+      "kind": "construction",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 36668550,
+      "what": "Total project funding stated at contract award, with completion anticipated at the beginning of 2020",
+      "date": "2018-11-13",
+      "approximate": false,
+      "sources": [
+        "src-ccp-2018-11"
+      ],
+      "kind": "infrastructure",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 8695000,
+      "what": "Fourth and final sale of 2008 Clean and Safe Neighborhood Parks GO Bonds for Crane Cove Park",
+      "date": "2015-10-13",
+      "approximate": false,
+      "sources": [
+        "src-ccp-2015-10"
+      ],
+      "kind": "public_investment",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 31475904,
+      "what": "Estimated Phase I project cost at the October 2015 approval",
+      "date": "2015-10-13",
+      "approximate": true,
+      "sources": [
+        "src-ccp-2015-10"
+      ],
+      "kind": "infrastructure",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 3100000,
+      "what": "Budget set aside from park funding for the Building 49 scope of work (park support and restrooms; a human-powered boat aquatic center, visitors' center and cafe were listed only as future development opportunities); a separate ~$4 million, for the crane tops and children's play structures, was to be raised with the San Francisco Parks Alliance and the Dogpatch community",
+      "date": "2018-11-13",
+      "approximate": true,
+      "sources": [
+        "src-ccp-2018-11"
+      ],
+      "kind": "infrastructure",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 3000000,
+      "what": "Baker Street Foundation donation for the playgrounds and dog run, most of which the San Francisco Parks Alliance mismanaged before closing in 2025 (CBS report; the Port then shifted internal funds)",
+      "date": "2025-12",
+      "approximate": true,
+      "sources": [
+        "src-cbs-2025-12"
+      ],
+      "kind": "public_investment",
+      "scope": "record"
+    }
+  ],
+  "site_cost_refs": ["pier70-wide-facilities-estimate-2017"],
+  "facts": [
+    {
+      "key": "owner",
+      "value": "Port of San Francisco",
+      "sources": [
+        "src-ccp-port-page"
+      ]
+    },
+    {
+      "key": "area_acres",
+      "value": "Approximately 7 as opened; earlier planning documents gave other figures (see open questions)",
+      "sources": [
+        "src-port-capital-plan-2024",
+        "src-ccp-2015-10",
+        "src-ccp-2018-09",
+        "src-ccp-port-page",
+        "src-cpc-ifd-2017"
+      ]
+    },
+    {
+      "key": "location",
+      "value": "Between 19th and Mariposa Streets east of Illinois Street (the Port's 2025 release says the park is at 18th and Illinois streets)",
+      "sources": [
+        "src-ccp-2018-09",
+        "src-port-ccp-play-2025"
+      ]
+    },
+    {
+      "key": "designer",
+      "value": "AECOM (planning and design consultant: master plan, cost estimate, phasing, design and construction support)",
+      "sources": [
+        "src-ccp-2018-09"
+      ]
+    },
+    {
+      "key": "general_contractor",
+      "value": "Gordon N. Ball, Inc. (park improvements, Contract 2812)",
+      "sources": [
+        "src-ccp-2018-11"
+      ]
+    },
+    {
+      "key": "features",
+      "value": "Pocket beach, restored Slipway 4, historic gantry crane, lawn with picnic and barbecue areas, Crane Plaza, dog run, two play areas, restrooms, shoreline sediment cap",
+      "sources": [
+        "src-cpc-ifd-2017",
+        "src-ccp-2018-09",
+        "src-port-ccp-play-2025",
+        "src-ccp-park-page",
+        "src-ccp-2018-11"
+      ]
+    },
+    {
+      "key": "sea_level_rise_design",
+      "value": "Designed for 50 years of projected sea level rise to at least 2065 (+28 inches)",
+      "sources": [
+        "src-ccp-2015-10"
+      ]
+    },
+    {
+      "key": "funding_sources",
+      "value": "2008 and 2012 Clean and Safe Neighborhood Parks GO Bonds, Port capital and grants; the 2008 bond allocated $33.5 million to Port waterfront parks",
+      "sources": [
+        "src-ccp-2015-10",
+        "src-ccp-2018-09"
+      ]
+    },
+    {
+      "key": "building_49",
+      "value": "Historic Building 49 retrofitted for park support and restrooms; core-and-shell retrofit and permanent public restrooms completed July 2021",
+      "sources": [
+        "src-ccp-2018-11",
+        "src-port-capital-plan-2024",
+        "src-ccp-park-page",
+        "src-port-ccp-play-2025"
+      ]
+    },
+    {
+      "key": "relationship_to_28_acre_project",
+      "value": "Delivered by the Port under the 2010 Preferred Master Plan, separate from Brookfield's 28-Acre Site",
+      "sources": [
+        "src-ccp-2018-09",
+        "src-hpc-2013",
+        "src-port-hc-2019"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/pier70/wikimedia_crane_cove_park_2023.jpg",
+      "kind": "now",
+      "taken": "2023-10-23",
+      "credit": "Dandouna321, \"Crane cove park san francisco\", via Wikimedia Commons; CC BY-SA 4.0; downscaled to 1280 px (a Wikimedia thumbnail)",
+      "license": "cc-by-sa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crane_cove_park_san_francisco.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Crane_cove_park_san_francisco.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY-SA 4.0, credited 'Own work' by Dandouna321. Read 2026-09-19.",
+      "appeal": 4,
+      "appeal_note": "Shows the park's lawn, the preserved gantry cranes and the bay in one clear, colorful frame with people using the space."
+    },
+    {
+      "path": "data/manual/images/pier70/wikimedia_crane_cove_park_panorama.jpg",
+      "kind": "now",
+      "credit": "Tbo47, \"Crane Cove Park\", via Wikimedia Commons; CC0; downscaled to 1280 px (a Wikimedia thumbnail)",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crane_Cove_Park.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Crane_Cove_Park.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 1.0 (public domain dedication), credited 'Own work' by Tbo47. Read 2026-09-19. The file page's date field reads 'According to Exif data 2026-06-28', recorded here as taken.",
+      "appeal": 3,
+      "appeal_note": "A wide panorama of the beach, cranes and moored boats; strong content but the extreme aspect ratio crops awkwardly to the card panel.",
+      "taken": "2026-06-28"
+    },
+    {
+      "path": "data/manual/images/pier70/wikimedia_crane_cove_cranes_2017.jpg",
+      "kind": "before",
+      "taken": "2017-02-25",
+      "credit": "Dllu, \"Abandoned cranes in San Francisco\", via Wikimedia Commons; CC BY-SA 4.0; downscaled to 1280 px (a Wikimedia thumbnail)",
+      "license": "cc-by-sa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Abandoned_cranes_in_San_Francisco.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Abandoned_cranes_in_San_Francisco.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY-SA 4.0, credited 'Own work' by Dllu. Read 2026-09-19.",
+      "caption": "Cranes standing in the fenced industrial yard, before construction (Feb 2017; the park's construction contract was awarded in Nov 2018 and construction began in January 2019 per NBC Bay Area)",
+      "appeal": 3,
+      "appeal_note": "Clear shot of the cranes, but a fenced industrial-yard setting rather than the finished park."
+    },
+    {
+      "path": "data/manual/images/pier70/crane_cove_park_schematic_design_ex1.jpg",
+      "kind": "document",
+      "taken": "2015-10",
+      "credit": "Port of San Francisco, Crane Cove Park schematic design, Exhibit 1 (Port Commission staff report dated Oct. 8, 2015, for the Oct. 13, 2015 meeting)",
+      "license": "public-record",
+      "source_url": "https://sfport.com/sites/default/files/2015-10-15%20Staff%20Report%20Crane%20Cove.pdf#page=11",
+      "license_evidence": "https://sfport.com/sites/default/files/2015-10-15%20Staff%20Report%20Crane%20Cove.pdf",
+      "license_note": "Exhibit attached to a Port Commission staff report (dated Oct. 8, 2015, for the Oct. 13, 2015 meeting, approving the project and a GO Bond sale); a commission agenda exhibit is public record. Read 2026-09-19.",
+      "caption": "\"Crane Cove Park schematic design\" (Exhibit 1), labeled in the drawing itself",
+      "source_crop": "python3 src/extract_pdf_figure.py https://sfport.com/sites/default/files/2015-10-15%20Staff%20Report%20Crane%20Cove.pdf 11 data/manual/images/pier70/crane_cove_park_schematic_design_ex1.jpg --rect auto",
+      "figure": "illustrative",
+      "appeal": 5,
+      "appeal_note": "An aerial photo base with a rich, clearly labelled color overlay identifying every park zone -- reads well even at small size."
+    },
+    {
+      "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+      "kind": "rendering",
+      "scope": "site",
+      "taken": "2022-04-26",
+      "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022; approved in 2017 per Port Item 9B, Resolution 17-45), Figure 1.1.2, p.5",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "A Port of San Francisco / SF Planning planning document approved in 2017 (Port Item 9B, Resolution 17-45) (the Pier 70 Special Use District Design for Development); an adopted D4D is a public-record planning document. Read 2026-09-22.",
+      "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+      "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+      "focus": [
+        0.2,
+        0.28,
+        0.45,
+        0.45
+      ],
+      "appeal": 5,
+      "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cbs-2025-12",
+      "title": "Long-awaited playgrounds open at San Francisco's Crane Cove Park after years of delays, scandal",
+      "publisher": "CBS News Bay Area",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/san-franciscos-crane-cove-park-opens-after-delays-scandal/",
+      "accessed": "2026-09-17",
+      "date": "2025-12-13"
+    },
+    {
+      "id": "src-ccp-2015-10",
+      "title": "Port Commission staff report: approval of the Crane Cove Park project and the fourth sale of 2008 Clean and Safe Neighborhood Parks GO Bonds ($8,695,000)",
+      "publisher": "Port of San Francisco",
+      "url": "https://sfport.com/sites/default/files/2015-10-15%20Staff%20Report%20Crane%20Cove.pdf",
+      "accessed": "2026-09-17",
+      "date": "2015-10-13"
+    },
+    {
+      "id": "src-ccp-2016-09",
+      "title": "Port Commission staff report, Calendar Item 11C: Request authorization to award Construction Contract No. 2740, Crane Cove Park Surcharge and Site Preparation Project",
+      "publisher": "Port of San Francisco",
+      "url": "https://sfport.com/sites/default/files/2016-9-13%20Staff%20Report%20Crane%20Cove.pdf",
+      "accessed": "2026-10-12",
+      "date": "2016-09-08"
+    },
+    {
+      "id": "src-ccp-2018-09",
+      "title": "Port Commission staff report, Item 12B: Informational presentation on the status of the Pier 70 Crane Cove Park project",
+      "publisher": "Port of San Francisco",
+      "url": "https://sfport.com/sites/default/files/Planning/Item%2012B%20Crane%20Cove%20Park%20Informational.pdf",
+      "accessed": "2026-09-17",
+      "date": "2018-09-07"
+    },
+    {
+      "id": "src-ccp-2018-11",
+      "title": "Port Commission Resolution 18-61: award of Contract No. 2812, Crane Cove Park Improvements and 19th St Parking Lot, to Gordon N. Ball, Inc.",
+      "publisher": "Port of San Francisco",
+      "url": "https://sfport.com/sites/default/files/Planning/Resolution%2018-61%20Contract%202812%20Park%20Improvements%20Award%20to%20Gordon%20N%20Ball.pdf",
+      "accessed": "2026-09-17",
+      "date": "2018-11-13",
+      "overview": true
+    },
+    {
+      "id": "src-ccp-docs",
+      "title": "Crane Cove Park: presentations and documents (index of Port Commission hearings 2011-2020)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/projects-programs/completed-projects/presentations-and-documents-crane-cove-park",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-ccp-park-page",
+      "title": "Crane Cove Park (visitor page)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/cranecovepark",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-ccp-port-page",
+      "title": "Crane Cove Park Project Information",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/projects-programs/crane-cove-park-project-information",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-cpc-ifd-2017",
+      "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
+      "publisher": "Port of San Francisco",
+      "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-11"
+    },
+    {
+      "id": "src-hpc-2013",
+      "title": "Informational presentation to the Historic Preservation Commission on the proposed rehabilitation of the Pier 70 20th Street Historic Buildings (case 2013.1168E), with the Port's July 2013 'Pier 70: From Plan to Projects' fact sheet",
+      "publisher": "Port of San Francisco / SF Planning",
+      "url": "https://default.sfplanning.org/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1168E.pdf",
+      "accessed": "2026-09-17",
+      "date": "2013-11-26"
+    },
+    {
+      "id": "src-nbc-2020-10",
+      "title": "7-Acre Waterfront Park Unveiled in Dogpatch Neighborhood, Sea Level Rise Protections in Place",
+      "publisher": "NBC Bay Area",
+      "url": "https://www.nbcbayarea.com/news/local/san-francisco/7-acre-waterfront-park-unveiled-in-dogpatch-neighborhood-sea-level-rise-protections-in-place/2372887/",
+      "accessed": "2026-09-17",
+      "date": "2020-10-01"
+    },
+    {
+      "id": "src-port-capital-plan-2024",
+      "title": "Port of San Francisco 10-Year Capital Plan FY2024-2033 (draft)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/files/2023-05/050923-9a.1_capital_plan_draft_2024-2033.pdf",
+      "accessed": "2026-10-06",
+      "date": "2023-05",
+      "overview": true
+    },
+    {
+      "id": "src-port-ccp-play-2025",
+      "title": "Port of San Francisco Opens Child Play Areas and Dog Run in Crane Cove Park (news release)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/about/news/port-san-francisco-opens-child-play-areas-and-dog-run-crane-cove-park",
+      "accessed": "2026-09-17",
+      "date": "2025-12-12"
+    },
+    {
+      "id": "src-d4d",
+      "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+      "publisher": "Port of San Francisco / SF Planning (planning document approved in 2017 per Port Item 9B, Resolution 17-45; project team SITELAB urban studio)",
+      "url": "https://www.sfport.com/media/8123/download?inline=",
+      "accessed": "2026-09-17",
+      "date": "2022-04-26",
+      "note": "292-page PDF. Figure 1.1.2 (p.5) is the whole-site aerial context illustration used as the site's lead image.",
+      "overview": true
+    },
+    {
+      "id": "src-watch-port-commission",
+      "title": "Port Commission  - Apr 12, 2022",
+      "publisher": "Port Commission",
+      "url": "https://sanfrancisco.granicus.com/AgendaViewer.php?view_id=92&clip_id=40995",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-port-commission-2",
+      "title": "Port Commission - Dec 08, 2020",
+      "publisher": "Port Commission",
+      "url": "https://sanfrancisco.granicus.com/AgendaViewer.php?view_id=92&clip_id=37252",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-port-hc-2019",
+      "title": "Port Commission staff report, Item 12A: Project Update for the Pier 70 Historic Core (Jan 4, 2019)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/4465/download",
+      "accessed": "2026-09-29",
+      "date": "2019-01-04"
+    }
+  ],
+  "details": [
+    {"text": "Designer of Crane Cove Park: the 2018 report says the Port's detail design was at SFPW's option.", "sources": ["src-ccp-2018-09"]},
+    {"text": "Features of Crane Cove Park, in full: a pocket beach with Bay access for kayaks and paddle boards (Port park page), restored Slipway 4, a stabilized historic gantry crane (Res. 18-61; the 2015 approval refers to 'cranes'), a multi-purpose lawn with picnic and barbecue areas, Crane Plaza, a dog run, two play areas, restrooms and a sediment cap along the shoreline; the park is part of the Blue Greenway waterfront network (2018 report).", "sources": ["src-cpc-ifd-2017", "src-ccp-2018-09", "src-port-ccp-play-2025", "src-ccp-park-page", "src-ccp-2018-11"]},
+    {"text": "Planning of Crane Cove Park: the Preferred Master Plan's two development 'pads' along Illinois Street were dropped at community request during park design review.", "sources": ["src-ccp-2018-09", "src-hpc-2013", "src-port-hc-2019"]}
+  ],
+  "open_questions": [
+    "No image is hosted: the Port's park photographs carry no stated license, and no Wikimedia Commons or public-domain photo had been checked when this was written. The Port's opening-day photos are linked from the sources.",
+    "The 2015 approval spoke of a ten-acre park delivered in phases; whether a Phase II (the remaining acreage, to be funded from IFD proceeds per the 2018 report) is still planned is not stated in any later document found.",
+    "The exact total spent through 2025, including the playground and dog-run work, is not published; the $36.7 million figure is from the FY2024-33 draft capital plan (May 2023), which predates the playgrounds and dog run, and it equals when rounded the $36,668,550 total funding the Port stated at the November 2018 contract award, so it may restate the budget rather than an audited final cost.",
+    "The Port's 'presentations and documents - Crane Cove Park' hearing index could not be checked on 2026-09-29 (an archived copy exists, not checked: web.archive.org/web/20251208070941/https://www.sfport.com/projects-programs/completed-projects/presentations-and-documents-crane-cove-park); the June 14, 2011 award date rests on the Port project page's list entry 'Request to award master planning and preliminary design'.",
+    "Area of Crane Cove Park: approximately 7 acres per the Port project page and the FY2024-33 draft capital plan, for the park as opened. Earlier documents give other figures: the 2015 approval says Phase I would deliver 'approximately five acres of an eventual 10 acre park' (and elsewhere calls the park 'approximately 9 acre'), the 2018 report an 'approximately eight acre site', and a 2017 Port presentation 'first 6 acres'.",
+    "Building 49 at Crane Cove Park: Res. 18-61 covers its retrofit for park support and restrooms and lists a human-powered boat aquatic center, visitors' center and cafe only as future development opportunities; the July 2021 completion of the core-and-shell retrofit and the permanent public restrooms is from the Capital Plan. The Port's park page lists a YMCA Dogpatch wellness center and Dogpatch Paddle kayak and paddleboard rentals, and the Port's December 2025 release says the YMCA 'opened its newest San Francisco facility in Crane Cove Park, which also houses Dogpatch Paddle & Kayak'; neither Port source links them to Building 49."
+  ],
+  "last_verified": "2026-09-29"
+}

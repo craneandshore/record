@@ -1,0 +1,1291 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "pier70_fg",
+  "slug": "pier-70-parcels-f-g",
+  "name": "Pier 70 Parcels F/G",
+  "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+  "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json",
+  "names": [
+   "Pier 70 Parcels F/G",
+   "Parcel F",
+   "Parcel G"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/"
+  },
+  "status": "planned",
+  "status_label": "Planned",
+  "use": "mixed",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Flexibly zoned block (Commercial-Office or Residential in the D4D) on the south side of 22nd Street west of Maryland Street, drawn as one parcel 'F/G' in the D4D's height figure (90 ft, six stories) and split into F and G only in the D4D's Maximum Residential land-use scenario; a flexibly zoned parcel shown as commercial in the Mid-Point scenario. It is assigned to Phase 2A in the Port's proposed 2026 phasing plan and has no development record.",
+  "summary_sources": [
+   "src-d4d",
+   "src-port-11a-2026"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "The outline is the union of three real Assessor lots (4115001, 4115003 and 4115004), so its edges are recorded lot lines, not a trace. That these three lots are Parcels F/G is Crane & Shore's own inference from their location, shape and size (7,674 m2, against about 7,260 m2 measured on D4D Figure 6.4.2; both show the same pointed west tip and slanted south-west edge along the curving road). No Port document read ties these lot numbers to F/G. A building may sit back from the lot lines. No vertical construction is reported on this block (Port Item 11A, Aug 7, 2026: construction of Phase 1 vertical projects and parks has not moved forward, and the developer has not exercised an option on any Phase 1 option parcel). Along the curving south road, the map clips about 24% of the lot union as street: about 21% (roughly 1,650 m2 of 7,690 m2) falls inside the street corridor drawn from DataSF's official centerlines (6.8 m each side), and about 2% more is cut off from the rest by that corridor and dropped. The outline shown is therefore smaller than the three lots together.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lots 4115001, 4115003 and 4115004 (recorded 2019-02-07, mapped 2019-03-14, active), joined into one outline; cross-checked against Pier 70 Design for Development Figure 6.4.2 - Building Height Maximum (p.155).",
+    "why_no_real_parcel": "No single Assessor lot matches F/G. Three adjacent active lots in block 4115 (4115001, 4115003 and 4115004) together cover it, so its shape is their union rather than one status.csv row; the identification is Crane & Shore's inference, as the accuracy note says.",
+    "regulatory_context": "Flexible use: the D4D's Figure 2.1.1 stripes F/G Commercial-Office and Residential (commercial in the Mid-Point baseline scenario; 'life science' does not appear in the D4D for F/G), shown as ONE combined parcel 'F/G' in the D4D's own Figure 6.4.2 (not two separate parcels 'F' and 'G'), 90 ft max, and per D4D Section 6.4.2 commercial buildings are limited to six stories (a residential building may have nine), so the six-story figure holds only if F/G is built as commercial. It is in subphase 2A of the Port's proposed 2026 phasing plan (Port Item 11A, Exhibit A). A '+/- 410,000 RSF' figure previously recorded here came from an uncited leasing brochure and has been dropped. No construction-start source found."
+   }
+  },
+  "centroid": {
+   "lon": -122.385095,
+   "lat": 37.758049
+  },
+  "facts": [
+   {
+    "key": "master_developer",
+    "value": "FC Pier 70, LLC, an affiliate of Brookfield Properties (originally Forest City)",
+    "sources": [
+     "src-port-12b-2020",
+     "src-bos-o224-17"
+    ]
+   },
+   {
+    "key": "landowner",
+    "value": "Port of San Francisco (Seawall Lot 349; option parcels are ground-leased for 99 years except condominium parcels, which may be sold)",
+    "sources": [
+     "src-port-9b-2017"
+    ]
+   },
+   {
+    "key": "d4d_urban_designer",
+    "value": "SITELAB urban studio (lead author); Grimshaw Architecture (commercial), David Baker Architects (residential), James Corner Field Operations (landscape)",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "use",
+    "value": "Flexible parcel shown as commercial-office in the D4D Mid-Point and Maximum Office scenarios",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "max_height_ft",
+    "value": "90 (D4D Figure 6.4.2)",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "max_stories",
+    "value": "6 commercial stories (D4D S6.4.2)",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "phase",
+    "value": "Phase 2A, on its own (Port's proposed 2026 phasing plan, Exhibit A)",
+    "sources": [
+     "src-port-11a-2026"
+    ]
+   },
+   {
+    "key": "ground_floor_office_frontage_max",
+    "value": "75% of the 22nd Street frontage (D4D S2.2.5)",
+    "sources": [
+     "src-d4d"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2017-08-24",
+    "date_label": "Aug 24, 2017",
+    "status": null,
+    "status_label": null,
+    "text": "Planning Commission certifies the Pier 70 Mixed-Use Project Final EIR (Case 2014-001272ENV, Motion 19976) and approves the Design for Development (Resolution 19980)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2017-09-22",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017-09-26",
+    "date_label": "Sep 26, 2017",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Port Commission adopts Resolutions 17-43 to 17-52, unanimously: it approves the Disposition and Development Agreement with FC Pier 70, LLC (Resolution 17-43, as amended at the meeting), consents to the Pier 70 Special Use District zoning amendments and approves the D4D (17-45), and consents to the Development Agreement (17-47)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-minutes-2017-09-26",
+      "title": "Port Commission minutes, September 26, 2017 (Item 9B, Resolution Nos. 17-43 to 17-52)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "url": "https://www.sfport.com/media/2994/download?inline",
+      "accessed": "2026-10-12",
+      "date": "2017-09-26"
+     },
+     {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan.",
+      "overview": true
+     },
+     {
+      "id": "src-port-12b-2020",
+      "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+      "accessed": "2026-09-17",
+      "date": "2020-02-07",
+      "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     }
+    ],
+    "source": "Port of San Francisco / Port Commission, 2017-09-26; Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017-11-15",
+    "date_label": "Nov 15, 2017",
+    "status": null,
+    "status_label": null,
+    "text": "Mayor Lee signs the Development Agreement ordinance (Ordinance 224-17) and the rest of the project legislation after the Board of Supervisors passed it on first reading on October 31, 2017 and finally on November 14, 2017",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-bos-o224-17",
+      "title": "Ordinance No. 224-17: Development Agreement between the City and County of San Francisco and FC Pier 70, LLC (File No. 170863)",
+      "publisher": "San Francisco Board of Supervisors",
+      "url": "https://sfbos.org/sites/default/files/o0224-17.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-11-14",
+      "note": "Date passed Nov 14, 2017 (final passage), as printed on the ordinance; its 'Date Approved' line is blank. The mayoral signing date of Nov 15, 2017 comes from Port Item 12B, not from this document."
+     },
+     {
+      "id": "src-port-12b-2020",
+      "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+      "accessed": "2026-09-17",
+      "date": "2020-02-07",
+      "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     }
+    ],
+    "source": "San Francisco Board of Supervisors, 2017-11-14; Port of San Francisco, 2020-02-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-05-02",
+    "date_label": "May 2, 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Disposition and Development Agreement dated as of May 2, 2018; the Port approves the Phase 1 Submittal the same month",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-12b-2020",
+      "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+      "accessed": "2026-09-17",
+      "date": "2020-02-07",
+      "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     },
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2020-02-07; Port of San Francisco, 2026-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-05-10",
+    "date_label": "May 10, 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Groundbreaking for Phase 1 (horizontal infrastructure, Building 12, parks) announced by the Port",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-news-2018-05",
+      "title": "New Life for Pier 70 Historic Shipyard as Construction Begins on Expansive Waterfront District (news release)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/about/news/new-life-pier-70-historic-shipyard-construction-begins-expansive-waterfront-district",
+      "accessed": "2026-09-17",
+      "date": "2018-05-10"
+     }
+    ],
+    "source": "Port of San Francisco, 2018-05-10",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-08",
+    "date_label": "~Aug 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Phase 1 site preparation and demolition begin; utility and street construction on 20th, Maryland, Louisiana, 21st and 22nd Streets follows in March 2019",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-06",
+    "date_label": "~Jun 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Final appraisal of Parcel E2 comes in below its DDA threshold value, triggering a Phase 1 'down market delay' that tolls the developer's deadlines to close on option parcels",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     },
+     {
+      "id": "src-port-update-2025-06",
+      "title": "Pier 70 Project Update, June 2025 (slide deck)",
+      "publisher": "Port of San Francisco / Brookfield Properties",
+      "url": "https://www.sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf",
+      "accessed": "2026-09-17",
+      "date": "2025-06"
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07; Port of San Francisco / Brookfield Properties, 2025-06",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-04",
+    "date_label": "~Apr 2022",
+    "status": null,
+    "status_label": null,
+    "text": "Brookfield halts construction on the 28-Acre Site: The Real Deal (Apr 27, 2022, citing the San Francisco Business Times) reports 'Brookfield has halted construction' because of economic conditions, and Bisnow (Oct 20, 2022) reports that after the first phase's infrastructure and roadwork were completed 'progress stalled in April, with officials citing market conditions'. The Port's Aug 2026 report says the balance of Phase 1 horizontal work, largely the parks, is still to be built, so this was not the end of all Phase 1 horizontal work",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-trd-2022-04",
+      "title": "Developer Hits Pause On $3.5B Mixed-Use Project On Pier 70",
+      "publisher": "The Real Deal (citing San Francisco Business Times)",
+      "url": "https://therealdeal.com/san-francisco/2022/04/27/brookfield-pauses-3-5b-mixed-use-project-on-pier-70/",
+      "accessed": "2026-10-12",
+      "date": "2022-04-27"
+     },
+     {
+      "id": "src-bisnow-2022-10",
+      "title": "Brookfield, Port Of San Francisco Want To Restart Pier 70 Project",
+      "publisher": "Bisnow (Joseph Gordon)",
+      "url": "https://www.bisnow.com/san-francisco/news/mixed-use/brookfield-properties-and-port-of-san-francisco-inch-closer-to-pier-70-completion-115959",
+      "accessed": "2026-09-17",
+      "date": "2022-10-20"
+     },
+     {
+      "id": "src-trd-2023-04",
+      "title": "Brookfield leases first seven tenants at Pier 70",
+      "publisher": "The Real Deal (citing SF Business Times)",
+      "url": "https://therealdeal.com/san-francisco/2023/04/17/brookfield-leases-first-seven-tenants-at-pier-70/",
+      "accessed": "2026-09-17",
+      "date": "2023-04-17"
+     },
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     }
+    ],
+    "source": "The Real Deal (citing San Francisco Business Times), 2022-04-27; Bisnow (Joseph Gordon), 2022-10-20; The Real Deal (citing SF Business Times), 2023-04-17; Port of San Francisco, 2026-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-11",
+    "date_label": "~Nov 2022",
+    "status": null,
+    "status_label": null,
+    "text": "City issues Notice of Completion for the Phase 1 infrastructure, described by Brookfield as a $150 million investment",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-update-2025-06",
+      "title": "Pier 70 Project Update, June 2025 (slide deck)",
+      "publisher": "Port of San Francisco / Brookfield Properties",
+      "url": "https://www.sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf",
+      "accessed": "2026-09-17",
+      "date": "2025-06"
+     }
+    ],
+    "source": "Port of San Francisco / Brookfield Properties, 2025-06",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024",
+    "date_label": "~2024",
+    "status": null,
+    "status_label": null,
+    "text": "Phase 1 streets and utilities accepted by the City and Port; streets around Pier 70 opened to the public in May 2024",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     },
+     {
+      "id": "src-port-update-2025-06",
+      "title": "Pier 70 Project Update, June 2025 (slide deck)",
+      "publisher": "Port of San Francisco / Brookfield Properties",
+      "url": "https://www.sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf",
+      "accessed": "2026-09-17",
+      "date": "2025-06"
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07; Port of San Francisco / Brookfield Properties, 2025-06",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-06",
+    "date_label": "~Jun 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Phase 1 down market delay reaches its 60-month maximum; the parties extend it by six months to December 26, 2026 while DDA amendments are drafted",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-08-07",
+    "date_label": "Aug 7, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Port staff report (memo dated Aug 7, 2026) for the Aug 11, 2026 Port Commission meeting (informational item 11A) describes proposed DDA amendments: parcel-specific outside dates, a Project-wide affordable rate of no less than 20% (327 stand-alone affordable units kept), 65-to-90 ft height increases on certain residential parcels, developer return cut from 18% to 14%, and a new phasing plan",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     },
+     {
+      "id": "src-port-mtg-2026-08-11",
+      "title": "Port Commission meeting page, August 11, 2026 (agenda; lists item 11A, the Pier 70 project update)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/meetings/port-commission-august-11-2026",
+      "accessed": "2026-09-29",
+      "date": "2026-08-11"
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-08-11",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-12",
+    "date_label": "~Dec 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission: Port staff and the developer are drafting amendments to the DDA and related transaction documents \"for consideration by the Port Commission and Board of Supervisors by the end of this year or early next year\" (Item 11A, memo of Aug 7, 2026, p.2 and p.6). The source gives no hearing date. The date shown is the early end of that window (December 2026); \"early next year\" falls in 2027. The same report proposes extending the term of the DDA, Development Agreement and Master Lease by 5 years.",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-12",
+    "date_label": "~Dec 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Then the Board of Supervisors: the same amendments are to go to the Board of Supervisors in the same window (Item 11A, p.6: \"for consideration by the Port Commission and Board of Supervisors by the end of this year or early next year\"). The source gives no separate date or order for the Board. The date shown is the early end of the window; \"early next year\" falls in 2027.",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/pier70_d4d_fig_6_4_2_building_height.jpg",
+    "kind": "document",
+    "taken": "2022-04-26",
+    "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 6.4.2 'Building Height Maximum', p.155",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/media/8123/download?inline=",
+    "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "positioning",
+    "appeal": 3,
+    "appeal_note": "A clean, color-coded building-height-maximum diagram across the whole site with a legend -- legible, but a technical zoning diagram rather than a rendered scene.",
+    "url": "https://craneandshore.org/assets/img/pier70_d4d_fig_6_4_2_building_height.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70_port_2026_08_phasing_exhibit_a.jpg",
+    "kind": "document",
+    "taken": "2026-08-07",
+    "credit": "Port of San Francisco, Port Commission Item 11A staff report (memo dated Aug 7, 2026), Exhibit A 'Proposed Phasing Plan' (the drawing bears the SITELAB urban studio logo)",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+    "license_evidence": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "positioning",
+    "appeal": 2,
+    "appeal_note": "A phasing diagram with colored phase outlines over a grayscale hatched base plan -- readable, but visible DocuSign scan artifacts and a page number reduce its polish.",
+    "url": "https://craneandshore.org/assets/img/pier70_port_2026_08_phasing_exhibit_a.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70_sud_land_use_plan_2018.jpg",
+    "kind": "document",
+    "taken": "2018-03-13",
+    "credit": "Port of San Francisco, Pier 70 SUD Land Use Plan, Exhibit A4-1 (03/13/2018)",
+    "license": "public-record",
+    "source_url": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
+    "license_evidence": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "positioning",
+    "appeal": 3,
+    "appeal_note": "A clean color-coded land-use plan with a legend of use categories -- legible and well organized, but a technical diagram rather than a rendered plan.",
+    "url": "https://craneandshore.org/assets/img/pier70_sud_land_use_plan_2018.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+    "kind": "rendering",
+    "scope": "site",
+    "taken": "2022-04-26",
+    "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022), Figure 1.1.2, p.5",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/media/8123/download?inline=",
+    "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+    "license_note": "A Port of San Francisco / SF Planning planning document (the Pier 70 Special Use District Design for Development), approved by the Planning Commission on Aug 24, 2017 (Resolution 19980, per Port Item 9B) and published by the Port at its own domain; treated as a public-record planning document. Read 2026-09-22.",
+    "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+    "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+    "focus": [
+     0.2,
+     0.28,
+     0.45,
+     0.45
+    ],
+    "appeal": 5,
+    "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
+    "url": "https://craneandshore.org/assets/img/d4d_p5_site_context.jpg"
+   }
+  ],
+  "open_questions": [
+   "No outside date can be stated for Parcels F/G. The Disposition and Development Agreement (DDA) measures its outside dates in years after Project approval ('Phase 1 within 7.5 years ... Phase 2 within 16 years, and Phase 3 within approximately 25 years', Port Item 9B, Sept 22, 2017, p.7), but no source read says which phase F/G belongs to under the 2017 DDA; Item 9B does not list parcels by phase. The Port's August 2026 Item 11A says Port staff and the developer propose 'reallocating parcels between Phases 2 and 3 and dividing each phase into subphases' and to 'Shorten the timeline for completion of each phase', and its Exhibit A (a proposal, not an adopted plan) shows F/G alone in a proposed subphase 2A.",
+   "No construction start, building permit or vertical DDA for this parcel was found in any Port Commission document through the Port's Item 11A staff report (memo dated Aug 7, 2026, for the Aug 11, 2026 meeting), which says the developer 'has not exercised an option of any Phase 1 option parcels'.",
+   "Per-parcel gross square footage and unit counts are not published in the D4D (which sets height, stories and land-use scenarios, not parcel programs); the SUD's per-parcel programs would be in the SUD ordinance (Planning Code Sec. 249.79) or the Phase Submittal, neither of which was retrieved. The only per-parcel figure found is a 2017 estimate in Port Item 9B, Attachment D, Table D1 (p.181), which lists 'F-G (could flex to Condo) Office 426,180' estimated gross square feet as an input to proposed special-tax rates; it is a tax estimate subject to approval, not a design program.",
+   "A Brookfield leasing brochure for F-G is reported to give a rentable-area figure, but no copy could be retrieved, so no figure from it is used here or kept in About this shape.",
+   "The parcel's south edge abuts the former Potrero Power Station site; no Port document retrieved describes coordination of F/G with that project beyond the shared pump-station framework mentioned in the June 2025 deck."
+  ],
+  "sources": [
+   {
+    "id": "src-bisnow-2022-10",
+    "title": "Brookfield, Port Of San Francisco Want To Restart Pier 70 Project",
+    "publisher": "Bisnow (Joseph Gordon)",
+    "url": "https://www.bisnow.com/san-francisco/news/mixed-use/brookfield-properties-and-port-of-san-francisco-inch-closer-to-pier-70-completion-115959",
+    "accessed": "2026-09-17",
+    "date": "2022-10-20"
+   },
+   {
+    "id": "src-bos-o224-17",
+    "title": "Ordinance No. 224-17: Development Agreement between the City and County of San Francisco and FC Pier 70, LLC (File No. 170863)",
+    "publisher": "San Francisco Board of Supervisors",
+    "url": "https://sfbos.org/sites/default/files/o0224-17.pdf",
+    "accessed": "2026-09-17",
+    "date": "2017-11-14",
+    "note": "Date passed Nov 14, 2017 (final passage), as printed on the ordinance; its 'Date Approved' line is blank. The mayoral signing date of Nov 15, 2017 comes from Port Item 12B, not from this document."
+   },
+   {
+    "id": "src-d4d",
+    "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+    "publisher": "Port of San Francisco / SF Planning (planning document; project team SITELAB urban studio)",
+    "url": "https://www.sfport.com/media/8123/download?inline=",
+    "accessed": "2026-09-17",
+    "date": "2022-04-26",
+    "note": "292-page PDF. Figure 6.4.2 (p.155) gives per-parcel height maxima; Sections 3.4-3.13 the open-space zones; S6.6.1 the historic buildings to be rehabilitated.",
+    "overview": true
+   },
+   {
+    "id": "src-port-11a-2026",
+    "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+    "accessed": "2026-09-17",
+    "date": "2026-08-07",
+    "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+    "overview": true
+   },
+   {
+    "id": "src-port-12b-2020",
+    "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+    "accessed": "2026-09-17",
+    "date": "2020-02-07",
+    "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+   },
+   {
+    "id": "src-port-9b-2017",
+    "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+    "accessed": "2026-09-17",
+    "date": "2017-09-22",
+    "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan.",
+    "overview": true
+   },
+   {
+    "id": "src-port-mtg-2026-08-11",
+    "title": "Port Commission meeting page, August 11, 2026 (agenda; lists item 11A, the Pier 70 project update)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/meetings/port-commission-august-11-2026",
+    "accessed": "2026-09-29",
+    "date": "2026-08-11"
+   },
+   {
+    "id": "src-port-news-2018-05",
+    "title": "New Life for Pier 70 Historic Shipyard as Construction Begins on Expansive Waterfront District (news release)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/about/news/new-life-pier-70-historic-shipyard-construction-begins-expansive-waterfront-district",
+    "accessed": "2026-09-17",
+    "date": "2018-05-10"
+   },
+   {
+    "id": "src-port-update-2025-06",
+    "title": "Pier 70 Project Update, June 2025 (slide deck)",
+    "publisher": "Port of San Francisco / Brookfield Properties",
+    "url": "https://www.sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf",
+    "accessed": "2026-09-17",
+    "date": "2025-06"
+   },
+   {
+    "id": "src-trd-2023-04",
+    "title": "Brookfield leases first seven tenants at Pier 70",
+    "publisher": "The Real Deal (citing SF Business Times)",
+    "url": "https://therealdeal.com/san-francisco/2023/04/17/brookfield-leases-first-seven-tenants-at-pier-70/",
+    "accessed": "2026-09-17",
+    "date": "2023-04-17"
+   },
+   {
+    "id": "src-port-minutes-2017-09-26",
+    "title": "Port Commission minutes, September 26, 2017 (Item 9B, Resolution Nos. 17-43 to 17-52)",
+    "publisher": "Port of San Francisco / Port Commission",
+    "url": "https://www.sfport.com/media/2994/download?inline",
+    "accessed": "2026-10-12",
+    "date": "2017-09-26"
+   },
+   {
+    "id": "src-trd-2022-04",
+    "title": "Developer Hits Pause On $3.5B Mixed-Use Project On Pier 70",
+    "publisher": "The Real Deal (citing San Francisco Business Times)",
+    "url": "https://therealdeal.com/san-francisco/2022/04/27/brookfield-pauses-3-5b-mixed-use-project-on-pier-70/",
+    "accessed": "2026-10-12",
+    "date": "2022-04-27"
+   }
+  ],
+  "notes": "Parcels F/G of the Pier 70 Design for Development, shown as the union of Assessor lots 4115001, 4115003 and 4115004 (see the accuracy note). Status 'planned' as of Port Item 11A (memo dated Aug 7, 2026), which says construction of Phase 1 vertical projects has not moved forward.",
+  "has_record_file": true,
+  "last_verified": "2026-09-20",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.385129095,
+      37.757612754
+     ],
+     [
+      -122.385211639,
+      37.757753286
+     ],
+     [
+      -122.385513578,
+      37.758014151
+     ],
+     [
+      -122.385493093,
+      37.758015361
+     ],
+     [
+      -122.385441981,
+      37.758043166
+     ],
+     [
+      -122.385351719,
+      37.758048497
+     ],
+     [
+      -122.385346231,
+      37.758048831
+     ],
+     [
+      -122.385340745,
+      37.758049188
+     ],
+     [
+      -122.385335261,
+      37.758049564
+     ],
+     [
+      -122.385329779,
+      37.758049962
+     ],
+     [
+      -122.3853243,
+      37.758050382
+     ],
+     [
+      -122.385318823,
+      37.758050822
+     ],
+     [
+      -122.38531335,
+      37.758051283
+     ],
+     [
+      -122.385307878,
+      37.758051765
+     ],
+     [
+      -122.385302411,
+      37.758052268
+     ],
+     [
+      -122.385296946,
+      37.758052793
+     ],
+     [
+      -122.385291484,
+      37.758053338
+     ],
+     [
+      -122.385286026,
+      37.758053905
+     ],
+     [
+      -122.385280572,
+      37.758054492
+     ],
+     [
+      -122.385275121,
+      37.7580551
+     ],
+     [
+      -122.385269673,
+      37.758055729
+     ],
+     [
+      -122.385264231,
+      37.758056379
+     ],
+     [
+      -122.385258791,
+      37.758057051
+     ],
+     [
+      -122.385253356,
+      37.758057743
+     ],
+     [
+      -122.385247925,
+      37.758058456
+     ],
+     [
+      -122.385242499,
+      37.75805919
+     ],
+     [
+      -122.385237077,
+      37.758059945
+     ],
+     [
+      -122.38523166,
+      37.75806072
+     ],
+     [
+      -122.385226247,
+      37.758061516
+     ],
+     [
+      -122.38522084,
+      37.758062334
+     ],
+     [
+      -122.385215437,
+      37.758063171
+     ],
+     [
+      -122.38521004,
+      37.75806403
+     ],
+     [
+      -122.385204648,
+      37.75806491
+     ],
+     [
+      -122.385199262,
+      37.75806581
+     ],
+     [
+      -122.385193881,
+      37.75806673
+     ],
+     [
+      -122.385188505,
+      37.758067672
+     ],
+     [
+      -122.385183136,
+      37.758068634
+     ],
+     [
+      -122.385177773,
+      37.758069618
+     ],
+     [
+      -122.385172415,
+      37.758070621
+     ],
+     [
+      -122.385167063,
+      37.758071645
+     ],
+     [
+      -122.385161719,
+      37.75807269
+     ],
+     [
+      -122.385156381,
+      37.758073755
+     ],
+     [
+      -122.385151048,
+      37.758074841
+     ],
+     [
+      -122.385145723,
+      37.758075947
+     ],
+     [
+      -122.385140404,
+      37.758077074
+     ],
+     [
+      -122.385135093,
+      37.75807822
+     ],
+     [
+      -122.385130242,
+      37.758079267
+     ],
+     [
+      -122.385125384,
+      37.758080293
+     ],
+     [
+      -122.385120519,
+      37.758081299
+     ],
+     [
+      -122.385115647,
+      37.758082282
+     ],
+     [
+      -122.385110768,
+      37.758083245
+     ],
+     [
+      -122.385105884,
+      37.758084188
+     ],
+     [
+      -122.385100992,
+      37.75808511
+     ],
+     [
+      -122.385096096,
+      37.75808601
+     ],
+     [
+      -122.385091193,
+      37.75808689
+     ],
+     [
+      -122.385086282,
+      37.758087749
+     ],
+     [
+      -122.385081368,
+      37.758088587
+     ],
+     [
+      -122.385076448,
+      37.758089404
+     ],
+     [
+      -122.385071521,
+      37.7580902
+     ],
+     [
+      -122.38506659,
+      37.758090975
+     ],
+     [
+      -122.385061653,
+      37.758091728
+     ],
+     [
+      -122.385056712,
+      37.75809246
+     ],
+     [
+      -122.385051766,
+      37.758093172
+     ],
+     [
+      -122.385046814,
+      37.758093862
+     ],
+     [
+      -122.385041858,
+      37.758094532
+     ],
+     [
+      -122.385036898,
+      37.758095179
+     ],
+     [
+      -122.385031933,
+      37.758095806
+     ],
+     [
+      -122.385026965,
+      37.758096412
+     ],
+     [
+      -122.385021992,
+      37.758096996
+     ],
+     [
+      -122.385017015,
+      37.758097559
+     ],
+     [
+      -122.385012034,
+      37.758098101
+     ],
+     [
+      -122.385007051,
+      37.758098621
+     ],
+     [
+      -122.385002063,
+      37.75809912
+     ],
+     [
+      -122.384997072,
+      37.758099598
+     ],
+     [
+      -122.384992078,
+      37.758100054
+     ],
+     [
+      -122.384987081,
+      37.758100489
+     ],
+     [
+      -122.384982081,
+      37.758100903
+     ],
+     [
+      -122.384977079,
+      37.758101295
+     ],
+     [
+      -122.384972073,
+      37.758101666
+     ],
+     [
+      -122.384967066,
+      37.758102016
+     ],
+     [
+      -122.384962056,
+      37.758102344
+     ],
+     [
+      -122.384957043,
+      37.758102651
+     ],
+     [
+      -122.384509502,
+      37.758129081
+     ],
+     [
+      -122.384371517,
+      37.75813723
+     ],
+     [
+      -122.383681589,
+      37.758177972
+     ],
+     [
+      -122.383636895,
+      37.757700876
+     ],
+     [
+      -122.384326818,
+      37.757660135
+     ],
+     [
+      -122.384464804,
+      37.757651986
+     ],
+     [
+      -122.385129095,
+      37.757612754
+     ]
+    ]
+   ]
+  }
+ }
+}

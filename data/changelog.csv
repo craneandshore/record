@@ -1,0 +1,28 @@
+# Changes to the record itself: additions, corrections, status changes made by Crane & Shore.
+# (Real-world events go in milestones.csv.) Newest entries can go anywhere; the site sorts by date.
+#   kind: added | correction | status
+#   category: status | milestone | construction | retail | open_space | correction | coverage | coming_up
+#     (a milestone's own category is derived, not stored -- see sitegen/load.py's category_of())
+#   record_id: optional; links the entry to a record page (status.csv parcel_label or approximate geometry file stem)
+#   summary: one sentence, at most 140 characters, derived strictly from the row's own text (no new facts)
+#   text: the internal log -- never rendered on the site, and dropped from the published copy (src/publish.py)
+#   public_text: what the site shows (falls back to summary when empty): the same facts and doubts as text,
+#     at the same strength, with no process narration (docs/record-schema.md)
+#   source: a public document, dataset or URL a reader can open -- never a repo path -- or, alone,
+#     "Crane & Shore editorial decision" (our own coverage/schema/scope decision) or
+#     "Crane & Shore editorial review" (a correction no document supports); rows written before
+#     the 2026-12-19 rename keep "Pier & Point editorial ..." (rows are never edited)
+#   event_date: optional; YYYY, YYYY-MM or YYYY-MM-DD -- the date of the real-world event `text`
+#     describes, when that differs from `date` (the day this row was added). Blank on older,
+#     hand-written rows; every row the weekly watch pipeline writes sets it. A `coverage` or
+#     `correction` row is never itself a dated real-world event -- it takes `date` (the day
+#     added), never a past `event_date` (docs/briefs/watch-rules.md, 2026-09-25 cleanup): a
+#     coverage/correction row whose event_date differs from date means the underlying item is
+#     really a real-world event filed under the wrong category, not a coverage/correction row
+#     that happens to know an old date. src/validate_records.py enforces this.
+# Changes made during the closed beta (2026-09-12 to 2026-10-27) are archived unchanged in
+#   data/changelog-beta.csv (batches: data/changelog_batches-beta.csv, data/changelog_batch_rows-beta.csv).
+#   The archive is frozen; this file starts at launch and only grows (src/check_changelog_append_only.py).
+date,kind,category,record_id,summary,source,event_date,public_text
+2026-12-09,added,coverage,,Changelog restarted for launch; earlier changes are in the beta archive.,Pier & Point editorial decision,2026-12-09,
+2026-12-19,correction,correction,,Published as Crane & Shore; the record was called Pier & Point until this date.,Crane & Shore editorial decision,2026-12-19,"Pier & Point was renamed Crane & Shore, because another publication already used the name. Record addresses stay the same, and pierandpoint.org redirects to craneandshore.org. The public data repository moved with it, to Crane & Shore's own GitHub organization. Earlier changes, digests and snapshots keep the old name."

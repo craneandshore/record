@@ -1,0 +1,308 @@
+{
+  "record_id": "pier70_hdy3",
+  "names": [
+    "Pier 70 Hoedown Yard 3",
+    "HDY3"
+  ],
+  "summary": "The northern parcel of the PG&E-owned Hoedown Yard at Illinois and 22nd Streets, zoned residential under the Pier 70 SUD and D4D (65 ft) but not part of Brookfield's 28-Acre Project: the City holds an option to buy the roughly 3-acre yard from PG&E, subdivide it into three parcels and offer them for sale, with an Infrastructure and Revitalization Financing District over the yard meant to fund Pier 70's affordable housing. No sale, developer or construction has been recorded.",
+  "summary_sources": [
+    "src-port-9b-2017",
+    "src-d4d",
+    "src-port-11a-2026"
+  ],
+  "milestones": [
+    {
+      "date": "2017-07-25",
+      "text": "Mayor Lee and Supervisor Cohen introduce resolutions of intention to form Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard) to finance affordable housing within Pier 70 and Parcel K South",
+      "sources": [
+        "src-port-9b-2017"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017-09-11",
+      "text": "Capital Planning Committee briefed on the resolutions of intent to form the Hoedown Yard IRFD and issue bonds",
+      "sources": [
+        "src-cpc-ifd-2017"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017-09-26",
+      "text": "Port Commission consents to zoning the Hoedown Yard (Assessor's Blocks 4120/002 and 4711/008A per the memo) into the Pier 70 Special Use District (Resolution 17-45) and recommends the IRFD (17-49)",
+      "sources": [
+        "src-port-9b-2017",
+        "src-port-minutes-2017-09-26"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-07-24",
+      "text": "Board of Supervisors adopts Resolution No. 234-18 (File 170880), the resolution of intention to establish Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard, Pier 70), calling its formation hearing for September 11, 2018; the resolution as introduced on July 25, 2017 had named October 24, 2017, a date the amendments of November 9 and December 5, 2017 and July 12, 2018 replaced before adoption, so the adopted resolution did not call a hearing for that date",
+      "sources": [
+        "src-bos-170880",
+        "src-port-9b-2017"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-10-16",
+      "text": "Board of Supervisors passes the ordinance creating the district on first reading (its September 11, 2018 consideration had been continued), and the district's three qualified landowners cast all three votes in favor on each of four ballot measures, including formation, the financing plan and bonds of up to $91.9 million (2017 dollars)",
+      "sources": [
+        "src-bos-180772",
+        "src-elections-irfd2-2018"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-11-02",
+      "text": "Mayor approves Ordinance No. 248-18 (File 180772), creating Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard, Pier 70); the Board of Supervisors had finally passed it on October 23, 2018",
+      "sources": [
+        "src-bos-180772"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-08-07",
+      "text": "Port staff report (memo dated Aug 7, 2026) says the Hoedown Yard IRFD tax increment, one of three gap-funding sources for the affordable sites, is 'currently unavailable as market-rate development has yet to occur'",
+      "sources": [
+        "src-port-11a-2026",
+        "src-port-mtg-2026-08-11"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017-09-26",
+      "status": "planned",
+      "text": "Port Commission Resolution 17-45 consents to zoning amendments establishing the Pier 70 Special Use District over the 28-Acre Site, the 20th & Illinois Street Parcel and the PG&E-owned Hoedown Yard, and approves the Design for Development, bringing the Hoedown Yard into the SUD land-use and height framework as a future development parcel; the Hoedown Yard is not part of FC Pier 70's 28-Acre Project DDA",
+      "sources": [
+        "src-port-9b-2017",
+        "src-port-minutes-2017-09-26"
+      ],
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "landowner",
+      "value": "Pacific Gas and Electric Company (sources differ on area: about 3.6 or 3 acres); the City has an option to purchase",
+      "sources": [
+        "src-d4d",
+        "src-port-9b-2017"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "Residential (D4D land-use scenarios)",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "max_height_ft",
+      "value": "65 (D4D Figure 6.4.2)",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "max_stories",
+      "value": "no more than six residential stories (D4D S6.4.2)",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "disposition",
+      "value": "To be subdivided into three parcels and offered for sale by the City; the City may ask its developer to build Irish Hill Park",
+      "sources": [
+        "src-port-9b-2017"
+      ]
+    },
+    {
+      "key": "relationship_to_28_acre_project",
+      "value": "In the Pier 70 SUD but not part of the 28-Acre Project or the developer's option",
+      "sources": [
+        "src-port-9b-2017",
+        "src-port-11a-2026"
+      ]
+    },
+    {
+      "key": "financing_district",
+      "value": "Infrastructure and Revitalization Financing District No. 2, created in 2018 to fund affordable housing; the Port calls its funding currently unavailable",
+      "sources": [
+        "src-port-9b-2017",
+        "src-bos-180772",
+        "src-port-11a-2026"
+      ]
+    },
+    {
+      "key": "name_origin",
+      "value": "Named for PG&E's 'Hoedown Yard' (HDY) parcel at Illinois and 22nd streets",
+      "sources": [
+        "src-d4d"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/pier70_d4d_fig_6_4_2_building_height.jpg",
+      "kind": "document",
+      "taken": "2022-04-26",
+      "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 6.4.2 'Building Height Maximum', p.155",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "positioning",
+      "appeal": 3,
+      "appeal_note": "A clean, color-coded building-height-maximum diagram across the whole site with a legend -- legible, but a technical zoning diagram rather than a rendered scene."
+    },
+    {
+      "path": "data/manual/images/pier70_sud_land_use_plan_2018.jpg",
+      "kind": "document",
+      "taken": "2018-03-13",
+      "credit": "Port of San Francisco, Pier 70 SUD Land Use Plan, Exhibit A4-1 (03/13/2018); the sheet carries the SITELAB urban studio logo and is hosted by the Port",
+      "license": "public-record",
+      "source_url": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
+      "license_evidence": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "positioning",
+      "appeal": 3,
+      "appeal_note": "A clean color-coded land-use plan with a legend of use categories -- legible and well organized, but a technical diagram rather than a rendered plan."
+    },
+    {
+      "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+      "kind": "rendering",
+      "scope": "site",
+      "taken": "2022-04-26",
+      "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022), Figure 1.1.2, p.5",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "A Port of San Francisco / SF Planning planning document (the Pier 70 Special Use District Design for Development), approved by the Planning Commission on Aug 24, 2017 (Resolution 19980, per Port Item 9B) and published by the Port at its own domain; treated as a public-record planning document. Read 2026-09-22.",
+      "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+      "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+      "focus": [
+        0.2,
+        0.28,
+        0.45,
+        0.45
+      ],
+      "appeal": 5,
+      "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cpc-ifd-2017",
+      "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
+      "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
+      "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-11"
+    },
+    {
+      "id": "src-d4d",
+      "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+      "publisher": "Port of San Francisco / SF Planning (planning document; project team SITELAB urban studio)",
+      "url": "https://www.sfport.com/media/8123/download?inline=",
+      "accessed": "2026-09-17",
+      "date": "2022-04-26",
+      "note": "292-page PDF. Figure 6.4.2 (p.155) gives per-parcel height maxima; Sections 3.4-3.13 the open-space zones; S6.6.1 the historic buildings to be rehabilitated.",
+      "overview": true
+    },
+    {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+    },
+    {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan. It is a pre-meeting staff report, so it does not itself show that the resolutions were adopted; the Port Commission minutes of Sept 26, 2017 (src-port-minutes-2017-09-26) do.",
+      "overview": true
+    },
+    {
+      "id": "src-port-mtg-2026-08-11",
+      "title": "Port Commission meeting page, August 11, 2026 (agenda; lists item 11A, the Pier 70 project update)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/meetings/port-commission-august-11-2026",
+      "accessed": "2026-09-29",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "src-bos-170880",
+      "title": "Board of Supervisors Resolution No. 234-18 (File 170880), Resolution of Intention to establish Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard, Pier 70), as adopted with its action history",
+      "publisher": "City and County of San Francisco, Board of Supervisors",
+      "url": "https://sanfrancisco.legistar1.com/sanfrancisco/attachments/124711.pdf",
+      "date": "2018-07-24",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-bos-180772",
+      "title": "Ordinance No. 248-18 (File 180772), creating Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard, Pier 70), with its action history (tails page)",
+      "publisher": "City and County of San Francisco, Board of Supervisors",
+      "url": "https://sanfrancisco.legistar1.com/sanfrancisco/attachments/127800.pdf",
+      "date": "2018-11-02",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-elections-irfd2-2018",
+      "title": "Canvass and Statement of Result of Election, Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard), election held October 16, 2018",
+      "publisher": "City and County of San Francisco, Department of Elections",
+      "url": "https://sanfrancisco.legistar1.com/sanfrancisco/attachments/126917.pdf",
+      "date": "2018-10-16",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-port-minutes-2017-09-26",
+      "title": "Port Commission minutes, September 26, 2017 (Item 9B, Resolution Nos. 17-43 to 17-52)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "url": "https://www.sfport.com/media/2994/download?inline",
+      "accessed": "2026-10-12",
+      "date": "2017-09-26"
+    },
+    {
+      "id": "src-port-11a-2017",
+      "title": "Port Commission staff report, Item 11A: Informational presentation regarding the Pier 70 Mixed Use Special Use District transaction structure (memo dated August 3, 2017)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Commission/Item%2011A%20Pier%2070%20Final.pdf",
+      "accessed": "2026-10-12",
+      "date": "2017-08-03"
+    }
+  ],
+  "details": [
+    {"text": "Disposition of the Hoedown Yard, in full (2017 DDA major terms): to be subdivided into three separate parcels and offered for sale by the City; the City may ask the Hoedown Yard developer to build Irish Hill Park, paid with special taxes and the Port's share of tax increment.", "sources": ["src-port-9b-2017"]},
+    {"text": "Financing district of the Hoedown Yard: Infrastructure and Revitalization Financing District No. 2 (Hoedown Yard, Pier 70) was created by Board of Supervisors Ordinance No. 248-18 (File 180772, approved November 2, 2018); its tax increment is meant to fund affordable housing (unlike the Port IFD), and the Port's August 2026 report calls these funding sources 'currently unavailable as market-rate development has yet to occur'.", "sources": ["src-port-9b-2017", "src-bos-180772", "src-port-11a-2026"]}
+  ],
+  "open_questions": [
+    "Whether the City has exercised its option to buy the Hoedown Yard from PG&E: no source read says. The Port's August 2026 Item 11A (p.2) still describes the yard as 'approximately 3 acres owned by PG&E'. The financing district itself was formed in 2018 (see the milestones).",
+    "The Port's 2026 proposed phasing plan (Item 11A, Exhibit A, p.8) shows the Hoedown Yard parcels (HDY1/2 and HDY3) outside every phase outline, since they are not part of the 28-Acre Project, so no phase is recorded here. Parcel K South, by contrast, sits inside the Phase 2B outline.",
+    "Assessor block/lot for the yard is given as 4120/002 and 4711/008A in the 2017 memo but 4120/002 and 4110/008A in the D4D; one is a typo, unresolved.",
+    "No basis for an expected-completion date was found: the Port's Aug 3, 2017 staff report (Item 11A, p.21, DDA major terms) says 'Parcel K North and the Hoedown Yard, while in the SUD, are not part of the Project', so the Hoedown Yard is a separate transaction from the 28-Acre Project; the Port's 2026 proposed phasing plan shows it outside every phase outline; no source read gives a schedule for the City's PG&E purchase option, so this record stays undated rather than borrow the 28-Acre Project's buildout target.",
+    "Ownership and area of the Hoedown Yard: the D4D gives an approximately 3.6-acre parcel and the DDA terms 'approximately 3-acre', including a 0.2-acre unbuilt Michigan Street right-of-way easement. The D4D describes the yard as currently owned by PG&E, with a City option to acquire it if PG&E can find a new location for its heavy industrial use."
+  ],
+  "last_verified": "2026-10-12",
+  "site_cost_refs": [
+    "pier70-hdy-cfd-annual-2017"
+  ]
+}

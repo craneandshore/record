@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "project_name": "1401 Third Street",
+        "site": "Mission Bay South",
+        "status": "complete",
+        "use": "commercial",
+        "geometry_type": "real",
+        "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8721032 (mapped 2009-12-07; active); the earlier outline came from: DataSF Building Footprints (mblr SF8721032); address confirmed via DataSF Assessor parcel data (blklot 8721032) and the DataSF Assessor roll (parcel 8721032)",
+        "digitization_method": "ADDED 2026-09-19 during a systematic real-city-block coverage audit (block_fit.py's polygonized street blocks, checked for building-footprint area not covered by any tracked record) prompted by the owner questioning apparent map gaps: A ~222,000 sq ft office building at 1401 3rd St, built 2009. Specific tenant not confirmed by any source found in this pass. 2026-09-29 accuracy audit: the ~222,000 sq ft, 5-story and 2009 built-year figures and the 'commercial' use come from the DataSF Assessor roll (wv5m-vpq2, parcel 8721032: Commercial Office, year_property_built 2009, property_area 222000), not from any listing. The earlier reference to 'real-estate listing sources' was removed: the only listing cited was CBRE's page for 1455 3rd St (a different building, returns 403), which has been dropped from source_doc_urls. 2026-10-02: public-text pass. notes reworded for readers (meaning unchanged; no change to the shape, status, use or geometry_type); previous wording -- notes: 'Tenant/occupant not identified in this pass; left blank rather than guessed.'. REPLACED 2026-10-12 (shape; status and use unchanged): the owner approved building records whose outline matches an Assessor lot at 85% or better, both ways, using the lot (CLAUDE.md, 'An official parcel beats our drawing'). DataSF's Assessor layer (data/raw/parcels.geojson) has Assessor lot 8721032 (6,112 m2, active, mapped 2009-12-07); the earlier outline of 4,533 m2 and the lot overlap with IoU 0.74 (100% of the earlier outline lies inside the lot and it covers 74% of the lot). The outline is now that lot using the lots' own vertices (no simplification). geometry_type stays 'real'. Previous digitized_from: 'DataSF Building Footprints (mblr SF8721032); address confirmed via DataSF Assessor parcel data (blklot 8721032) and the DataSF Assessor roll (parcel 8721032)'. Previous accuracy_caveat: 'REAL -- surveyed DataSF Building Footprints outline (mblr SF8721032), address confirmed via DataSF Assessor parcel data (blklot 8721032) and the DataSF Assessor roll (parcel 8721032); not a hand trace or plan estimate. Building name/tenant not confirmed -- addressed by its street number only, consistent with how this project handles other buildings where no clean primary name was found (e.g. 1500/1700 Owens St).'.",
+        "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8721032 (6,112 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. Until 2026-10-12 this record showed the surveyed building footprint (DataSF Building Footprints (mblr SF8721032)); 100% of that outline lies inside the lot and it covered 74% of the lot.",
+        "notes": "Tenant/occupant not identified; left blank rather than guessed.",
+        "source_doc_urls": [
+          "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8721032"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.389240234,
+              37.770473457
+            ],
+            [
+              -122.389254433,
+              37.770622018
+            ],
+            [
+              -122.389016395,
+              37.770636355
+            ],
+            [
+              -122.388774907,
+              37.770650898
+            ],
+            [
+              -122.388374726,
+              37.770674998
+            ],
+            [
+              -122.387848626,
+              37.770706678
+            ],
+            [
+              -122.387812642,
+              37.770330138
+            ],
+            [
+              -122.387803409,
+              37.770233525
+            ],
+            [
+              -122.38834648,
+              37.770200822
+            ],
+            [
+              -122.388420926,
+              37.77019634
+            ],
+            [
+              -122.388426171,
+              37.770251218
+            ],
+            [
+              -122.389214454,
+              37.770203745
+            ],
+            [
+              -122.389240234,
+              37.770473457
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "record_id": "potrero_block_12",
+  "names": [
+    "Block 12"
+  ],
+  "summary": "Planned commercial block on the Potrero Power Station masterplan (the design guidelines permit office and laboratory/life-science uses), paired with Block 11 in the project engineer's description of about 430,000 sq ft of office with below-grade parking (the Planning Department's October 2020 Phase 1 approval lists about 177,000 sq ft of commercial space for Block 12 and 219,000 for Block 11, about 396,000 together; the sources differ and are not reconciled). Design was under review as of the March 2025 annual compliance report. In a request reported July 29, 2026, the developer asked to raise Block 12's height by 23 feet and let it become residential or commercial; the Planning Commission approved the amendment unanimously (reported Aug 3, 2026) and the Board of Supervisors passed the amended development agreement on first reading on Sept 29, 2026, and Legistar lists it enacted on Oct 13, 2026 (Mayor 'APPROVED'); the enacted height map gives Block 12 123 ft, or 115 ft if majority non-residential (100 ft in the adopted rules), taking effect Nov 13, 2026 by our count. No construction start found.",
+  "summary_sources": [
+    "src-meyersplus",
+    "src-phase1-2020",
+    "src-annual-2024",
+    "src-chronicle-2026-07",
+    "src-sfstandard-2026-08",
+    "src-legistar-260724",
+    "src-legistar-260770"
+  ],
+  "milestones": [
+    {
+      "date": "2020-06-07",
+      "text": "Blocks 11, 12 and 15 covered together at a community pre-application meeting for design review",
+      "sources": [
+        "src-preapp-060720"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2020-10-07",
+      "stage": "approved",
+      "status": "planned",
+      "text": "Planning Department approves the Phase 1 Development Phase Application, which includes Block 12 (Development Phase Approval dated October 7, 2020, Case No. 2017-011878PHA, signed by Planning Director Rich Hillis): the approval lists 'Block 12 – Includes construction of approximately 177,000 square feet of commercial, 6,000 square feet of PDR, 25,000 square feet of entertainment, arts and recreation, and 27,000 square feet of accessory parking uses' (PDF p. 16), says the first phase consists of 'vertical improvements to Blocks 2, 7, 8, 11, 12, and 15' (PDF p. 2), and its Decision reads 'approves the Phase 1 Plan Application dated October 6, 2020' (PDF p. 4). The approval moves 'the construction of commercial buildings on Blocks 11, 12, and 15' into Development Phase 1 (PDF p. 3). The date is the approval's own date, an event date. This approves the development phase, not Block 12's building design; no design review approval has been found for the block.",
+      "sources": [
+        "src-phase1-2020"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2021-02",
+      "text": "'Blocks 11 and 12 Design Review Application' dated February 2021 (the 2024 annual compliance report gives both February 24, 2021 and February 4, 2021); the report cites it for the Block 11 childcare space and the La Cocina PDR space designed into Blocks 11 and 12",
+      "sources": [
+        "src-annual-2024"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2025-03",
+      "text": "2024 annual compliance report states designs for Blocks 11 and 12 'are under review' (i.e., not yet approved) as of report submission",
+      "sources": [
+        "src-annual-2024"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-07",
+      "text": "Developer proposes a Development Agreement amendment increasing Block 12's permitted height by 23 feet, and giving Block 12 flexibility to become residential instead of commercial; the Chronicle's July 29, 2026 article says the Planning Commission considered the request 'On Thursday' (the hearing date is not stated there), and the commission approved the amendment unanimously, sending it to the Board of Supervisors (SF Standard, August 3, 2026); the Board of Supervisors then passed the amendment package on first reading on Sept 29, 2026 (next entry)",
+      "sources": [
+        "src-chronicle-2026-07",
+        "src-sfstandard-2026-08"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2026-09-29",
+      "text": "Board of Supervisors passes the Amended and Restated Development Agreement (BOS File 260724) and the Planning Code and Zoning Map ordinance for the Potrero Power Station Special Use District (BOS File 260770) on first reading; Legistar's history lists '9/29/2026 ... Board of Supervisors ... PASSED, ON FIRST READING ... Pass' for both. Final passage on October 6, 2026 and the Mayor's approval and enactment on October 13, 2026 are the next entries on this timeline. All dates here are legislative event dates as listed by the Clerk of the Board (first-reading row read October 12 and again October 14, 2026)",
+      "sources": [
+        "src-legistar-260724",
+        "src-legistar-260770"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-10-06",
+      "event": "bos-potrero-da-260724-2026",
+      "text": "Board of Supervisors finally passes the Amended and Restated Development Agreement ordinance (BOS File 260724) and the Planning Code and Zoning Map ordinance for the Potrero Power Station Special Use District (BOS File 260770): the Clerk of the Board's 'Leg Final' attachment to each file lists 'October 06, 2026 Board of Supervisors - FINALLY PASSED', 'Ayes: 11 - Chan, Chen, Dorsey, Fielder, Mahmood, Mandelman, Melgar, Sauter, Sherrill, Walton and Wong' (File 260724 attachment pp. 11-12; File 260770 attachment pp. 58-59), and the Clerk's certificate says each ordinance 'was FINALLY PASSED on 10/6/2026 by the Board of Supervisors'. The date is the Board's vote date, an event date. The Legistar history row for 10/6/2026 on each file's web page carries no action text, so the attachment is the source for this entry. The Mayor's approval and enactment followed on October 13, 2026 (next entry).",
+      "sources": [
+        "src-legistar-260724-final",
+        "src-legistar-260770-final",
+        "src-legistar-260724",
+        "src-legistar-260770"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-10-13",
+      "event": "mayor-potrero-da-260724-2026",
+      "text": "Mayor approves the Amended and Restated Development Agreement (BOS File 260724) and the Planning Code and Zoning Map ordinance for the Potrero Power Station Special Use District (BOS File 260770): Legistar lists both as 'Status: Passed' with 'Final action: 10/13/2026', 'Enactment date: 10/13/2026' and enactment numbers 208-26 (File 260724) and 209-26 (File 260770), and a history row '10/13/2026 ... Mayor ... APPROVED' for each. The Board's final passage on October 6, 2026 (11 ayes) is the previous entry on this timeline. October 13, 2026 is the enactment date, from the Clerk of the Board's listing (page read October 14 and again October 17, 2026); it is an event date. Both ordinances provide 'This ordinance shall become effective on the 31st day after enactment' (File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from October 13, 2026 that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text.",
+      "sources": [
+        "src-legistar-260724-final",
+        "src-legistar-260770-final",
+        "src-legistar-260724",
+        "src-legistar-260770"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2029",
+      "status": "complete",
+      "text": "Completion expected: Block 12 is part of Phase 1 (per the 2024 annual compliance report's Phase 1 list, Blocks 2, 7, 8, 11, 12, 15), whose development schedule runs 2020-2029 under the October 2020 Phase 1 approval; SocketSite's block-by-block table for that program shows Block 12 vertical development 2027-2029",
+      "sources": [
+        "src-phase1-2020",
+        "src-socketsite-2020-10"
+      ],
+      "expected": true,
+      "approximate": true,
+      "basis": "phase",
+      "basis_note": "Phase 1 in the October 7, 2020 Phase 1 and Phasing Plan Amendment approval (section 2.7, 'Phase 1 Development Schedule: Years 2020 - 2029', expected to take 10 years); SocketSite (Oct 9, 2020) block table gives Block 12 vertical development 2027-2029 (its text also says the first phase would be completed in 2028). A 2020 forecast, not a Block 12 commitment -- design for Blocks 11/12 was still 'under review' (not approved) as of the March 2025 compliance report, and the Board of Supervisors passed an Amended and Restated Development Agreement including Phasing Plan amendments (BOS File 260724) on first reading on Sept 29, 2026 and finally on Oct 6, 2026, and Legistar lists it enacted on Oct 13, 2026 (Enactment No. 208-26); its timing for Block 12 has not been read here."
+    },
+    {
+      "date": "2020-04-21",
+      "status": "planned",
+      "text": "Board of Supervisors approves the Potrero Power Station project and Development Agreement (Ordinance No. 62-20, Board File 200040), the entitlement covering the adopted Design for Development, whose Land Use Table (Table 3.1.1) lists Block 12 (the Planning Commission had voted 5-0 on January 30, 2020 to recommend approval of the project); the Development Agreement's own effective date is May 25, 2020, distinct from the D4D's own February 26, 2020 final-document date. (Block 12 was later named one of Phase 1's six blocks by the October 2020 Phase 1 Development Phase Application -- a construction-phase assignment, not when it first entered the plan.)",
+      "sources": [
+        "src-port-memo-10a",
+        "src-sfplanning-pps",
+        "src-d4d-final-table311"
+      ],
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "use",
+      "value": "Office and laboratory/life science permitted; residential not permitted in the adopted rules (a 2026 amendment, enacted Oct 13, 2026 per Legistar, would allow it; the final ordinances say 'This ordinance shall become effective on the 31st day after enactment', November 13, 2026 by our count, a legal date computed by us; the enacted use rules are not yet checked against this record)",
+      "sources": [
+        "src-legistar-260724-final",
+        "src-legistar-260770-final",
+        "src-d4d-final-table311",
+        "src-bos-digest3-260770",
+        "src-bos-ver3-260770"
+      ]
+    },
+    {
+      "key": "height_ft",
+      "value": "100 ft until the 2026 amendment takes effect (adopted D4D, Figure 6.2.3)",
+      "sources": [
+        "src-d4d-final-fig623"
+      ]
+    },
+    {
+      "key": "height_ft_2026_amendment",
+      "value": "123 ft on the enacted height map, 115 ft if majority non-residential (effective Nov 13, 2026, our count); adopted 2020: 100 ft",
+      "sources": [
+        "src-legistar-260724-final",
+        "src-legistar-260770-final",
+        "src-bos-da-draft-092826",
+        "src-d4d-final-fig623"
+      ]
+    },
+    {
+      "key": "gross_sqft",
+      "value": "Sources differ (about 430,000 sq ft office for Blocks 11 and 12 combined, or about 396,000 commercial)",
+      "sources": [
+        "src-meyersplus",
+        "src-phase1-2020"
+      ]
+    },
+    {
+      "key": "owner",
+      "value": "California Barrel Company",
+      "sources": [
+        "src-meyersplus"
+      ]
+    },
+    {
+      "key": "architect",
+      "value": "Herzog & de Meuron + Adamson (Blocks 11, 12 and 15 together)",
+      "sources": [
+        "src-meyersplus"
+      ]
+    },
+    {
+      "key": "general_contractor",
+      "value": "Hathaway Dinwiddie (Blocks 11 and 12)",
+      "sources": [
+        "src-meyersplus"
+      ]
+    },
+    {
+      "key": "leed",
+      "value": "Seeking LEED Gold certification; designed as an all-electric building",
+      "sources": [
+        "src-meyersplus"
+      ]
+    },
+    {
+      "key": "amenity",
+      "value": "Bus shelter and transit operator restroom, delivered with Block 12 per the Phasing Table",
+      "sources": [
+        "src-annual-2024"
+      ]
+    },
+    {
+      "key": "phasing",
+      "value": "Listed as part of Phase 1 in the 2024 annual compliance report ('Phase 1 includes Blocks 2, 7, 8, 11, 12, and 15...')",
+      "sources": [
+        "src-annual-2024"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
+      "kind": "document",
+      "taken": "2020",
+      "credit": "Potrero Power Station Design for Development, final (Feb 26, 2020), Figure 6.2.3 Building Height Plan",
+      "license": "public-record",
+      "source_url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "license_evidence": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "positioning",
+      "appeal": 3,
+      "appeal_note": "Color-coded building height plan across the full 15-block site with a clear legend, but the small block-by-block labels don't resolve at card size."
+    },
+    {
+      "path": "data/manual/images/potrero/d4d_p23_land_use_framework.jpg",
+      "kind": "rendering",
+      "scope": "site",
+      "taken": "2020-02-26",
+      "credit": "SF Planning / California Barrel Company, Potrero Power Station Design for Development, final (February 26, 2020), Figure 1.6.1: Land Use Framework, p.23",
+      "license": "public-record",
+      "source_url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "license_evidence": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "license_note": "An adopted SF Planning Commission planning document (the Potrero Power Station Design for Development, final, February 26, 2020); an adopted D4D is a public-record planning document. Read 2026-09-22.",
+      "caption": "Figure 1.6.1: Land Use Framework, Potrero Power Station Design for Development, final (February 26, 2020), p.23",
+      "source_crop": "python3 src/extract_pdf_figure.py https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf 25 data/manual/images/potrero/d4d_p23_land_use_framework.jpg --rect 0.354,0.245,1.0,0.817 --dpi 300",
+      "focus": [
+        0.05,
+        0.0,
+        0.75,
+        0.6
+      ],
+      "appeal": 5,
+      "appeal_note": "A labeled 3D aerial illustration of the whole 21-acre site's land-use framework -- blocks, streets and open space in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-d4d-final-table311",
+      "title": "Potrero Power Station Design for Development, final (February 26, 2020), Table 3.1.1 Permitted Uses",
+      "publisher": "SF Planning (document adopted by the Planning Commission; the D4D names no publisher)",
+      "date": "2020-02-26",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-d4d-final-fig623",
+      "title": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 6.2.3 Building Height Plan",
+      "publisher": "SF Planning (document adopted by the Planning Commission; the D4D names no publisher)",
+      "date": "2020-02-26",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-meyersplus",
+      "title": "Potrero Power Station - Blocks 11, 12 & 15 (MEP engineering project page)",
+      "publisher": "Meyers+ Engineers (consultant's own material)",
+      "url": "https://www.meyersplus.com/potrero-power-station",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-preapp-060720",
+      "title": "The Power Station Community Pre-Application Meeting slides (Blocks 11, 12, 15), June 7, 2020",
+      "publisher": "California Barrel Company LLC, submitted to SF Planning Department",
+      "date": "2020-06-07",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropowerstn_Design_Review_Pre-App_Community%20Mtg-0060720.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+    },
+    {
+      "id": "src-annual-2024",
+      "title": "2024 Annual Compliance Report under the Development Agreement for the Potrero Power Station Mixed-Use Development Project",
+      "publisher": "California Barrel Company LLC / Found Middle LP, submitted to SF Planning Department",
+      "date": "2025-03-28",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-chronicle-2026-07",
+      "title": "One of S.F.'s biggest developments is changing its plans \u2014 but not its biggest promise",
+      "publisher": "San Francisco Chronicle (Laura Waxmann)",
+      "date": "2026-07-29",
+      "url": "https://www.sfchronicle.com/realestate/article/one-s-f-s-biggest-developments-changing-plans-22365461.php",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-phase1-2020",
+      "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
+      "publisher": "SF Planning",
+      "date": "2020-10-07",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-20",
+      "overview": true
+    },
+    {
+      "id": "src-socketsite-2020-10",
+      "title": "Revised Timing for Massive Power Plant Redevelopment",
+      "publisher": "SocketSite",
+      "date": "2020-10-09",
+      "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
+      "accessed": "2026-09-20"
+    },
+    {
+      "id": "src-port-memo-10a",
+      "title": "Port Commission memo, Calendar Item 10A (Nov 14, 2025): amendment to Lease L-16662 to allow interim open space improvements (Prequel Park); with Resolution No. 25-70 adopted Nov 18, 2025; Exhibits 1-3",
+      "publisher": "Port of San Francisco",
+      "date": "2025-11-14",
+      "url": "https://www.sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf",
+      "accessed": "2026-09-20",
+      "overview": true
+    },
+    {
+      "id": "src-sfplanning-pps",
+      "title": "Potrero Power Station project page (program elements, approval timeline, implementation milestones)",
+      "publisher": "SF Planning",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-20"
+    },
+    {
+      "id": "src-d4d-fig161",
+      "title": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 1.6.1: Land Use Framework, p.23",
+      "publisher": "SF Planning (hosts the D4D; the D4D names no author)",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "accessed": "2026-09-22",
+      "date": "2020-02-26"
+    },
+    {
+      "id": "src-sfstandard-2026-08",
+      "title": "JPMorgan pours $200M into Power Station, seeds new SF housing fund",
+      "publisher": "The San Francisco Standard",
+      "date": "2026-08-03",
+      "url": "https://sfstandard.com/2026/08/03/jpm-sf-housing-potrero-power-station/",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-legistar-260724-final",
+      "title": "BOS File 260724, 'Leg Final' attachment: the ordinance as finally passed, with the Clerk of the Board's certificate (FINALLY PASSED 10/6/2026, Ayes: 11; effective-date section p. 10; certificate pp. 11-12)",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-10-07",
+      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
+      "accessed": "2026-10-17"
+    },
+    {
+      "id": "src-legistar-260770-final",
+      "title": "BOS File 260770, 'Leg Final' attachment: the ordinance as finally passed, with the Clerk of the Board's certificate (FINALLY PASSED 10/6/2026, Ayes: 11; effective-date section p. 56; certificate pp. 58-59)",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-10-07",
+      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353",
+      "accessed": "2026-10-17"
+    },
+    {
+      "id": "src-legistar-260724",
+      "title": "BOS File 260724: Ordinance approving an Amended and Restated Development Agreement, California Barrel Company LLC, Potrero Power Station (introduced June 30, 2026; Board first reading Sept 29, 2026 and final passage Oct 6, 2026; Mayor approved and enacted Oct 13, 2026)",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-10-13",
+      "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8127453&GUID=CC4AC1DD-BF51-4585-86E8-0A5D44AA3745",
+      "accessed": "2026-10-17"
+    },
+    {
+      "id": "src-legistar-260770",
+      "title": "BOS File 260770: Ordinance amending the Planning Code and Zoning Map for the Potrero Power Station Special Use District (introduced June 30, 2026; Board first reading Sept 29, 2026 and final passage Oct 6, 2026; Mayor approved and enacted Oct 13, 2026)",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-10-13",
+      "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8127456&GUID=998D0F6D-2280-47E5-ABBF-12FB5A9C2988",
+      "accessed": "2026-10-17"
+    },
+    {
+      "id": "src-bos-ver3-260770",
+      "title": "BOS File 260770, Leg Ver3: ordinance text as amended in committee, September 28, 2026",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-09-28",
+      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15966111&GUID=DAB64A6A-8824-4A3A-A082-83621DC9E0A8",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-bos-digest3-260770",
+      "title": "BOS File 260770, Leg Dig Ver3: Revised Legislative Digest (Amended in Committee, September 28, 2026)",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-09-28",
+      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15966142&GUID=ED55A055-C559-4D8A-A99B-D950E20EC5E9",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-bos-da-draft-092826",
+      "title": "DRAFT Amended and Restated Development Agreement, \"JAL Draft 9.28.2026\", with exhibits including the 2026 Draft Design for Development (attachment to BOS File 260724)",
+      "publisher": "SF Board of Supervisors (Legistar)",
+      "date": "2026-09-28",
+      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B",
+      "accessed": "2026-10-12"
+    }
+  ],
+  "details": [
+    {"text": "Permitted uses on Block 12: the adopted D4D final Table 3.1.1 permits Non-Retail Sales/Services (office) and Laboratory/Life Science uses, with Residential Not Permitted. The Sept 28, 2026 committee version of the amendment package (passed on first reading Sept 29, 2026; enacted Oct 13, 2026 per Legistar, final text not yet checked against this record) would permit residential use on Block 12: the revised legislative digest says 'the ordinance would allow residential uses on Block 12'.", "sources": ["src-d4d-final-table311", "src-bos-digest3-260770", "src-bos-ver3-260770"]},
+    {"text": "2026 height amendment for Block 12: the enacted height map (BOS File 260770 'Leg Final' attachment, p. 29, Figure 249.87-2) labels Block 12 \"123'\", and its Note 2 reads \"Maximum height limit on Block 12 shall be limited to 115' if the building is majority non-Residential Use.\" The Sept 28, 2026 draft Design for Development labelled Block 12 \"123' Residential Maximum Building Height\" and \"115' Commercial Maximum Building Height\" (Appendix A.11); the adopted D4D's Appendix A.11 labels it \"100' Maximum\". The map is read from the rendered page (Leg Final, p. 29, Figure 249.87-2 'Building Heights Maximum'; its legend reads 'Maximum Height/ Maximum Base Height'); the PDF's text layer for the map is unreliable, so the labels were read by eye. The Board finally passed the ordinance on Oct 6, 2026 and Legistar lists it enacted on Oct 13, 2026. The ordinance takes effect on the 31st day after enactment ('This ordinance shall become effective on the 31st day after enactment', File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from the Oct 13, 2026 enactment that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text. Until then the adopted 100 ft limit applies. The enacted use rules were not checked for this record.", "sources": ["src-legistar-260724-final", "src-legistar-260770-final", "src-bos-da-draft-092826", "src-d4d-final-fig623"]},
+    {"text": "Floor area of Block 12, in detail: the project's MEP engineer (Meyers+) gives approximately 430,000 sq ft of office for Blocks 11 and 12 combined, with below-grade parking. The Oct 7, 2020 Phase 1 approval lists Block 12 at approximately 177,000 sq ft of commercial (plus 6,000 PDR, 25,000 entertainment, arts and recreation, and 27,000 accessory parking) and Block 11 at approximately 219,000 sq ft of commercial.", "sources": ["src-meyersplus", "src-phase1-2020"]},
+    {"text": "Bus shelter and restroom at Block 12: a 100% Schematic Design plan set incorporating SFMTA/Public Works feedback was sent to those agencies January 7, 2022.", "sources": ["src-annual-2024"]}
+  ],
+  "open_questions": [
+    "No design review approval or construction-start date found for Block 12; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
+    "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 177,000 sq ft of commercial space for Block 12 and 219,000 for Block 11 (about 396,000 together, plus PDR, retail and other uses); no source reconciles the two figures.",
+    "The Chronicle's July 2026 report of a proposed +23 ft height increase and added residential flexibility is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 12 \"123'\" with a 115 ft limit for a majority non-residential building (File 260770 'Leg Final' attachment, p. 29), the 23 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). The enacted use rules (residential on Block 12) have not yet been checked against this record, so its use fact still shows the adopted rule.",
+    "Whether Blocks 11 and 12 are described as a life-science campus anywhere: the Meyers+ page, which pairs them, describes about 430,000 sq ft of office (its list of uses for the wider project includes laboratory), and the 2024 annual compliance report treats them together in a single 'Blocks 11 and 12 Design Review Application' without calling them a life-science campus; the D4D permits laboratory/life-science use on Block 12, and the Chronicle (July 29, 2026) quotes developer Enrique Landa saying all commercial parcels can be 'all PDR, all offices, all life sciences or all labs', but no cited source says that is the plan for Block 12.",
+    "Corrected 2026-10-06 (accuracy audit, October 2026): the July 2026 Development Agreement amendment request was shown as an expected event after it had been made and heard; it is now shown as having happened, with the Planning Commission's unanimous approval (SF Standard, August 3, 2026). Update 2026-10-12: the Board of Supervisors passed the amendment package on first reading on Sept 29, 2026 (see milestones). Update 2026-10-17: Legistar lists the package as approved by the Mayor and enacted on Oct 13, 2026 (Enactment Nos. 208-26 and 209-26; page read Oct 17, 2026); the Board's final passage on Oct 6, 2026 (Ayes: 11) is shown by the Clerk of the Board's certificate in each file's 'Leg Final' attachment (File 260724 attachment pp. 11-12; File 260770 attachment pp. 58-59), although the Legistar web page's 10/6/2026 history row carries no action text."
+  ],
+  "last_verified": "2026-09-20"
+}

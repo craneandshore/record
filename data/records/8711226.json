@@ -1,0 +1,567 @@
+{
+  "record_id": "8711226",
+  "names": [
+    "Five88",
+    "Mission Bay South Block 7 West"
+  ],
+  "summary": "A ~230,000 sq ft affordable apartment building (sources differ on its height; see open questions) at 588 Mission Bay Blvd North (Mission Bay South Block 7 West) with 200 affordable apartments (SocketSite, 2015) and over 10,000 sq ft of ground-floor retail, developed by Related California in partnership with Chinatown Community Development Center and designed by David Baker Architects. SocketSite reported in January 2015 that groundbreaking was expected in April 2015, and the architect's own project page lists the building as completed in 2017. In October 2025 the city issued a $8,000,000 building permit (202506037829) to excavate and shore tunnels under the podium slab so the plumbing main trunk lines can be replaced.",
+  "summary_sources": [
+    "src-socketsite-2015-01",
+    "src-dbarchitect-five88",
+    "src-watch-dbi-building-permits-5"
+  ],
+  "milestones": [
+    {
+      "date": "2015-01",
+      "text": "SocketSite reports that groundbreaking for Five88 (588 Mission Bay Blvd North) is expected in April 2015, with occupancy targeted for September 2016; no report of the groundbreaking itself was found",
+      "sources": [
+        "src-socketsite-2015-01"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017",
+      "status": "complete",
+      "text": "Five88 construction completed",
+      "sources": [
+        "src-dbarchitect-five88"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "alternate_address",
+      "value": "1375 Fourth Street (administrative permit 201909121489 corrected the address on permit 201905302080, a fitness-studio tenant improvement, from 1345 to 1375 Fourth Street)",
+      "sources": [
+        "src-watch-dbi-building-permits-3"
+      ]
+    },
+    {
+      "key": "ground_floor_use_change_2019",
+      "value": "Interior tenant improvements at 1335 4th St changing a space from retail sales to a lending institution, with a teller line (2019 permit)",
+      "sources": [
+        "src-watch-dbi-building-permits-4"
+      ]
+    },
+    {
+      "key": "units_on_permit_202506037829",
+      "value": "200 existing apartment units, 200 proposed (no change in unit count)",
+      "sources": [
+        "src-watch-dbi-building-permits-5"
+      ]
+    },
+    {
+      "key": "units",
+      "value": "Sources differ (198, 200 or 208 units)",
+      "sources": [
+        "src-ocii-housing-report-2016",
+        "src-watch-dbi-building-permits-8",
+        "src-watch-dbi-building-permits-20"
+      ]
+    },
+    {
+      "key": "ground_floor_use_change",
+      "value": "Change of use at 1335 4th St from retail sales to a lending institution, including a teller line (2019 permits)",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-watch-dbi-building-permits-9"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, aerial view, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the uploader Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260930_155817.jpg",
+      "kind": "now",
+      "taken": "2026-09-30",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260930_155817.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-30; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Corner building with white metal cladding and patterned window screens, with a Bank of America at street level."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ocii-housing-report-2016",
+      "title": "Affordable Housing Production Summary, Fiscal Years 2013-2014 & 2014-2015 (lists \"588 Mission Bay Boulevard North (Mission Bay South 7 West)\", p. 44)",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2016-06-11",
+      "url": "https://sfbos.org/sites/default/files/FileCenter/Documents/52912-OCII%20Housing%20Report%20FY%2013-15.pdf",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-socketsite-2015-01",
+      "title": "Affordable 200-Unit Mission Bay Building Slated To Break Ground",
+      "publisher": "SocketSite",
+      "date": "2015-01",
+      "url": "https://socketsite.com/archives/2015/01/affordable-200-unit-mission-bay-building-slated-break-ground.html",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-dbarchitect-five88",
+      "title": "Five88 project page",
+      "publisher": "David Baker Architects",
+      "url": "https://www.dbarchitect.com/projects/five88",
+      "accessed": "2026-09-21",
+      "overview": true
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "Permit 201906102971 (complete) -- 1365 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201906102971",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-2",
+      "title": "Permit 202203099583 (issued) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202203099583",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-3",
+      "title": "Permit 201909121489 (complete) -- 1375 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201909121489",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "Permit 201902284052 (issued) -- 1335 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201902284052",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-5",
+      "title": "Permit 202506037829 (issued) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202506037829",
+      "accessed": "2026-09-24",
+      "date": "2025-11-02"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-6",
+      "title": "Permit 202201286910 (complete) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202201286910",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-7",
+      "title": "Permit 201905302080 (complete) -- 1345 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201905302080",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-8",
+      "title": "Permit 201611183132 (complete) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201611183132",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-9",
+      "title": "Permit 201908088230 (issued) -- 1335 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201908088230",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-10",
+      "title": "Permit 202006158766 (complete) -- 1385 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202006158766",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-11",
+      "title": "Permit 201912200102 (complete) -- 1385 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201912200102",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-watch-dbi-building-permits-12",
+      "title": "Permit 201612205457 (complete) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201612205457",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-13",
+      "title": "Permit 202103116427 (issued) -- 1385 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202103116427",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-14",
+      "title": "Permit 202112224867 (complete) -- 540 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202112224867",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-15",
+      "title": "Permit 201905079905 (complete) -- 1335 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201905079905",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-16",
+      "title": "Permit 201912098992 (complete) -- 540 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201912098992",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-17",
+      "title": "Permit 202012080543 (complete) -- 1385 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202012080543",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-18",
+      "title": "Permit 202002134406 (complete) -- 1375 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202002134406",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-19",
+      "title": "Permit 202206146325 (issued) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202206146325",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-20",
+      "title": "Permit 201811085368 (complete) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201811085368",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-21",
+      "title": "Permit 202012281782 (issued) -- 1385 04th St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202012281782",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-22",
+      "title": "Permit 202206247088 (complete) -- 588 Mission Bay Blvd North Bl",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202206247088",
+      "accessed": "2026-09-26"
+    }
+  ],
+  "details": [
+    {
+      "text": "Change of use at 1335 4th St: over-the-counter alterations permit 201902284052 was issued 2019-04-18 with no completion recorded; the related shop-drawings permit 201908088230 was issued 2019-08-08, also with no completion recorded.",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-watch-dbi-building-permits-9"
+      ]
+    }
+  ],
+  "open_questions": [
+    "Number of stories: SocketSite (January 28, 2015) calls it a \"four-story development\" (and describes the west portion on 4th Street as \"four stories of residential uses above a ground floor podium\"); David Baker Architects' project page says \"The high-density building steps down from five stories at the west to four stories at the east\"; DBI permits on this lot (for example 201611183132 and 202506037829) list 5 existing and 5 proposed stories. The record states no single height.",
+    "Precise completion month not found -- David Baker Architects' own project page gives only 'Completed 2017'.",
+    "DataSF's Assessor tax roll carries a year-built field of 2017 for this parcel (parcel 8711226) on the 2023, 2024 and 2025 rolls and none on the 2015-2022 rolls; that is a roll field, not a completion date, and it agrees with the architect's project page, which gives only 'Completed 2017'.",
+    "No source found gives an opening date for Blue Bottle Coffee at this building. The only source is a DBI sign permit (202011058295, address 1385 4th St, same Assessor lot; filed 2020-11-05, issued 2021-02-09, status issued) for a projecting sign reading \"blue bottle coffee\". A sign permit is not an announcement or an opening.",
+    "2026-09-29: no source was found reporting that Five88's groundbreaking actually took place in April 2015 (SocketSite's January 2015 piece is a forecast); the unit count is 200 affordable apartments per SocketSite, while the OCII housing report of June 2016 lists 200 total units with 198 affordable, DBI permit 201811085368 lists 198 units, and the DataSF Assessor roll lists 208 units on the 2023-2025 rolls (year built 2017); these are not reconciled.",
+    "Unit count: the OCII housing report dated June 11, 2016 gives 200 total units, 198 of them affordable (project-stage figures); DBI permit 201611183132 lists 200 existing and 200 proposed apartment units; DBI permit 201811085368 lists 198 existing and 198 proposed; the Assessor roll lists 208 on the 2023-2025 rolls. No source reconciles them."
+  ],
+  "last_verified": "2026-09-29",
+  "permits": [
+    {
+      "permit_number": "202506037829",
+      "permit_type": "additions alterations or repairs",
+      "description": "Building permit issued for excavation and shoring of tunnels under the podium slab to replace plumbing main trunk lines",
+      "filed_date": "2025-09-08",
+      "issued_date": "2025-10-31",
+      "valuation": 8000000,
+      "sources": [
+        "src-watch-dbi-building-permits-5"
+      ]
+    },
+    {
+      "permit_number": "202201286910",
+      "permit_type": "otc alterations permit",
+      "description": "Alterations permit 202201286910 (laundry room structural repairs, roofing replacement, mechanical revisions) recorded as complete",
+      "completed_date": "2022-04-11",
+      "valuation": 350000,
+      "sources": [
+        "src-watch-dbi-building-permits-6"
+      ]
+    },
+    {
+      "permit_number": "201905302080",
+      "permit_type": "otc alterations permit",
+      "description": "Building permit for ground-floor fitness studio tenant improvement recorded as complete",
+      "completed_date": "2020-07-14",
+      "sources": [
+        "src-watch-dbi-building-permits-7"
+      ],
+      "valuation": 300000
+    },
+    {
+      "permit_number": "201912200102",
+      "permit_type": "otc alterations permit",
+      "description": "Ground-floor tenant improvement permit for a new cafe recorded complete (DBI permit 201912200102, issued 2020-10-26); the permit does not show a cafe opened",
+      "completed_date": "2021-02-17",
+      "valuation": 400000,
+      "sources": [
+        "src-watch-dbi-building-permits-11"
+      ]
+    },
+    {
+      "permit_number": "202103116427",
+      "permit_type": "otc alterations permit",
+      "description": "Over-the-counter alterations permit 202103116427 issued for as-built relocation of 3 LED wall horn/strobes",
+      "filed_date": "2021-03-11",
+      "issued_date": "2021-03-26",
+      "valuation": 528.0,
+      "sources": [
+        "src-watch-dbi-building-permits-13"
+      ]
+    },
+    {
+      "permit_number": "202112224867",
+      "permit_type": "otc alterations permit",
+      "description": "Permit 202112224867, an OTC alterations permit, recorded complete; the permit address is 540 Mission Bay Blvd North (80-unit group residence), on the same Assessor lot",
+      "filed_date": "2021-12-22",
+      "issued_date": "2021-12-29",
+      "completed_date": "2022-01-07",
+      "valuation": 1.0,
+      "sources": [
+        "src-watch-dbi-building-permits-14"
+      ]
+    },
+    {
+      "permit_number": "201905079905",
+      "permit_type": "otc alterations permit",
+      "description": "ground fl - existing srpinkler system ti. relocated 36 sprinklers, added 20 sprinklers",
+      "filed_date": "2019-05-07",
+      "issued_date": "2019-05-07",
+      "completed_date": "2019-10-16",
+      "valuation": 28000.0,
+      "sources": [
+        "src-watch-dbi-building-permits-15"
+      ]
+    },
+    {
+      "permit_number": "201912098992",
+      "permit_type": "otc alterations permit",
+      "description": "addition of auto sliding door and floor finish upgrades at 1st fl. main entry of (e) building constructed in 2015 (permit address 540 Mission Bay Blvd North, an 80-unit group residence on the same Assessor lot; the building it describes may be a different one from Five88)",
+      "filed_date": "2019-12-09",
+      "issued_date": "2020-01-03",
+      "completed_date": "2022-01-07",
+      "valuation": 10000.0,
+      "sources": [
+        "src-watch-dbi-building-permits-16"
+      ]
+    },
+    {
+      "permit_number": "202012080543",
+      "permit_type": "otc alterations permit",
+      "description": "1st floor: add (1) one and relocae eighteen (18) sprinklers to conform with the wall/ceiling layout of the tenant improvement. ref # 2019-12-20-0102",
+      "filed_date": "2020-12-08",
+      "issued_date": "2021-01-12",
+      "completed_date": "2021-02-12",
+      "valuation": 4575.0,
+      "sources": [
+        "src-watch-dbi-building-permits-17"
+      ]
+    },
+    {
+      "permit_number": "202002134406",
+      "permit_type": "otc alterations permit",
+      "description": "fire sprinklers: relocate pendent sprinkler heads to meet new ceiling hights and walls n/a maher",
+      "filed_date": "2020-02-13",
+      "issued_date": "2020-02-19",
+      "completed_date": "2020-04-29",
+      "valuation": 15000.0,
+      "sources": [
+        "src-watch-dbi-building-permits-18"
+      ]
+    },
+    {
+      "permit_number": "202206146325",
+      "permit_type": "otc alterations permit",
+      "description": "provide and install one 4-ton heat pump, run refridgerant lines, ductwork, grd and thermostat. ref pa 202203199583",
+      "filed_date": "2022-06-14",
+      "issued_date": "2022-06-23",
+      "valuation": 15000.0,
+      "sources": [
+        "src-watch-dbi-building-permits-19"
+      ]
+    },
+    {
+      "permit_number": "201811085368",
+      "permit_type": "otc alterations permit",
+      "description": "to comply with nov #201898971. replace previously removed insulation and fire rated drywall in units #135, 134, 136, and common hallway. 2' flood cut.",
+      "filed_date": "2018-11-08",
+      "issued_date": "2018-11-08",
+      "completed_date": "2018-12-04",
+      "valuation": 12000.0,
+      "sources": [
+        "src-watch-dbi-building-permits-20"
+      ]
+    },
+    {
+      "permit_number": "202012281782",
+      "permit_type": "otc alterations permit",
+      "description": "ti# 2019-1220-0102 modify existing fire alarm system. add (10 booster power supply, (1) sychronization output module, (1) smoke detector, (3) duct detectors, (3) control relays, (4) wall horn/strobes, (1) wall strobe",
+      "filed_date": "2020-12-28",
+      "issued_date": "2021-01-06",
+      "valuation": 16140.0,
+      "sources": [
+        "src-watch-dbi-building-permits-21"
+      ]
+    },
+    {
+      "permit_number": "202206247088",
+      "permit_type": "otc alterations permit",
+      "description": "g/f: t.i.: add 4 horn/strove fire alarms - ceiling mounted to (e) system. ref pa202203099583.",
+      "filed_date": "2022-06-24",
+      "issued_date": "2022-06-24",
+      "completed_date": "2022-08-12",
+      "valuation": 15476.0,
+      "sources": [
+        "src-watch-dbi-building-permits-22"
+      ]
+    },
+    {
+      "permit_number": "201611183132",
+      "permit_type": "additions alterations or repairs",
+      "description": "Permit 201611183132 for a solar hot water heating system recorded complete",
+      "filed_date": "2016-11-18",
+      "issued_date": "2017-01-30",
+      "completed_date": "2017-02-13",
+      "sources": [
+        "src-watch-dbi-building-permits-8"
+      ],
+      "valuation": 310000
+    },
+    {
+      "permit_number": "201612205457",
+      "permit_type": "otc alterations permit",
+      "description": "Permit 201612205457 to clarify the support structure of the solar hot water storage tank recorded complete",
+      "filed_date": "2016-12-20",
+      "issued_date": "2016-12-29",
+      "completed_date": "2017-02-13",
+      "sources": [
+        "src-watch-dbi-building-permits-12"
+      ]
+    },
+    {
+      "permit_number": "201906102971",
+      "permit_type": "otc alterations permit",
+      "description": "Interior tenant improvement permit (new cabinetry, non-bearing walls, partitions, break room, floors, ceiling, mechanical and electrical work) for medical/dental clinic space at 1365 04th St",
+      "filed_date": "2019-06-10",
+      "issued_date": "2019-06-13",
+      "completed_date": "2021-09-08",
+      "valuation": 75000,
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ]
+    },
+    {
+      "permit_number": "202203099583",
+      "permit_type": "otc alterations permit",
+      "description": "Ground-floor tenant improvement converting retail space to a food service establishment (permit 202203099583)",
+      "filed_date": "2022-03-09",
+      "issued_date": "2022-04-26",
+      "valuation": 175000,
+      "sources": [
+        "src-watch-dbi-building-permits-2"
+      ]
+    },
+    {
+      "permit_number": "201902284052",
+      "permit_type": "otc alterations permit",
+      "description": "Interior tenant improvement permit (restrooms, breakroom, teller line, doors, millwork, flooring and MEP) at 1335 04th St; permit issued, no completion recorded",
+      "filed_date": "2019-02-28",
+      "issued_date": "2019-04-18",
+      "valuation": 600000,
+      "sources": [
+        "src-watch-dbi-building-permits-4"
+      ]
+    },
+    {
+      "permit_number": "202006158766",
+      "permit_type": "otc alterations permit",
+      "description": "Revised cost of an over-the-counter alterations permit (202006158766) to install a demising partition dividing an existing vacant ground-floor retail space into two retail spaces",
+      "filed_date": "2020-06-15",
+      "issued_date": "2020-08-20",
+      "completed_date": "2020-10-16",
+      "valuation": 185000,
+      "sources": [
+        "src-watch-dbi-building-permits-10"
+      ]
+    }
+  ]
+}

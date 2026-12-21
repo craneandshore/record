@@ -1,0 +1,185 @@
+{
+  "record_id": "mission_bay_mission_walk_335",
+  "names": [
+    "Mission Walk (335 Berry St)"
+  ],
+  "summary": "Mission Walk is a below-market-rate for-sale condominium development at 330 and 335 Berry St in Mission Bay North; this building (335 Berry St) was completed in 2009 per DataSF Assessor records (a 2023 city memo likewise lists Mission Walk as 131 family for-sale units completed in 2009, a development-wide year), and a lottery for the development's 131 BMR units was announced in 2008 for January 28, 2009.",
+  "summary_sources": [
+    "src-datasf-assessor-335berry",
+    "src-socketsite-missionwalk-2008",
+    "src-mohcd-400cb-2023"
+  ],
+  "milestones": [
+    {
+      "date": "2008-10",
+      "status": "planned",
+      "text": "Below-market-rate purchase applications open for the 131 condos that \"will compose Mission Walk (330/335 Berry Street)\", with a lottery set for January 28, 2009. SocketSite (Oct 27, 2008) says only that the site \"might still be wrapped in scaffolding\"; no source read states how far construction had gone",
+      "sources": [
+        "src-socketsite-missionwalk-2008"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2009",
+      "status": "complete",
+      "text": "335 Berry St building completed",
+      "sources": [
+        "src-datasf-assessor-335berry",
+        "src-sfcondomarket-335"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "affordable_units",
+      "value": "Sources differ (131 across Mission Walk, or 80 condos at 330 and 335 Berry)",
+      "sources": [
+        "src-mohcd-400cb-2023",
+        "src-socketsite-missionwalk-2008"
+      ]
+    },
+    {
+      "key": "address",
+      "value": "335 Berry St",
+      "sources": [
+        "src-datasf-address-2026-10-17"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the Wikimedia Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural, who states it is their own work; the Commons user page User:Firstcultural names the account holder as Alfred Twu. Read 2026-09-23 (file page) and 2026-09-29 (user page).",
+      "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_102042.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102042.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "A close, upward corner view along the walkway showing the gray siding and yellow recesses; the tight framing crops the top of the building."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260924_094426.jpg",
+      "kind": "now",
+      "taken": "2026-09-24",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260924_094426.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-24; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "The gray facade with its yellow accent panels along the walkway, seen from the corner."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-assessor-335berry",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 335 Berry St (block 8707, lot 120)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8707&lot=120",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-socketsite-missionwalk-2008",
+      "title": "Mission Walk (330/335 Berry): BMR Applications Now Available",
+      "publisher": "SocketSite",
+      "date": "2008-10-27",
+      "url": "https://socketsite.com/archives/2008/10/mission_walk_330335_berry_applications_now_available_du.html",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-sfcondomarket-335",
+      "title": "335 Berry St",
+      "publisher": "San Francisco Condo Market",
+      "url": "https://www.sanfranciscocondomarket.com/building/335-berry-st",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-mohcd-400cb-2023",
+      "title": "400 China Basin: requesting an additional $8,000,000 in gap funding (memorandum to the Citywide Affordable Housing Loan Committee, table of Mission Bay affordable housing developments, listing Mission Walk: 131 units, family for-sale, completed 2009)",
+      "publisher": "San Francisco Mayor's Office of Housing and Community Development, with OCII and others",
+      "date": "2023-10-20",
+      "url": "https://media.api.sf.gov/documents/Approved_400_China_Basin_Additional_Gap_Funding_-_LC_10-20-23.pdf",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-datasf-address-2026-10-17",
+      "title": "DataSF Parcels - Active and Retired (Assessor): lot 8707120, active, address range 335 Berry St",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8707120",
+      "accessed": "2026-10-17"
+    }
+  ],
+  "details": [
+    {
+      "text": "Affordable units: a 2023 city memo describes 131 family for-sale affordable units at Mission Walk (Blocks N4-A, N4-A2), completed 2009.",
+      "sources": [
+        "src-mohcd-400cb-2023",
+        "src-socketsite-missionwalk-2008"
+      ]
+    }
+  ],
+  "open_questions": [
+    "Precise completion month in 2009 is not sourced beyond the bare Assessor year.",
+    "DataSF Assessor's own use_code/unit-count fields for this specific parcel (Single Family Residential, 0 units, 2 stories) look like a condo common-element or garage lot rather than the full building, while listing sites describe a larger residential building at this address; not reconciled here.",
+    "Unit count: SocketSite (October 27, 2008) says 131 below-market-rate condos \"will compose Mission Walk (330/335 Berry Street)\" (25 one-, 82 two- and 24 three-bedroom units), but San Francisco Condo Market describes 330 Berry St as \"a 41-unit condominium building\" and 335 Berry St as \"a 39-unit condominium building\", 80 units in all, which is fewer than 131. Which figure describes the two buildings is not settled by any source read: the 131 may include units elsewhere in the Mission Walk program (a 2023 city memo lists 131 units on Blocks N4-A and N4-A2), or the listing site's counts may be incomplete.",
+    "Developer/architect not confirmed from any source checked as of 2026-09-21."
+  ],
+  "last_verified": "2026-09-21"
+}

@@ -1,0 +1,200 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "potrero_1215_michigan_data_center",
+  "slug": "1215-michigan-st",
+  "name": "1215 Michigan St",
+  "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+  "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json",
+  "names": [
+   "1215 Michigan St"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "potrero",
+   "name": "Potrero Power Station",
+   "short": "Potrero Station",
+   "url": "https://craneandshore.org/sites/potrero/"
+  },
+  "status": "existing",
+  "status_label": "Existing",
+  "use": "industrial",
+  "relation": "adjacent",
+  "adjacent_to": "potrero",
+  "distance_note": "The San Francisco Chronicle describes the site as \"a block from the massive Dogpatch Power Station redevelopment project, which is transforming 29 acres\"; the article names Fifth Space as that project's developer, and we take it to mean the project this site calls the Potrero Power Station. Our own reckoning by street address (not a sourced figure) is closer to two blocks: the parcel is addressed on Michigan St, while the nearest currently-tracked Potrero Power Station parcel, the Sophie Maxwell Building, is addressed at 1212 Maryland St (both addresses per DataSF Parcels, acdm-wktn), roughly a block and a half to the north across 24th St by our reading of the street grid.",
+  "how_to_comment": [
+   {
+    "channel": "SF Planning Property Information Map",
+    "detail": "Search block/lot 4241004 for any case filed on this parcel. (DataSF's Planning Department Records dataset, qvu5-m3a2, showed no record on block 4241 lot 004 when queried on 2026-09-29; the Property Information Map itself could not be read automatically.)",
+    "url": "https://sfplanninggis.org/pim/"
+   },
+   {
+    "channel": "SF Planning Commission hearing calendar",
+    "detail": "Hearings are held weekly on Thursdays at 12:00pm; check the calendar once a case number is assigned.",
+    "url": "https://sfplanning.org/hearings-cpc-list"
+   },
+   {
+    "channel": "Clerk of the Board of Supervisors",
+    "detail": "District 10 (Supervisor Shamann Walton)",
+    "url": "https://sfbos.org/clerk-board"
+   }
+  ],
+  "positions": [
+   {
+    "who": "Supervisor Shamann Walton (District 10, which includes this parcel)",
+    "statement": "Said he was unaware of the plans for 1215 Michigan St when contacted by the Chronicle. On data centers near residential neighborhoods generally, the Chronicle reports he said the moratorium was a result of the rise in data centers popping up near residential communities across the country, and having seen the \"impacts, from polluting the water supply to the noise these facilities bring to the neighborhoods closest to them.\"",
+    "sources": [
+     "src-sfchronicle-2026-09"
+    ],
+    "date": "2026-09"
+   }
+  ],
+  "address": null,
+  "address_sources": [],
+  "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report.",
+  "summary_sources": [
+   "src-sfchronicle-2026-09"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL Assessor parcel geometry (not approximate), but the map's grey background layer of land and buildings covers an older, slightly smaller area that stops just north of this parcel, so that background is blank immediately around this shape on the map -- cosmetic only; the parcel's own outline and position are exact. The background layer has not yet been extended. That this is a real Assessor parcel rests on DataSF Parcels (acdm-wktn), which lists blklot 4241004 as an active parcel addressed 1215 MICHIGAN; the Chronicle article names the address but does not discuss the parcel.",
+    "digitized_from": "The real DataSF Assessor parcel for blklot 4241004 (1215 Michigan St, 4.07 acres, zoned PDR-1-G), taken directly from DataSF's open data portal (data.sfgov.org/resource/acdm-wktn.json, dataset 'Parcels - Active and Retired') on 2026-09-21. Stored as a separately drawn shape rather than linked by block/lot only because the parcel sits just south of the area covered by this map's local copy of the Assessor parcel data (which stops at latitude 37.7545; this parcel's northern edge is ~37.7542) -- the polygon itself is the real, unmodified Assessor shape, not hand-traced or approximated. A small blklot 4241003 (~0.25 acres) immediately west, also addressed 1215 Michigan St, is not included: the Chronicle's reporting and the lot_area in DataSF's Secured Property Tax Rolls (dataset wv5m-vpq2, 2025 roll: 177,223 sq ft = 4.07 acres; the Parcels dataset itself has no area field, and the lot's drawn outline measures about 4.1 acres) both point to 4241004 as 'the' 4-acre parcel in question."
+   }
+  },
+  "centroid": {
+   "lon": -122.384341,
+   "lat": 37.753677
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2026-09",
+    "date_label": "Sep 2026",
+    "status": null,
+    "status_label": null,
+    "text": "San Francisco Chronicle reports Nestory Park Capital met with city officials to discuss permits for a data center at the site; the paper said the exact status of any proposal was unclear, that no plans appeared to have been filed with the city, and that the property had not changed hands.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfchronicle-2026-09",
+      "title": "Exclusive: Major S.F. waterfront site may become 160,000-square-foot data center",
+      "publisher": "San Francisco Chronicle",
+      "date": "2026-09",
+      "url": "https://www.sfchronicle.com/sf/article/data-center-waterfront-ai-dogpatch-22438639.php",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "San Francisco Chronicle, 2026-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_1215_michigan_data_center",
+     "slug": "1215-michigan-st",
+     "name": "1215 Michigan St",
+     "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+     "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "adjacent"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "No SF Planning case number exists yet (none had been filed as of the Chronicle's Sept 2026 report) -- recorded as an open question rather than a guessed PRJ number.",
+   "The Chronicle attributes current ownership to R.P. Stagg & Co. LLC and the proposal to Nestory Park Capital (David Flaherty, Flair Diversified Properties); neither has been independently confirmed here against a Recorder deed or business filing.",
+   "Whether the 0.25-acre parcel immediately west (parcel 4241003, also addressed 1215 Michigan St) is part of the same proposal is not stated in the source; left out of this record's geometry pending confirmation.",
+   "No named neighborhood group or Dogpatch-specific opposition statement on this project specifically has been found yet, distinct from the citywide data-center moratorium debate."
+  ],
+  "sources": [
+   {
+    "id": "src-sfchronicle-2026-09",
+    "title": "Exclusive: Major S.F. waterfront site may become 160,000-square-foot data center",
+    "publisher": "San Francisco Chronicle",
+    "date": "2026-09",
+    "url": "https://www.sfchronicle.com/sf/article/data-center-waterfront-ai-dogpatch-22438639.php",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-parcels",
+    "title": "Parcels - Active and Retired (blklot 4241004)",
+    "publisher": "DataSF (data.sf.gov; dataset listed under Department Metrics: Technology; parcel records from the Assessor)",
+    "url": "https://data.sfgov.org/Geographic-Locations-and-Boundaries/Parcels-Active-and-Retired/acdm-wktn",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-secured-roll",
+    "title": "Assessor Historical Secured Property Tax Rolls (block 4241, lot 004)",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/Housing-and-Buildings/Assessor-Historical-Secured-Property-Tax-Rolls/wv5m-vpq2",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/acdm-wktn.json?blklot=4241004",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=4241004"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json?parcel_number=4241004",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=4241004"
+   }
+  ],
+  "notes": "Sheedy Drayage, a crane rental and heavy-hauling company, currently operates on the site under owner R.P. Stagg & Co. LLC (as reported by the San Francisco Chronicle; not independently confirmed against a Recorder deed). The Chronicle reported in Sept 2026 that the exact status of any proposal was unclear and that no plans for a data center appeared to have been filed with the city -- see the record file for what's sourced about the proposal itself. Status is 'existing': the site is an operating industrial yard today, and a data center is only a reported possibility, not a plan of record. Use is 'industrial' for the same reason (the Chronicle describes a crane-rental and heavy-hauling yard); on the map it shows under Other, not as a commercial data center.",
+  "has_record_file": true,
+  "last_verified": "2026-09-21",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.383141819,
+      37.753634398
+     ],
+     [
+      -122.384569699,
+      37.753552032
+     ],
+     [
+      -122.384775977,
+      37.753358395
+     ],
+     [
+      -122.385742343,
+      37.753302638
+     ],
+     [
+      -122.385816633,
+      37.754049704
+     ],
+     [
+      -122.383198506,
+      37.754204649
+     ],
+     [
+      -122.383141819,
+      37.753634398
+     ]
+    ]
+   ]
+  }
+ }
+}

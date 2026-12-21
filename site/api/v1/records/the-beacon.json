@@ -1,0 +1,433 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_the_beacon",
+  "slug": "the-beacon",
+  "name": "The Beacon",
+  "permalink": "https://craneandshore.org/parcels/the-beacon/",
+  "api": "https://craneandshore.org/api/v1/records/the-beacon.json",
+  "names": [
+   "The Beacon",
+   "250 King St",
+   "260 King St"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "250 and 260 King St",
+  "address_sources": [
+   {
+    "id": "src-dbi-beacon-250",
+    "title": "Building permit 200011306843, new construction, 250 King St (block 8702)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306843"
+   },
+   {
+    "id": "src-dbi-beacon-260",
+    "title": "Building permit 200011306844, new construction, 260 King St (block 8702)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306844"
+   }
+  ],
+  "summary": "Two residential towers at 250 and 260 King Street, for which the Department of Building Inspection filed new-construction permits in November 2000 (17 stories each; 279 and 307 dwelling units) and recorded both permits with a completed date of 2004-10-06 (a permit closeout date; the permit for 260 King Street now carries the status 'reinstated'); the Assessor roll gives 2004 as year built for the condominium lots at 250 King Street, and two listing sites give 595 residential units and Catellus as developer.",
+  "summary_sources": [
+   "src-dbi-beacon-250",
+   "src-dbi-beacon-260",
+   "src-assessor-8702015",
+   "src-sfhighrises-beacon",
+   "src-afi-beacon"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8702011 (19,798 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 614 Assessor lots share this outline (the map lot 8702011 and 613 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (OpenStreetMap (ways 149253142 and 288671185, addr:housename=The Beacon, 250 & 260 King St)); 97% of that outline lies inside the lot and it covered 85% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8702011 (mapped 2003-12-15; active); the earlier outline came from: OpenStreetMap (ways 149253142 and 288671185, addr:housename=The Beacon, 250 & 260 King St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.393154,
+   "lat": 37.777749
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "250 and 260 King St",
+    "sources": [
+     "src-dbi-beacon-250",
+     "src-dbi-beacon-260"
+    ]
+   },
+   {
+    "key": "units",
+    "value": "Sources differ (586 or 595 units)",
+    "sources": [
+     "src-dbi-beacon-250",
+     "src-dbi-beacon-260",
+     "src-sfhighrises-beacon",
+     "src-afi-beacon"
+    ]
+   },
+   {
+    "key": "stories",
+    "value": "17 on both permits; SFHighrises lists 16 floors and Afi + Associates 'two sixteen-story towers'",
+    "sources": [
+     "src-dbi-beacon-250",
+     "src-dbi-beacon-260",
+     "src-sfhighrises-beacon",
+     "src-afi-beacon"
+    ]
+   },
+   {
+    "key": "developer",
+    "value": "Catellus, per SFHighrises (listing-site profile; no primary source read)",
+    "sources": [
+     "src-sfhighrises-beacon"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2000-11-30",
+    "date_label": "Nov 30, 2000",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Department of Building Inspection new-construction permit applications 200011306843 (250 King St: 17 stories, 279 dwelling units, mixed use) and 200011306844 (260 King St: 17 stories, 307 units, mixed use) filed, each with an estimated cost of $73,000,000",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-beacon-250",
+      "title": "Building permit 200011306843, new construction, 250 King St (block 8702)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306843",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-dbi-beacon-260",
+      "title": "Building permit 200011306844, new construction, 260 King St (block 8702)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306844",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2001-08-06",
+    "date_label": "Aug 6, 2001",
+    "status": null,
+    "status_label": null,
+    "text": "Both new-construction permits issued",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-beacon-250",
+      "title": "Building permit 200011306843, new construction, 250 King St (block 8702)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306843",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-dbi-beacon-260",
+      "title": "Building permit 200011306844, new construction, 260 King St (block 8702)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306844",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2004-10",
+    "date_label": "~Oct 2004",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Department of Building Inspection records both new-construction permits as completed on 2004-10-06 (a permit closeout date, not an occupancy date); the Assessor roll lists 2004 as year built for the condominium lots at 250 King St. The listing site SFHighrises gives \"Year Built: 2003\", which conflicts; the conflict is not resolved",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-dbi-beacon-250",
+      "title": "Building permit 200011306843, new construction, 250 King St (block 8702)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306843",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-dbi-beacon-260",
+      "title": "Building permit 200011306844, new construction, 260 King St (block 8702)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306844",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-assessor-8702015",
+      "title": "Assessor secured property tax roll, parcel 8702015 (250 King St unit lot), 2022 roll",
+      "publisher": "DataSF / SF Assessor-Recorder",
+      "url": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8702015",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-sfhighrises-beacon",
+      "title": "The Beacon in Mission Bay (SFHighrises, listing-site profile; secondary source)",
+      "publisher": "SFHighrises.com",
+      "url": "https://sfhighrises.com/building/the-beacon/",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DataSF / SF Department of Building Inspection; DataSF / SF Assessor-Recorder; SFHighrises.com",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260928_114517.jpg",
+    "kind": "now",
+    "taken": "2026-09-28",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_114517.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Corner building with glass and white facades and a Safeway at street level, seen across a tree-lined street.",
+    "url": "https://craneandshore.org/assets/img/owner_20260928_114517.jpg"
+   }
+  ],
+  "open_questions": [
+   "Developer is stated only by a listing site (SFHighrises); the Catellus Mission Bay page that was cited for the developer does not mention The Beacon. No primary source read confirms it.",
+   "Architect not recorded: Afi + Associates says Skidmore, Owings and Merrill; other attributions seen earlier by the project are unsourced here.",
+   "The permits do not use the name 'The Beacon'; the link from the name to 250 and 260 King St rests on the OpenStreetMap addr:housename tag cited in About this shape and on SFHighrises and Afi + Associates, which both give 250 and 260 King St.",
+   "No construction start date or opening month found; the permit completed date is a closeout date, not an occupancy date.",
+   "The building permit for 260 King St has status 'reinstated' in the Department of Building Inspection data; the meaning is not explained in the data.",
+   "The AT&T store at 236 King St is shown as closed on the strength of a Yelp listing that showed it closed as of March 2025 (that is when the listing was seen, not when the store closed); the listing could not be read again (access refused on 2026-10-12) and no other page about the store was found. No opening or closing date is known. The address is assigned to The Beacon by Crane & Shore; the listing does not name the building.",
+   "Update 2026-10-12, completion year: readable sources conflict. The Department of Building Inspection's data records both new-construction permits as completed on 2004-10-06 and the Assessor roll gives year built 2004 for 593 of 595 lots on King St, while SFHighrises (a listing site) says \"Year Built: 2003\". A permit closeout can follow occupancy, so 2003 is not ruled out and 2004 is not confirmed as the opening year; the timeline shows only the 2004-10 permit closeout, not a 2003 date.",
+   "Unit count of The Beacon: permits propose 279 (250 King St) and 307 (260 King St) dwelling units, 586 together; two listing sites give 595 residential units. The counts are not reconciled."
+  ],
+  "sources": [
+   {
+    "id": "src-dbi-beacon-250",
+    "title": "Building permit 200011306843, new construction, 250 King St (block 8702)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306843",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-dbi-beacon-260",
+    "title": "Building permit 200011306844, new construction, 260 King St (block 8702)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200011306844",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-assessor-8702015",
+    "title": "Assessor secured property tax roll, parcel 8702015 (250 King St unit lot), 2022 roll",
+    "publisher": "DataSF / SF Assessor-Recorder",
+    "url": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8702015",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-sfhighrises-beacon",
+    "title": "The Beacon in Mission Bay (SFHighrises, listing-site profile; secondary source)",
+    "publisher": "SFHighrises.com",
+    "url": "https://sfhighrises.com/building/the-beacon/",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-afi-beacon",
+    "title": "The Beacon - 250 & 260 King St (Afi + Associates portfolio page; secondary source)",
+    "publisher": "Afi + Associates",
+    "url": "https://afirealestate.com/buildings/?building=beacon",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/149253142",
+    "url": "https://www.openstreetmap.org/way/149253142"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/288671185",
+    "url": "https://www.openstreetmap.org/way/288671185"
+   },
+   {
+    "id": null,
+    "title": "catellus.com/mission-bay",
+    "url": "https://www.catellus.com/mission-bay"
+   }
+  ],
+  "notes": "Mixed-use condominium complex at 250 and 260 King St (two apartment-tagged buildings, per OpenStreetMap); the Assessor parcel is condo-mapped across per-unit lots (DataSF Assessor parcel data). A broker's portfolio page (Afi + Associates, read 2026-09-29) describes a 'gourmet grocery store, bank, spa' at the complex; that is a secondary source and does not name the tenants. Architect attribution conflicts between sources (Afi + Associates says Skidmore, Owings and Merrill; earlier research also recorded Brand + Allen Architects and SOM/HKS from sources not cited here) and is not resolved -- not recorded as a fact pending a primary-source confirmation.",
+  "has_record_file": true,
+  "last_verified": "2026-10-12",
+  "tenants": [
+   {
+    "slug": "lucky-strike-san-francisco",
+    "name": "Lucky Strike San Francisco",
+    "category": "arts and culture",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://luckystrikeent.com/location/lucky-strike-san-francisco",
+    "unit_or_address": "200 King St (assignment to The Beacon is Crane & Shore's own mapping; the venue page gives the address 200 King Street and does not name The Beacon)",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
+    "slug": "safeway-the-beacon",
+    "name": "Safeway",
+    "category": "grocery",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://local.safeway.com/safeway/ca/san-francisco/298-king-st.html",
+    "unit_or_address": "298 King St (assignment to The Beacon is Crane & Shore's own mapping; the store page does not name it)",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
+    "slug": "att-the-beacon",
+    "name": "AT&T",
+    "category": "retail goods",
+    "status": "closed",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.yelp.com/biz/at-and-t-san-francisco-5",
+    "unit_or_address": "236 King St (assignment to The Beacon is Crane & Shore's own mapping; not stated by the source)",
+    "record": {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   }
+  ],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.392099009,
+      37.77817749
+     ],
+     [
+      -122.394099087,
+      37.77659788
+     ],
+     [
+      -122.394737264,
+      37.77710694
+     ],
+     [
+      -122.392737186,
+      37.77868656
+     ],
+     [
+      -122.392099009,
+      37.77817749
+     ]
+    ]
+   ]
+  }
+ }
+}

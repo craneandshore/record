@@ -1,0 +1,358 @@
+{
+  "record_id": "8704004",
+  "names": [
+    "Mission Bay by Windsor",
+    "EVIVA Mission Bay"
+  ],
+  "summary": "Mission Bay by Windsor is a 129-unit, 5-story apartment building at 360 Berry St, completed in 2017 per DataSF Assessor records and then known as \"Eviva at Mission Bay\"; GID announced on August 8, 2017 that it had acquired the property and that it would be known as Mission Bay by Windsor. City permit records show the original building permit (#201312265046) marked complete on June 15, 2017, and a later lobby-upgrade permit (#202106152477, $60,000 estimated cost) completed on October 7, 2022; both are permit-record dates, not opening dates.",
+  "summary_sources": [
+    "src-datasf-assessor-360berry",
+    "src-gid-2017",
+    "src-datasf-permits-360berry-all"
+  ],
+  "milestones": [
+    {
+      "date": "2013-12-26",
+      "text": "SF Dept. of Building Inspection permit #201312265046 filed to erect a 5-story, 129-unit residential building at 360 Berry St",
+      "sources": [
+        "src-datasf-permit-360berry"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017",
+      "status": "complete",
+      "text": "360 Berry St apartment building (129 units) completed",
+      "sources": [
+        "src-datasf-assessor-360berry",
+        "src-rentcafe-windsor"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2015-02-19",
+      "text": "DBI permit #201312265046 issued for the 5-story, 129-unit residential building at 360 Berry St (approved 2015-01-29)",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-datasf-permits-360berry-all"
+      ],
+      "expected": false
+    },
+    {
+      "date": "2015-05-20",
+      "text": "First construction document issued under DBI permit #201312265046 at 360 Berry St",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-datasf-permits-360berry-all"
+      ],
+      "expected": false
+    },
+    {
+      "date": "2017-06-15",
+      "text": "DBI permit #201312265046 for the 129-unit building at 360 Berry St reached 'complete' status",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-datasf-permits-360berry-all"
+      ],
+      "status": "complete",
+      "expected": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 34925500,
+      "what": "Revised construction cost on DBI permit #201312265046 to erect the 5-story, 129-unit residential building at 360 Berry St",
+      "kind": "permit_valuation",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-datasf-permits-360berry-all"
+      ],
+      "date": "2013-12-26"
+    }
+  ],
+  "facts": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+      "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_101856.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_101856.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 2,
+      "appeal_note": "The red-clad facade reads clearly, but dumpsters and a parked box truck crowd the foreground."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260928_113801.jpg",
+      "kind": "now",
+      "taken": "2026-09-28",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_113801.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Red-clad residential building seen from the street, with a \"Now Leasing\" sign above the roof and a FedEx truck parked at the right."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-assessor-360berry",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 360 Berry St (block 8704, lot 004)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8704&lot=004",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-rentcafe-windsor",
+      "title": "Mission Bay By Windsor Apartments, 360 Berry Street, San Francisco, CA",
+      "publisher": "RentCafe",
+      "url": "https://www.rentcafe.com/apartments/ca/san-francisco/mission-bay-by-windsor/default.aspx",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-gid-2017",
+      "title": "GID Acquires 129 Unit Luxury Community in San Francisco, CA",
+      "publisher": "GID",
+      "date": "2017-08-08",
+      "url": "https://gid.com/gid-acquires-129-unit-luxury-community-san-francisco-ca/",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-datasf-permits-360berry-all",
+      "title": "Building Permits: all permits on block 8704 lot 004 (360 Berry St), with description, filed, issued, completed and cost fields (dataset rows as of 2025-08-07, per the rows' data_as_of field)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?block=8704&lot=004",
+      "accessed": "2026-10-12",
+      "date": "2025-08-07"
+    },
+    {
+      "id": "src-registry-2017-08-16",
+      "title": "GID buys San Francisco apartment complex for $86MM",
+      "publisher": "The Registry",
+      "date": "2017-08-16",
+      "url": "https://news.theregistrysf.com/gid-buys-san-francisco-apartment-complex-86mm/",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-registry-2017-11-07",
+      "title": "Oregon pension fund pays $86MM to buy apartment complex in San Francisco's Mission Bay",
+      "publisher": "The Registry",
+      "date": "2017-11-07",
+      "url": "https://news.theregistrysf.com/oregon-pension-fund-pays-86mm-buy-apartment-complex-san-franciscos-mission-bay/",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-datasf-permit-360berry",
+      "title": "Building Permits: permit #201312265046 (360 Berry St, block 8704 lot 004), filed 2013-12-26, \"erect a 5-stories, no basement, 129 units residential building\", completed 2017-06-15",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201312265046",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "DBI permit-tracking page for permit 202105271222 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202105271222",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-2",
+      "title": "DBI permit-tracking page for permit 202106152477 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202106152477",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-3",
+      "title": "DBI permit-tracking page for permit 201608124922 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201608124922",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "DBI permit-tracking page for permit 201312265046 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201312265046",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-5",
+      "title": "DBI permit-tracking page for permit 201507151572 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201507151572",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-watch-dbi-building-permits-6",
+      "title": "DBI permit-tracking page for permit M686247 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=M686247",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-7",
+      "title": "DBI permit-tracking page for permit 202203180298 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202203180298",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-8",
+      "title": "DBI permit-tracking page for permit 202205234742 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202205234742",
+      "accessed": "2026-09-26"
+    }
+  ],
+  "open_questions": [
+    "Precise month of completion/first occupancy in 2017 is not sourced beyond the bare Assessor year and RentCafe's 'Building constructed in 2017' listing text; a claim of an April 9, 2017 opening date was found only on an unrelated commercial blog (not a real-estate or news outlet) and was not used.",
+    "Trade press names The Integral Group as developer under its 'EVIVA' platform, and The Registry (news.theregistrysf.com) has an article announcing a groundbreaking ceremony for the project, but that article's date and details are behind a paywall and were not verified, so are not cited here.",
+    "No source checked as of 2026-09-29 confirms the architect.",
+    "The sale is reported two ways. GID's press release of August 8, 2017 says GID \"has acquired Eviva at Mission Bay\" and gives no closing date; The Registry reported on August 16, 2017 that GID bought the complex for $86.25 million \"according to sources aware of the transaction\", and on November 7, 2017 that the Oregon Public Employees Retirement Fund \"has acquired\" it for the same $86.25 million. The sources read do not say how the two reports relate, who holds title, or when the sale closed (added 2026-10-12).",
+    "No source read says when construction started or gives a status for 2015-2016. DataSF records permit 201312265046 only as 'complete' (completed 2017-06-15), with the permit filed 2013-12-26, issued 2015-02-19 and its first construction document issued 2015-05-20; the timeline therefore shows no status between the filing and the 2017 completion rather than 'planned' (corrected 2026-10-12)."
+  ],
+  "last_verified": "2026-09-29",
+  "permits": [
+    {
+      "permit_number": "202105271222",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alteration permit #202105271222 (reprogram existing BDA to comply with SF ERRCS frequencies and replace the roof \"donor\" antenna) completed",
+      "completed_date": "2021-09-29",
+      "sources": [
+        "src-watch-dbi-building-permits",
+        "src-datasf-permits-360berry-all"
+      ]
+    },
+    {
+      "permit_number": "202106152477",
+      "permit_type": "otc alterations permit",
+      "description": "DBI over-the-counter alterations permit #202106152477 for lobby architectural and interior finish upgrades (new conference room, reconfigured mail room) completed",
+      "completed_date": "2022-10-07",
+      "valuation": 60000,
+      "sources": [
+        "src-watch-dbi-building-permits-2",
+        "src-datasf-permits-360berry-all"
+      ]
+    },
+    {
+      "permit_number": "M686247",
+      "permit_type": "otc alterations permit",
+      "description": "DBI permit M686247, an otc alterations permit for \"street space\", filed and issued 2016-04-29",
+      "filed_date": "2016-04-29",
+      "issued_date": "2016-04-29",
+      "valuation": 1.0,
+      "sources": [
+        "src-watch-dbi-building-permits-6",
+        "src-datasf-permits-360berry-all"
+      ]
+    },
+    {
+      "permit_number": "202203180298",
+      "permit_type": "otc alterations permit",
+      "description": "DBI permit #202203180298 (OTC alterations) filed and issued for 1st-floor lobby fire sprinkler work",
+      "filed_date": "2022-03-18",
+      "issued_date": "2022-03-18",
+      "completed_date": "2022-08-04",
+      "valuation": 634.0,
+      "sources": [
+        "src-watch-dbi-building-permits-7",
+        "src-datasf-permits-360berry-all"
+      ]
+    },
+    {
+      "permit_number": "202205234742",
+      "permit_type": "otc alterations permit",
+      "description": "DBI permit #202205234742, an OTC alterations permit for fire work to add a strobe in the mail room, reached 'complete' status",
+      "filed_date": "2022-05-23",
+      "issued_date": "2022-05-23",
+      "completed_date": "2022-08-08",
+      "valuation": 550.0,
+      "sources": [
+        "src-watch-dbi-building-permits-8",
+        "src-datasf-permits-360berry-all"
+      ]
+    },
+    {
+      "permit_number": "201608124922",
+      "permit_type": "otc alterations permit",
+      "description": "DBI permit #201608124922 issued for installation of a new 6-inch fire service off the 12-inch main on Berry St (filed 2016-08-12), for the 129-unit apartment project at 360 Berry St",
+      "filed_date": "2016-08-12",
+      "issued_date": "2016-08-16",
+      "completed_date": "2025-04-09",
+      "sources": [
+        "src-watch-dbi-building-permits-3",
+        "src-datasf-permits-360berry-all"
+      ],
+      "valuation": 45750
+    },
+    {
+      "permit_number": "201507151572",
+      "permit_type": "additions alterations or repairs",
+      "description": "DBI permit #201507151572 (revision to addendum #1 of #201312265046 for steel and foundation details for the entry trellis at 360 Berry St) completed",
+      "filed_date": "2015-07-15",
+      "issued_date": "2015-10-28",
+      "completed_date": "2016-11-14",
+      "sources": [
+        "src-watch-dbi-building-permits-5",
+        "src-datasf-permits-360berry-all"
+      ],
+      "valuation": 150000
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Crane & Shore Record Data License
+
+Crane & Shore makes its record data available under the Creative Commons Attribution 4.0 International Public License (CC BY 4.0), with one exception below for shapes derived from OpenStreetMap.
+
+## What's Covered (CC BY 4.0)
+
+The CC BY 4.0 license applies to:
+- Dossiers in `data/records/`
+- Tables under `data/`
+- Geometry files in `data/manual/*.geojson` and `data/processed/*.geojson`, except the OpenStreetMap-derived shapes below
+- Machine-readable outputs under `api/v1/`
+
+## Shapes Derived From OpenStreetMap (ODbL)
+
+Some geometry files trace or cross-reference OpenStreetMap data -- a building footprint, a street position, a name or address lookup. OpenStreetMap data is © OpenStreetMap contributors and available under the Open Database License 1.0 (ODbL), https://opendatacommons.org/licenses/odbl/1-0/. ODbL's share-alike term reaches a database produced from OpenStreetMap data, so any geometry file whose `digitized_from` or `source_doc_urls` cites OpenStreetMap is licensed under ODbL 1.0, not CC BY 4.0. `OSM-DERIVED.md`, alongside this file, lists exactly which geometry files that is as of the current publish, regenerated on every publish so the list never goes stale.
+
+Everything else -- dossiers, tables, non-OSM-derived geometry, and the machine-readable outputs under `api/v1/` -- stays CC BY 4.0.
+
+## Our Own Photographs
+
+Photographs credited "Pierre Rohel / Crane & Shore" were taken by Crane & Shore's founder and are available under CC BY 4.0: reuse them freely, commercially or not, with that credit and a link to the CC BY 4.0 license. See `docs/record-schema.md#our-own-photographs` for the full terms.
+
+## What's Not Covered
+
+Individual images under `data/manual/images/` carry their own separate licenses, noted on each image's own entry in its record's dossier (except our own photographs, above, which are CC BY 4.0). Figures reproduced from public records are governed by the terms applicable to those original public documents, not this license.
+
+## Attribution Requirement
+
+When using CC BY 4.0 record data, attribute it as: "Crane & Shore, craneandshore.org". When using ODbL-licensed geometry, attribute it as: "© OpenStreetMap contributors, ODbL 1.0" alongside the Crane & Shore attribution above.
+
+## Key License Terms
+
+Under CC BY 4.0, users may "reproduce and Share the Licensed Material, in whole or in part" and create adapted versions. The license is irrevocable, worldwide, and royalty-free. However, users must retain attribution information, copyright notices, and indicate any modifications made.
+
+Under ODbL 1.0, users may copy, distribute, use, produce works from and adapt the database, provided they attribute it, keep any adapted or derivative database open under ODbL (or a compatible share-alike license) if they distribute it, and keep it open if they redistribute the database itself.
+
+The material is offered "as-is" with no warranties. The licensor assumes no liability for damages resulting from use of the licensed material.

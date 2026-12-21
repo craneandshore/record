@@ -1,0 +1,188 @@
+{
+  "record_id": "ucsf_student_housing",
+  "names": [
+    "UCSF Student Housing"
+  ],
+  "summary": "A student and postdoctoral-scholar housing building, very likely the South Building of UCSF's four-building Mission Bay Block 20 housing complex (with Hearst Tower and the North and West buildings, per UCSF's housing page, which could not be checked in September 2026). The November 2002 UC Regents item anticipated full occupancy of the complex by October 2005; SFGate reported on May 31, 2009 (a publication date, not an opening date) that the Mission Bay campus \"now has four research buildings, a community center and four residential buildings\", without naming them; no source read states when it opened. OpenStreetMap tags this feature at 6 levels, fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings, so which of the four buildings it is remains uncertain.",
+  "summary_sources": [
+    "src-langan-housing",
+    "src-ucsf-housing",
+    "src-ucregents-2002-11-block20",
+    "src-osm-student-housing",
+    "src-sfgate-diller-2009"
+  ],
+  "milestones": [
+    {
+      "date": "2002-11-13",
+      "status": "planned",
+      "text": "UC Regents' Grounds and Buildings and Finance committees approve, and vote to present to the Board, a $112,816,000 budget and external financing for the Mission Bay Block 20 Housing and Retail Project -- one 15-story tower and three mid-rise buildings around a shared courtyard, 298,800 residential asf and 430 apartment units total -- with construction to begin June 2003 and full occupancy anticipated by October 2005",
+      "sources": [
+        "src-ucregents-2002-11-block20"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2009-05-31",
+      "date_kind": "published",
+      "status": "complete",
+      "text": "SFGate's May 31, 2009 article (a publication date, not an event date) says that with the opening of the Diller building 'the Mission Bay campus now has four research buildings, a community center and four residential buildings'. It does not name Block 20; reading those four residential buildings as the four-building Block 20 housing complex this building belongs to (one 15-story tower and three mid-rise buildings, per Langan) is an inference, and the complex is shown complete by May 2009 only on that basis. No source read gives the date it actually opened (the November 2002 Regents item had anticipated full occupancy by October 2005)",
+      "sources": [
+        "src-sfgate-diller-2009",
+        "src-ucregents-2002-11-block20"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "address",
+      "value": "Very likely 550 Gene Friend Way (the South Building), per UCSF's housing description; not certain",
+      "sources": [
+        "src-ucsf-housing",
+        "src-osm-student-housing"
+      ]
+    },
+    {
+      "key": "architect",
+      "value": "Sources differ (SOM with Fisher Friedman, or Verde Design)",
+      "sources": [
+        "src-arcca-dna",
+        "src-langan-housing"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "UCSF student, postdoctoral scholar and family housing",
+      "sources": [
+        "src-langan-housing",
+        "src-ucregents-2002-11-block20"
+      ]
+    },
+    {
+      "key": "complex",
+      "value": "One of four connected buildings (Hearst Tower; North, West, South Buildings): 298,800 sq ft for 750+ students, postdocs and families (Langan); shared at-grade courtyard",
+      "sources": [
+        "src-ucsf-housing",
+        "src-langan-housing"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22. The data.gov record names the publisher as USDA's Farm Production and Conservation Business Center (FPAC-BC); date 2024-05-20 from the NAIP ImageServer tile name m_3712213_se_10_060_20240520 (checked 2026-09-29).",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural; the Commons user page User:Firstcultural gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-langan-housing",
+      "title": "UCSF Mission Bay - Student Housing",
+      "publisher": "Langan (engineering firm, own material)",
+      "url": "https://www.langan.com/portfolio/ucsf-mission-bay-student-housing",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-ucsf-housing",
+      "title": "Mission Bay Housing",
+      "publisher": "UCSF Campus Life Services (own material)",
+      "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-housing",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-arcca-dna",
+      "title": "UC San Francisco: The DNA of a Campus",
+      "publisher": "arcCA Digest (architecture press), naming SOM with Fisher Friedman as the student apartment complex architect",
+      "url": "https://arccadigest.org/uc-san-francisco-dna-campus/",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-osm-student-housing",
+      "title": "UCSF Student Housing (OpenStreetMap way 255649621)",
+      "publisher": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/255649621",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-ucregents-2002-11-block20",
+      "title": "Amendment of the Budget for Capital Improvements and the Capital Improvement Program and Approval of External Financing for Mission Bay Block 20 Housing and Retail Project, San Francisco Campus (Committee on Grounds and Buildings / Committee on Finance, joint meeting, November 13, 2002)",
+      "publisher": "The Regents of the University of California",
+      "date": "2002-11",
+      "url": "https://regents.universityofcalifornia.edu/minutes/2002/gbf1102.pdf",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-sfgate-diller-2009",
+      "title": "$135 million UCSF cancer research site to open",
+      "publisher": "SFGate",
+      "date": "2009-05-31",
+      "url": "https://www.sfgate.com/health/article/135-million-UCSF-cancer-research-site-to-open-3229463.php",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "open_questions": [
+    "Which specific one of the complex's four buildings this record's geometry represents is not fully confirmed -- OpenStreetMap tags it only generically as 'UCSF Student Housing', and 'South Building at 550 Gene Friend Way' is an inference from UCSF's own housing description, not a direct address match. OpenStreetMap's tag of 6 levels (height 21 m) for this feature is also lower than Langan's 7 to 10 stories for the three mid-rise buildings, a difference no source read explains.",
+    "Could not confirm whether all four housing buildings opened in exactly the same month, or whether some phased in slightly later than others.",
+    "No openly licensed image was found; none is hosted here.",
+    "Images: no plan drawing, elevation or openly-licensed photograph was found for this building specifically. Searched: UCSF Real Estate's Mission Bay campus-site and LRDP pages (realestate.ucsf.edu, which could not be checked); the UCSF 2014 LRDP EIR's CEQAnet filing (SCH 2013092047, whose pre-2016 attachments aren't hosted on CEQAnet itself); a May 2000 Regents Committee on Grounds and Buildings design-approval item for an early Mission Bay building (text-only, no figures); the 2008 \"UCSF Mission Bay Planning Principles\" appendix (a citywide-scale community map, no individual buildings labeled); and a UCSF wayfinding campus map (not an adopted plan, EIR or permit filing, so not eligible as public-record even though found). Not pursued further; the record's own project sources above remain the citation for the building's history. The same September 2008 Regents presentation (used for Byers Hall, Genentech Hall, Rock Hall and Rutter Center) includes one more photo on its \"Architectural Context\" slide labeled only \"Housing,\" showing what looks like more than one building together; it wasn't used here because it can't be confidently attributed to this specific one.",
+    "The November 2002 Regents item covers the whole Block 20 project (one tower plus three mid-rise buildings) rather than naming this building individually; identification of this record as one of the three mid-rise buildings follows from this record's own address entry, not a direct name match in the Regents record.",
+    "As of 2026-09-23, no cost figure specific to this building alone (versus the whole four-building Block 20 project) has been found. The only figure found anywhere is the November 2002 Regents item's own $112,816,000 project budget, which the Regents item itself states as a whole-project total covering Hearst Tower and all three mid-rise buildings together -- no source breaks it down per building, so no figure is added to this record's own costs; a whole-project figure belongs with the wider site or phase, not this one building.",
+    "As of 2026-09-29, no source read states when the building actually opened; the 2005 opening earlier shown had only a housing page that could not be checked and Langan, which gives no date. The milestone now carries the October 2005 full occupancy anticipated by the November 2002 Regents item, marked expected. 'Student and faculty' was changed to 'student, postdoctoral scholar and family' housing because Langan and the Regents item say so and no readable source mentions faculty.",
+    "Corrected 2026-10-06 (accuracy audit, October 2026): the October 2005 'full occupancy anticipated' milestone was shown as an expected completion although its date passed two decades ago and no source confirms it. The completion milestone now rests on SFGate's May 31, 2009 report that the campus had four residential buildings, which bounds the opening but does not date it; the actual opening date is still unconfirmed (a July 2005 UCSF news item, 'Community Center, Housing Complex Nearly Complete', could not be read). The approval milestone no longer names individual buildings, because the Regents item names none.",
+    "Architect: arcCA Digest (UC San Francisco: The DNA of a Campus) names SOM with Fisher Friedman as architects of the student apartment complex, and Langan's project page lists 'Architect Verde Design, Inc.' (Langan's own service there is geotechnical). No source read explains the difference, for example different roles or phases, so neither is shown as the architect.",
+    "Architect: arcCA Digest's 'SOM with Fisher Friedman' credit is for a 760-bed student apartment complex."
+  ],
+  "last_verified": "2026-09-21",
+  "site_cost_refs": [
+    "mission-bay-block20-housing-2002"
+  ]
+}

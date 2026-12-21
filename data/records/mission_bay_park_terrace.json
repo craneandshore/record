@@ -1,0 +1,86 @@
+{
+  "record_id": "mission_bay_park_terrace",
+  "names": [
+    "Park Terrace"
+  ],
+  "summary": "Park Terrace, an apartment building at 325 Berry St.",
+  "summary_sources": [
+    "src-osm-park-terrace"
+  ],
+  "milestones": [
+    {
+      "date": "2007-10-10",
+      "text": "Construction permit completed: DBI recorded new-construction permit 200504180213 (7 stories, 110 dwelling units, 325 Berry St) as completed on this date. A permit's completion date is not an opening date.",
+      "sources": [
+        "src-dbi-permit-200504180213"
+      ],
+      "status": "complete",
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "address",
+      "value": "325 Berry St",
+      "sources": [
+        "src-datasf-address-2026-10-17"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_102231.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102231.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "The full facade seen across a lawn under a clear sky, the whole building in frame."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260924_094414.jpg",
+      "kind": "now",
+      "taken": "2026-09-24",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260924_094414.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-24; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "A corner view of the brick-toned and white facade from the paved walkway."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-osm-park-terrace",
+      "title": "OpenStreetMap way 46264112 (325 Berry Street, building=apartments)",
+      "publisher": "OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/way/46264112",
+      "accessed": "2026-09-27"
+    },
+    {
+      "id": "src-dbi-permit-200504180213",
+      "title": "DBI building permit 200504180213 (new construction, 325 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200504180213",
+      "accessed": "2026-10-10"
+    },
+    {
+      "id": "src-datasf-address-2026-10-17",
+      "title": "DataSF Parcels - Active and Retired (Assessor): lot 8707009, active, address range 325 Berry St",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8707009",
+      "accessed": "2026-10-17"
+    }
+  ],
+  "open_questions": [
+    "Crane & Shore's own field photos are shown on this record. Its summary is limited to what its cited source was re-read to confirm on 2026-09-27; fuller details shown in this record's map notes (developer, architect, unit count, year built) were left out where that source didn't state them. Not yet researched: no milestones, costs or facts.",
+    "DBI files the permit under block 8707, lot 001. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+  ],
+  "last_verified": "2026-10-10"
+}

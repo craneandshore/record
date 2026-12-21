@@ -1,0 +1,231 @@
+{
+  "record_id": "pier70_irish_hill_playground",
+  "names": [
+    "Irish Hill Playground",
+    "Irish Hill Corner Plaza",
+    "Irish Hill Park"
+  ],
+  "summary": "The roughly two-acre courtyard park beside the Irish Hill remnant, bounded by Parcels C1, C2, PKS, HDY1/2 and HDY3 (D4D Section 3.12), with the smaller Irish Hill Corner Plaza at Illinois and 22nd Streets (Section 3.11) as its gateway. The 2017 DDA lets the City ask the Hoedown Yard developer to build 'Irish Hill Park' with special-tax proceeds; no source found reports it built, and the Port's August 2026 report (Item 11A) still describes the Hoedown Yard as owned by PG&E.",
+  "summary_sources": [
+    "src-d4d",
+    "src-port-9b-2017",
+    "src-port-11a-2026"
+  ],
+  "milestones": [
+    {
+      "date": "2013-07",
+      "text": "Port fact sheet describes Irish Hill, a 1.5-acre landform, as planned open space, with two development sites beside it to be rezoned with the Waterfront Site",
+      "sources": [
+        "src-hpc-2013"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2017-09-26",
+      "text": "DDA terms approved: the City may ask the Hoedown Yard developer to build Irish Hill Park, with costs paid from special taxes on the Hoedown Yard parcels and the Port's share of tax increment from the 28-Acre Site and Parcel K North; the Port's financing plan also commits its tax-increment share to Irish Hill Park if Hoedown Yard CFD funding falls short",
+      "sources": [
+        "src-port-9b-2017",
+        "src-port-minutes-2017-09-26"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017-08-24",
+      "status": "planned",
+      "text": "SF Planning Commission adopts the Pier 70 Special Use District Design for Development (D4D) by Resolution No. 19980; the Port Commission's Item 9B staff report from the same period (approvals adopted Sept 26, 2017) names an 'Irish Hill playground' among the Pier 70 Mixed-Use Project's 9 acres of new open space",
+      "sources": [
+        "src-port-9b-2017",
+        "src-port-minutes-2017-09-26"
+      ],
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "d4d_sections",
+      "value": "D4D Figure 3.4.1: 3.12 Irish Hill Playground (zone 8), 3.11 Irish Hill Corner Plaza (zone 7); remnant itself: Section 3.2 'Historic Landscape'",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "area_acres",
+      "value": "approximately 2.0 for the playground (D4D Section 3.4); Irish Hill landform about 1.5 acres (2013 Port fact sheet)",
+      "sources": [
+        "src-d4d",
+        "src-hpc-2013"
+      ]
+    },
+    {
+      "key": "playground_components",
+      "value": "D4D guidelines (not requirements): at least 10,000 sq ft, two accessible entries, picnic grove, seating area, viewing terrace, optional dog run, restrooms considered",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "corner_plaza_components",
+      "value": "Entry plaza at least 40 ft wide along 22nd and Illinois and 2,000 sq ft (S3.11.1), with interpretive elements, a seating terrace and playground passage",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "irish_hill_history",
+      "value": "The remnant survived the leveling of Irish Hill for the shipyard (2014 NRHP nomination)",
+      "sources": [
+        "src-nrhp-2014"
+      ]
+    },
+    {
+      "key": "bounding_parcels",
+      "value": "C1, C2, PKS, HDY1/2 and HDY3",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "delivery",
+      "value": "'Port or Hoedown Yard Vertical Developer obligation, at Port's discretion' (Port Item 9B); not the master developer's obligation",
+      "sources": [
+        "src-port-9b-2017"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/pier70/wikimedia_irish_hill_remains_2018.jpg",
+      "kind": "before",
+      "taken": "2018-09-14",
+      "credit": "Pi.1415926535, \"Remains of Irish Hill on Potrero Point, September 2018\", via Wikimedia Commons; CC BY-SA 3.0; downscaled to 1600 px",
+      "license": "cc-by-sa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Remains_of_Irish_Hill_on_Potrero_Point,_September_2018.JPG",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Remains_of_Irish_Hill_on_Potrero_Point,_September_2018.JPG",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY-SA 3.0, credited 'Own work' by Pi.1415926535. Read 2026-09-19.",
+      "caption": "The surviving serpentine rock outcrop of Irish Hill, before the planned playground; no construction start is dated yet for this record."
+    },
+    {
+      "path": "data/manual/images/pier70_d4d_fig_3_4_1_open_space_zones.jpg",
+      "kind": "document",
+      "taken": "2022-04-26",
+      "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 3.4.1 'Overview of Public Spaces', p.52",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "positioning",
+      "appeal": 2,
+      "appeal_note": "An overview key plan of the whole open-space network with small numbered call-outs and a column of body text -- the diagram itself is too small and busy to carry a card."
+    },
+    {
+      "path": "data/manual/images/pier70_d4d_fig_3_12_1_irish_hill_playground.jpg",
+      "kind": "document",
+      "taken": "2022-04-26",
+      "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 3.12.1 'Illustrative Irish Hill Playground Plan', p.76 (the figure carries no author credit; the D4D's project team is listed on its credits page)",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "illustrative",
+      "appeal": 3,
+      "appeal_note": "A colorful illustrative playground plan with labelled zones (playground, picnic grove, seating), though the crop again carries the full page's body text."
+    },
+    {
+      "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+      "kind": "rendering",
+      "scope": "site",
+      "taken": "2022-04-26",
+      "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022), Figure 1.1.2, p.5",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "A Port of San Francisco / SF Planning planning document (the Pier 70 Special Use District Design for Development), approved by the Planning Commission on Aug 24, 2017 (Resolution 19980, per Port Item 9B) and published by the Port at its own domain; treated as a public-record planning document. Read 2026-09-22.",
+      "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+      "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+      "focus": [
+        0.2,
+        0.28,
+        0.45,
+        0.45
+      ],
+      "appeal": 5,
+      "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-d4d",
+      "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+      "publisher": "Port of San Francisco / SF Planning (planning document; project team SITELAB urban studio)",
+      "url": "https://www.sfport.com/media/8123/download?inline=",
+      "accessed": "2026-09-17",
+      "date": "2022-04-26",
+      "note": "292-page PDF. Figure 6.4.2 (p.155) gives per-parcel height maxima; Sections 3.4-3.13 the open-space zones; S6.6.1 the historic buildings to be rehabilitated.",
+      "overview": true
+    },
+    {
+      "id": "src-hpc-2013",
+      "title": "Informational presentation to the Historic Preservation Commission on the proposed rehabilitation of the Pier 70 20th Street Historic Buildings (case 2013.1168E), with the Port's July 2013 'Pier 70: From Plan to Projects' fact sheet",
+      "publisher": "Port of San Francisco / SF Planning",
+      "url": "https://default.sfplanning.org/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1168E.pdf",
+      "accessed": "2026-09-17",
+      "date": "2013-11-26",
+      "overview": true
+    },
+    {
+      "id": "src-nrhp-2014",
+      "title": "Union Iron Works Historic District, National Register of Historic Places registration form (NRIS 14000150, listed April 17, 2014)",
+      "publisher": "National Park Service / California Office of Historic Preservation (nomination prepared for the Port of San Francisco by Carey & Co.)",
+      "url": "https://npgallery.nps.gov/GetAsset/99f11ae6-3834-4f99-840a-0e8a097398e6",
+      "accessed": "2026-09-17",
+      "date": "2014-04-17"
+    },
+    {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-29",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan. It is a pre-meeting staff report, so it does not itself show that the resolutions were adopted; the Port Commission minutes of Sept 26, 2017 (src-port-minutes-2017-09-26) do.",
+      "overview": true
+    },
+    {
+      "id": "src-port-minutes-2017-09-26",
+      "title": "Port Commission minutes, September 26, 2017 (Item 9B, Resolution Nos. 17-43 to 17-52)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "url": "https://www.sfport.com/media/2994/download?inline",
+      "accessed": "2026-10-12",
+      "date": "2017-09-26"
+    }
+  ],
+  "details": [
+    {"text": "Irish Hill Playground components: these are D4D Section 3.12 guidelines, worded 'should' or 'encouraged', not requirements. The playground 'should serve all age groups', 'should be a minimum of 10,000 square-feet in size' (G3.12.1) and 'should have a minimum of two universally accessible entries: one from Illinois Street and another from 22nd Street'; a picnic grove is 'encouraged to maintain a minimum width of 50 feet' (G3.12.2); a seating area 'should be a minimum of 15 feet in width' (G3.12.3), encouraged along the north edge of HDY1/2; a viewing terrace west of the Irish Hill remnant; a small dog park or run 'may be incorporated'; and the playground 'should consider provision of public restrooms'.", "sources": ["src-d4d"]},
+    {"text": "Irish Hill Corner Plaza details: the interpretive elements are to cover Irish Hill's history, and plantings, lighting, trees and other vertical elements are encouraged to be located strategically to minimize obstructions to the view of the peak of the Irish Hill remnant (G3.11.1).", "sources": ["src-d4d"]},
+    {"text": "Irish Hill history: the 2014 NRHP nomination says Building 12 was constructed 'on newly leveled ground where most of Irish Hill once stood' and that Building 2's land 'was formerly occupied by a portion of Irish Hill'.", "sources": ["src-nrhp-2014"]},
+    {"text": "Who builds Irish Hill Park: under the 2017 DDA terms it may be built by the Hoedown Yard developer at the City's request; Port Item 9B lists Irish Hill Park as a 'Port or Hoedown Yard Vertical Developer obligation, at Port's discretion' and among the Port improvements outside the 28-Acre Site, not as the master developer's park obligation.", "sources": ["src-port-9b-2017"]}
+  ],
+  "open_questions": [
+    "No design approval, construction contract or completion for the playground or corner plaza was found. Under the 2017 DDA terms the City may ask the Hoedown Yard developer to build Irish Hill Park (see the delivery fact above); the Port's August 2026 Item 11A (p.2) still describes the Hoedown Yard as 'approximately 3 acres owned by PG&E', and no source read says whether the City has exercised its option to buy it. Parcel K South, which borders the playground, sits inside the Phase 2B outline of the Port's proposed phasing plan (Exhibit A), and Item 11A (p.3) says the funding sources for the affordable-housing parcels are 'currently unavailable as market-rate development has yet to occur'.",
+    "How much of Irish Hill was quarried, when, and by whom is not stated in the retrieved primary sources beyond the NRHP nomination's site descriptions; the map notes' 'quarried away in the early 20th century' summary is unsourced here.",
+    "This record combines two D4D zones (3.11 and 3.12) into one geometry, per the shape's accuracy caveat.",
+    "No basis for an expected-completion date was found: the 2017 DDA's Schedule of Performance ties Irish Hill Park's outside date to 1-1.5 years after the last temporary certificate of occupancy for HDY1 or HDY2 ('a Port or Hoedown Yard Vertical Developer obligation, at Port's discretion,' Port Commission Item 9B, Sept 22, 2017, Table A, p.8), but the Hoedown Yard itself is outside the 28-Acre Project and has no reported schedule (see the HDY1/2 and HDY3 records), so no window can be dated here."
+  ],
+  "last_verified": "2026-09-20",
+  "site_cost_refs": [
+    "pier70-hdy-cfd-annual-2017",
+    "pier70-wide-facilities-estimate-2017"
+  ]
+}

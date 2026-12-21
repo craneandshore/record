@@ -1,0 +1,250 @@
+{
+  "record_id": "ucsf_bayfront_medical_building",
+  "names": [
+    "UCSF Bayfront Medical Building"
+  ],
+  "summary": "520 Illinois Street (per Commercial Property Executive), a five-story clinical building (Stantec design; Clark Construction leading the integrated project delivery team; floor-area figures differ between sources, see open questions) on UCSF's Block 34, at the corner of 3rd and Mariposa Streets -- Crane & Shore identifies this as the north portion of what it had tracked as one combined \"block 34\" area, split 2026-09-22 along a visible roofline seam from the Illinois Street Garage immediately south of it; per SF YIMBY the clinical building and the garage are both part of UCSF's development of Block 34.",
+  "summary_sources": [
+    "src-ucsf-real-estate-bayfront",
+    "src-sfyimby-block34-2021",
+    "src-cpe-bayfront-2024",
+    "src-clark-groundbreaking-2021"
+  ],
+  "milestones": [
+    {
+      "date": "2020-05",
+      "text": "UC Regents' Finance and Capital Strategies Committee's May 19, 2020 open-session agenda lists for action preliminary-plans and working-drawings funding and scope for the Block 34 parking garage and preliminary-plans funding for the Block 34 clinical building; the outcome is not shown by a source read",
+      "sources": [
+        "src-regents-2020-05-fin-agenda"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2021-09",
+      "text": "Construction of the Block 34 clinical building begins: Clark announces on September 23, 2021 that it has broken ground (SF YIMBY reported on October 2, 2021 that crews had started)",
+      "sources": [
+        "src-clark-groundbreaking-2021",
+        "src-sfyimby-block34-2021"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2024-08",
+      "status": "complete",
+      "text": "UCSF Health Bayfront Medical Building opens to patients in August 2024. Hospital Management's article of August 26, 2024, written the day before, says the building is \"due to start receiving patients on 27 August\" (a scheduled date, not a confirmed one). Healthcare Facilities Today (August 29, 2024) writes \"UCSF is celebrating the opening of the UCSF Health Bayfront Medical Building\", and Stantec's release (September 17, 2024) writes \"Recently, the UCSF Bayfront Medical Building opened its doors\"; neither gives the opening day, so only the month is shown",
+      "sources": [
+        "src-hm-bayfront-2024",
+        "src-hft-bayfront-2024",
+        "src-stantec-bayfront-2024"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 228000000,
+      "what": "\"The project's development costs amounted to $228 million,\" per Commercial Property Executive's coverage of the Bayfront Medical Building's opening (which attributes it to the San Francisco Chronicle); the article does not say whether the figure includes the adjoining nine-level, 500-space Illinois Street Garage it describes in the same piece",
+      "date": "2024-08",
+      "kind": "development",
+      "scope": "record",
+      "approximate": true,
+      "sources": [
+        "src-cpe-bayfront-2024"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "key": "architect",
+      "value": "Stantec (architecture, per Stantec); Clark Construction (construction manager at risk, leading the integrated project delivery team with Stantec, per Clark's project page and 2021 release)",
+      "sources": [
+        "src-stantec-bayfront-2024",
+        "src-clark-groundbreaking-2021",
+        "src-clark-project-bayfront",
+        "src-sfyimby-block34-2021"
+      ]
+    },
+    {
+      "key": "stories",
+      "value": "5 (Clark: \"The five-story clinical building\"; Stantec: \"a five-story clinic\")",
+      "sources": [
+        "src-clark-groundbreaking-2021",
+        "src-stantec-bayfront-2024"
+      ]
+    },
+    {
+      "key": "address",
+      "value": "520 Illinois St",
+      "sources": [
+        "src-datasf-address-2026-10-17"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, aerial view, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the uploader Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ucsf-real-estate-bayfront",
+      "title": "Bayfront Medical Building and Illinois Street Garage (project page: Bayfront Medical Building, 520 Illinois St, five stories, opened as part of UCSF's Block 34 project)",
+      "publisher": "UCSF Real Estate",
+      "url": "https://realestate.ucsf.edu/projects/bayfront-medical-building-and-illinois-street-garage",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-sfyimby-block34-2021",
+      "title": "Construction Starts for UCSF Clinical Building at Block 34, Mission Bay, San Francisco",
+      "publisher": "San Francisco YIMBY",
+      "date": "2021-10",
+      "url": "https://sfyimby.com/2021/10/construction-starts-for-ucsf-clinical-building-at-block-34-mission-bay-san-francisco.html",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-stantec-bayfront-2024",
+      "title": "Stantec-designed UCSF Bayfront Medical Building opens on growing Mission Bay campus",
+      "publisher": "Stantec",
+      "date": "2024-09-17",
+      "url": "https://www.stantec.com/en/news/2024/stantec-designed-ucsf-bayfront-medical-building-opens-mission-bay-campus",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-regents-2020-05-block34",
+      "title": "Notice of Regents Meeting, May 19-21, 2020",
+      "publisher": "Regents of the University of California",
+      "date": "2020-05",
+      "url": "https://regents.universityofcalifornia.edu/meetings/agendas/may20.html",
+      "accessed": "2026-09-22"
+    },
+    {
+      "id": "src-cpe-bayfront-2024",
+      "title": "UCSF Opens $228M Health-Care Facility (the page could not be read when this was checked on 2026-10-12)",
+      "publisher": "Commercial Property Executive (commercialsearch.com)",
+      "date": "2024",
+      "url": "https://www.commercialsearch.com/news/ucsf-opens-228m-health-care-facility/",
+      "accessed": "2026-09-22"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-clark-groundbreaking-2021",
+      "title": "Clark Breaks Ground on UCSF's New Clinical Building in Mission Bay (\"Clark started construction on the garage portion of the development in April 2021\")",
+      "publisher": "Clark Construction Group (general contractor's own press release)",
+      "date": "2021-09-23",
+      "url": "https://www.clarkconstruction.com/news/clark-breaks-ground-ucsfs-new-clinical-building-mission-bay",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-regents-2020-05-fin-agenda",
+      "title": "Notice of Meeting, Finance and Capital Strategies Committee, May 19, 2020 -- open-session agenda items F3 \"Preliminary Plans and Working Drawings Funding and Scope, Mission Bay East Campus Phase 2 (Block 34) Parking Garage\" and F4 \"Preliminary Plans Funding, Mission Bay East Campus Phase 2 (Block 34) Clinical Building\"",
+      "publisher": "Regents of the University of California",
+      "date": "2020-05-19",
+      "url": "https://regents.universityofcalifornia.edu/regmeet/may20/fin-5.19.pdf",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-ucsf-cac-2025-06",
+      "title": "UCSF Mission Bay Development Overview, Mission Bay CAC Meeting, June 12, 2025 (Item 2, p.3 map updated December 2024)",
+      "publisher": "UCSF, via OCII",
+      "date": "2025-06-12",
+      "url": "https://sfocii.org/sites/default/files/2025-06/Item%202%20-%20UCSF%20Mission%20Bay%20Development%20Overview.pdf",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-hm-bayfront-2024",
+      "title": "UCSF launches Mission Bay healthcare building (published August 26, 2024: \"due to start receiving patients on 27 August\")",
+      "publisher": "Hospital Management (hospitalmanagement.net)",
+      "date": "2024-08-26",
+      "url": "https://www.hospitalmanagement.net/news/ucsf-launches-mission-bay-building/",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-hft-bayfront-2024",
+      "title": "UCSF Health Opens Bayfront Medical Building (\"UCSF is celebrating the opening of the UCSF Health Bayfront Medical Building\")",
+      "publisher": "Healthcare Facilities Today",
+      "date": "2024-08-29",
+      "url": "https://healthcarefacilitiestoday.com/posts/UCSF-Health-Opens-Bayfront-Medical-Building--29713",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-clark-project-bayfront",
+      "title": "UCSF Bayfront Medical Building at Mission Bay (project page: \"Delivery Method Construction Manager at Risk\"; \"The 190,000-square-foot clinical building\")",
+      "publisher": "Clark Construction",
+      "url": "https://www.clarkconstruction.com/our-work/projects/ucsf-bayfront-medical-building-mission-bay",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-gb-block34",
+      "title": "UCSF Mission Bay Medical Office Building and Parking Garage at Block 34 (\"a $210M, 190,000sf clinical building\"; \"a $32M, 500-stall parking garage\"; \"Cost: $242 million\")",
+      "publisher": "Guttmann & Blaevoet (engineering firm)",
+      "url": "https://www.gb-eng.com/projects/detail/578",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-datasf-address-2026-10-17",
+      "title": "DataSF Addresses (EAS): 520 Illinois St (address ID 869728); the City's address point falls inside this record's outline",
+      "publisher": "City and County of San Francisco (DataSF)",
+      "url": "https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=869728",
+      "accessed": "2026-10-17"
+    }
+  ],
+  "open_questions": [
+    "2026-09-22, corroborating data point: DataSF business registrations whose point-location falls inside this record's shape list '520 Illinois St # D2317' and '520 Illinois St # D1200' as their address -- matching the 520 Illinois St address already sourced from UCSF Real Estate's own project page, not contradicting it. That match is by location only and was not individually confirmed, so this is logged as corroboration, not an independent primary source.",
+    "SPLIT 2026-09-22: this record was previously a single OCII plan block 34 record (a probable, geographically-inferred identity for the WHOLE of a mapped area that also included the Illinois Street Garage to its south). This was corrected: UCSF built three real structures where the OCII plan showed two, and Bayfront Medical Building is only the north piece of that area (the Illinois Street Garage record covers the south piece). The split follows a visible satellite roofline seam, not a surveyed or permitted lot line, and its exact boundary should be treated as indicative rather than authoritative.",
+    "Floor-area figures disagree and none is shown as this building's size. SF YIMBY (October 2, 2021): \"The structure will span 182,800 square feet of floor area.\" Healthcare Facilities Today (August 29, 2024): \"The five-story, all-electric, 181,000-square-foot building\". Stantec (September 17, 2024): \"the clinic's 183,000 square feet\". Clark's project page: \"The 190,000-square-foot clinical building\". Guttmann & Blaevoet: \"Clinical Building: 190,000 SF\". Some figures are pre-construction plans and some were written after opening, and the sources do not say what each measures. A total project cost of about $335.8 million for the clinical building and garage together was cited in an earlier version of this record with no named source; it could not be traced to one, so it is not shown. Other figures found: Guttmann & Blaevoet gives \"a $210M, 190,000sf clinical building\" and \"a $32M, 500-stall parking garage\" (\"Cost: $242 million\"), and Commercial Property Executive's $228 million (see costs) is attributed to the San Francisco Chronicle; they disagree, and none is a UCSF or Regents document.",
+    "As of 2026-10-12, UCSF Real Estate's project page could not be read (access refused). Stantec's news release (September 17, 2024) and Clark's project page and 2021 release are readable and support the story count, the architect and the construction team; the 520 Illinois St address rests on Commercial Property Executive (unreadable on re-read) and on DBI permit M1227947, which lists \"520 illinois street and 590 illinois street\" for UCSF block 8725, lot 001. The Regents outcome for the May 2020 Block 34 items was not found (only the committee agenda was read). The construction start is Clark's September 2021 groundbreaking announcement; CPE and Clark say the garage began earlier (April 2021). UCSF's Department of Ophthalmology directions page gives \"a UCSF parking structure at 590 Illinois Street (same block as our 490 Illinois Street clinic building)\", and the DBI permit lists 590 Illinois Street beside 520 without saying which building is which; SF YIMBY puts the garage at 499 Illinois Street. Whether CPE's $228 million includes the garage is not stated.",
+    "Update 2026-10-12: the opening is confirmed by sources written after it, but none read names the opening day. Hospital Management (August 26, 2024) says the building was \"due to start receiving patients on 27 August\" (a scheduled date, published the day before); Healthcare Facilities Today (August 29, 2024) and Stantec (September 17, 2024) report it open without giving the day; Commercial Property Executive's opening coverage (commercialsearch.com), UCSF Real Estate's project page and UCSF's news site refused access. The opening is therefore shown at month level. The $228 million figure and the garage \"came online in 2023\" statement also come from the Commercial Property Executive page, which could not be re-read. SF YIMBY (February 8, 2023) had said the building was \"expected to open later this year\"; the sources do not say when the opening date moved."
+  ],
+  "last_verified": "2026-10-12"
+}

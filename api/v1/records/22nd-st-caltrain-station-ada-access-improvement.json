@@ -1,0 +1,508 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "22nd_st_caltrain_ada",
+  "slug": "22nd-st-caltrain-station-ada-access-improvement",
+  "name": "22nd St Caltrain Station ADA Access Improvement",
+  "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+  "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json",
+  "names": [
+   "22nd Street Caltrain Station ADA Access Improvement"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/"
+  },
+  "status": "planned",
+  "status_label": "Planned",
+  "use": "transit",
+  "relation": "adjacent",
+  "adjacent_to": "pier-70",
+  "distance_note": "The existing 22nd St Caltrain station (Pennsylvania Ave/Indiana St, Dogpatch) sits roughly 400-450m from both Pier 70's and Potrero Power Station's tracked boundaries -- grouped here under Pier 70 as the closer, better-established Dogpatch association.",
+  "how_to_comment": [
+   {
+    "channel": "SFCTA Board and committee meeting calendar",
+    "detail": "Prop L funding actions for this project",
+    "url": "https://www.sfcta.org/events"
+   },
+   {
+    "channel": "Peninsula Corridor Joint Powers Board (Caltrain) meeting calendar",
+    "detail": "Project sponsor",
+    "url": "https://www.caltrain.com/board-of-directors/meetings"
+   }
+  ],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "An accessibility retrofit of the existing, below-grade 22nd Street Caltrain station -- the only regular-service Caltrain station without wheelchair access. The project adds ramps to both platforms plus wayfinding and safety improvements. The design phase is funded and scheduled, not shown as started: the SFCTA Board approved $1.3 million for it in April 2026 and Caltrain expects to complete design by summer 2027. Sources disagree on when the station would open for use: June 2029 (SFCTA's April 2026 post and presentation), December 2029 (the project description in SFCTA's April 14 packet) and \"the end of 2029\" (The Voice of San Francisco, October 2026), all subject to funding. In September 2026 the Federal Transit Administration announced a $14.1 million All Stations Accessibility Program award to Caltrain's board for the station (Trains.com, September 16, 2026). Sponsored by the Peninsula Corridor Joint Powers Board (Caltrain) with SFCTA (Prop L) and FTA funding.",
+  "summary_sources": [
+   "src-sfcta-blog-2026-04",
+   "src-sfcta-boardpacket-2026-04",
+   "src-trains-2026-09",
+   "src-voicesf-2026-10"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "APPROXIMATE -- a coarse placeholder box (60 m by 80 m) under the I-280 viaduct just south of 22nd St, where the owner places the existing below-grade station; not a traced footprint of the platforms or the planned ramps themselves (one ~305ft ramp on the northbound platform, one ~465ft ramp on the southbound platform, per the project's own design description). The platforms are hidden from aerial imagery by the freeway above, so the box's size and exact position are not measured. The box is not clipped against the I-280 street lines: the station is below grade, beneath the viaduct, so the freeway's own footprint is not a reason to cut it.",
+    "digitized_from": "The owner's direction (2026-10-13): the existing station sits under the I-280 viaduct, south of 22nd St. Placement is a coarse locational box in that spot, built from DataSF's official street centerlines: 60 m across (centred on the I-280 corridor between its two carriageway centerlines), running 80 m south from the 22nd St curb line (6.8 m from its centerline). No Caltrain/Peninsula Corridor Joint Powers Board GIS shapefile or site-plan figure was available, and the platforms are hidden from aerial imagery by the elevated freeway, so its size is a placeholder, not a measurement. DataSF's Assessor layer has no lot of its own for the station's tracks (active rail right-of-way); about half of the box lies in active lot 4168011 (zoned Public), which no source read names as the station's lot.",
+    "why_no_real_parcel": "The station's tracks and platforms are active Caltrain rail right-of-way with no lot of their own in the Assessor layer, the same situation as the existing 4th & King Street Station (mapped in Crane & Shore's Mission Bay railyards record). About 51% of this placeholder box lies in active lot 4168011 (zoned Public, on the secured roll), a much larger lot of which the box covers 19%; no source read names that lot as the station, so it is not used as the outline.",
+    "regulatory_context": "The Caltrain 22nd Street Station is the railroad's only regular-service station that is not wheelchair accessible: its platforms sit about 25 ft below street level, reachable only by stairs. Sponsor: Peninsula Corridor Joint Powers Board (Caltrain); funded in part through SFCTA's Prop L. Total project cost per SFCTA's April 2026 Board Packet: $19,134,000 (Planning/Conceptual Engineering $734,000 already spent via Prop K; Design Engineering $1,300,000 via Prop L, approved by the SFCTA Board 2026-04-14 and given final approval 2026-04-28; Construction $17,100,000, an engineer's estimate at 30% design). The FTA's 'All Stations Accessibility Program' separately awarded the Peninsula Corridor Joint Powers Board $14.1 million for this project's ADA improvements, announced in September 2026 (the day is not given by the sources read) -- matching almost exactly the funding gap SFCTA's own April 2026 plan had left as 'Planned TBD'."
+   }
+  },
+  "centroid": {
+   "lon": -122.392438,
+   "lat": 37.757199
+  },
+  "facts": [
+   {
+    "key": "sponsor",
+    "value": "Peninsula Corridor Joint Powers Board (Caltrain), with funding from SFCTA (Prop L) and the FTA",
+    "sources": [
+     "src-sfcta-boardpacket-2026-04"
+    ]
+   },
+   {
+    "key": "scope",
+    "value": "One ramp per platform (northbound about 305 ft at 6.5% slope, southbound about 465 ft at 6.1%), plus tactile strips, lighting and signage",
+    "sources": [
+     "src-sfcta-boardpacket-2026-04"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 19134000,
+    "what": "Total project cost per SFCTA's April 2026 funding plan (Planning/Conceptual Engineering $734,000 already spent via Prop K; Design Engineering $1,300,000 via Prop L; Construction $17,100,000, an engineer's estimate at 30% design); SFCTA's April 14, 2026 board packet, allocation request form: \"Funding Plan for Entire Project Total: $16,147,000 [planned] $2,253,000 [programmed] $734,000 [allocated] $19,134,000\". An estimate at 30% design, not a contract amount",
+    "date": "2026-04",
+    "kind": "infrastructure",
+    "scope": "record",
+    "approximate": true,
+    "sources": [
+     "src-sfcta-boardpacket-2026-04"
+    ]
+   },
+   {
+    "amount_usd": 1300000,
+    "what": "Prop L design-phase allocation, approved by the SFCTA Board on April 14, 2026 and given final approval on April 28 (SFCTA, April 28, 2026)",
+    "date": "2026-04-14",
+    "kind": "public_investment",
+    "scope": "record",
+    "sources": [
+     "src-sfcta-blog-2026-04"
+    ]
+   },
+   {
+    "amount_usd": 14100000,
+    "what": "Federal Transit Administration All Stations Accessibility Program award announced for this project's ADA improvements (Peninsula Corridor Joint Powers Board); the announcement was in September 2026 (Trains.com, September 16: \"last week\"), and no grant agreement was read",
+    "date": "2026-09",
+    "kind": "public_investment",
+    "scope": "record",
+    "approximate": true,
+    "sources": [
+     "src-trains-2026-09",
+     "src-railwaysupply-2026-09",
+     "src-progressiverr-2026-09"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2024-02",
+    "date_label": "~Feb 2024",
+    "status": null,
+    "status_label": null,
+    "text": "Caltrain and SFCTA were applying for federal grant funding for the station's accessibility project, seeking about $9 million from the Federal Transit Administration (Green Caltrain, February 4, 2024: \"are applying for federal grant funding\"; \"seeking $9 million\"). The month is the date of that report; the source does not say when the effort began, and it refers to a 2021 study that came before.",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-greencaltrain-2024-02",
+      "title": "Caltrain and SFCTA Pursue Funding for 22nd Street Station Accessibility",
+      "publisher": "Green Caltrain",
+      "date": "2024-02-04",
+      "url": "https://www.greencaltrain.com/2024/02/caltrain-and-sfcta-pursue-funding-for-22nd-street-station-accessibility/",
+      "accessed": "2026-09-28"
+     }
+    ],
+    "source": "Green Caltrain, 2024-02-04",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-04-14",
+    "date_label": "Apr 14, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "SFCTA's Transportation Authority Board packet for its April 14, 2026 meeting recommends $1,300,000 in Prop L funds for the project's design phase, part of a total funding plan of $19,134,000 (Planning/Conceptual Engineering $734,000 already spent via Prop K; Design Engineering $1,300,000 via Prop L; Construction $17,100,000, an engineer's estimate at 30% design). The Board approved the allocation at that meeting (SFCTA, April 28, 2026: \"During the April 14 Transportation Authority Board meeting, board members approved $9.8 million in Prop L sales tax funds\").",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfcta-boardpacket-2026-04",
+      "title": "SFCTA Transportation Authority Board Packet, April 14, 2026 (Attachments 2, 3 and 5: 22nd St Station ADA project description, staff recommendation and funding plan)",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-14",
+      "url": "https://www.sfcta.org/sites/default/files/2026-04/SFCTA_Board_PACKET_2026-04-14.pdf",
+      "accessed": "2026-10-12",
+      "overview": true
+     },
+     {
+      "id": "src-sfcta-blog-2026-04",
+      "title": "$9.8 Million in Sales Tax Funds Approved to Support Downtown Revitalization, Caltrain Station ADA...",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-28",
+      "url": "https://www.sfcta.org/blogs/98-million-sales-tax-funds-approved-support-downtown-revitalization-caltrain-station-ada",
+      "accessed": "2026-10-06"
+     }
+    ],
+    "source": "San Francisco County Transportation Authority, 2026-04-14; San Francisco County Transportation Authority, 2026-04-28",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-04-28",
+    "date_label": "Apr 28, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "SFCTA Board gives final approval to the $1,300,000 Prop L design-phase allocation, first approved on April 14 (one of three projects sharing a combined $9.8M Prop L allocation, alongside the Powell St Improvement and the Mission Bay Ferry Landing). SFCTA's April 28 post: \"The Transportation Authority Board gave final approval at the April 28 meeting.\"",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfcta-blog-2026-04",
+      "title": "$9.8 Million in Sales Tax Funds Approved to Support Downtown Revitalization, Caltrain Station ADA...",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-28",
+      "url": "https://www.sfcta.org/blogs/98-million-sales-tax-funds-approved-support-downtown-revitalization-caltrain-station-ada",
+      "accessed": "2026-10-06"
+     }
+    ],
+    "source": "San Francisco County Transportation Authority, 2026-04-28",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-09",
+    "date_label": "~Sep 2026",
+    "status": null,
+    "status_label": null,
+    "text": "The Federal Transit Administration announces an All Stations Accessibility Program award of $14.1 million to the Peninsula Corridor Joint Powers Board for ADA improvements at the 22nd Street station (an announced date, not a grant agreement or construction start): Trains.com, published September 16, 2026, says the agency announced the awards \"last week\". Railway Supply (September 12, 2026) says the FTA published its selection list on September 10 and Progressive Railroading is dated September 11; the FTA's own announcement was not read. The amount is close to the funding gap SFCTA's April 2026 plan had left as \"Planned TBD\".",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-trains-2026-09",
+      "title": "FTA Awards $233 Million for Station Accessibility Projects",
+      "publisher": "Trains.com",
+      "date": "2026-09-16",
+      "url": "https://www.trains.com/pro/passenger/fta-awards-233-million-for-station-accessibility-projects/",
+      "accessed": "2026-09-28"
+     },
+     {
+      "id": "src-railwaysupply-2026-09",
+      "title": "All Stations Accessibility Program awards $233M after $686M offer",
+      "publisher": "Railway Supply",
+      "date": "2026-09-12",
+      "url": "https://www.railway.supply/all-stations-accessibility-program-awards-233m-after-686m-offer/",
+      "accessed": "2026-10-12"
+     },
+     {
+      "id": "src-progressiverr-2026-09",
+      "title": "FTA issues $233M for rail accessibility upgrades",
+      "publisher": "Progressive Railroading",
+      "date": "2026-09-11",
+      "url": "https://www.progressiverailroading.com/passenger_rail/news/FTA-issues-233M-for-rail-accessibility-upgrades--77733",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "Trains.com, 2026-09-16; Railway Supply, 2026-09-12; Progressive Railroading, 2026-09-11",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2027",
+    "date_label": "~2027",
+    "status": null,
+    "status_label": null,
+    "text": "Design (PS&E, Plans/Specifications/Estimate) targeted complete; Caltrain expects to complete the design phase by summer 2027 (SFCTA, April 28, 2026).",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-sfcta-blog-2026-04",
+      "title": "$9.8 Million in Sales Tax Funds Approved to Support Downtown Revitalization, Caltrain Station ADA...",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-28",
+      "url": "https://www.sfcta.org/blogs/98-million-sales-tax-funds-approved-support-downtown-revitalization-caltrain-station-ada",
+      "accessed": "2026-10-06"
+     },
+     {
+      "id": "src-sfcta-boardpacket-2026-04",
+      "title": "SFCTA Transportation Authority Board Packet, April 14, 2026 (Attachments 2, 3 and 5: 22nd St Station ADA project description, staff recommendation and funding plan)",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-14",
+      "url": "https://www.sfcta.org/sites/default/files/2026-04/SFCTA_Board_PACKET_2026-04-14.pdf",
+      "accessed": "2026-10-12",
+      "overview": true
+     }
+    ],
+    "source": "San Francisco County Transportation Authority, 2026-04-28; San Francisco County Transportation Authority, 2026-04-14",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2029",
+    "date_label": "~2029",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Expected, not scheduled: the project is expected to open for use in 2029, subject to funding. The month differs by source: June 2029 (SFCTA's April 28, 2026 post, \"seeking construction funding to implement the project by June 2029\", and the April 14 presentation, \"Open for use expected June 2029\"), December 2029 (SFCTA's April 14 packet, project description: \"have the project open for use by December 2029, subject to funding availability\"; its allocation form lists \"Open for Use\" in April-June 2029) and \"project completion by the end of 2029\" (The Voice of San Francisco, October 6, 2026). Construction was not yet funded in April 2026; the FTA announced a $14.1 million award in September 2026, but no source gives a construction schedule.",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-sfcta-blog-2026-04",
+      "title": "$9.8 Million in Sales Tax Funds Approved to Support Downtown Revitalization, Caltrain Station ADA...",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-28",
+      "url": "https://www.sfcta.org/blogs/98-million-sales-tax-funds-approved-support-downtown-revitalization-caltrain-station-ada",
+      "accessed": "2026-10-06"
+     },
+     {
+      "id": "src-sfcta-boardpacket-2026-04",
+      "title": "SFCTA Transportation Authority Board Packet, April 14, 2026 (Attachments 2, 3 and 5: 22nd St Station ADA project description, staff recommendation and funding plan)",
+      "publisher": "San Francisco County Transportation Authority",
+      "date": "2026-04-14",
+      "url": "https://www.sfcta.org/sites/default/files/2026-04/SFCTA_Board_PACKET_2026-04-14.pdf",
+      "accessed": "2026-10-12",
+      "overview": true
+     },
+     {
+      "id": "src-voicesf-2026-10",
+      "title": "Caltrain, Muni secure federal grants for accessibility upgrades",
+      "publisher": "The Voice of San Francisco",
+      "date": "2026-10-06",
+      "url": "https://thevoicesf.org/caltrain-muni-secure-federal-grants-for-accessibility-upgrades/",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "San Francisco County Transportation Authority, 2026-04-28; San Francisco County Transportation Authority, 2026-04-14; The Voice of San Francisco, 2026-10-06",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/pier70/wikimedia_22nd_street_station_2026.jpg",
+    "kind": "now",
+    "taken": "2026-01-31",
+    "credit": "4300streetcar, \"22nd Street Caltrain station from 22nd Street January 2026\", via Wikimedia Commons; CC BY 4.0; downscaled to 1600 px",
+    "license": "cc-by",
+    "source_url": "https://commons.wikimedia.org/wiki/File:22nd_Street_Caltrain_station_from_22nd_Street_January_2026.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:22nd_Street_Caltrain_station_from_22nd_Street_January_2026.jpg",
+    "license_note": "The file page's own license box reads CC BY 4.0 and its Author field reads 4300streetcar (the file's description: \"Looking south from the bridge carrying 22nd Street over the Caltrain tracks.\"). File page read 2026-10-25.",
+    "caption": "Looking south from the bridge carrying 22nd Street over the Caltrain tracks, January 2026",
+    "appeal": 3,
+    "appeal_note": "The sunken platforms, tracks and stairs under the freeway viaduct seen from the 22nd Street bridge -- shows the station the project would retrofit, in a busy but legible frame.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_22nd_street_station_2026.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record's placement under Pier 70 rather than Potrero Power Station reflects a roughly equal real-world distance (about 400-450m to each tracked boundary) plus the station's more established association with the Dogpatch/Pier 70 corridor in transit planning -- not a precise geometry test against a real station footprint (no Assessor parcel or site-plan figure exists to test against; the map shape is a coarse placeholder box; see its accuracy note).",
+   "No source says design work has begun or how far along it is. SFCTA's April 14, 2026 packet schedules design from April 2026 to September 2027 (\"Review 30% design and other documentation: 7/1/26 – 8/1/26\"; geotechnical report \"anticipated October 2026\") and gives \"Start Construction\" as April-June 2028, but that is a plan written before the work, and no source dated after the planned start reports progress.",
+   "When the station would open for use is given three ways: June 2029 (SFCTA's April 28, 2026 post and its April 14 presentation), December 2029 (the project description in SFCTA's April 14 packet) and the end of 2029 (The Voice of San Francisco, October 6, 2026). The packet's own allocation form lists \"Open for Use\" in April-June 2029 and \"Project Completion (means last eligible expenditure)\" in July-September 2029. All are subject to funding, which was not secured when the dates were written; the record shows 2029 only."
+  ],
+  "sources": [
+   {
+    "id": "src-sfcta-boardpacket-2026-04",
+    "title": "SFCTA Transportation Authority Board Packet, April 14, 2026 (Attachments 2, 3 and 5: 22nd St Station ADA project description, staff recommendation and funding plan)",
+    "publisher": "San Francisco County Transportation Authority",
+    "date": "2026-04-14",
+    "url": "https://www.sfcta.org/sites/default/files/2026-04/SFCTA_Board_PACKET_2026-04-14.pdf",
+    "accessed": "2026-10-12",
+    "overview": true
+   },
+   {
+    "id": "src-sfcta-blog-2026-04",
+    "title": "$9.8 Million in Sales Tax Funds Approved to Support Downtown Revitalization, Caltrain Station ADA...",
+    "publisher": "San Francisco County Transportation Authority",
+    "date": "2026-04-28",
+    "url": "https://www.sfcta.org/blogs/98-million-sales-tax-funds-approved-support-downtown-revitalization-caltrain-station-ada",
+    "accessed": "2026-10-06"
+   },
+   {
+    "id": "src-greencaltrain-2024-02",
+    "title": "Caltrain and SFCTA Pursue Funding for 22nd Street Station Accessibility",
+    "publisher": "Green Caltrain",
+    "date": "2024-02-04",
+    "url": "https://www.greencaltrain.com/2024/02/caltrain-and-sfcta-pursue-funding-for-22nd-street-station-accessibility/",
+    "accessed": "2026-09-28"
+   },
+   {
+    "id": "src-trains-2026-09",
+    "title": "FTA Awards $233 Million for Station Accessibility Projects",
+    "publisher": "Trains.com",
+    "date": "2026-09-16",
+    "url": "https://www.trains.com/pro/passenger/fta-awards-233-million-for-station-accessibility-projects/",
+    "accessed": "2026-09-28"
+   },
+   {
+    "id": "src-railwaysupply-2026-09",
+    "title": "All Stations Accessibility Program awards $233M after $686M offer",
+    "publisher": "Railway Supply",
+    "date": "2026-09-12",
+    "url": "https://www.railway.supply/all-stations-accessibility-program-awards-233m-after-686m-offer/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-progressiverr-2026-09",
+    "title": "FTA issues $233M for rail accessibility upgrades",
+    "publisher": "Progressive Railroading",
+    "date": "2026-09-11",
+    "url": "https://www.progressiverailroading.com/passenger_rail/news/FTA-issues-233M-for-rail-accessibility-upgrades--77733",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-voicesf-2026-10",
+    "title": "Caltrain, Muni secure federal grants for accessibility upgrades",
+    "publisher": "The Voice of San Francisco",
+    "date": "2026-10-06",
+    "url": "https://thevoicesf.org/caltrain-muni-secure-federal-grants-for-accessibility-upgrades/",
+    "accessed": "2026-10-12"
+   }
+  ],
+  "notes": "Design (PS&E) is scheduled to run April/June 2026 through July/September 2027 (30% complete as of March 2026); construction is not slated to start until spring 2028, with project completion (last eligible expenditure) targeted July/September 2029 and opening for use April/June 2029 in the same form; the same packet's project description says December 2029 (subject to funding).",
+  "has_record_file": true,
+  "last_verified": "2026-10-12",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.392712402,
+      37.756911537
+     ],
+     [
+      -122.39203129,
+      37.756908025
+     ],
+     [
+      -122.392025389,
+      37.757629046
+     ],
+     [
+      -122.392706507,
+      37.757632558
+     ],
+     [
+      -122.392712402,
+      37.756911537
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_p26_interchange_wedge",
+  "slug": "mission-bay-open-space-parcel-p27",
+  "name": "Mission Bay Open Space Parcel P27",
+  "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p27/",
+  "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p27.json",
+  "names": [
+   "Mission Bay Open Space Parcel P27",
+   "P27"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "planned",
+  "status_label": "Planned",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Parcel P27 in OCII's Mission Bay open-space plan: the Long-Range Property Management Plan lists it as lot 8723-002 (15,246 sq ft) at the northwest corner of Owens and Mariposa Streets. Crane & Shore's outline is a small triangular wedge of about 1,029 m2 between the I-280 ramp and Owens St, about 86% inside that Assessor lot, drawn by hand rather than taken from the lot's boundary. OCII's September 2023 Mission Bay Parks Open Space transition presentation lists 'P27' among the parcels Rec and Park will manage \"when built\"; no source read says it has been built, and in USDA NAIP imagery viewed 2026-09-29 the ground is a strip of dry grass and bare ground.",
+  "summary_sources": [
+   "src-geom-p26",
+   "src-ocii-lrpmp-att-a",
+   "src-ocii-transition-2023",
+   "src-naip-2026-09-29"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "APPROXIMATE -- an outline drawn by hand, traced as the leftover ground between the official street lines and neighbouring mapped shapes; not a surveyed footprint or a parcel line. About 86% of it lies inside Assessor lot 8723002, the lot OCII's Long-Range Property Management Plan names for parcel P27, but it covers only 61% of that lot (1,029 m2 of 1,457 m2), so the lot's own lines are not used. Its west side is cut along the continuation of the curved west edge of the Assessor lot to its north (The Exchange on 16th), because the rest of the earlier shape lay over I-280 ramp lanes; that edge is an extension of the lot line, not a traced boundary. Shown as planned: no source read says the parcel has been built.",
+    "digitized_from": "Traced as the leftover open ground between DataSF's official street centerlines and neighbouring mapped shapes near the UCSF Medical Center campus, picked by hand by Crane & Shore from a numbered map of such leftover pieces, not taken from a surveyed parcel. The chosen piece was then cut further by hand: it forks into two thin parallel strips (~13-21m wide, running north alongside a building courtyard) above a wider single base (up to 46m wide); the base was kept and both forks were dropped."
+   }
+  },
+  "centroid": {
+   "lon": -122.392616,
+   "lat": 37.764561
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2023-09",
+    "date_label": "Sep 2023",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Not yet built: OCII's Mission Bay Parks Open Space transition presentation lists 'P27' among the parcels RPD will manage \"when built,\" distinct from the already-managed parcels listed alongside it",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-ocii-transition-2023",
+      "title": "Mission Bay Parks Open Space transition presentation (September 2023; file name 'Item 2 Mission Bay Open Space Transition.pdf')",
+      "publisher": "Office of Community Investment and Infrastructure (sfocii.org)",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Item%202%20Mission%20Bay%20Open%20Space%20Transition.pdf",
+      "date": "2023-09",
+      "accessed": "2026-10-18",
+      "overview": true
+     }
+    ],
+    "source": "Office of Community Investment and Infrastructure (sfocii.org), 2023-09",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_p26_interchange_wedge",
+     "slug": "mission-bay-open-space-parcel-p27",
+     "name": "Mission Bay Open Space Parcel P27",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p27/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p27.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22; publisher name re-read 2026-09-29.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Whether this parcel has been built is not known. OCII's September 2023 Mission Bay Parks Open Space transition presentation (slide 5) lists 'P27' among the parcels Rec and Park will manage \"when built\"; no later source read says it was built. USDA NAIP imagery viewed 2026-09-29 shows a strip of dry grass and bare ground here, which is not a source for completion either way.",
+   "The outline is a hand-drawn approximation, not the lot. About 86% of it lies inside Assessor lot 8723002, the lot OCII's plan names for P27, but it covers only 61% of that lot (1,029 m2 of 1,457 m2; the plan gives 15,246 sq ft, about 1,416 m2).",
+   "No source read gives this parcel a name beyond 'P27', or says who would operate it other than the September 2023 presentation's \"RPD will manage ... P27 when built\"."
+  ],
+  "sources": [
+   {
+    "id": "src-geom-p26",
+    "title": "Mapping log for this record's shape",
+    "publisher": "Crane & Shore public data repository",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ocii-lrpmp-att-a",
+    "title": "Mission Bay North and South Approved Long-Range Property Management Plan, Attachment A - Property Inventory Data (page 11, rows 32-33)",
+    "publisher": "Successor Agency to the San Francisco Redevelopment Agency (OCII)",
+    "date": "2015-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/02%20Mission%20Bay.pdf",
+    "accessed": "2026-10-17"
+   },
+   {
+    "id": "src-ocii-lrpmp-2015",
+    "title": "Mission Bay North and South Approved Long-Range Property Management Plan, Attachment B - Map of Mission Bay Property (page 12; the date 11/04/15 appears on the next page, Attachment C)",
+    "publisher": "Successor Agency to the San Francisco Redevelopment Agency (OCII)",
+    "date": "2015-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/02%20Mission%20Bay.pdf",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-ocii-transition-2023",
+    "title": "Mission Bay Parks Open Space transition presentation (September 2023; file name 'Item 2 Mission Bay Open Space Transition.pdf')",
+    "publisher": "Office of Community Investment and Infrastructure (sfocii.org)",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Item%202%20Mission%20Bay%20Open%20Space%20Transition.pdf",
+    "date": "2023-09",
+    "accessed": "2026-10-18",
+    "overview": true
+   },
+   {
+    "id": "src-naip-2026-09-29",
+    "title": "USDA NAIP imagery, image service export viewed 2026-09-29 with this project's traced polygons overlaid",
+    "publisher": "USDA Farm Production and Conservation Business Center (NAIP)",
+    "url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer",
+    "accessed": "2026-09-29"
+   }
+  ],
+  "notes": "OCII plan open-space parcel P27, at the northwest corner of Owens and Mariposa Streets (Assessor lot 8723002). This outline is an approximation of part of that ground.",
+  "has_record_file": true,
+  "last_verified": "2026-10-17",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.392501625,
+      37.764863208
+     ],
+     [
+      -122.392502891,
+      37.764840316
+     ],
+     [
+      -122.392504275,
+      37.764817428
+     ],
+     [
+      -122.392505778,
+      37.764794545
+     ],
+     [
+      -122.392507398,
+      37.764771667
+     ],
+     [
+      -122.392509136,
+      37.764748794
+     ],
+     [
+      -122.392510992,
+      37.764725928
+     ],
+     [
+      -122.392512967,
+      37.764703067
+     ],
+     [
+      -122.392515058,
+      37.764680213
+     ],
+     [
+      -122.392517268,
+      37.764657366
+     ],
+     [
+      -122.392519595,
+      37.764634526
+     ],
+     [
+      -122.392522041,
+      37.764611694
+     ],
+     [
+      -122.392524604,
+      37.764588871
+     ],
+     [
+      -122.392527284,
+      37.764566055
+     ],
+     [
+      -122.392530082,
+      37.764543249
+     ],
+     [
+      -122.392532998,
+      37.764520452
+     ],
+     [
+      -122.392536031,
+      37.764497665
+     ],
+     [
+      -122.392539181,
+      37.764474887
+     ],
+     [
+      -122.392542449,
+      37.76445212
+     ],
+     [
+      -122.392545835,
+      37.764429364
+     ],
+     [
+      -122.392549337,
+      37.764406619
+     ],
+     [
+      -122.392552957,
+      37.764383886
+     ],
+     [
+      -122.392556694,
+      37.764361165
+     ],
+     [
+      -122.392560548,
+      37.764338456
+     ],
+     [
+      -122.39256452,
+      37.764315759
+     ],
+     [
+      -122.392568608,
+      37.764293076
+     ],
+     [
+      -122.392572813,
+      37.764270406
+     ],
+     [
+      -122.392577135,
+      37.76424775
+     ],
+     [
+      -122.392581573,
+      37.764225109
+     ],
+     [
+      -122.392582031,
+      37.764222835
+     ],
+     [
+      -122.392583177,
+      37.764226928
+     ],
+     [
+      -122.39258958,
+      37.764249271
+     ],
+     [
+      -122.392596122,
+      37.764271589
+     ],
+     [
+      -122.392602801,
+      37.764293881
+     ],
+     [
+      -122.392609619,
+      37.764316147
+     ],
+     [
+      -122.392616575,
+      37.764338386
+     ],
+     [
+      -122.392623668,
+      37.764360598
+     ],
+     [
+      -122.392630898,
+      37.764382781
+     ],
+     [
+      -122.392638266,
+      37.764404937
+     ],
+     [
+      -122.392645772,
+      37.764427063
+     ],
+     [
+      -122.392653414,
+      37.764449159
+     ],
+     [
+      -122.392661193,
+      37.764471226
+     ],
+     [
+      -122.392669108,
+      37.764493261
+     ],
+     [
+      -122.39267716,
+      37.764515266
+     ],
+     [
+      -122.392685348,
+      37.764537239
+     ],
+     [
+      -122.392693672,
+      37.76455918
+     ],
+     [
+      -122.392702132,
+      37.764581087
+     ],
+     [
+      -122.392710728,
+      37.764602962
+     ],
+     [
+      -122.392719459,
+      37.764624803
+     ],
+     [
+      -122.392728325,
+      37.764646609
+     ],
+     [
+      -122.392737326,
+      37.764668381
+     ],
+     [
+      -122.392746462,
+      37.764690117
+     ],
+     [
+      -122.392755733,
+      37.764711817
+     ],
+     [
+      -122.392765137,
+      37.764733481
+     ],
+     [
+      -122.392774676,
+      37.764755108
+     ],
+     [
+      -122.392784349,
+      37.764776697
+     ],
+     [
+      -122.392794155,
+      37.764798249
+     ],
+     [
+      -122.392804095,
+      37.764819761
+     ],
+     [
+      -122.392814168,
+      37.764841235
+     ],
+     [
+      -122.392824374,
+      37.764862669
+     ],
+     [
+      -122.392816627,
+      37.764865011
+     ],
+     [
+      -122.392678093,
+      37.764873359
+     ],
+     [
+      -122.392500579,
+      37.764884056
+     ],
+     [
+      -122.392501625,
+      37.764863208
+     ]
+    ]
+   ]
+  }
+ }
+}

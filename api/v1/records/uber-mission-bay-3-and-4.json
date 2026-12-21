@@ -1,0 +1,598 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_uber_3_4",
+  "slug": "uber-mission-bay-3-and-4",
+  "name": "Uber Mission Bay 3 & 4",
+  "permalink": "https://craneandshore.org/parcels/uber-mission-bay-3-and-4/",
+  "api": "https://craneandshore.org/api/v1/records/uber-mission-bay-3-and-4.json",
+  "names": [
+   "Uber Mission Bay 3 & 4",
+   "Uber Headquarters Building 3",
+   "Uber Headquarters Building 4"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "commercial",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "1655 3rd St and 1725 3rd St",
+  "address_sources": [
+   {
+    "id": "src-commercialsearch-2020",
+    "title": "Uber & Golden State Warriors Secure $600M CMBS Refi from J.P. Morgan for Mission Bay Towers",
+    "publisher": "CommercialCafe / CommercialSearch",
+    "url": "https://www.commercialcafe.com/blog/uber-golden-state-warriors-secure-600m-cmbs-refi-j-p-morgan-mission-bay-towers/"
+   },
+   {
+    "id": "src-trd-2025-uber",
+    "title": "Warriors, Uber, Alexandria bag $500M loan for office complex",
+    "publisher": "The Real Deal",
+    "url": "https://therealdeal.com/san-francisco/2025/02/14/warriors-uber-alexandria-bag-500m-loan-for-office-complex/"
+   },
+   {
+    "id": "src-sfstandard-2023-uber",
+    "title": "Uber looks to sublease fully furnished San Francisco office it never occupied",
+    "publisher": "The San Francisco Standard",
+    "url": "https://sfstandard.com/2023/05/18/uber-looks-to-sublease-fully-furnished-san-francisco-office-it-never-occupied/"
+   },
+   {
+    "id": "src-officesnapshots-2022",
+    "title": "Uber Mission Bay Headquarters - San Francisco",
+    "publisher": "Office Snapshots (secondary design press)",
+    "url": "https://officesnapshots.com/2022/01/24/uber-mission-bay-headquarters-san-francisco/"
+   }
+  ],
+  "summary": "Two 11-story office towers at 1655 & 1725 3rd St (combined ~584,000-586,200 sq ft, sources differ on the exact figure), LEED v4 Gold per Office Snapshots, developed by a joint venture of Alexandria Real Estate Equities (10%), Uber Technologies (45%) and the Golden State Warriors (45%), with interiors by Huntsman Architectural Group per Office Snapshots (no source read names an architect for the towers' shell), completed in 2021 per SF Standard. February 2025 press reports disagree on who leases the offices (The Real Deal: Uber and the Warriors each lease office space; Commercial Observer: both buildings are 100 percent leased to Uber); in May 2023 the SF Standard reported that Uber was marketing all of 1725 3rd St for sublease, a building the Standard said Uber had never occupied, while an Uber spokesperson said only that 'one of our buildings is currently unoccupied'.",
+  "summary_sources": [
+   "src-commercialsearch-2020",
+   "src-officesnapshots-2022",
+   "src-sfstandard-2023-uber",
+   "src-trd-2025-uber",
+   "src-co-2025-uber"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL -- each tower's footprint is an individually surveyed OpenStreetMap building outline (not a hand trace, not the shared Assessor parcel), cross-checked visually against Esri satellite imagery. Not joined to the Assessor parcel: DataSF's parcel data gives this lot and Chase Center's the same outline (one shared master-condominium parcel), so the shape is the union of the two towers' own OpenStreetMap footprints. On 2026-09-23 this record's shape was moved off the Assessor parcel (block/lot 8722063, which the record had been named for) for that reason.",
+    "digitized_from": "Real OpenStreetMap building footprints for both towers (OSM ways 1410182008 '1655 3rd St / Uber Headquarters Building 3' and 1410183655 '1725 3rd St / Uber Headquarters Building 4'), unioned into one MultiPolygon."
+   }
+  },
+  "centroid": {
+   "lon": -122.388376,
+   "lat": 37.767981
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "1655 3rd St and 1725 3rd St",
+    "sources": [
+     "src-commercialsearch-2020",
+     "src-trd-2025-uber",
+     "src-sfstandard-2023-uber",
+     "src-officesnapshots-2022"
+    ]
+   },
+   {
+    "key": "developer",
+    "value": "Joint venture (Event Center Office Partners) of the Golden State Warriors (45%), Uber Technologies (45%) and Alexandria Real Estate Equities (10%)",
+    "sources": [
+     "src-trd-2025-uber"
+    ]
+   },
+   {
+    "key": "architect",
+    "value": "Interiors: Huntsman Architectural Group; shell architect not named",
+    "sources": [
+     "src-archdaily-uber",
+     "src-officesnapshots-2022"
+    ]
+   },
+   {
+    "key": "gross_sqft",
+    "value": "~584,000 (Office Snapshots) to ~586,200 (The Real Deal, 2025) combined; 'more than 586,000' (CommercialCafe, 2020); sources disagree on the exact figure",
+    "sources": [
+     "src-commercialsearch-2020",
+     "src-officesnapshots-2022",
+     "src-trd-2025-uber"
+    ]
+   },
+   {
+    "key": "leed",
+    "value": "LEED v4 Gold (also WELL), per Office Snapshots",
+    "sources": [
+     "src-officesnapshots-2022"
+    ]
+   },
+   {
+    "key": "tenant",
+    "value": "Sources differ (Uber alone, or Uber and the Warriors); Uber marketed 1725 Third St for sublease in 2023",
+    "sources": [
+     "src-trd-2025-uber",
+     "src-co-2025-uber",
+     "src-sfstandard-2023-uber"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2017-11-20",
+    "date_label": "Nov 20, 2017",
+    "status": null,
+    "status_label": null,
+    "text": "Mortenson's news item of 11/20/2017 (publication date) reports structural steel work starting on the Chase Center development, which includes two office buildings (the page gives no street addresses; Crane & Shore reads them as 1655 & 1725 3rd St). The 11/20/17 start is for the arena; the item's schedule has office-building steel running 2/27/2018 to 8/18/2018 and the project's 'topping out' (completion of all structural steel) on 9/1/2018 -- 6,000 tons of office-tower steel, fabricated by Gayle Manufacturing Co. and erected by Cal Erectors. The item is a schedule, and no report of the actual office-steel dates was read, so it does not date when the office towers went under construction",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "title": "https://mortenson.com/news-insights/chase-center-structural-steel"
+     }
+    ],
+    "source": "https://mortenson.com/news-insights/chase-center-structural-steel",
+    "origin": "csv",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_uber_3_4",
+     "slug": "uber-mission-bay-3-and-4",
+     "name": "Uber Mission Bay 3 & 4",
+     "permalink": "https://craneandshore.org/parcels/uber-mission-bay-3-and-4/",
+     "api": "https://craneandshore.org/api/v1/records/uber-mission-bay-3-and-4.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-01",
+    "date_label": "~Jan 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Alexandria Real Estate's Q4 2017 earnings supplemental discloses a joint venture with Uber and the Golden State Warriors \"expected to be formed in February 2018\" for \"two office buildings aggregating 580,000 RSF, adjacent to the Golden State Warriors arena, which are 100% leased to Uber,\" with Alexandria's $31.0 million initial equity contribution representing a 10% interest",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "Alexandria Real Estate Equities Q4 2017 supplemental (SEC filing, sec.gov/Archives/edgar/data/0001035443/000103544318000022/a4q17ex991supp.htm)"
+     }
+    ],
+    "source": "Alexandria Real Estate Equities Q4 2017 supplemental (SEC filing, sec.gov/Archives/edgar/data/0001035443/000103544318000022/a4q17ex991supp.htm)",
+    "origin": "csv",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_uber_3_4",
+     "slug": "uber-mission-bay-3-and-4",
+     "name": "Uber Mission Bay 3 & 4",
+     "permalink": "https://craneandshore.org/parcels/uber-mission-bay-3-and-4/",
+     "api": "https://craneandshore.org/api/v1/records/uber-mission-bay-3-and-4.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021",
+    "date_label": "~2021",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Both towers complete construction (SF Standard: the four-building campus was initially completed during the pandemic in 2021; no month is sourced)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-sfstandard-2023-uber",
+      "title": "Uber looks to sublease fully furnished San Francisco office it never occupied",
+      "publisher": "The San Francisco Standard",
+      "date": "2023-05-18",
+      "url": "https://sfstandard.com/2023/05/18/uber-looks-to-sublease-fully-furnished-san-francisco-office-it-never-occupied/",
+      "accessed": "2026-09-29"
+     }
+    ],
+    "source": "The San Francisco Standard, 2023-05-18",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_uber_3_4",
+     "slug": "uber-mission-bay-3-and-4",
+     "name": "Uber Mission Bay 3 & 4",
+     "permalink": "https://craneandshore.org/parcels/uber-mission-bay-3-and-4/",
+     "api": "https://craneandshore.org/api/v1/records/uber-mission-bay-3-and-4.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2023-05-18",
+    "date_label": "May 18, 2023",
+    "status": null,
+    "status_label": null,
+    "text": "SF Standard reports that Uber is marketing the entirety of 1725 Third St for sublease and that the building was never occupied by Uber; an Uber spokesperson says one of its four Mission Bay buildings is currently unoccupied",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfstandard-2023-uber",
+      "title": "Uber looks to sublease fully furnished San Francisco office it never occupied",
+      "publisher": "The San Francisco Standard",
+      "date": "2023-05-18",
+      "url": "https://sfstandard.com/2023/05/18/uber-looks-to-sublease-fully-furnished-san-francisco-office-it-never-occupied/",
+      "accessed": "2026-09-29"
+     }
+    ],
+    "source": "The San Francisco Standard, 2023-05-18",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_uber_3_4",
+     "slug": "uber-mission-bay-3-and-4",
+     "name": "Uber Mission Bay 3 & 4",
+     "permalink": "https://craneandshore.org/parcels/uber-mission-bay-3-and-4/",
+     "api": "https://craneandshore.org/api/v1/records/uber-mission-bay-3-and-4.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "Uber's SEC EDGAR company record lists 1725 3rd Street as its business address (read 2026-09-29), though a May 2023 SF Standard report said that specific building had never been occupied by Uber and was being marketed for sublease -- current occupancy is genuinely unclear and not resolved here.",
+   "DataSF business-registration data lists Uber-related registrations at the two towers' addresses (Bon Appetit @ Uber, a cafeteria service, on many floors of both 1655 and 1725 3rd St, and Uber Freight Holding Corporation at 1725 3rd St), not yet researched or added as facts. A Mercedes-Benz garage registration appears at 99 Warriors Way, in the arena block, not at either tower address. A registration is not evidence of occupancy.",
+   "No dedicated primary source (an Alexandria or Uber press release specifically) was found for the exact completion date of each tower individually; 2021 (SF Standard) is used as a combined year; Office Snapshots shows 'Year 2020' with no stated meaning. Uber's own annual reports on Form 10-K (sec.gov) include a note on the Mission Bay 3 & 4 joint venture that may state when construction was completed; they refused access on 2026-10-12, so no completion year from Uber's own filings is shown, and the 2021 year is SF Standard's alone.",
+   "No total development or construction cost for the two towers was found as of 2026-09-23. Press coverage only turns up financing: The Real Deal (2025-02-14) reports a $500 million loan from Goldman Sachs and Barclays that followed a $100 million paydown of the joint venture's previous $600 million JPMorgan Chase loan. A loan is not a construction or development cost, so none is recorded here. Uber's own SEC filings may state its contribution to the joint venture and its lease commitments; they could not be read on 2026-10-12 (access refused), so no such figures are shown.",
+   "Corrected 2026-09-29: the 'January 2022 occupancy', '20-year lease', '~4,000 employees' and '145 parking spaces' claims were removed because no source that could be read states them (Office Snapshots has no lease or headcount; SF Standard cites Uber's 2022 blog for 'more than 3,500 employees' across four buildings and says 1725 3rd St was never occupied). ArchDaily's page credits SHoP Architects and lists 423,000 ft2 and a 2022 year, but it describes 'an eleven-story tower at 1455 Third Street and a six-story structure at 1515 Third Street', the campus's other two buildings, so it is not used for these towers. Completion is dated 2021 (the SF Standard says the four-building campus was 'initially completed during the pandemic in 2021'; Office Snapshots shows 'Year 2020' without saying what it refers to); no month is sourced.",
+   "Who leases the offices: Press reports disagree. The Real Deal (2025-02-14) says \"The Warriors and Uber each leases office space at the property for their headquarters\", while Commercial Observer (2025-02-11) calls them \"two adjacent office properties 100 percent leased to Uber\". Neither was checked against a lease record, so no tenant split is stated here.",
+   "Corrected 2026-10-12: this record's 2021 completion milestone had cited Office Snapshots for 'a 2021 completion date'. The Office Snapshots page (2022-01-24) shows 'Year 2020' in its project details, without saying what the year refers to, so it is not cited for the completion year; the 2021 date rests on SF Standard (2023-05-18) alone.",
+   "Building numbers: Office Snapshots calls the two towers Uber's 'Buildings 3 & 4', and no source read says which address is which building number.",
+   "Architect of the towers: Office Snapshots credits the interiors of Buildings 3 and 4 to Huntsman Architectural Group; no source read names an architect for the towers' shell.",
+   "Occupancy of 1725 Third St: in May 2023 the SF Standard reported that Uber was marketing all of 1725 Third St for sublease and described the building as never occupied by Uber; an Uber spokesperson said only that 'one of our buildings is currently unoccupied', so current occupancy is not established. The marketing materials cite 73 parking spaces for that building; Uber's 2022 blog post (as quoted by SF Standard) said more than 3,500 employees would be based at its four-building headquarters."
+  ],
+  "sources": [
+   {
+    "id": "src-commercialsearch-2020",
+    "title": "Uber & Golden State Warriors Secure $600M CMBS Refi from J.P. Morgan for Mission Bay Towers",
+    "publisher": "CommercialCafe / CommercialSearch",
+    "url": "https://www.commercialcafe.com/blog/uber-golden-state-warriors-secure-600m-cmbs-refi-j-p-morgan-mission-bay-towers/",
+    "accessed": "2026-09-23"
+   },
+   {
+    "id": "src-officesnapshots-2022",
+    "title": "Uber Mission Bay Headquarters - San Francisco",
+    "publisher": "Office Snapshots (secondary design press)",
+    "date": "2022-01-24",
+    "url": "https://officesnapshots.com/2022/01/24/uber-mission-bay-headquarters-san-francisco/",
+    "accessed": "2026-09-23"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-sfstandard-2023-uber",
+    "title": "Uber looks to sublease fully furnished San Francisco office it never occupied",
+    "publisher": "The San Francisco Standard",
+    "date": "2023-05-18",
+    "url": "https://sfstandard.com/2023/05/18/uber-looks-to-sublease-fully-furnished-san-francisco-office-it-never-occupied/",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-trd-2025-uber",
+    "title": "Warriors, Uber, Alexandria bag $500M loan for office complex",
+    "publisher": "The Real Deal",
+    "date": "2025-02-14",
+    "url": "https://therealdeal.com/san-francisco/2025/02/14/warriors-uber-alexandria-bag-500m-loan-for-office-complex/",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-archdaily-uber",
+    "title": "Uber Headquarters / SHoP Architects",
+    "publisher": "ArchDaily",
+    "date": "2023-09-04",
+    "url": "https://www.archdaily.com/1006339/uber-headquarters-shop-architects",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-co-2025-uber",
+    "title": "Uber’s Global HQ in San Francisco Nets $500M Refi",
+    "publisher": "Commercial Observer",
+    "date": "2025-02-11",
+    "url": "https://commercialobserver.com/2025/02/ubers-global-hq-san-francisco-nets-500m-refi-golden-state-warriors/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": null,
+    "title": "commercialsearch.com/news/uber-jv-lands-500m-for-san-francisco-hq",
+    "url": "https://www.commercialsearch.com/news/uber-jv-lands-500m-for-san-francisco-hq/"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/1410182008",
+    "url": "https://www.openstreetmap.org/way/1410182008"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/1410183655",
+    "url": "https://www.openstreetmap.org/way/1410183655"
+   },
+   {
+    "id": null,
+    "title": "data.sec.gov/submissions/CIK0001543151.json",
+    "url": "https://data.sec.gov/submissions/CIK0001543151.json"
+   }
+  ],
+  "notes": "1725 3rd St directly adjoins Chase Center. Uber's SEC EDGAR company record lists 1725 3rd Street as its business address (read 2026-09-29), though a May 2023 SF Standard report said that specific building had never been occupied by Uber and was being marketed for sublease (an Uber spokesperson: 'currently unoccupied') -- current occupancy is genuinely unclear and not resolved here.",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "MultiPolygon",
+   "coordinates": [
+    [
+     [
+      [
+       -122.3878147,
+       37.7688012
+      ],
+      [
+       -122.3878086,
+       37.7687286
+      ],
+      [
+       -122.3877939,
+       37.7685903
+      ],
+      [
+       -122.3878174,
+       37.7685813
+      ],
+      [
+       -122.3878589,
+       37.7685632
+      ],
+      [
+       -122.3879052,
+       37.7685399
+      ],
+      [
+       -122.3879495,
+       37.7685155
+      ],
+      [
+       -122.3879997,
+       37.7684837
+      ],
+      [
+       -122.3880849,
+       37.7684254
+      ],
+      [
+       -122.388101,
+       37.7684095
+      ],
+      [
+       -122.388154,
+       37.7683623
+      ],
+      [
+       -122.3881915,
+       37.7683221
+      ],
+      [
+       -122.3882123,
+       37.768304
+      ],
+      [
+       -122.3882385,
+       37.7682924
+      ],
+      [
+       -122.3882699,
+       37.7682832
+      ],
+      [
+       -122.3889162,
+       37.7682534
+      ],
+      [
+       -122.388982,
+       37.7684496
+      ],
+      [
+       -122.3890237,
+       37.7687143
+      ],
+      [
+       -122.3889599,
+       37.768721
+      ],
+      [
+       -122.3887803,
+       37.7687453
+      ],
+      [
+       -122.3887826,
+       37.7687615
+      ],
+      [
+       -122.3887648,
+       37.7687628
+      ],
+      [
+       -122.3887648,
+       37.7687689
+      ],
+      [
+       -122.3882511,
+       37.7688
+      ],
+      [
+       -122.3882182,
+       37.7687984
+      ],
+      [
+       -122.3881835,
+       37.7687885
+      ],
+      [
+       -122.3881721,
+       37.7687817
+      ],
+      [
+       -122.3878147,
+       37.7688012
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       -122.3887984,
+       37.767131
+      ],
+      [
+       -122.3888245,
+       37.76714
+      ],
+      [
+       -122.3888518,
+       37.7671546
+      ],
+      [
+       -122.3888768,
+       37.767175
+      ],
+      [
+       -122.3888922,
+       37.7671962
+      ],
+      [
+       -122.3889023,
+       37.7672296
+      ],
+      [
+       -122.3889261,
+       37.767227
+      ],
+      [
+       -122.3889745,
+       37.7674928
+      ],
+      [
+       -122.388905,
+       37.7676446
+      ],
+      [
+       -122.3883246,
+       37.7676804
+      ],
+      [
+       -122.3883122,
+       37.7675842
+      ],
+      [
+       -122.388296,
+       37.7675251
+      ],
+      [
+       -122.3882666,
+       37.7674686
+      ],
+      [
+       -122.3882264,
+       37.7674072
+      ],
+      [
+       -122.3881866,
+       37.7673691
+      ],
+      [
+       -122.3881375,
+       37.7673266
+      ],
+      [
+       -122.388103,
+       37.7673027
+      ],
+      [
+       -122.3880862,
+       37.7672874
+      ],
+      [
+       -122.3880762,
+       37.7672693
+      ],
+      [
+       -122.3880702,
+       37.7672448
+      ],
+      [
+       -122.3880665,
+       37.7671759
+      ],
+      [
+       -122.3881766,
+       37.7671686
+      ],
+      [
+       -122.3882645,
+       37.7671629
+      ],
+      [
+       -122.3887551,
+       37.7671308
+      ],
+      [
+       -122.3887984,
+       37.767131
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

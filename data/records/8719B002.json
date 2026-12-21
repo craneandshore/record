@@ -1,0 +1,780 @@
+{
+  "record_id": "8719B002",
+  "names": [
+    "The Canyon",
+    "Mission Rock Parcel A",
+    "Building A"
+  ],
+  "summary": "The first Mission Rock residential building: a 283-unit rental tower by MVRDV on Parcel A (sources count 23 or 24 stories; see open questions) at 3rd Street, with two office floors and ground-floor retail; TCO May 2023, first residents June 1, 2023, opening ceremony June 21, 2023. It also houses the district energy plant that serves the whole neighborhood. Later retail reported at Mission Rock: Sweetgreen opened its fourth San Francisco store there on Monday, Sept. 8, 2025 (event date, from the Standard's Sept. 9 report), and the Standard's Jan. 9, 2026 review describes Quik Dog, a Trick Dog spinoff, as operating there (sources disagree on its opening date, so none is given).",
+  "summary_sources": [
+    "src-port-2023-10",
+    "src-sfyimby-2023-06",
+    "src-mvrdv-2023-06",
+    "src-port-2024-04",
+    "src-sfstandard-2025-09",
+    "src-sfstandard-2026-01"
+  ],
+  "milestones": [
+    {
+      "date": "2018-01-30",
+      "text": "Port Commission adopts Resolutions 18-03 to 18-10, approving the Mission Rock DDA, Design Controls and related documents",
+      "sources": [
+        "src-port-min-2018-01-30",
+        "src-port-2018-01",
+        "src-port-2023-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-03-06",
+      "text": "Board of Supervisors affirms the EIR certification and project approvals (File No. 171286 per the Notice of Determination; the Port's Oct 2023 report calls No. 33-18 a Resolution and its June 2026 report an Ordinance); Notice of Determination filed March 9, 2018",
+      "sources": [
+        "src-nod-2018",
+        "src-port-2023-10",
+        "src-port-2026-06-11a"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-08-15",
+      "text": "Development Agreement takes effect (30-year term) and the Port and the developer sign the Disposition and Development Agreement and the other Project documents (August 15, 2018)",
+      "sources": [
+        "src-sfplanning-mr",
+        "src-port-factsheet-2021"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2019-04-04",
+      "text": "Developer submits the Phase 1 Phase Submittal (Parcels A, B, F and G) to the Port",
+      "sources": [
+        "src-port-2023-10",
+        "src-port-2025-03"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2019-09-24",
+      "text": "Port Commission approves the $145.4M Phase 1 budget and parks plan (Resolution 19-39)",
+      "sources": [
+        "src-port-2019-09",
+        "src-port-2023-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2020-10-06",
+      "text": "Port executes the 75-year prepaid Parcel A lease (Lease No. L-16703) with Mission Rock Parcel A Owner, L.L.C.; memorandum recorded October 7, 2020",
+      "sources": [
+        "src-port-2023-10",
+        "src-port-2019-09"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2021",
+      "status": "under_construction",
+      "text": "Vertical construction starts (Swinerton says 'beginning of 2021'; the Port's December 2021 update reports foundation and podium work under way)",
+      "sources": [
+        "src-swinerton-a",
+        "src-port-2021-12",
+        "src-sfyimby-2021-12"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2022-04",
+      "text": "Tower tops out (SF YIMBY, April 13, 2022: \"Swinerton crews have topped off The Canyon\"; MVRDV, April 19, 2022: \"topped out last week\"); the story count differs by source, see open questions",
+      "sources": [
+        "src-mvrdv-2022-04",
+        "src-sfyimby-2022-04"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2022-09-08",
+      "text": "Declaration of Restrictions recorded against Parcel A identifying the BMR units in perpetuity",
+      "sources": [
+        "src-port-2025-03"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2023-05",
+      "status": "complete",
+      "text": "Temporary Certificate of Occupancy issued (May 2023, per the Port's October 2023 Table 2)",
+      "sources": [
+        "src-port-2023-10",
+        "src-port-2024-04"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2023-06-01",
+      "text": "First residents move in",
+      "sources": [
+        "src-port-2023-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2023-06-21",
+      "text": "Opening ceremony with Mayor London Breed",
+      "sources": [
+        "src-sfyimby-2023-06",
+        "src-mvrdv-2023-06"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2023-06",
+      "text": "MOHCD lottery for the 102 BMR units draws 2,963 applicants; the Port's April 2024 memo dates the lottery June 27, 2023 and its October 2023 table gives 6/20/23",
+      "sources": [
+        "src-port-2024-04",
+        "src-port-2023-10"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2024-03-26",
+      "text": "Leasing status: 126 of 181 market-rate units (70%) and 28 of 102 BMR units (27%) leased; all 90% AMI units taken, 120% and 150% AMI units lagging",
+      "sources": [
+        "src-port-2024-04"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2025-03-11",
+      "text": "Port Commission (Resolution 25-17) approves cutting Parcel A's BMR units from 102 to 73 (26%), eliminating the 150% AMI tier and raising 90% AMI units from 10 to 19, subject to Board of Supervisors approval of a Housing Plan amendment lowering the per-phase BMR minimum from 30% to 20%",
+      "sources": [
+        "src-port-2025-03",
+        "src-port-min-2025-03-11"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2025-04-29",
+      "text": "Board of Supervisors adopts Resolution No. 193-25 (File No. 250264), approving the Mission Rock Housing Plan amendment that lowers the minimum percentage of below-market-rate units per Phase from 30% to 20%, by a vote of 11 to 0 (the Land Use and Transportation Committee had recommended it on April 28). This is the Housing Plan amendment on which the Port's March 2025 reduction of Parcel A's units was conditioned; the Parcel A lease amendment is a separate item.",
+      "sources": [
+        "src-bos-res-193-25",
+        "src-port-2025-03"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2020-10-26",
+      "text": "Site permit 201910073782 for new construction of a 24-story, 283-unit residential building approved",
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ],
+      "expected": false
+    },
+    {
+      "date": "2019-10-07",
+      "text": "New construction site permit application 201910073782 filed",
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ],
+      "expected": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 11300000,
+      "what": "Appraised value of the 75-year prepaid Parcel A lease (development rights payment), joint appraisal by Newmark Knight Frank with Port peer review by Runde & Associates",
+      "date": "2019-09",
+      "approximate": false,
+      "sources": [
+        "src-port-2019-09"
+      ],
+      "kind": "land_or_lease",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 59700000,
+      "what": "Planned minimum Mission Rock Jobs Housing Equivalency Fee subsidy to Parcel A from the Phase 1 office parcels for its below-market-rate units, as shown in the Port's September 2019 Phase 1 budget memo (Table 4, which assumes 294 units with 118 BMR units; the building was built with 283 units and 102 BMR units); the amount actually received is not stated in any source read",
+      "date": "2019-09",
+      "approximate": false,
+      "sources": [
+        "src-port-2019-09"
+      ],
+      "kind": "fee_or_subsidy",
+      "scope": "record"
+    },
+    {
+      "amount_usd": 121921920,
+      "what": "Revised construction cost on building permit 201910073782 for the 283-unit residential building",
+      "kind": "permit_valuation",
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ],
+      "date": "2020-10-26"
+    }
+  ],
+  "facts": [
+    {
+      "key": "developer",
+      "value": "Mission Rock Partners (San Francisco Giants and Tishman Speyer); vertical owner Mission Rock Parcel A Owner, L.L.C.",
+      "sources": [
+        "src-port-2023-10",
+        "src-mvrdv-proj"
+      ]
+    },
+    {
+      "key": "landowner",
+      "value": "Port of San Francisco (Seawall Lot 337); 75-year prepaid parcel lease",
+      "sources": [
+        "src-port-2018-01",
+        "src-port-2023-10"
+      ]
+    },
+    {
+      "key": "architect",
+      "value": "MVRDV (design); Perry Architects (executive architect)",
+      "sources": [
+        "src-mvrdv-proj",
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "general_contractor",
+      "value": "Swinerton Builders",
+      "sources": [
+        "src-mvrdv-proj",
+        "src-swinerton-a"
+      ]
+    },
+    {
+      "key": "structural_engineer",
+      "value": "Magnusson Klemencic Associates",
+      "sources": [
+        "src-mvrdv-proj",
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "mep_engineer",
+      "value": "PAE Engineers",
+      "sources": [
+        "src-mvrdv-proj"
+      ]
+    },
+    {
+      "key": "civil_engineer",
+      "value": "BKF Engineers",
+      "sources": [
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "landscape_architect",
+      "value": "GLS Landscape / Architecture",
+      "sources": [
+        "src-mvrdv-proj",
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "units",
+      "value": "283",
+      "sources": [
+        "src-port-2024-04",
+        "src-mvrdv-2023-06"
+      ]
+    },
+    {
+      "key": "affordable_units",
+      "value": "102 BMR units (36%) as built and leased from 2023; a 2025 reduction to 73 appears to have taken effect (see open questions)",
+      "sources": [
+        "src-port-2024-04",
+        "src-port-2025-03",
+        "src-port-min-2025-03-11",
+        "src-port-2026-06-11a",
+        "src-bos-res-193-25"
+      ]
+    },
+    {
+      "key": "stories",
+      "value": "23 or 24 (sources differ, see open questions)",
+      "sources": [
+        "src-mvrdv-2023-06",
+        "src-sfyimby-2023-06",
+        "src-watch-dbi-building-permits",
+        "src-swinerton-a",
+        "src-sfyimby-2021-12"
+      ]
+    },
+    {
+      "key": "height_ft",
+      "value": "240 ft (73 m) per MVRDV and the Design Controls' Block A maximum; SF YIMBY reports 258 ft",
+      "sources": [
+        "src-mvrdv-proj",
+        "src-dc-2018",
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "gross_sqft",
+      "value": "375,000 to 376,000 (221,140 residential, 49,290 office, 14,950 to 15,950 retail, 4,180 amenity) per SF YIMBY; 34,900 m2 per MVRDV",
+      "sources": [
+        "src-sfyimby-2023-06",
+        "src-sfyimby-2022-04",
+        "src-mvrdv-proj"
+      ]
+    },
+    {
+      "key": "office_sqft",
+      "value": "49,290",
+      "sources": [
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "residential over two office floors and ground-floor retail; 5-story plinth with tower",
+      "sources": [
+        "src-mvrdv-2023-06",
+        "src-sfyimby-2023-06"
+      ]
+    },
+    {
+      "key": "leed",
+      "value": "LEED Gold",
+      "sources": [
+        "src-mvrdv-proj"
+      ]
+    },
+    {
+      "key": "district_utilities",
+      "value": "Houses the district energy system (heating and cooling) that serves all of Mission Rock",
+      "sources": [
+        "src-port-2019-09",
+        "src-port-2024-04"
+      ]
+    },
+    {
+      "key": "bicycle_parking",
+      "value": "312 spaces per SF YIMBY after the June 2023 opening; its December 2021 report said 311 (both are news counts, not Port or DBI data)",
+      "sources": [
+        "src-sfyimby-2023-06",
+        "src-sfyimby-2021-12"
+      ]
+    },
+    {
+      "key": "office_tenant",
+      "value": "Capgemini, moved in by April 26, 2024; an office lease in Parcel A was signed by October 2023",
+      "sources": [
+        "src-port-2023-10",
+        "src-sfyimby-2024-04"
+      ]
+    },
+    {
+      "key": "ground_lease_term",
+      "value": "75 years, fully prepaid at execution (Lease No. L-16703, October 6, 2020)",
+      "sources": [
+        "src-port-2023-10",
+        "src-port-2018-01"
+      ]
+    },
+    {
+      "key": "port_participation",
+      "value": "Port receives 1.5% of net refinancing and net sale proceeds under the parcel lease",
+      "sources": [
+        "src-port-2023-10",
+        "src-legistar-231116"
+      ]
+    },
+    {
+      "key": "building_permit",
+      "value": "201910073782 (site permit, new construction; filed October 7, 2019, approved October 26, 2020)",
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ]
+    },
+    {
+      "key": "address",
+      "value": "1011-1023 3rd St",
+      "sources": [
+        "src-datasf-address-2026-10-17"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/the_canyon.jpg",
+      "kind": "now",
+      "credit": "Lexi Mattick, via Wikimedia Commons; CC BY 4.0",
+      "license": "cc-by",
+      "source_url": "https://en.wikipedia.org/wiki/The_Canyon_(building)",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:The_Canyon_in_San_Francisco_from_Behind.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY 4.0, attributed to Lexi Mattick (Kognise); the record's source_url points at the Wikipedia article that embeds it, not the Commons file page itself. Read 2026-09-18.",
+      "appeal": 4,
+      "appeal_note": "Dramatic upward angle on The Canyon's stepped, coppery facade against a clear sky -- sharp, well composed and immediately recognizable as this building."
+    },
+    {
+      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2026-07-31",
+      "credit": "Lexi Mattick (Kognise), drone photograph, via Wikimedia Commons; CC BY 4.0; downscaled to 1600 px",
+      "license": "cc-by",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mission_Rock_Aerial_-_July_2026.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Mission_Rock_Aerial_-_July_2026.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC BY 4.0, attributed to Lexi Mattick (Kognise). Read 2026-09-18.",
+      "appeal": 4,
+      "appeal_note": "Sharp, colorful drone view of the finished Mission Rock towers, plaza and shoreline; a strong establishing shot of the whole site, though it's a wide site-level view rather than a photo of this specific record."
+    },
+    {
+      "path": "data/manual/images/mission_rock/design_controls_fig1.1_p10.jpg",
+      "kind": "document",
+      "scope": "area",
+      "taken": "2018-04-24",
+      "credit": "Port of San Francisco, Mission Rock Design Controls (dated April 24, 2018), Figure 1.1 – Land Use Plan, p.10",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf#page=10",
+      "license_evidence": "https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf",
+      "license_note": "Port of San Francisco planning document dated April 24, 2018 (Mission Rock Design Controls, p.10); a plan published by a public agency is public record. Read 2026-09-19.",
+      "caption": "FIGURE 1.1 - Land Use Plan (Mission Rock Design Controls, p.10)",
+      "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf 10 data/manual/images/mission_rock/design_controls_fig1.1_p10.jpg --rect auto",
+      "focus": [
+        0.1073,
+        0.2051,
+        0.1088,
+        0.1354
+      ],
+      "figure": "positioning",
+      "appeal": 2,
+      "appeal_note": "Color land-use plan of the Mission Rock district with every block lettered; this entry's crop is just Block A's small rectangle -- enough to locate the parcel but too small and plain to read as a designed illustration, so it stays a positioning figure."
+    },
+    {
+      "path": "data/manual/images/mission_rock/owner_20260927_170319.jpg",
+      "kind": "now",
+      "taken": "2026-09-27",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_rock/owner_20260927_170319.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-27; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "The Canyon from a neighbouring rooftop, with Oracle Park and McCovey Cove behind"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-dc-2018",
+      "title": "Mission Rock Design Controls, April 24, 2018 (final; block standards appendix, Figure 6.2 Maximum Height Plan, Table 6.4)",
+      "publisher": "Port of San Francisco",
+      "date": "2018-04-24",
+      "url": "https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+    },
+    {
+      "id": "src-legistar-231116",
+      "title": "File 231116, Real Property Lease Amendments - Seawall Lot 337 Associates, LLC - Mission Rock Parcels A, B, F, and G and Form Lease",
+      "publisher": "San Francisco Board of Supervisors (Legistar)",
+      "date": "2023-12-08",
+      "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=6394208&GUID=A4929DDF-0ECE-4648-91DC-A400710C444F",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-mvrdv-2022-04",
+      "title": "MVRDV-designed residential building The Canyon tops out in San Francisco's Mission Rock neighbourhood",
+      "publisher": "MVRDV (architect's own news release)",
+      "date": "2022-04-19",
+      "url": "https://www.mvrdv.com/news/4121/mission-rock-the-canyon-tops-out",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-mvrdv-2023-06",
+      "title": "Geology-inspired sustainable tower The Canyon is completed in San Francisco's Mission Rock with first residents moving in",
+      "publisher": "MVRDV (architect's own news release)",
+      "date": "2023-06-26",
+      "url": "https://www.mvrdv.com/news/4417/the-canyon-mission-rock-completed",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-mvrdv-proj",
+      "title": "The Canyon, project page (client, team, size, LEED Gold)",
+      "publisher": "MVRDV (architect's own material)",
+      "url": "https://www.mvrdv.com/projects/423/the-canyon",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-nod-2018",
+      "title": "Notice of Determination, Seawall Lot 337 and Pier 48 Mixed-Use Project (Case 2013.0208ENV), approval date March 6, 2018",
+      "publisher": "SF Planning",
+      "date": "2018-03-09",
+      "url": "https://sfplanning.s3.amazonaws.com/sfmea/2013.0208ENV-Seawall%20Lot%20337_NOD.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-2018-01",
+      "title": "Mission Rock project approvals, staff report (Port Commission Calendar Item 11A, Resolutions 18-03 to 18-10)",
+      "publisher": "Port of San Francisco",
+      "date": "2018-01-26",
+      "url": "https://www.sfport.com/sites/default/files/Commission/Item%2011A%20Mission%20Rock%20Approvals%20Staff%20Report%201-26-18FINAL.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-2019-09",
+      "title": "Mission Rock Phase 1 Budget and Parks Plan approval, staff report (Port Commission Item 7A, Resolution 19-39)",
+      "publisher": "Port of San Francisco",
+      "date": "2019-09-24",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%207A%20Mission%20Rock%20Phase%201%20Budget%20Approval%20%28003%29.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+    },
+    {
+      "id": "src-port-2021-12",
+      "title": "Mission Rock construction update, public art plan summary and street rooms (Port Commission Item 13A)",
+      "publisher": "Port of San Francisco",
+      "date": "2021-12-10",
+      "url": "https://sfport.com/files/2022-01/12142021_Item%2013A%20MR%20Public%20Art%20Info_final.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-2023-09-bonds",
+      "title": "Mission Rock Special Tax District bonds, information and possible action (Port Commission Item 10B, Resolution 23-41)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-09-12",
+      "url": "https://sfport.com/media/9067/download?inline=091223_10b._mission_rock_cfd_bonds_-_information_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-2023-10",
+      "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-10-06",
+      "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-2024-04",
+      "title": "Leasing status at Mission Rock Parcel A and revised Phase 1 Submittal; amendments to the Parcel F VDDA and Lease (Port Commission Item 9A, Resolution 24-21)",
+      "publisher": "Port of San Francisco",
+      "date": "2024-04-05",
+      "url": "https://www.sfport.com/media/9595/download?inline=040924_9a_mission_rock_leasing_status_and_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-2025-03",
+      "title": "Amendments to the Mission Rock Housing Plan, the Parcel A Lease and the Phase 1 Submittal (Port Commission Item 12A, Resolution 25-17)",
+      "publisher": "Port of San Francisco",
+      "date": "2025-03-07",
+      "url": "https://sfport.com/media/10228/download?inline=031125_12a_mission_rock_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-port-discl-fy2025",
+      "title": "Port of San Francisco continuing disclosure annual report for the fiscal year ended June 30, 2025 (Port Revenue Bonds, Series 2014A, 2020A and 2020B; mentions Mission Rock CFD bonds only among other obligations), issued March 27, 2026",
+      "publisher": "Port of San Francisco",
+      "date": "2026-03-27",
+      "url": "https://sfport.com/media/11175/download?inline=",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-port-factsheet-2021",
+      "title": "Mission Rock Development Agreement Fact Sheet, updated June 24, 2021",
+      "publisher": "Port of San Francisco",
+      "date": "2021-06-24",
+      "url": "https://www.sfport.com/sites/default/files/2021-07/Mission%20Rock%20Fact%20Sheet_24June2021.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+    },
+    {
+      "id": "src-sfplanning-mr",
+      "title": "Mission Rock project page (Development Agreement and DDA dated 8/15/2018; design review records by block)",
+      "publisher": "SF Planning",
+      "url": "https://sfplanning.org/project/mission-rock",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-sfyimby-2021-12",
+      "title": "SFYIMBY site visit: major construction progress at Mission Rock, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2021-12-20",
+      "url": "https://sfyimby.com/2021/12/sfyimby-site-visit-major-construction-progress-at-mission-rock-san-francisco.html",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-sfyimby-2022-04",
+      "title": "Swinerton tops off The Canyon in Mission Rock, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2022-04-13",
+      "url": "https://sfyimby.com/2022/04/swinerton-tops-off-the-canyon-in-mission-rock-san-francisco.html",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-sfyimby-2023-06",
+      "title": "The 23-story Canyon opens in Mission Rock, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2023-06-22",
+      "url": "https://sfyimby.com/2023/06/the-23-story-canyon-opens-in-mission-rock-san-francisco.html",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-sfyimby-2024-04",
+      "title": "Mission Rock opens waterfront park, starts leasing for Verde, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2024-04-26",
+      "url": "https://sfyimby.com/2024/04/mision-rock-opens-waterfront-park-starts-leasing-for-verde-san-francisco.html",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-swinerton-a",
+      "title": "Mission Rock Parcel A successfully kicks off",
+      "publisher": "Swinerton (general contractor's own material)",
+      "url": "https://swinerton.com/mission-rock-parcel-a-successfully-kicks-off/",
+      "accessed": "2026-09-17"
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "Permit 201910073782 (approved) -- 1023 03rd St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910073782",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-2",
+      "title": "Permit 202409090347 (approved) -- 1023 03rd St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202409090347",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-3",
+      "title": "Permit 202505075927 (filed) -- 1023 03rd St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202505075927",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-port-min-2018-01-30",
+      "title": "Minutes of the Special Port Commission Meeting, January 30, 2018 (Item 11A, Resolutions 18-03 to 18-10 adopted)",
+      "publisher": "Port of San Francisco",
+      "date": "2018-01-30",
+      "url": "https://www.sfport.com/media/3353/download",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-port-2026-06-11a",
+      "title": "Informational presentation on updates to the Mission Rock Development Project, including efforts to accelerate Phase 2, with possible action on a Port Capital investment of $10 million (Port Commission Item 11A, Resolution 26-34)",
+      "publisher": "Port of San Francisco",
+      "date": "2026-06-09",
+      "url": "https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-port-min-2025-03-11",
+      "title": "Minutes of the Port Commission Meeting, March 11, 2025 (Item 12A: 'Resolution 25-17 passed unanimously')",
+      "publisher": "Port of San Francisco",
+      "date": "2025-03-11",
+      "url": "https://www.sfport.com/media/10376/download?inline",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-bos-res-193-25",
+      "title": "Resolution No. 193-25, File No. 250264: Housing Plan Amendments - Mission Rock Project - Seawall Lot 337",
+      "publisher": "San Francisco Board of Supervisors",
+      "date": "2025-04-29",
+      "url": "https://sfbos.org/sites/default/files/r0193-25.pdf",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-sfstandard-2025-09",
+      "title": "Sweetgreen is opening in the buzzy Mission Bay neighborhood",
+      "publisher": "The San Francisco Standard",
+      "date": "2025-09-09",
+      "url": "https://sfstandard.com/2025/09/09/sweetgreen-opens-another-store-in-sf/",
+      "accessed": "2026-10-13"
+    },
+    {
+      "id": "src-sfstandard-2026-01",
+      "title": "SF has perfected the sports bar — in the perfect location",
+      "publisher": "The San Francisco Standard",
+      "date": "2026-01-09",
+      "url": "https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/",
+      "accessed": "2026-10-13"
+    },
+    {
+      "id": "src-datasf-address-2026-10-17",
+      "title": "DataSF Parcels - Active and Retired (Assessor): lot 8719B002, active, address range 1011-1023 3rd St",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8719B002",
+      "accessed": "2026-10-17"
+    }
+  ],
+  "details": [
+    {
+      "text": "Office tenant at The Canyon: the Port says an office lease in Parcel A was signed by October 2023; SF YIMBY says Capgemini 'has officially moved into their offices in the base of the Canyon' (by April 26, 2024), and DataSF lists its business location start as 2024-04-01.",
+      "sources": [
+        "src-port-2023-10",
+        "src-sfyimby-2024-04"
+      ]
+    },
+    {
+      "text": "Port participation at The Canyon: the definitions were amended by Port Resolution 23-46 and Board file 231116 (final action December 8, 2023).",
+      "sources": [
+        "src-port-2023-10",
+        "src-legistar-231116"
+      ]
+    }
+  ],
+  "open_questions": [
+    "Number of stories: 23 or 24. MVRDV (2022-04-19 and 2023-06-26) calls it \"a 23-storey mixed-use building\" and SF YIMBY (2022-04-13 and 2023-06-22) \"a 23-story residential tower\"; the DBI site permit 201910073782 says \"to erect a 24 story, type 1a , 283 residential building\" (number_of_proposed_stories \"24\"), Swinerton calls it \"the new 24-story apartment building\", and SF YIMBY's December 20, 2021 report says the podium would introduce \"Mission Rock's first housing across 24 floors\". No source read explains the difference (the permit figure is a proposal; the other counts were published during or after construction).",
+    "Construction cost of The Canyon: no source found; the Port memos cover only the horizontal (site-level) budget.",
+    "Street address: DataSF's parcel data for lot 8719B002 gives an address range, 1011 to 1023 3rd St; the Assessor roll lists 1011 3rd St, Wikipedia gives 1023 3rd St, and DBI lists both 1011 (primary) and 1023 for permit 201910073782. No Port document read gives a street address.",
+    "Whether the Board of Supervisors approved the Parcel A lease amendment that the Port took up with the March 2025 Housing Plan amendment: no outcome found on Legistar as of 2026-09-24. (The Housing Plan amendment half is settled: the Board adopted Resolution No. 193-25 on April 29, 2025, 11-0.)",
+    "Groundbreaking date for Parcel A: Wikipedia says December 2020 without a citation, and Swinerton says 'beginning of 2021'. The Port's FY2025 continuing disclosure says the developer 'broke ground on Phase 1 of the project in 2020, including work on horizontal infrastructure and two of the four parcels in Phase 1' and that 'Construction of the third building commenced in the fall of 2021', without naming the parcels; the Port's December 2021 update says the project is 'approximately one year into Phase 1A horizontal and vertical construction activities'. No Port document names Parcel A's start date, so it is kept as approximate 2021.",
+    "Height: MVRDV says 240 ft, SF YIMBY 258 ft. A building permit or the Planning design-review record (CPC 2013.0208PHA-02) would settle it.",
+    "This record and its timeline previously dated the opening ceremony June 24, 2024; the sources say June 21, 2023 (SF YIMBY, MVRDV); corrected 2026-09-29.",
+    "Images: no 'before' photo is hosted (until 2020 the parcel was the Seawall Lot 337 surface parking lot) and no rendering is hosted because the architects' renderings are not openly licensed; they are reachable through the architect sources listed here.",
+    "Whether Quik Dog opened in November 2025 (Hoodline preview) or January 2026 (SF Standard, July 2026: 'opened in January'): the sources read disagree, so its opening date is left blank.",
+    "Affordable units at The Canyon: 102 BMR units (36%) at 90%, 120% and 150% AMI as built and leased from 2023 (10 / 54 / 38). The Port Commission approved a reduction to 73 (19 at 90% AMI, 54 at 120% AMI, none at 150%) on March 11, 2025 (Resolution 25-17), conditioned on Board of Supervisors approval of the Housing Plan amendment, which the Board adopted on April 29, 2025 (Resolution No. 193-25, File No. 250264, 11-0, lowering the per-Phase minimum from 30% to 20%). The Port's June 2026 update gives Phase 1 as 537 apartments 'including 132 Below Market Rate units', the post-reduction Phase 1 total in the March 2025 memo (161 reduced to 132), so the reduction appears to have taken effect, though the Board's resolution sets the per-Phase minimum and does not itself state Parcel A's unit count."
+  ],
+  "last_verified": "2026-09-24",
+  "site_cost_refs": [
+    "mission-rock-phase1-horizontal-2019",
+    "mission-rock-phase1-horizontal-2021",
+    "mission-rock-phase1-horizontal-2023",
+    "mission-rock-phase1-port-capital-advance-2023",
+    "mission-rock-cfd-bonds-2021",
+    "mission-rock-cfd-bonds-2023"
+  ],
+  "permits": [
+    {
+      "permit_number": "202409090347",
+      "permit_type": "additions alterations or repairs",
+      "description": "DBI permit 202409090347 approved: add control dampers on levels 2 and 3, revise smoke control matrix and firefighter smoke control panel",
+      "issued_date": "2024-11-05",
+      "sources": [
+        "src-watch-dbi-building-permits-2"
+      ]
+    },
+    {
+      "permit_number": "202505075927",
+      "permit_type": "otc alterations permit",
+      "description": "Over-the-counter alteration permit filed for tenant improvements in suite C, proposed use food/beverage handling",
+      "filed_date": "2025-05-07",
+      "sources": [
+        "src-watch-dbi-building-permits-3"
+      ]
+    }
+  ]
+}

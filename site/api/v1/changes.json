@@ -1,0 +1,49 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "count": 2,
+ "changes": [
+  {
+   "date": "2026-12-19",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Pier & Point was renamed Crane & Shore, because another publication already used the name. Record addresses stay the same, and pierandpoint.org redirects to craneandshore.org. The public data repository moved with it, to Crane & Shore's own GitHub organization. Earlier changes, digests and snapshots keep the old name.",
+   "source": "Crane & Shore editorial decision",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial decision"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": null,
+   "site": null,
+   "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "Changelog restarted for launch; earlier changes are in the beta archive.",
+   "source": "Pier & Point editorial decision",
+   "sources": [
+    {
+     "title": "Pier & Point editorial decision"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
+   "record": null,
+   "site": null,
+   "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  }
+ ]
+}

@@ -1,0 +1,953 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8709017",
+  "slug": "1450-owens-street",
+  "name": "1450 Owens Street",
+  "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+  "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json",
+  "names": [
+   "1450 Owens Street",
+   "Alexandria Center for Science and Technology – 1450 Owens"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "commercial",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "1450 Owens Street is a 7-story laboratory/office building (133,000 sq ft of laboratory, 49,999 sq ft of office and 2,600 sq ft of ground-floor retail, per SF YIMBY in February 2023; sources give different total areas, see open questions) at the Alexandria Center for Science and Technology's Mission Bay Megacampus, developed by Alexandria Real Estate Equities. Sources conflict on when it came online (see open questions); in March 2026 Gladstone Institutes announced a long-term lease of more than 105,000 sq ft as its anchor tenant, with about 20 labs opening there in early 2027. DBI permit records show a permit to build out offices and R&D labs on levels 1 and 5-7 was issued on July 14, 2026, and a further alterations permit amending it was filed on September 17, 2026 (permit events, not an opening).",
+  "summary_sources": [
+   "src-sfyimby-2023",
+   "src-gladstone-2026",
+   "src-bisnow-2026",
+   "src-datasf-permit-202512232555",
+   "src-datasf-permit-202608317416"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8709017",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.396583,
+   "lat": 37.76918
+  },
+  "facts": [],
+  "costs": [
+   {
+    "amount_usd": 68000000,
+    "what": "Permit-stated construction cost for the 7-story warm shell and core (permit 202012281760)",
+    "kind": "permit_valuation",
+    "sources": [
+     "src-watch-dbi-building-permits-4"
+    ],
+    "date": "2021-08"
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2021-08-31",
+    "date_label": "Aug 31, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "New building permits issued for the 7-story lab/office building (August 2021, per San Francisco YIMBY; DBI's record for permit 202012281760 gives an issued date of 2021-08-31); construction estimated at ~$70 million by YIMBY (the permit states $68,000,000). The sources date the permit, not the start of construction.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfyimby-2023",
+      "title": "Construction Tops Out for 1450 Owens Street in Mission Bay, San Francisco",
+      "publisher": "San Francisco YIMBY",
+      "url": "https://sfyimby.com/2023/02/construction-tops-out-for-1450-owens-street-in-mission-bay-san-francisco.html",
+      "date": "2023-02",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-datasf-permit-202012281760",
+      "title": "Building Permits: permit 202012281760 (1450 Owens St, 7-story warm shell and core), filed 2020-12-28, approved 2021-06-30, issued 2021-08-31, completed 2025-05-19",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202012281760",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "San Francisco YIMBY, 2023-02; DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8709017",
+     "slug": "1450-owens-street",
+     "name": "1450 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-07-28",
+    "date_label": "Jul 28, 2022",
+    "status": null,
+    "status_label": null,
+    "text": "First construction document issued under permit 202012281760.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "Permit 202012281760 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202012281760",
+      "accessed": "2026-09-24"
+     }
+    ],
+    "source": "DBI (Building Permits)",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8709017",
+     "slug": "1450-owens-street",
+     "name": "1450 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2023-02",
+    "date_label": "~Feb 2023",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Construction had topped out on the seven-story structure by February 9, 2023, the date San Francisco YIMBY published its report; the article does not give the topping-out date, which could be earlier.",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-sfyimby-2023",
+      "title": "Construction Tops Out for 1450 Owens Street in Mission Bay, San Francisco",
+      "publisher": "San Francisco YIMBY",
+      "url": "https://sfyimby.com/2023/02/construction-tops-out-for-1450-owens-street-in-mission-bay-san-francisco.html",
+      "date": "2023-02",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "San Francisco YIMBY, 2023-02",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8709017",
+     "slug": "1450-owens-street",
+     "name": "1450 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2025-05-19",
+    "date_label": "May 19, 2025",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "DBI new-construction permit 202012281760 (7-story warm shell and core) reached 'complete' status.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "Permit 202012281760 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202012281760",
+      "accessed": "2026-09-24"
+     }
+    ],
+    "source": "DBI (Building Permits)",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8709017",
+     "slug": "1450-owens-street",
+     "name": "1450 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-03-25",
+    "date_label": "Mar 25, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Gladstone Institutes announced it had secured 105,000+ sq ft of laboratory space in the building (about 20 labs for its data science and genomic immunology institutes), with move-in expected in early 2027; Alexandria's executive chairman called Gladstone the anchor tenant.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-gladstone-2026",
+      "title": "Gladstone Expands Research Footprint With 105,000 Square Feet of New Laboratory Space",
+      "publisher": "Gladstone Institutes",
+      "url": "https://gladstone.org/news/gladstone-expands-research-footprint-105000-square-feet-new-laboratory-space",
+      "accessed": "2026-10-06",
+      "date": "2026-03-25"
+     },
+     {
+      "id": "src-bisnow-2026",
+      "title": "Gladstone Institutes Leases Additional 105K SF In Mission Bay",
+      "publisher": "Bisnow",
+      "url": "https://www.bisnow.com/san-francisco/news/life-sciences/gladstone-institutes-leases-105k-sf-mission-bay-133827",
+      "accessed": "2026-09-21",
+      "date": "2026-03-25"
+     }
+    ],
+    "source": "Gladstone Institutes, 2026-03-25; Bisnow, 2026-03-25",
+    "origin": "record",
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "8709017",
+     "slug": "1450-owens-street",
+     "name": "1450 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+    "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_104042.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_104042.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 3,
+    "appeal_note": "The building's glass exterior with work vehicles at its base, seen across a vacant dirt lot that fills the lower half of the frame.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_104042.jpg"
+   }
+  ],
+  "open_questions": [
+   "Total building area is not settled: Bisnow (2026-03-25) calls it a \"208K SF facility\" (and separately mentions 110K SF of above-ground parking); the DBI new-construction permit 202012281760 describes \"a 7-story, type 1-a, warm shell and core for approximately 192,000 gross square feet\"; SF YIMBY (February 2023) lists 133,000 sq ft of laboratory, 49,999 sq ft of office and 2,600 sq ft of retail, which add to 185,599 sq ft. Commercial Property Executive (2026-03-27) is the source this record had used for \"~215,000 sq ft\"; its page refused access on 2026-10-12, so that figure is not shown.",
+   "Exact topping-out date is not sourced; only that it had occurred by the San Francisco YIMBY article's February 2023 publication.",
+   "When the building came online is in conflict: this record had taken 2024 from Commercial Property Executive's March 2026 coverage, which could not be read on 2026-10-12 (access blocked), so that year is not verified; Bisnow (2026-03-25) says the property \"is expected to come online in 2027\"; DBI new-construction permit 202012281760 (7-story warm shell and core) has status 'complete' with a completed date of 2025-05-19 (DataSF i98e-djp9), which records the permit's closure, not an opening or occupancy date. No month or day is sourced, and no source read states that the building came online in 2024.",
+   "Corrected 2026-10-06 (accuracy audit, October 2026): the summary dated Gladstone's anchor lease to 2024, a year this record had taken as the building's online year. Gladstone announced the lease on March 25, 2026 (labs opening early 2027) and Commercial Property Executive reported it on March 27, 2026; the summary now says so. A September 29, 2026 entry in the beta change log had reported this fixed, but the summary had not changed."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-permit-202012281760",
+    "title": "Building Permits: permit 202012281760 (1450 Owens St, 7-story warm shell and core), filed 2020-12-28, approved 2021-06-30, issued 2021-08-31, completed 2025-05-19",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202012281760",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-cpe-2026",
+    "title": "Alexandria Lands Life Science Tenant in San Francisco",
+    "publisher": "Commercial Property Executive / Commercial Search",
+    "url": "https://www.commercialsearch.com/news/alexandria-lands-life-science-tenant-in-san-francisco/",
+    "date": "2026-03",
+    "accessed": "2026-10-06"
+   },
+   {
+    "id": "src-gladstone-2026",
+    "title": "Gladstone Expands Research Footprint With 105,000 Square Feet of New Laboratory Space",
+    "publisher": "Gladstone Institutes",
+    "url": "https://gladstone.org/news/gladstone-expands-research-footprint-105000-square-feet-new-laboratory-space",
+    "accessed": "2026-10-06",
+    "date": "2026-03-25"
+   },
+   {
+    "id": "src-bisnow-2026",
+    "title": "Gladstone Institutes Leases Additional 105K SF In Mission Bay",
+    "publisher": "Bisnow",
+    "url": "https://www.bisnow.com/san-francisco/news/life-sciences/gladstone-institutes-leases-105k-sf-mission-bay-133827",
+    "accessed": "2026-09-21",
+    "date": "2026-03-25"
+   },
+   {
+    "id": "src-sfyimby-2023",
+    "title": "Construction Tops Out for 1450 Owens Street in Mission Bay, San Francisco",
+    "publisher": "San Francisco YIMBY",
+    "url": "https://sfyimby.com/2023/02/construction-tops-out-for-1450-owens-street-in-mission-bay-san-francisco.html",
+    "date": "2023-02",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-watch-dbi-building-permits",
+    "title": "Permit 202405303298 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202405303298",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-2",
+    "title": "Permit 202209061935 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202209061935",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-3",
+    "title": "Permit 202411014254 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202411014254",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-4",
+    "title": "Permit 202012281760 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202012281760",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-5",
+    "title": "Permit 202407166568 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202407166568",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-6",
+    "title": "Permit 202112063791 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202112063791",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-7",
+    "title": "Permit 202304196000 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202304196000",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-8",
+    "title": "Permit 202112214798 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202112214798",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-9",
+    "title": "Permit 202512232555 (issued) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202512232555",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-10",
+    "title": "Permit 202107194655 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202107194655",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-watch-dbi-building-permits-11",
+    "title": "Permit 202306018964 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202306018964",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-12",
+    "title": "Permit 202403087397 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202403087397",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-13",
+    "title": "Permit 202608317416 (filed) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202608317416",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-14",
+    "title": "Permit 201805290412 (complete) -- 1450 Owens St",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201805290412",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": "src-datasf-permit-202512232555",
+    "title": "Building Permits: permit 202512232555 (1450 Owens St, interior build-out of offices and R&D laboratories, levels 1 and 5-7), filed 2026-01-05, issued 2026-07-14",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512232555",
+    "date": "2026-07-16",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": "src-datasf-permit-202608317416",
+    "title": "Building Permits: permit 202608317416 (1450 Owens St, alterations amending permit 202512232555), filed 2026-09-17",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202608317416",
+    "date": "2026-09-19",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json"
+   }
+  ],
+  "notes": "1450 Owens Street -- a 7-story, ~1-acre laboratory/office building at the Alexandria Center for Science and Technology's Mission Bay Megacampus, shell-and-core construction permit shown complete by DBI on 2025-05-19 (one trade-press report says the building came online in 2024; Bisnow says 2027 for the leased space; the sources disagree) (133,000 sq ft lab space, ~50,000 sq ft office, 2,600 sq ft ground-level retail per Commercial Property Executive/EurekAlert coverage of the building). Gladstone Institutes (whose own separate headquarters at 1650 Owens St, blklot 8709008, is already tracked) announced in March 2026 that it had secured 105,000+ sq ft of laboratory space here (occupancy expected in early 2027) for its data science and genomic immunology institutes, per Gladstone's own release and Bisnow (both dated 2026-03-25) -- this record tracks the real Alexandria-owned building/parcel, not a separate Gladstone-owned site. DataSF Assessor confirms blklot 8709017 at 1450 Owens St; the DataSF Building Footprints layer only captures small roof fragments (~688 sq m total) of this real ~4,607 sq m parcel, so this record uses the real Assessor parcel boundary directly, consistent with how this project handles other footprint-layer gaps (e.g. 1300 Fourth Street, Block 6E).",
+  "has_record_file": true,
+  "last_verified": "2026-09-26",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.396735064,
+      37.768827542
+     ],
+     [
+      -122.396740019,
+      37.768834782
+     ],
+     [
+      -122.39674495,
+      37.768842031
+     ],
+     [
+      -122.396749857,
+      37.768849291
+     ],
+     [
+      -122.396754741,
+      37.768856561
+     ],
+     [
+      -122.3967596,
+      37.768863842
+     ],
+     [
+      -122.396764436,
+      37.768871131
+     ],
+     [
+      -122.396769246,
+      37.768878432
+     ],
+     [
+      -122.396774034,
+      37.768885742
+     ],
+     [
+      -122.396778798,
+      37.768893062
+     ],
+     [
+      -122.396783537,
+      37.768900392
+     ],
+     [
+      -122.396788254,
+      37.768907731
+     ],
+     [
+      -122.396792945,
+      37.768915081
+     ],
+     [
+      -122.396797612,
+      37.76892244
+     ],
+     [
+      -122.396802256,
+      37.768929808
+     ],
+     [
+      -122.396806874,
+      37.768937187
+     ],
+     [
+      -122.396811469,
+      37.768944574
+     ],
+     [
+      -122.39681604,
+      37.768951971
+     ],
+     [
+      -122.396820586,
+      37.768959378
+     ],
+     [
+      -122.396825108,
+      37.768966794
+     ],
+     [
+      -122.396829605,
+      37.768974219
+     ],
+     [
+      -122.396834078,
+      37.768981654
+     ],
+     [
+      -122.396838527,
+      37.768989097
+     ],
+     [
+      -122.396842952,
+      37.76899655
+     ],
+     [
+      -122.396847352,
+      37.769004013
+     ],
+     [
+      -122.396851727,
+      37.769011484
+     ],
+     [
+      -122.396856078,
+      37.769018964
+     ],
+     [
+      -122.396860404,
+      37.769026453
+     ],
+     [
+      -122.396864707,
+      37.769033951
+     ],
+     [
+      -122.396868983,
+      37.769041458
+     ],
+     [
+      -122.396873236,
+      37.769048973
+     ],
+     [
+      -122.396877464,
+      37.769056498
+     ],
+     [
+      -122.396881667,
+      37.769064031
+     ],
+     [
+      -122.396885845,
+      37.769071573
+     ],
+     [
+      -122.396889999,
+      37.769079124
+     ],
+     [
+      -122.396894128,
+      37.769086683
+     ],
+     [
+      -122.396898232,
+      37.76909425
+     ],
+     [
+      -122.396902312,
+      37.769101827
+     ],
+     [
+      -122.396906366,
+      37.769109411
+     ],
+     [
+      -122.396910396,
+      37.769117004
+     ],
+     [
+      -122.3969144,
+      37.769124605
+     ],
+     [
+      -122.396918379,
+      37.769132214
+     ],
+     [
+      -122.396922334,
+      37.769139831
+     ],
+     [
+      -122.396926264,
+      37.769147457
+     ],
+     [
+      -122.396930169,
+      37.769155091
+     ],
+     [
+      -122.396934048,
+      37.769162733
+     ],
+     [
+      -122.396937902,
+      37.769170382
+     ],
+     [
+      -122.396941732,
+      37.769178041
+     ],
+     [
+      -122.396945536,
+      37.769185706
+     ],
+     [
+      -122.396949315,
+      37.76919338
+     ],
+     [
+      -122.396953069,
+      37.769201061
+     ],
+     [
+      -122.396956798,
+      37.76920875
+     ],
+     [
+      -122.396960501,
+      37.769216447
+     ],
+     [
+      -122.396964179,
+      37.769224151
+     ],
+     [
+      -122.396967832,
+      37.769231863
+     ],
+     [
+      -122.39697146,
+      37.769239582
+     ],
+     [
+      -122.396975062,
+      37.76924731
+     ],
+     [
+      -122.39697864,
+      37.769255044
+     ],
+     [
+      -122.396982191,
+      37.769262785
+     ],
+     [
+      -122.396985716,
+      37.769270534
+     ],
+     [
+      -122.396989217,
+      37.769278291
+     ],
+     [
+      -122.396992693,
+      37.769286054
+     ],
+     [
+      -122.396996143,
+      37.769293824
+     ],
+     [
+      -122.396999567,
+      37.769301602
+     ],
+     [
+      -122.397002966,
+      37.769309387
+     ],
+     [
+      -122.397006339,
+      37.769317178
+     ],
+     [
+      -122.397009687,
+      37.769324978
+     ],
+     [
+      -122.397013008,
+      37.769332783
+     ],
+     [
+      -122.397016305,
+      37.769340596
+     ],
+     [
+      -122.397019576,
+      37.769348415
+     ],
+     [
+      -122.397022821,
+      37.76935624
+     ],
+     [
+      -122.39702604,
+      37.769364073
+     ],
+     [
+      -122.397029234,
+      37.769371913
+     ],
+     [
+      -122.397032402,
+      37.769379758
+     ],
+     [
+      -122.397035544,
+      37.769387611
+     ],
+     [
+      -122.397038661,
+      37.769395469
+     ],
+     [
+      -122.396274542,
+      37.76944154
+     ],
+     [
+      -122.395956896,
+      37.769460689
+     ],
+     [
+      -122.3958722,
+      37.769465795
+     ],
+     [
+      -122.395868646,
+      37.769458681
+     ],
+     [
+      -122.395865066,
+      37.769451575
+     ],
+     [
+      -122.395861461,
+      37.769444478
+     ],
+     [
+      -122.395857831,
+      37.769437388
+     ],
+     [
+      -122.395854175,
+      37.769430306
+     ],
+     [
+      -122.395850495,
+      37.769423233
+     ],
+     [
+      -122.395846789,
+      37.769416168
+     ],
+     [
+      -122.395843058,
+      37.769409111
+     ],
+     [
+      -122.395839302,
+      37.769402062
+     ],
+     [
+      -122.39583552,
+      37.769395023
+     ],
+     [
+      -122.395831714,
+      37.769387991
+     ],
+     [
+      -122.395827883,
+      37.769380968
+     ],
+     [
+      -122.395824026,
+      37.769373954
+     ],
+     [
+      -122.395820144,
+      37.769366948
+     ],
+     [
+      -122.395816238,
+      37.769359952
+     ],
+     [
+      -122.395812307,
+      37.769352964
+     ],
+     [
+      -122.395808352,
+      37.769345985
+     ],
+     [
+      -122.39580437,
+      37.769339015
+     ],
+     [
+      -122.395800565,
+      37.769332402
+     ],
+     [
+      -122.395796739,
+      37.769325798
+     ],
+     [
+      -122.39579289,
+      37.769319201
+     ],
+     [
+      -122.395789018,
+      37.769312614
+     ],
+     [
+      -122.395785124,
+      37.769306033
+     ],
+     [
+      -122.395781209,
+      37.769299463
+     ],
+     [
+      -122.395777271,
+      37.769292899
+     ],
+     [
+      -122.395773311,
+      37.769286345
+     ],
+     [
+      -122.395769328,
+      37.769279799
+     ],
+     [
+      -122.395765324,
+      37.769273261
+     ],
+     [
+      -122.395761297,
+      37.769266733
+     ],
+     [
+      -122.396349885,
+      37.769001267
+     ],
+     [
+      -122.396735064,
+      37.768827542
+     ]
+    ]
+   ]
+  }
+ }
+}

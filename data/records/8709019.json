@@ -1,0 +1,660 @@
+{
+  "record_id": "8709019",
+  "names": [
+    "1470 Owens Street",
+    "1470 Owens Parking Structure"
+  ],
+  "summary": "1470 Owens Street is a parking structure at Mission Bay, designed by Watry Design to serve multiple UCSF life-science buildings and the adjacent Kaiser Permanente Mission Bay Medical Offices. DataSF Assessor records and Watry Design's own project page both date its completion to 2020.",
+  "summary_sources": [
+    "src-datasf-8709019",
+    "src-watry-1470"
+  ],
+  "milestones": [
+    {
+      "date": "2018-06-01",
+      "status": "planned",
+      "text": "SF Dept. of Building Inspection permit #201806010826 filed to erect the parking garage",
+      "sources": [
+        "src-datasf-permit-1470-owens"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2020",
+      "status": "complete",
+      "text": "Parking structure completed (4-story structure per the Assessor roll; the designer's (Watry Design's) own project page also lists 2020 as the completion year).",
+      "sources": [
+        "src-datasf-8709019",
+        "src-watry-1470"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2018-10-03",
+      "text": "DBI permit #201806010826 issued for new construction of the parking garage (type 2b); first construction document dated 2019-01-24.",
+      "sources": [
+        "src-watch-dbi-building-permits-23",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "status": "planned",
+      "expected": false
+    },
+    {
+      "date": "2020-10-20",
+      "text": "DBI permit #201806010826 for the parking garage reached 'complete' status.",
+      "sources": [
+        "src-watch-dbi-building-permits-23",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "status": "complete",
+      "expected": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 6000000,
+      "what": "Revised (and estimated) cost on DBI permit #201806010826 to erect the parking garage",
+      "kind": "permit_valuation",
+      "sources": [
+        "src-watch-dbi-building-permits-23",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "date": "2018-06-01"
+    }
+  ],
+  "facts": [
+    {
+      "key": "proposed_use",
+      "value": "Parking garage/public (existing use: vacant lot), per DBI permit 201811065169",
+      "sources": [
+        "src-watch-dbi-building-permits-21",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural; the Commons user page User:Firstcultural gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-8709019",
+      "title": "Assessor Historical Secured Property Tax Rolls (blklot 8709019, 1470 Owens St): year property built 2020",
+      "publisher": "DataSF",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8709019",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-watry-1470",
+      "title": "1470 Owens Parking Structure",
+      "publisher": "Watry Design (designer, design-build)",
+      "url": "https://watrydesign.com/project/1470-owens-parking-structure",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-datasf-permit-1470-owens",
+      "title": "Building Permits: permit #201806010826 (1470 Owens St, block 8709 lot 019), filed 2018-06-01, \"erect a parking garage type 2b\", completed 2020-10-20",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201806010826",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-datasf-permits-1470-owens-all",
+      "title": "Building Permits: the permits cited on this record (1470 Owens St), with description, filed, issued, completed and cost fields",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?$where=permit_number%20in('201904178265','201904198486','202205023408','201811024884','201905241647','201907025019','201909252653','201810173418','201910083943','201907025020','201907025015','201810254096','201908078129','201904107626','201904238730','201908219414','201912260673','202002215136','201901241151','201902062205','201811065169','201910316042','201806010826','202001232577','201908078130','201909181910')&$limit=200",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "DBI permit-tracking page for permit 201904178265 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904178265",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-2",
+      "title": "DBI permit-tracking page for permit 201904198486 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904198486",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-3",
+      "title": "DBI permit-tracking page for permit 202205023408 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202205023408",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "DBI permit-tracking page for permit 201811024884 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201811024884",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-5",
+      "title": "DBI permit-tracking page for permit 201905241647 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201905241647",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-6",
+      "title": "DBI permit-tracking page for permit 201907025019 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201907025019",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-7",
+      "title": "DBI permit-tracking page for permit 201909252653 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201909252653",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-8",
+      "title": "DBI permit-tracking page for permit 201810173418 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201810173418",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-9",
+      "title": "DBI permit-tracking page for permit 201910083943 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910083943",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-10",
+      "title": "DBI permit-tracking page for permit 201907025020 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201907025020",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-11",
+      "title": "DBI permit-tracking page for permit 201907025015 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201907025015",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-12",
+      "title": "DBI permit-tracking page for permit 201810254096 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201810254096",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-13",
+      "title": "DBI permit-tracking page for permit 201908078129 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201908078129",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-14",
+      "title": "DBI permit-tracking page for permit 201904107626 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904107626",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-15",
+      "title": "DBI permit-tracking page for permit 201904238730 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904238730",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-16",
+      "title": "DBI permit-tracking page for permit 201908219414 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201908219414",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-17",
+      "title": "DBI permit-tracking page for permit 201912260673 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201912260673",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-18",
+      "title": "DBI permit-tracking page for permit 202002215136 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202002215136",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-19",
+      "title": "DBI permit-tracking page for permit 201901241151 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201901241151",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-20",
+      "title": "DBI permit-tracking page for permit 201902062205 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201902062205",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-21",
+      "title": "DBI permit-tracking page for permit 201811065169 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201811065169",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-22",
+      "title": "DBI permit-tracking page for permit 201910316042 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910316042",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-23",
+      "title": "DBI permit-tracking page for permit 201806010826 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201806010826",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-24",
+      "title": "DBI permit-tracking page for permit 202001232577 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202001232577",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-25",
+      "title": "DBI permit-tracking page for permit 201908078130 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201908078130",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-watch-dbi-building-permits-26",
+      "title": "DBI permit-tracking page for permit 201909181910 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201909181910",
+      "accessed": "2026-09-26"
+    }
+  ],
+  "open_questions": [
+    "Exact month/day of the 2020 completion is not sourced, only the year.",
+    "A WRNS Studio project page titled 'UCSF Parking Structure' (wrnsstudio.com/projects/ucsf-parking-structure/) lists a completion of 2012 and describes a 10-story, 627-stall, 223,602 sq ft structure that it calls the 'Owens Street Parking Structure', without giving a street number. Watry Design's page for 1470 Owens lists completion 2020, 4 levels, 317 stalls and 109,200 sq ft, and the Assessor's year built for this parcel is also 2020, so the WRNS page is treated here as describing a different, earlier building, not this parcel. Which building the WRNS page depicts is not confirmed.",
+    "As of 2026-09-29, no source found dates the start of physical construction; the timeline carries the permit issue date (2018-10-03) and completion (2020) only. Watry Design's page lists its owner as 'Developer', so no source read names UCSF as the garage's owner.",
+    "WRNS Studio was earlier named as the designer; the only cited designer page (Watry Design) names Watry, and the WRNS 'UCSF Parking Structure' page has not been confirmed to be this garage, so WRNS is not stated here."
+  ],
+  "last_verified": "2026-09-26",
+  "permits": [
+    {
+      "permit_number": "202205023408",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #202205023408, for temporary construction of two trailers on the roof of the parking garage, completed (filed 2022-05-02, issued 2022-07-13)",
+      "completed_date": "2022-08-09",
+      "valuation": 75000,
+      "sources": [
+        "src-watch-dbi-building-permits-3",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201904178265",
+      "permit_type": "otc alterations permit",
+      "description": "Permit #201904178265 issued for installation of cable barriers at the parking garage; OTC alterations permit #201904178265 for installation of cable barriers (deferred submittal referencing permit 201806010826) reached complete status.",
+      "filed_date": "2019-04-17",
+      "issued_date": "2019-05-30",
+      "completed_date": "2020-06-09",
+      "sources": [
+        "src-watch-dbi-building-permits",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 65000
+    },
+    {
+      "permit_number": "201904198486",
+      "permit_type": "otc alterations permit",
+      "description": "SF Dept. of Building Inspection OTC alterations permit #201904198486 issued for installation of curtain walls, a deferred submittal to permit application 201806010826; Curtain wall installation permit (#201904198486) marked complete by the Dept. of Building Inspection",
+      "filed_date": "2019-04-19",
+      "issued_date": "2019-05-30",
+      "completed_date": "2020-02-18",
+      "sources": [
+        "src-watch-dbi-building-permits-2",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201811024884",
+      "permit_type": "otc alterations permit",
+      "description": "DBI permit #201811024884 issued for 6\" fire water service and underground sprinklers per NFPA 24, tied to the garage permit 201806010826 addendum 3; DBI over-the-counter alterations permit #201811024884 (6\" fire water service and underground sprinklers for the parking garage) reached 'complete' status",
+      "filed_date": "2018-11-02",
+      "issued_date": "2018-11-06",
+      "completed_date": "2020-06-17",
+      "sources": [
+        "src-watch-dbi-building-permits-4",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 10369
+    },
+    {
+      "permit_number": "201905241647",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201905241647, for installation of metal stairs associated with the garage permit app #201806010826, recorded complete (filed 2019-05-24, issued 2019-06-17)",
+      "filed_date": "2019-05-24",
+      "issued_date": "2019-06-17",
+      "completed_date": "2020-02-14",
+      "sources": [
+        "src-watch-dbi-building-permits-5",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 130000
+    },
+    {
+      "permit_number": "201907025019",
+      "permit_type": "otc alterations permit",
+      "description": "DBI over-the-counter alterations permit #201907025019 issued, a deferred submittal to the garage erection permit (#201806010826) covering the \"metal stud wall system\" cold-formed steel framing; permit signed off complete 2020-03-12.",
+      "filed_date": "2019-07-02",
+      "issued_date": "2019-07-16",
+      "completed_date": "2020-03-12",
+      "sources": [
+        "src-watch-dbi-building-permits-6",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201909252653",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201909252653 -- deferred submittal to PA 2018-0601-0826 for a green screen -- filed 2019-09-25, issued 2019-09-26 and recorded complete 2020-08-25.",
+      "filed_date": "2019-09-25",
+      "issued_date": "2019-09-26",
+      "completed_date": "2020-08-25",
+      "sources": [
+        "src-watch-dbi-building-permits-7",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201810173418",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201810173418 issued for demolition of the existing surface and grading in preparation of the new parking lot, associated with permit 201806010826",
+      "filed_date": "2018-10-17",
+      "issued_date": "2018-10-22",
+      "completed_date": "2020-02-18",
+      "sources": [
+        "src-watch-dbi-building-permits-8",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 100000
+    },
+    {
+      "permit_number": "201910083943",
+      "permit_type": "otc alterations permit",
+      "description": "DBI over-the-counter alterations permit #201910083943 for evacuation signage (referencing plan PA 2018-0601-0826) recorded as complete; filed October 2019 and issued November 1, 2019.",
+      "filed_date": "2019-10-08",
+      "issued_date": "2019-11-01",
+      "completed_date": "2020-06-17",
+      "sources": [
+        "src-watch-dbi-building-permits-9",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201907025020",
+      "permit_type": "otc alterations permit",
+      "description": "DBI over-the-counter alterations permit #201907025020 issued -- a deferred submittal to permit #201806010826 for \"miscellaneous metal rails\"; Deferred-submittal metal rails permit #201907025020 recorded as complete by DBI",
+      "filed_date": "2019-07-02",
+      "issued_date": "2019-07-16",
+      "completed_date": "2020-03-12",
+      "sources": [
+        "src-watch-dbi-building-permits-10",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201907025015",
+      "permit_type": "otc alterations permit",
+      "description": "Deferred-submittal permit for the aluminum fin facade (201907025015, tied to permit 201806010826) issued; OTC alterations permit #201907025015, a deferred submittal to the garage permit #201806010826 for the aluminum fin facade, reached 'complete' status",
+      "filed_date": "2019-07-02",
+      "issued_date": "2019-07-16",
+      "completed_date": "2020-03-12",
+      "sources": [
+        "src-watch-dbi-building-permits-11",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201810254096",
+      "permit_type": "otc alterations permit",
+      "description": "DBI OTC alterations permit #201810254096 issued for design-build construction of an auger cast pile load test and indicator pile program on the then-vacant lot (proposed use: public parking garage); DBI permit #201810254096 (auger cast pile load test and indicator pile program) recorded as complete",
+      "filed_date": "2018-10-25",
+      "issued_date": "2018-10-30",
+      "completed_date": "2020-06-09",
+      "sources": [
+        "src-watch-dbi-building-permits-12",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 50000
+    },
+    {
+      "permit_number": "201908078129",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201908078129 -- deferred submittal to permit application 2018-0601-0826 for the security screen system -- reached 'complete' status (issued 2019-08-14).",
+      "filed_date": "2019-08-07",
+      "issued_date": "2019-08-14",
+      "completed_date": "2020-02-14",
+      "sources": [
+        "src-watch-dbi-building-permits-13",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201904107626",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201904107626 issued, revising permit #201806010826 to include a fire pump room, configuration and security screen changes, and landscaping; Revision permit #201904107626 (fire pump room, security screens, landscape) recorded as complete",
+      "filed_date": "2019-04-10",
+      "issued_date": "2019-05-30",
+      "completed_date": "2020-06-09",
+      "sources": [
+        "src-watch-dbi-building-permits-14",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201904238730",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201904238730 -- a revision relocating the back flow preventer and revising the fire department connection -- signed off as complete",
+      "filed_date": "2019-04-23",
+      "issued_date": "2019-05-07",
+      "completed_date": "2020-06-16",
+      "sources": [
+        "src-watch-dbi-building-permits-15",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201908219414",
+      "permit_type": "otc alterations permit",
+      "description": "Over-the-counter alterations permit #201908219414 for parking signage (associated with garage permit #201806010826) completed; filed 2019-08-21 and issued 2019-12-20.",
+      "filed_date": "2019-08-21",
+      "issued_date": "2019-12-20",
+      "completed_date": "2020-02-14",
+      "sources": [
+        "src-watch-dbi-building-permits-16",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 10000
+    },
+    {
+      "permit_number": "201912260673",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201912260673 filed and issued as an administrative permit to demonstrate passing test coverage and that no ERRCS is required for the parking structure, related to site permit app #201806010826",
+      "filed_date": "2019-12-26",
+      "issued_date": "2019-12-26",
+      "completed_date": "2020-06-17",
+      "sources": [
+        "src-watch-dbi-building-permits-17",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "202002215136",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alteration permit #202002215136 -- a revision to permit app. #201806010826 adding an ejector pump to move waste water out to the manhole -- was filed 2020-02-21, issued 2020-03-16 and completed.",
+      "filed_date": "2020-02-21",
+      "issued_date": "2020-03-16",
+      "completed_date": "2020-06-16",
+      "sources": [
+        "src-watch-dbi-building-permits-18",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 20000
+    },
+    {
+      "permit_number": "201901241151",
+      "permit_type": "otc alterations permit",
+      "description": "DBI OTC alterations permit #201901241151 issued — a revision to permit #201806010826-S1 covering pile cap revisions, grade beam reinforcement clarifications and supplemental reinforcement for the parking garage; Revision permit #201901241151 (structural clarifications to the 1470 Owens parking garage) reached 'complete' status",
+      "filed_date": "2019-01-24",
+      "issued_date": "2019-02-11",
+      "completed_date": "2020-06-09",
+      "sources": [
+        "src-watch-dbi-building-permits-19",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201902062205",
+      "permit_type": "otc alterations permit",
+      "description": "DBI over-the-counter alterations permit #201902062205 issued for production auger cast piles at the site (existing use: vacant lot; proposed use: public parking garage); DBI permit #201902062205 (auger cast piles) reached status 'complete'",
+      "filed_date": "2019-02-06",
+      "issued_date": "2019-02-11",
+      "completed_date": "2020-03-12",
+      "sources": [
+        "src-watch-dbi-building-permits-20",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 2300000
+    },
+    {
+      "permit_number": "201811065169",
+      "permit_type": "additions alterations or repairs",
+      "description": "Deferred plumbing permit #201811065169 for the new building issued (filed 2018-11-06); DBI permit #201811065169, a deferred plumbing permit for the new building (related to PA #2018-0601-0826, stormwater plan review), reached 'complete' status",
+      "filed_date": "2018-11-06",
+      "issued_date": "2018-12-04",
+      "completed_date": "2020-10-06",
+      "sources": [
+        "src-watch-dbi-building-permits-21",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201910316042",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #201910316042 issued, revising the garage permit to add security cameras, emergency blue phones (levels 2-4, adjacent to the elevators), card readers at a number of doors, and smoke detectors; Revision permit #201910316042 to the garage permit (#201806010826), covering security camera, emergency blue phone, card reader and smoke detector additions (DBI's description places the blue phones on levels 2-4, adjacent to the elevators, and the card readers at a number of doors), reached 'complete' status.",
+      "filed_date": "2019-10-31",
+      "issued_date": "2019-11-01",
+      "completed_date": "2020-06-09",
+      "sources": [
+        "src-watch-dbi-building-permits-22",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "202001232577",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit #202001232577 issued -- revision to permit 2018-0601-0826 to add wind screens at the 4th-floor elevators; Permit #202001232577 (wind screens at 4th-floor elevators) recorded as complete",
+      "filed_date": "2020-01-23",
+      "issued_date": "2020-02-25",
+      "completed_date": "2020-03-12",
+      "sources": [
+        "src-watch-dbi-building-permits-24",
+        "src-datasf-permits-1470-owens-all"
+      ],
+      "valuation": 16000
+    },
+    {
+      "permit_number": "201908078130",
+      "permit_type": "otc alterations permit",
+      "description": "Over-the-counter alterations permit #201908078130 issued as a deferred submittal to PA 2018-0601-0826 (item #15, aluminum composite panels) for the parking garage",
+      "filed_date": "2019-08-07",
+      "issued_date": "2019-08-14",
+      "completed_date": "2020-02-14",
+      "sources": [
+        "src-watch-dbi-building-permits-25",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    },
+    {
+      "permit_number": "201909181910",
+      "permit_type": "sign - erect",
+      "description": "Revised cost of the permit to install a ground non-electric double-faced sign",
+      "filed_date": "2019-09-18",
+      "issued_date": "2019-10-17",
+      "completed_date": "2020-01-31",
+      "valuation": 5000,
+      "sources": [
+        "src-watch-dbi-building-permits-26",
+        "src-datasf-permits-1470-owens-all"
+      ]
+    }
+  ]
+}

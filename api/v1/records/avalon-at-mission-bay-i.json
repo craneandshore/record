@@ -1,0 +1,374 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_avalon_phase_i",
+  "slug": "avalon-at-mission-bay-i",
+  "name": "Avalon at Mission Bay I",
+  "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+  "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json",
+  "names": [
+   "Avalon at Mission Bay I",
+   "255 King St"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "255 King St",
+  "address_sources": [
+   {
+    "id": "src-dbi-255king-newcon",
+    "title": "Building permit 200007155245, new construction, 255 King St (block 8706 lot 001)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200007155245"
+   },
+   {
+    "id": "src-assessor-8706010",
+    "title": "Assessor secured property tax roll, parcel 8706010 (255 King St), 2023 and 2024 rolls",
+    "publisher": "DataSF / SF Assessor-Recorder",
+    "url": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8706010"
+   }
+  ],
+  "summary": "A residential building at 255 King Street: the Department of Building Inspection filed its new-construction permit in July 2000 (16 stories, 250 units) and recorded it completed on 2004-09-21, while the Assessor roll gives 2003 as year built, 256 units and 19 stories.",
+  "summary_sources": [
+   "src-dbi-255king-newcon",
+   "src-assessor-8706010"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8706010 (5,640 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 253 Assessor lots share this outline (the map lots 8706010 and 8706011 and 251 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (OpenStreetMap (way 945538326, 255 King St)); 97% of that outline lies inside the lot and it covered 86% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8706010 (mapped 2004-04-26; active); the earlier outline came from: OpenStreetMap (way 945538326, 255 King St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.392986,
+   "lat": 37.776355
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "255 King St",
+    "sources": [
+     "src-dbi-255king-newcon",
+     "src-assessor-8706010"
+    ]
+   },
+   {
+    "key": "units",
+    "value": "256 on the Assessor roll (2023, 2024); 250 proposed on the permit",
+    "sources": [
+     "src-assessor-8706010",
+     "src-dbi-255king-newcon"
+    ]
+   },
+   {
+    "key": "stories",
+    "value": "19 on the Assessor roll; 16 proposed on the permit",
+    "sources": [
+     "src-assessor-8706010",
+     "src-dbi-255king-newcon"
+    ]
+   },
+   {
+    "key": "gross_sqft",
+    "value": "250,908 (Assessor roll property_area)",
+    "sources": [
+     "src-assessor-8706010"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 12000000,
+    "what": "Estimated cost stated on new-construction permit 200007155245 (the same permit's revised cost is $38,000,000; a permit valuation, not a vetted development cost)",
+    "date": "2000-07",
+    "kind": "permit_valuation",
+    "scope": "record",
+    "approximate": false,
+    "sources": [
+     "src-dbi-255king-newcon"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2000-07-15",
+    "date_label": "Jul 15, 2000",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Department of Building Inspection new-construction permit application 200007155245 filed to erect an apartment, parking and retail building at 255 King St (16 stories, 250 units proposed; estimated cost $12,000,000)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-255king-newcon",
+      "title": "Building permit 200007155245, new construction, 255 King St (block 8706 lot 001)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200007155245",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_avalon_phase_i",
+     "slug": "avalon-at-mission-bay-i",
+     "name": "Avalon at Mission Bay I",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2000-10-19",
+    "date_label": "Oct 19, 2000",
+    "status": null,
+    "status_label": null,
+    "text": "New-construction permit 200007155245 issued",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-255king-newcon",
+      "title": "Building permit 200007155245, new construction, 255 King St (block 8706 lot 001)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200007155245",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_avalon_phase_i",
+     "slug": "avalon-at-mission-bay-i",
+     "name": "Avalon at Mission Bay I",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2003",
+    "date_label": "~2003",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Avalon at Mission Bay I (255 King St) completed (DataSF Assessor year built 2003; no source read gives a month)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8706010"
+     }
+    ],
+    "source": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8706010",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_avalon_phase_i",
+     "slug": "avalon-at-mission-bay-i",
+     "name": "Avalon at Mission Bay I",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2004-09",
+    "date_label": "~Sep 2004",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Department of Building Inspection records new-construction permit 200007155245 as completed on 2004-09-21; the Assessor roll lists 2003 as year built",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-dbi-255king-newcon",
+      "title": "Building permit 200007155245, new construction, 255 King St (block 8706 lot 001)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200007155245",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-assessor-8706010",
+      "title": "Assessor secured property tax roll, parcel 8706010 (255 King St), 2023 and 2024 rolls",
+      "publisher": "DataSF / SF Assessor-Recorder",
+      "url": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8706010",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DataSF / SF Assessor-Recorder",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_avalon_phase_i",
+     "slug": "avalon-at-mission-bay-i",
+     "name": "Avalon at Mission Bay I",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260928_114401.jpg",
+    "kind": "now",
+    "taken": "2026-09-28",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_114401.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "A tall tower and a lower building at a street corner, seen across the intersection under overhead wires.",
+    "url": "https://craneandshore.org/assets/img/owner_20260928_114401.jpg"
+   }
+  ],
+  "open_questions": [
+   "An AvalonBay leasing flyer (undated) gives 255 King Street as the address of 'Avalon at Mission Bay', but no source read calls it the first of three phases: 'Avalon at Mission Bay I' is this project's own label. Rental-listing pages name 255 King St 'Avalon at Mission Bay' but give conflicting unit counts, and were seen only as search snippets, not opened.",
+   "Developer (AvalonBay Communities) and architect not confirmed by any source read; Arquitectonica's 'Avalon Mission Bay' page (407,000 SF, 260 units) gives no address or year and may describe a different phase.",
+   "The permit completed date (2004-09-21) and the Assessor year built (2003) disagree by about a year; the permit date is a closeout record. No opening month found.",
+   "The permit is recorded under block 8706 lot 001, a different lot from the Assessor parcel 8706010; the relationship (condominium or subdivision lots) is not explained in any source read.",
+   "Thy Spa (255 King St Ste C) is shown as open on its own San Francisco page, which could not be read (access refused on 2026-10-12), so it has not been re-read. A DataSF business registration exists for Thy Spa Us LLC at that address from 2020-02-13 with no end date; a registration is not evidence of an operating spa. No opening date is known."
+  ],
+  "sources": [
+   {
+    "id": "src-dbi-255king-newcon",
+    "title": "Building permit 200007155245, new construction, 255 King St (block 8706 lot 001)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=200007155245",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-assessor-8706010",
+    "title": "Assessor secured property tax roll, parcel 8706010 (255 King St), 2023 and 2024 rolls",
+    "publisher": "DataSF / SF Assessor-Recorder",
+    "url": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8706010",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/945538326",
+    "url": "https://www.openstreetmap.org/way/945538326"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8706010",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8706010"
+   }
+  ],
+  "notes": "That this is the 'first of three AvalonBay phases along King St' is not stated by any cited source: the name and numbering 'Avalon at Mission Bay I' are Crane & Shore's own label, since OSM way 945538326 has no name and Arquitectonica titles its page 'Avalon Mission Bay'.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [
+   {
+    "slug": "thy-spa",
+    "name": "Thy Spa",
+    "category": "health",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://us.thyspa.com/san-francisco/",
+    "unit_or_address": "255 King St Ste C (Avalon at Mission Bay I)",
+    "record": {
+     "id": "mission_bay_avalon_phase_i",
+     "slug": "avalon-at-mission-bay-i",
+     "name": "Avalon at Mission Bay I",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   }
+  ],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.392934977,
+      37.776212431
+     ],
+     [
+      -122.393255543,
+      37.775959251
+     ],
+     [
+      -122.393669207,
+      37.776289231
+     ],
+     [
+      -122.392803157,
+      37.776973223
+     ],
+     [
+      -122.392379733,
+      37.776635452
+     ],
+     [
+      -122.392925215,
+      37.776204643
+     ],
+     [
+      -122.392934977,
+      37.776212431
+     ]
+    ]
+   ]
+  }
+ }
+}

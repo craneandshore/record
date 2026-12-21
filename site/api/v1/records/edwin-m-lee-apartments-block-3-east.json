@@ -1,0 +1,563 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_3e_venue_east",
+  "slug": "edwin-m-lee-apartments-block-3-east",
+  "name": "Edwin M. Lee Apartments (Block 3 East)",
+  "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+  "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json",
+  "names": [
+   "Edwin M. Lee Apartments (Block 3 East)",
+   "Block 3E",
+   "1150 3rd St"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "1150 Third Street",
+  "address_sources": [
+   {
+    "id": "src-ccdc-edwin-lee",
+    "title": "Edwin M. Lee Apartments (portfolio page)",
+    "publisher": "Chinatown Community Development Center",
+    "url": "https://www.chinatowncdc.org/our-portfolio/edwin-m-lee-apartments"
+   }
+  ],
+  "summary": "Edwin M. Lee Apartments, an affordable multifamily building at 1150 Third Street on Mission Bay South Block 3 East: a five-story building with offices, a garage and a community room, sponsored by the Chinatown Community Development Center with Swords to Plowshares. The city permit was filed in December 2016 and marked complete on June 17, 2020; the Examiner reported that it had housed residents since February (2021) and that the grand opening was held in May 2021. Sources give 119 total units and 118 affordable units; the 62 veterans' and 56 or 57 family units are counted differently (see the unit-count note).",
+  "summary_sources": [
+   "src-ocii-housing-2015-16",
+   "src-datasf-permits-8711-026",
+   "src-sfexaminer-2021-05",
+   "src-ccdc-edwin-lee"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is the union of Assessor lots 8711026A and 8711026B (4,377 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. Until 2026-10-12 this record showed an idealized rectangle constructed by Crane & Shore (no building footprint was available); 93% of that outline lies inside the lot and it covered 99% of the lot. The building it stands for is identified by DataSF's address point for 1150 3rd St, which lies inside the outline; the outline is the parcel that address point sits on (8711026), not the building's own footprint.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lots 8711026A and 8711026B (mapped 2021-06-02; active), joined into one outline; the earlier outline came from: A construction by Crane & Shore, not a hand trace: the east edge of Venue's outline as fitted to a rectangle (72.07m, the edge facing 3rd St), extended east as a rectangle of the same length and orientation and widened until it reaches the 3rd St curb line as estimated from DataSF's official street centerlines (half-width 6.8m)."
+   }
+  },
+  "centroid": {
+   "lon": -122.390034,
+   "lat": 37.773334
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "1150 Third Street, San Francisco, CA 94158",
+    "sources": [
+     "src-ccdc-edwin-lee"
+    ]
+   },
+   {
+    "key": "assessor_block_lot",
+    "value": "8711 / 026 (per the DataSF permit records); Venue, 1155 4th St, is on the same block, lot 025",
+    "sources": [
+     "src-datasf-permits-8711-026",
+     "src-datasf-permit-venue-block"
+    ]
+   },
+   {
+    "key": "sponsor",
+    "value": "Chinatown Community Development Center with Swords to Plowshares (project sponsor per OCII fiscal year 2015-16 report)",
+    "sources": [
+     "src-ocii-housing-2015-16"
+    ]
+   },
+   {
+    "key": "architect",
+    "value": "Leddy Maytum Stacy Architects (with Saida + Sullivan Design Partners), per SF YIMBY; OCII's report spells the firm \"Stacey\"",
+    "sources": [
+     "src-sfyimby-2021-05",
+     "src-ocii-housing-2015-16"
+    ]
+   },
+   {
+    "key": "units",
+    "value": "Sources differ (118 or 119 units)",
+    "sources": [
+     "src-ocii-housing-2015-16",
+     "src-datasf-permits-8711-026",
+     "src-sfexaminer-2021-05",
+     "src-ccdc-edwin-lee"
+    ]
+   },
+   {
+    "key": "stories",
+    "value": "5 (permit description: new 5-story building)",
+    "sources": [
+     "src-datasf-permits-8711-026"
+    ]
+   },
+   {
+    "key": "total_funding_secured",
+    "value": "$78 million from federal, state and city sources, per SF YIMBY (a news report)",
+    "sources": [
+     "src-sfyimby-2021-05"
+    ]
+   },
+   {
+    "key": "location_match",
+    "value": "Parcel 8711026, on which DataSF's official address point for 1150 3rd St sits; the outline is that parcel",
+    "sources": [
+     "src-datasf-eas-1150-3rd",
+     "src-datasf-parcel-8711026"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 45000000,
+    "what": "Permit 201612215523's own estimated cost (self-reported on the permit; not a vetted development cost)",
+    "date": "2016-12",
+    "kind": "permit_valuation",
+    "scope": "record",
+    "approximate": false,
+    "sources": [
+     "src-datasf-permits-8711-026"
+    ]
+   },
+   {
+    "amount_usd": 73040010,
+    "what": "Total development cost as projected in OCII's fiscal year 2015-16 housing report (a pre-construction figure, listed under projects in predevelopment)",
+    "date": "2016",
+    "kind": "development",
+    "scope": "record",
+    "approximate": true,
+    "sources": [
+     "src-ocii-housing-2015-16"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2015-12",
+    "date_label": "Dec 2015",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Successor Agency's Approved Long-Range Property Management Plan for Mission Bay (Attachment B map) labels '3E' as one of the Mission Bay South Affordable Housing Parcels obligated under the 1998 OPA; the correspondence between this plan label and the specific structure traced in this record's geometry is not independently confirmed beyond matching label and general location",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "title": "Mission Bay North and South Approved Long-Range Property Management Plan, Dec 2015 (sfocii.org/sites/default/files/inline-files/02%20Mission%20Bay.pdf)"
+     }
+    ],
+    "source": "Mission Bay North and South Approved Long-Range Property Management Plan, Dec 2015 (sfocii.org/sites/default/files/inline-files/02%20Mission%20Bay.pdf)",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2016-12-21",
+    "date_label": "Dec 21, 2016",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Department of Building Inspection new-construction permit filed for a 5-story, 119-unit affordable multifamily building with offices, garage and community room at 1150 3rd St (permit 201612215523)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permits-8711-026",
+      "title": "DataSF building permits for Assessor block 8711, lot 026 (1150 3rd St)",
+      "publisher": "City and County of San Francisco, Department of Building Inspection via DataSF",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?block=8711&lot=026",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "City and County of San Francisco, Department of Building Inspection via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017-06-14",
+    "date_label": "Jun 14, 2017",
+    "status": null,
+    "status_label": null,
+    "text": "Permit 201612215523 issued",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permits-8711-026",
+      "title": "DataSF building permits for Assessor block 8711, lot 026 (1150 3rd St)",
+      "publisher": "City and County of San Francisco, Department of Building Inspection via DataSF",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?block=8711&lot=026",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "City and County of San Francisco, Department of Building Inspection via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-03-01",
+    "date_label": "Mar 1, 2018",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Groundbreaking at 1150 Third St, reported by SFBay on 2018-03-02 as having taken place 'Thursday morning'",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfbay-2018-03",
+      "title": "Mission Bay affordable housing honors Mayor Ed Lee",
+      "publisher": "SFBay (news)",
+      "date": "2018-03-02",
+      "url": "https://sfbayca.com/2018/03/02/mission-bay-affordable-housing-honors-mayor-ed-lee/",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "SFBay (news), 2018-03-02",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-06-17",
+    "date_label": "Jun 17, 2020",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Permit 201612215523 marked complete in the city's permit records",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permits-8711-026",
+      "title": "DataSF building permits for Assessor block 8711, lot 026 (1150 3rd St)",
+      "publisher": "City and County of San Francisco, Department of Building Inspection via DataSF",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?block=8711&lot=026",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-stp-edwin-lee",
+      "title": "Edwin M. Lee Apartments (housing portfolio page)",
+      "publisher": "Swords to Plowshares",
+      "url": "https://www.swords-to-plowshares.org/housing-sites/edwin-m-lee-apartments",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "City and County of San Francisco, Department of Building Inspection via DataSF; Swords to Plowshares",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-02",
+    "date_label": "~Feb 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Residents begin living in the building: the Examiner's May 4, 2021 article says 'The space has housed residents since February' (the year is read from the article date)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-sfexaminer-2021-05",
+      "title": "City celebrates completion of new affordable housing project in Mission Bay",
+      "publisher": "San Francisco Examiner (news)",
+      "date": "2021-05-04",
+      "url": "https://www.sfexaminer.com/news/city-celebrates-completion-of-new-affordable-housing-project-in-mission-bay/article_937daea4-322d-57a5-bcff-5e4db4a750ed.html",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Examiner (news), 2021-05-04",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-05-04",
+    "date_label": "May 4, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Grand opening celebrated by the Mayor and other city officials; the Examiner article is dated Tuesday, May 4, 2021 and says the celebration was held 'on Tuesday' (it had been postponed by the pandemic)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfexaminer-2021-05",
+      "title": "City celebrates completion of new affordable housing project in Mission Bay",
+      "publisher": "San Francisco Examiner (news)",
+      "date": "2021-05-04",
+      "url": "https://www.sfexaminer.com/news/city-celebrates-completion-of-new-affordable-housing-project-in-mission-bay/article_937daea4-322d-57a5-bcff-5e4db4a750ed.html",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Examiner (news), 2021-05-04",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "Does the outline match the building's real footprint? The outline is now the parcel the address point sits on, which can include yard or plaza around the building; no source read gives the building's own footprint.",
+   "Unit count: OCII's fiscal year 2015-16 report lists 119 total units and 118 affordable units, and the permit and Swords to Plowshares give 119; the Examiner and the Chinatown Community Development Center page say 118 (62 veteran plus 56 family units); SF YIMBY gives 118; SFBay (2018) says 'a total of 119 affordable units, 62 for homeless veterans, and 56 for low-income families', which sums to 118; Swords to Plowshares says 62 veterans and 57 families (119). Which family-unit count (56 or 57) is right, and what the one unit between 118 affordable and 119 total is (the source reports do not say; it may be a manager's unit), is not established.",
+   "Square footage differs: SF YIMBY gives 123,700 and the Chinatown Community Development Center page gives 81,295; not reconciled, so neither is recorded as a fact.",
+   "The exact move-in date is not stated: the Examiner (May 2021) says residents since 'February' without naming the year, and the permit shows completion in June 2020. The 2020-06-17 milestone is the permit's own completion date, not an occupancy date.",
+   "No OCII Commission document or press release for the opening was read as text; the primary-source figures come from OCII's fiscal year 2015-16 report and the city permit data.",
+   "Final construction cost was not found; the $73,040,010 is a 2016 projection and the $45,000,000 is the permit's own estimate.",
+   "Unit count, source wording: OCII's fiscal year 2015-16 report reads 'Total Units 119' and 'Total Affordable Units 118'; the permit describes '119 dwelling' units; the Examiner (May 2021) and the Chinatown Community Development Center page say 118 ('62 units designated for formerly homeless veterans and 56 units for low-income families'); Swords to Plowshares lists 62 veterans and 57 low-income families."
+  ],
+  "sources": [
+   {
+    "id": "src-ocii-housing-2015-16",
+    "title": "Affordable Housing Production Report, Fiscal Year 2015-2016",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2016",
+    "url": "https://sfocii.org/sites/default/files/inline-files/OCII%20Housing%20Report%202015-16%20FINAL.pdf",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-datasf-permits-8711-026",
+    "title": "DataSF building permits for Assessor block 8711, lot 026 (1150 3rd St)",
+    "publisher": "City and County of San Francisco, Department of Building Inspection via DataSF",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?block=8711&lot=026",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-sfexaminer-2021-05",
+    "title": "City celebrates completion of new affordable housing project in Mission Bay",
+    "publisher": "San Francisco Examiner (news)",
+    "date": "2021-05-04",
+    "url": "https://www.sfexaminer.com/news/city-celebrates-completion-of-new-affordable-housing-project-in-mission-bay/article_937daea4-322d-57a5-bcff-5e4db4a750ed.html",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-sfbay-2018-03",
+    "title": "Mission Bay affordable housing honors Mayor Ed Lee",
+    "publisher": "SFBay (news)",
+    "date": "2018-03-02",
+    "url": "https://sfbayca.com/2018/03/02/mission-bay-affordable-housing-honors-mayor-ed-lee/",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-stp-edwin-lee",
+    "title": "Edwin M. Lee Apartments (housing portfolio page)",
+    "publisher": "Swords to Plowshares",
+    "url": "https://www.swords-to-plowshares.org/housing-sites/edwin-m-lee-apartments",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-ccdc-edwin-lee",
+    "title": "Edwin M. Lee Apartments (portfolio page)",
+    "publisher": "Chinatown Community Development Center",
+    "url": "https://www.chinatowncdc.org/our-portfolio/edwin-m-lee-apartments",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-datasf-permit-venue-block",
+    "title": "DataSF building permit 201108041792 (1155 4th St, Venue)",
+    "publisher": "City and County of San Francisco, Department of Building Inspection via DataSF",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201108041792",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-sfyimby-2021-05",
+    "title": "New Affordable Housing Reaches Completion At 1150 3rd Street, Mission Bay, San Francisco",
+    "publisher": "SF YIMBY (news)",
+    "date": "2021-05-09",
+    "url": "https://sfyimby.com/2021/05/new-affordable-housing-reaches-completion-at-1150-3rd-street-mission-bay-san-francisco.html",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-ocii-lum-2019",
+    "title": "Attachment 1: Mission Bay Land Use Map (December 2019)",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-datasf-eas-1150-3rd",
+    "title": "DataSF Addresses with Units (EAS), address ID 741013: 1150 3rd St, parcel 8711026 (point -122.39000353, 37.77305438)",
+    "publisher": "City and County of San Francisco (DataSF)",
+    "url": "https://data.sfgov.org/resource/ramy-di5m.json?eas_address_id=741013",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-datasf-parcel-8711026",
+    "title": "DataSF Assessor parcels (blklot 8711026)",
+    "publisher": "City and County of San Francisco (DataSF)",
+    "url": "https://data.sfgov.org/resource/acdm-wktn.json?blklot=8711026",
+    "accessed": "2026-10-10"
+   }
+  ],
+  "notes": "Edwin M. Lee Apartments, 1150 Third Street, on OCII plan block 3E (east of Venue, 1155 4th St / 3W, toward 3rd St): affordable apartments for formerly homeless veterans and low-income families, completed per the city permit on 2020-06-17, with the grand opening reported in May 2021.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.389889882,
+      37.773277015
+     ],
+     [
+      -122.389863541,
+      37.773001462
+     ],
+     [
+      -122.390032035,
+      37.772991314
+     ],
+     [
+      -122.390556104,
+      37.772959802
+     ],
+     [
+      -122.390617163,
+      37.773598467
+     ],
+     [
+      -122.389924608,
+      37.773640182
+     ],
+     [
+      -122.389907357,
+      37.773641221
+     ],
+     [
+      -122.389907237,
+      37.773639948
+     ],
+     [
+      -122.389892538,
+      37.773327028
+     ],
+     [
+      -122.389894514,
+      37.773325467
+     ],
+     [
+      -122.389889882,
+      37.773277015
+     ]
+    ]
+   ]
+  }
+ }
+}

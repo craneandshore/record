@@ -1,0 +1,1454 @@
+:root {
+  --ink: #161d1f; --ink-2: #1d2528; --ink-3: #091d2a; --line: #2a3336; --line-2: #3a4347; --line-3: #4b5559;
+  --text: #eae6da; --text-2: #d7d3c7; --soft: #a9b3ae; --faint: #84939a;
+  /* Colour roles (design review D-07). Brass = act on this: links, buttons, pressed toggles, the time
+     cursor, focus rings, the map's own clickable site pins. Terracotta = the brand itself: the "&", the
+     mark's stack, the numbered site pins outside the map; never on a map, never for data (it is too close
+     to the Use palette's Residential). Terracotta text is 4.12:1 on ink and 3.51:1 on paper, so it is only
+     for 18.66 px bold and up (the "&" is 20 px bold); smaller terracotta text uses --terracotta-hi (6.13:1
+     on ink). Neutral (--soft, --paper-soft) = data and labels: counts, eyebrows, card headings. */
+  --brass: #d3a35e; --brass-hi: #e6bd7d; --terracotta: #b4694c; --terracotta-hi: #d08a6c;
+  --paper: #efece2; --paper-2: #faf8f1; --paper-line: #d8d2bf; --paper-ink: #1c2b30; --paper-soft: #51636b; --paper-faint: #566460; --paper-brass: #7a5527;
+  --complete: #2ca25f; --under_construction: #e08e2b; --planned: #4f7fc0; --existing: #6f6c64; --being_removed: #d73027;
+  --serif: 'Source Serif 4', Georgia, serif; --sans: 'Public Sans', system-ui, sans-serif; --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --gutter: 16px; --max: 1344px;
+}
+@media (min-width: 720px) { :root { --gutter: 32px; } }
+@media (min-width: 1100px) { :root { --gutter: 48px; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--text); font: 16px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; text-wrap: pretty; }
+a { color: var(--brass); text-decoration: none; }
+a:hover { color: var(--brass-hi); text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; border-radius: 4px; }
+/* A link inside running text is told from the text around it by more than colour (WCAG 1.4.1: its
+   contrast with the surrounding text is 1.84:1 on dark and 2.2:1 on paper). Navigation, buttons,
+   chips, tabs and citation numbers are recognisable by their shape and place, so they stay plain. */
+p a, li a, dd a, td a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.site-nav a, .jump a, .tabs a, .section-jump a, .crumbs a, .btn, .chip, sup.cites a, .tenant-card-links a, .tenant-legend-link { text-decoration: none; }
+.site-nav a:hover, .jump a:hover, .tabs a:hover, .section-jump a:hover, .crumbs a:hover { text-decoration: none; }
+img { max-width: 100%; display: block; }
+.wrap { width: 100%; max-width: calc(var(--max) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+.mono { font-family: var(--mono); }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--brass); color: var(--ink); padding: 8px 12px; border-radius: 6px; z-index: 50; }
+.skip:focus { left: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* header */
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); }
+.brand:hover { text-decoration: none; color: var(--text); }
+.brand svg { width: 86px; height: auto; }
+.brand-text { display: flex; flex-direction: column; gap: 3px; }
+.brand-text strong { font: 700 18px/1 var(--serif); letter-spacing: .02em; }
+.brand-text strong span { color: var(--terracotta); }
+.brand-text small { font: 600 8px/1 var(--sans); letter-spacing: .42em; color: #8a978f; }
+.site-nav { display: flex; align-items: center; gap: 4px 20px; flex-wrap: wrap; font-size: 14px; font-weight: 500; }
+.site-nav a { color: var(--soft); padding: 10px 0; }
+.site-nav a.beta { padding: 6px 12px; }
+.site-nav a[aria-current="page"] { color: var(--text); box-shadow: inset 0 -1.5px 0 var(--brass); }
+.beta { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px; color: var(--brass); border: 1px solid #5a4a32; border-radius: 999px; padding: 6px 12px; }
+.beta-mobile { display: none; }
+/* header search (sitegen/pages.py HEADER_SEARCH): a GET form into /near/. Desktop shows the field;
+   the Search button is there for touch and screen readers but visually hidden (Enter submits). */
+.site-header .wrap { position: relative; }
+.header-search { display: flex; align-items: center; flex: 1 1 140px; max-width: 300px; min-width: 0; margin-left: auto; border: 1px solid var(--line-2); border-radius: 999px; background: var(--ink-2); padding: 0 6px 0 12px; }
+.header-search:focus-within { border-color: var(--brass); }
+.header-search label { display: flex; align-items: center; color: var(--soft); cursor: text; }
+.header-search label svg { display: block; flex: none; }
+.header-search input { flex: 1; min-width: 0; height: 38px; border: 0; background: transparent; color: var(--text); font: 16px var(--sans); padding: 0 8px; }
+.header-search input:focus-visible { outline: none; }
+.header-search input::placeholder { color: var(--soft); opacity: 1; }
+.header-search button { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; padding: 0; }
+@media (max-width: 719px) {
+  /* A phone has no room for the field beside the logo and the beta pill: it collapses to the
+     magnifier, and tapping it focuses the field, which then covers the header row until it loses focus. */
+  .site-header .wrap { gap: 8px; }
+  .brand { gap: 8px; }
+  .beta-mobile { font-size: 11px; padding: 5px 9px; }
+  .header-search { flex: 0 0 auto; padding: 0; border-color: transparent; background: none; }
+  .header-search label { width: 36px; height: 40px; justify-content: center; }
+  .header-search input { width: 0; padding: 0; }
+  .header-search:focus-within { position: absolute; z-index: 20; left: 16px; right: 16px; top: 8px; height: 48px; padding: 0 6px 0 12px; background: var(--ink-2); border-color: var(--brass); }
+  .header-search:focus-within label { width: auto; height: auto; }
+  .header-search:focus-within input { width: auto; padding: 0 8px; }
+  .header-search:focus-within button { position: static; width: auto; height: 36px; clip: auto; padding: 0 12px; border-radius: 999px; background: var(--brass); color: var(--ink); font: 600 13px var(--sans); }
+}
+@media (max-width: 379px) { .beta-mobile .beta-fb { display: none; } }
+@media (max-width: 719px) { .site-header .wrap { padding-top: 10px; padding-bottom: 4px; } .site-nav { width: 100%; justify-content: space-between; } .site-nav .beta { display: none; } .beta-mobile { display: inline-flex; } .brand svg { width: 52px; } .brand-text strong { font-size: 16px; } }
+
+/* shared bits */
+.chip { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--ink-2); border: 1px solid var(--line); white-space: nowrap; }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+.swatch { width: 11px; height: 11px; border-radius: 3px; flex-shrink: 0; display: inline-block; }
+.swatch.hatch { border: 1px solid currentColor; background: repeating-linear-gradient(45deg, currentColor 0 1.5px, transparent 1.5px 4px); }
+/* "Being removed" is cross-hatched wherever it is drawn (design review D-09): orange and red cannot be told
+   apart reliably by a red-green colour-blind reader at any lightness that still reads as a warning, so
+   the pattern carries it. pages.py's hatch_defs() draws the same x-hatch on the map (x-being_removed). The
+   class beats the inline background the swatch and dot markup also carries. */
+.removed-x { border-radius: 2px; color: var(--being_removed); box-shadow: inset 0 0 0 1.5px currentColor;
+  background: repeating-linear-gradient(45deg, currentColor 0 1.5px, transparent 1.5px 4px), repeating-linear-gradient(-45deg, currentColor 0 1.5px, transparent 1.5px 4px) !important; }
+.swatch.nodate { border: 1.5px dashed #5a676b; }
+.swatch.expected { background: currentColor; opacity: 0.62; border: 1.5px dashed currentColor; }
+.bar { display: flex; gap: 2px; height: 8px; border-radius: 3px; overflow: hidden; }
+.bar span { display: block; min-width: 0; transition: flex-grow .25s ease; }
+.bar.empty { background: none; border: 1px dashed var(--line-2); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--line-3); background: var(--ink-2); color: var(--text); font: 500 14px var(--sans); cursor: pointer; }
+.btn:hover { border-color: var(--faint); text-decoration: none; color: var(--text); }
+.btn-primary { background: var(--brass); border-color: var(--brass); color: var(--ink); font-weight: 600; }
+.btn-primary:hover { background: var(--brass-hi); color: var(--ink); }
+.source { font-family: var(--mono); font-size: 12px; color: var(--faint); overflow-wrap: anywhere; }
+.basis-note { display: block; font-family: var(--mono); font-size: 12px; color: var(--faint); margin-top: 2px; }
+.also-records { display: block; margin-top: 4px; font-size: 14px; }
+.kind.kind-quiet { visibility: hidden; }
+.source::before { content: "↳ "; }
+/* an editorial label (sitegen/pages.py EDITORIAL_SOURCES) is not a citation: no arrow, no mono */
+.source.editorial { font-family: var(--sans); font-style: italic; }
+.source.editorial::before { content: none; }
+/* glossary: first-use terms (sitegen/glossary.py), on both the dark and paper backgrounds */
+abbr[title] { text-decoration: underline dotted; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: help; }
+
+/* hero */
+.hero { padding-top: 36px; padding-bottom: 24px; }
+.hero h1 { font: 500 clamp(32px, 5.2vw, 56px)/1.04 var(--serif); letter-spacing: -.015em; margin-top: 12px; max-width: 22ch; }
+.hero .sub { font-size: clamp(16px, 1.6vw, 19px); color: var(--soft); margin-top: 12px; max-width: 60ch; }
+.hero .sub-2 { font-size: 14px; color: var(--faint); margin-top: 10px; max-width: 62ch; }
+/* The whole map in the first screen (design review D-02): on a wide screen the hero is two columns,
+   the headline left and the sub-lines right, and the overview map is capped to the viewport height
+   instead of its width. On a phone the headline is smaller, which moves the map up. */
+@media (min-width: 1100px) {
+  .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 28px; padding-bottom: 20px; }
+  .hero .eyebrow { grid-column: 1 / -1; }
+  .hero h1 { grid-column: 1; grid-row: 2 / span 2; font-size: 46px; max-width: 18ch; margin-top: 8px; }
+  .hero .sub { grid-column: 2; grid-row: 2; margin-top: 14px; font-size: 18px; }
+  .hero .sub-2 { grid-column: 2; grid-row: 3; font-size: 14px; margin-top: 10px; }
+  /* 360px is the header and hero above the map (335 px at 1100-1440 wide) plus a little air, so the whole
+     frame fits the first screen at 1280x800 and 1440x900, not only on windows 880 px tall or more. */
+  .overview .map-frame { height: min(62vh, 640px, max(320px, calc(100vh - 360px))); }
+  .overview .map-frame .pp-map.ov-wide { height: 100%; }
+}
+@media (max-width: 719px) {
+  .hero { padding-top: 20px; padding-bottom: 16px; }
+  .hero h1 { font-size: 30px; margin-top: 8px; }
+  .hero .sub { font-size: 16px; margin-top: 8px; }
+  .hero .sub-2 { font-size: 13.5px; margin-top: 6px; }
+}
+
+/* maps */
+.pp-map { display: block; width: 100%; height: auto; background: var(--ink-3); }
+.pp-map .rec { cursor: pointer; }
+/* An outline-mode shape (pages.py's record_shape(): a nearby project's dashed purple boundary, or
+   a tracked record grouping several buildings under one Assessor lot) renders with fill="none",
+   which by SVG default only registers a click on the stroke itself -- a 1-2px line -- leaving the
+   whole visible interior, where cursor:pointer above tells a visitor to click, dead. pointer-events
+   widens the hit area back to the full shape regardless of what's actually painted. */
+.pp-map .rec[data-mode="outline"] { pointer-events: all; }
+.pp-map a:hover .rec, .pp-map a:focus .rec { filter: brightness(1.35); }
+/* A site map's water label that doesn't fit the phone view whole (pages.py's site_map) */
+@media (max-width: 719px) { .pp-map .water-label.wide-only { display: none; } }
+.map-frame { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid #24343c; background: var(--ink-3); }
+.pp-map.pp-zoomable { cursor: grab; touch-action: none; }
+.pp-map.pp-zoomable:active { cursor: grabbing; }
+.parcel-label { font-family: var(--mono); font-size: 9px; letter-spacing: 0.04em; opacity: 0; transition: opacity .15s ease; }
+.zoom-controls { position: absolute; top: 12px; right: 12px; z-index: 2; display: flex; flex-direction: column; gap: 6px; }
+.zoom-controls[hidden] { display: none; }
+.zoom-btn { width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 8px; border: 1px solid var(--line-3); background: rgba(29,37,40,.92); color: var(--text); font: 600 17px var(--mono); line-height: 1; cursor: pointer; }
+.zoom-btn:hover { border-color: var(--brass); color: var(--brass-hi); }
+/* Every per-map toggle (Status | Use, Tenants) lives in this slim row above the map, not on the
+   map canvas itself (owner decision 2026-09-27, 2nd round: the canvas carries no overlay but the
+   zoom buttons, which stay put at .zoom-controls above). Left-aligned, wrapping onto a second
+   line rather than overflowing at narrow widths; each toggle keeps its own [hidden] so the row
+   collapses cleanly when one has nothing to show (JavaScript off, or a map with no tenants). */
+.map-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; }
+.toggle-group { display: flex; align-items: center; gap: 6px; background: rgba(29,37,40,.92); border: 1px solid var(--line-3); border-radius: 999px; padding: 4px; }
+.toggle-group[hidden] { display: none; }
+.toggle-seg { min-height: 28px; padding: 0 12px; border-radius: 999px; border: none; background: none; color: var(--soft); font: 500 12px var(--sans); cursor: pointer; }
+.toggle-seg[aria-pressed="true"] { background: var(--brass); color: var(--ink); font-weight: 600; }
+.toggle-seg:not([aria-pressed="true"]):hover { color: var(--text); }
+/* .toggle-chip: a standalone pill (the Tenants toggle -- a single button, not a segmented pair),
+   sharing the pressed/brass look .toggle-seg uses inside a group. */
+.toggle-chip { display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-3); background: rgba(29,37,40,.92); color: var(--soft); font: 500 12px var(--sans); cursor: pointer; }
+.toggle-chip[hidden] { display: none; }
+.toggle-chip[aria-pressed="true"] { background: var(--brass); border-color: var(--brass); color: var(--ink); font-weight: 600; }
+.toggle-chip:not([aria-pressed="true"]):hover { border-color: var(--brass); color: var(--text); }
+/* :not(.mode-use) -- brass stays reserved for interaction/tenants (owner decision 2026-09-27,
+   4th round): in Use mode a parcel's own colour is its category, so a tenant highlight must not
+   repaint its stroke brass, which would read as a sixth category that doesn't exist. The tenant
+   markers themselves are untouched; only this parcel-outline highlight is scoped off. */
+.pp-map.tenants-on:not(.mode-use) a[data-tenants] .rec { stroke: var(--brass); stroke-width: 2.4; }
+/* A nearby project (docs/record-schema.md's "adjacent" records) is never a use category -- it's
+   outside the tracked-status system, same reasoning pages.py's own NEARBY_COLOR comment already
+   gives for Status mode. Its fixed purple sat too close to the Use palette's own mixed-use plum
+   (owner decision 2026-09-28), so in Use mode this overrides its inline stroke to the same
+   neutral grey a timeline tick reads there (app.js's TICK_NEUTRAL) -- the dash pattern itself is
+   untouched, still the inline stroke-dasharray record_shape() renders. */
+.pp-map.mode-use .rec.nearby { stroke: #a9b3ae; }
+
+/* Satellite layer (docs/briefs/satellite-layer.md). .mode-sat is independent of .mode-use/
+   .mode-none (colour axis) -- it's the imagery-on axis, set whenever the Satellite chip is
+   pressed, whatever colour mode is active underneath it.
+   - .pp-basemap-detail (pages.py's basemap_uses()) is the flat land/building/street fill; hidden
+     once a real photo is standing in for it. The plain water rect it sits inside stays visible as
+     a fallback background for whatever a zoomed-out pan reveals past the photo's own extent.
+   - While satellite is on, the photo is muted by the #sat-mute SVG filter (pages.py, applied to
+     the <image> by app.js) and each parcel is painted by app.js's satPaint(): a translucent fill
+     of its category colour, a 2.2 px stroke in that colour and a dark casing (.rec-casing, a
+     non-interactive twin drawn just beneath it, 3 px wider in total). All widths are screen
+     pixels (vector-effect: non-scaling-stroke on every shape), so they hold at any zoom. The
+     casing replaces the earlier drop-shadow halo: it reads on light roofs and dark water alike.
+     Plain contrast of each status/use colour against the muted photo is 1.1-5.4:1 (measured
+     2026-10-04, docs/satellite-imagery.md addendum); the casing, not the colour alone, carries
+     legibility.
+   - .mode-none is the None colour option: reachable only while .mode-sat is also set (view_
+     toggle()'s own None segment stays hidden otherwise), a thin neutral outline with no colour
+     signal at all -- paint() sets its stroke colour directly (SAT_NONE_COLOR, white) and the shared
+     casing above carries it.
+   - .pp-sat-slot itself must hide when satellite is off, not just .pp-basemap-detail: the photo's
+     <image> sits above the plain WATER rect but below the land/building/street fill (pages.py's
+     basemap_uses()), so that fill only ever covers it where there's built land -- water and any
+     other gap past its edges would otherwise keep showing the last-loaded frame after the chip is
+     turned off, since app.js never removes the <image> itself, only toggles this class. */
+.pp-map:not(.mode-sat) .pp-sat-slot { display: none; }
+.pp-map.mode-sat .pp-basemap-detail { display: none; }
+.rec-casing { pointer-events: none; }
+/* Press-and-hold peek (docs/briefs/satellite-layer.md): holding the Satellite chip, or a
+   stationary long-press on the map itself, hides every overlay -- parcels, labels, tenant
+   markers -- so the photo shows clean, restored the instant the hold ends. .pp-peeking is toggled
+   by app.js on the .map-frame that owns whichever map is being held; both of a map's own
+   .pp-overlays groups (site_map()'s one group, overview_map()'s two) go with one rule. */
+.map-frame.pp-peeking .pp-overlays { opacity: 0; }
+/* The imagery credit + flight date, always visible in a map corner while satellite is on
+   (build.py's SAT_CREDIT) -- same corner-pill treatment as .zoom-controls' own buttons, opposite
+   corner so the two never overlap. */
+.sat-credit { position: absolute; left: 12px; bottom: 12px; z-index: 2; margin: 0; padding: 5px 10px; border-radius: 8px; background: rgba(22,29,31,.82); border: 1px solid var(--line-3); color: var(--text-2); font: 500 11.5px var(--mono); }
+.sat-credit[hidden] { display: none; }
+.sat-hint { color: var(--soft); }
+/* On a phone the credit sits under the photo as a strip of the frame, not a pill over a 4:3 map
+   (UX audit 2026-10-05, F9: it covered about a third of the frame). */
+@media (max-width: 719px) {
+  .sat-credit { position: static; display: block; border: 0; border-top: 1px solid var(--line-3); border-radius: 0; background: var(--ink-3); padding: 7px 12px; font-size: 11px; }
+}
+/* The None-mode legend (pages.py's none_legend()): the map has nothing left to explain but the
+   photo's own credit and which shapes are approximate, so the legend shrinks to just those two
+   lines instead of repeating the general .legend layout's swatch grid. */
+.legend-none { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; font-size: 13px; color: var(--soft); padding: 16px 0 0; }
+.legend-none[hidden] { display: none; }
+.legend-none > span { display: inline-flex; align-items: center; gap: 8px; }
+.sat-credit-legend { font-family: var(--mono); color: var(--text-2); }
+
+/* Tenant map markers (docs/briefs/tenant-markers.md): a zoom-aware pill per parcel, splitting
+   into individual glyph markers past a zoom threshold, both built by app.js from the sibling
+   JSON island. The whole layer stays invisible until the toggle adds .tenants-on to the map, the
+   same rendered-but-inert pattern the old text badge used, so a JS-off page never shows a bare
+   empty group. */
+.tenant-markers { opacity: 0; pointer-events: none; transition: opacity .12s ease; }
+.pp-map.tenants-on .tenant-markers { opacity: 1; pointer-events: auto; }
+.tenant-pill-bg { fill: var(--ink-2); stroke: var(--line-3); stroke-width: 1; filter: drop-shadow(0 2px 4px rgba(0,0,0,.4)); }
+.tenant-pill:hover .tenant-pill-bg, .tenant-pill:focus-visible .tenant-pill-bg { stroke: var(--brass); }
+.tenant-pill { cursor: pointer; }
+.tenant-pill-count { fill: var(--brass-hi); font-family: var(--mono); font-weight: 600; }
+/* --mk (set per marker in app.js, proportional to its own radius -- a fixed stroke-width would
+   overwhelm a small marker's fill and barely show on a large one) drives both this and the
+   hover/open emphasis below, so the two stay in the same proportion at any marker size. */
+.tenant-marker-circle { stroke-width: var(--mk, 1.4); filter: drop-shadow(0 1px 3px rgba(0,0,0,.45)); }
+/* One hue (brass), filled vs hollow-dashed for open vs announced -- not a second status colour:
+   every record-status colour (complete/under_construction/planned/existing/being_removed) is
+   already a parcel's own fill, so a tenant-status colour drawn from that same set collides with
+   whatever status the tenant's own parcel happens to be in (an announced tenant in an
+   under_construction building would be orange-on-orange). Brass never collides with any of them,
+   and fill-vs-hollow-dashed is already this site's own convention for confirmed-vs-anticipated
+   (the map legend's own "Expected, not yet confirmed" swatch). */
+.tenant-marker[data-status="open"] .tenant-marker-circle { fill: var(--brass); stroke: var(--ink); }
+.tenant-marker[data-status="announced"] .tenant-marker-circle { fill: var(--ink-2); stroke: var(--brass); stroke-dasharray: 2.4 1.8; }
+.tenant-glyph { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tenant-marker[data-status="open"] .tenant-glyph { stroke: var(--ink); }
+.tenant-marker[data-status="announced"] .tenant-glyph { stroke: var(--brass-hi); }
+.tenant-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: 13px; color: var(--soft); margin-top: 10px; }
+.tenant-legend[hidden] { display: none; }
+.tenant-legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.swatch.tenant-open { background: var(--brass); border: none; }
+.swatch.tenant-announced { background: none; border: 1.5px dashed var(--brass); }
+.tenant-legend-note { color: var(--faint); }
+.tenant-legend-link { margin-left: auto; font-weight: 500; }
+.tenant-marker { cursor: pointer; }
+.tenant-marker:hover .tenant-marker-circle, .tenant-marker:focus-visible .tenant-marker-circle,
+.tenant-marker.tenant-marker-open .tenant-marker-circle { stroke: var(--brass-hi); stroke-width: calc(var(--mk, 1.4) * 1.5); }
+.tenant-pill:focus-visible, .tenant-marker:focus-visible { outline: none; }
+
+/* The tenant card: a small anchored panel, never a browser-default tooltip, opened on tap/Enter
+   with a 120ms ease (docs/briefs/tenant-markers.md). Positioned in JS (left/top, in px, relative
+   to .map-frame); .flip-x/.flip-y mirror the pointer arrow when the card would run past an edge.
+   Docks to the bottom of the frame on a narrow phone instead of following the marker. */
+.tenant-card { position: absolute; z-index: 3; width: 240px; max-width: calc(100% - 24px); background: var(--ink-2); border: 1px solid var(--line-3); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.5); padding: 10px; opacity: 0; transform: translateY(4px) scale(.98); transform-origin: top left; transition: opacity .12s ease, transform .12s ease; pointer-events: none; }
+.tenant-card.tenant-card-open { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+.tenant-card[hidden] { display: none; }
+.tenant-card-close { position: absolute; top: 2px; right: 2px; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border: none; background: none; color: var(--soft); font-size: 18px; line-height: 1; cursor: pointer; border-radius: 6px; }
+.tenant-card-close:hover { color: var(--text); background: var(--ink); }
+.tenant-card-media { position: relative; width: 100%; height: 100px; border-radius: 6px; overflow: hidden; margin-bottom: 8px; background: var(--ink-3); }
+.tenant-card-media img { width: 100%; height: 100%; object-fit: cover; }
+.tenant-card-media[hidden] { display: none; }
+.tenant-card-body { padding-right: 20px; }
+.tenant-card-name { font: 600 14px var(--sans); color: var(--text); }
+.tenant-card-meta { font-size: 12px; color: var(--soft); margin-top: 3px; }
+.tenant-card-loc { font-size: 12px; color: var(--faint); margin-top: 3px; }
+.tenant-card-loc[hidden] { display: none; }
+/* Real tap targets, not bare text -- padding plus a matching negative margin keeps the card's
+   own visual footprint compact while giving "Open record" (the one link off this card most
+   worth hitting) a comfortable height to tap on a phone, not just its own text line. */
+.tenant-card-links { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin: 8px -6px -6px; font-size: 12px; }
+.tenant-card-links a { padding: 11px 6px; border-radius: 6px; display: inline-flex; align-items: center; }
+.tenant-card-links a:hover, .tenant-card-links a:focus-visible { background: var(--ink); text-decoration: none; }
+.tenant-card-source[hidden] { display: none; }
+.tenant-card-open { font-weight: 600; }
+/* The tap card for a parcel on a touch screen (app.js, UX-11): docked along the bottom of the map. */
+.parcel-card { left: 12px; right: 12px; bottom: 12px; top: auto; width: auto; max-width: none; z-index: 4; }
+.parcel-card.parcel-card-top { top: 12px; bottom: auto; right: 56px; }
+@media (max-width: 480px) {
+  .tenant-card.tenant-card-dock { left: 12px !important; right: 12px; bottom: 12px; top: auto !important; width: auto; max-width: none; transform: translateY(8px); transform-origin: bottom center; }
+  .tenant-card.tenant-card-dock.tenant-card-open { transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tenant-card, .tenant-markers { transition: none; }
+}
+.overview .ov-narrow { display: none; }
+@media (max-width: 719px) { .overview .ov-wide { display: none; } .overview .ov-narrow { display: block; } }
+.map-caption { font-size: 13px; color: var(--faint); margin-top: 10px; }
+/* "Skip map": out of sight until a keyboard user lands on it, then in the flow just above the map
+   it skips (position:absolute keeps it out of any flex gap while hidden). */
+.skip-map { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip-map:focus { position: static; display: inline-block; width: auto; height: auto; overflow: visible; clip: auto; margin: 0 0 10px; padding: 8px 12px; border-radius: 6px; background: var(--brass); color: var(--ink); font: 600 14px var(--sans); text-decoration: none; }
+.map-after { height: 0; }
+.light .skip-map:focus { color: var(--ink); }
+/* The compact key directly under a map (audit F7); the full legend with live counts stays further down. */
+.legend-compact { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 12.5px; color: var(--soft); }
+.legend-compact[hidden] { display: none; }
+.legend-compact > span { display: inline-flex; align-items: center; gap: 6px; }
+.legend-compact > span[hidden] { display: none; }
+/* The timeline's date in the map's top-left corner while it isn't today (app.js, F12). */
+.map-date { position: absolute; left: 12px; top: 12px; z-index: 2; margin: 0; padding: 5px 10px; border-radius: 8px; background: rgba(22,29,31,.82); border: 1px solid var(--line-3); color: var(--text); font: 600 12px var(--mono); pointer-events: none; }
+.map-date[hidden] { display: none; }
+.jump { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+@media (min-width: 720px) { .jump { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.jump a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border: 1px solid var(--line-2); border-radius: 8px; color: var(--text-2); font-size: 14px; font-weight: 500; }
+.jump a.placeholder { border-style: dashed; }
+.jump a span { font-family: var(--mono); color: var(--brass); }
+.jump a.placeholder span { color: var(--soft); }
+.update-line { display: block; margin-top: 16px; font: 14px var(--mono); color: var(--soft); }
+.update-line a { color: var(--soft); }
+.update-line a:hover { color: var(--brass-hi); }
+/* a legend row hidden by app.js because its count is 0 on this map */
+.legend span[hidden] { display: none; }
+.legend-nocount b[data-count] { display: none; }
+
+/* timeline */
+.timeline { position: sticky; top: 0; z-index: 10; background: rgba(22,29,31,.94); backdrop-filter: blur(6px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 24px; }
+.timeline .wrap { display: flex; flex-direction: column; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+.timeline-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+/* Without this, [hidden]'s own `display: none` (a user-agent style) loses to the `display: flex`
+   above (an author style always wins over user-agent, regardless of selector or source order) --
+   the exact bug the legend's own [hidden] rule was added to fix earlier in this PR, recurring here
+   for the Use-mode timeline note (found while verifying this round's screenshots). */
+.timeline-top[hidden] { display: none; }
+.timeline-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.timeline .btn-icon { padding: 0 12px; min-width: 44px; font-family: var(--mono); font-weight: 600; }
+.year-jump { min-height: 44px; max-width: 112px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line-3); background: var(--ink-2); color: var(--text); font: 500 14px var(--sans); cursor: pointer; }
+.timeline .track { position: relative; height: 52px; }
+.timeline .track-line { position: absolute; left: 0; right: 0; top: 29px; height: 2px; background: var(--line-2); }
+.timeline .future { position: absolute; top: 18px; right: 0; height: 24px; border-radius: 4px; background: repeating-linear-gradient(135deg, rgba(211,163,94,.12) 0 2px, transparent 2px 7px); }
+.timeline .tick { position: absolute; top: 26px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; border: 1.5px solid; pointer-events: none; }
+.timeline .today { position: absolute; top: 16px; height: 28px; border-left: 1.5px solid var(--brass); pointer-events: none; }
+.timeline .hint { position: absolute; left: 0; top: 0; font-family: var(--mono); font-size: 11px; color: var(--faint); }
+.timeline .years { position: absolute; left: 0; right: 0; bottom: -2px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--faint); pointer-events: none; }
+.timeline input[type=range] { position: absolute; left: -10px; width: calc(100% + 20px); top: 16px; height: 28px; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; cursor: grab; }
+.timeline input[type=range]::-webkit-slider-runnable-track { height: 28px; background: transparent; }
+.timeline input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; margin-top: 3px; border-radius: 50%; background: var(--brass); border: 4px solid var(--ink); box-shadow: 0 0 0 1.5px var(--brass); }
+.timeline input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--brass); border: 4px solid var(--ink); box-shadow: 0 0 0 1.5px var(--brass); }
+.timeline .readout { display: flex; flex-direction: column; align-items: flex-end; min-width: 92px; }
+.timeline .readout strong { font: 500 18px/1.2 var(--mono); }
+.timeline .readout span { font: 12px/1.3 var(--mono); color: var(--brass); }
+.timeline noscript { font-size: 13px; color: var(--faint); }
+/* Below 720px the timeline scrolls with the page instead of riding along: pinned, it took 21% of a
+   phone for the rest of the page (audit F8). Once it has scrolled off, app.js shows this one-line
+   readout in its place; it never shows on a wide screen, where the timeline stays pinned. */
+.timeline-mini { display: none; }
+@media (max-width: 719px) {
+  .timeline { position: static; }
+  html { scroll-padding-top: 56px; }
+  .timeline-mini.is-away:not([hidden]) { display: block; position: fixed; top: 0; left: 0; right: 0; z-index: 10; background: rgba(22,29,31,.96); border-bottom: 1px solid var(--line); }
+  .timeline-mini .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; font: 500 14px var(--mono); }
+  .timeline-mini a { display: inline-flex; align-items: center; min-height: 44px; font: 500 13px var(--sans); }
+}
+/* Stands in for the slider/Play/readout in Use mode (owner decision 2026-09-28, 9th round): Use
+   no longer encodes status or time, so there's nothing left for those controls to drive. */
+.timeline-use-note { margin: 0; padding: 6px 0; font-size: 14px; color: var(--faint); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: var(--soft); padding: 16px 0 0; }
+.legend[hidden] { display: none; }
+.legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.legend b { font: 500 13px var(--mono); color: var(--text); }
+/* Names which mode a legend belongs to (owner decision 2026-09-28, 8th round), so a visitor
+   scrolled down to it doesn't have to scroll back up to the toggle to tell Status from Use. */
+.legend-heading { flex-basis: 100%; margin: 0 0 6px; }
+.legend-note { flex-basis: 100%; margin: 0 0 4px; font-size: 12.5px; color: var(--faint); }
+
+/* progress tracker (home page, above the site list) */
+/* padding-top/-bottom, not the `padding` shorthand: this section is also `.wrap` (padding: 0
+   var(--gutter)), and the shorthand here was zeroing that gutter's left/right back out on the
+   same element, pushing every line in this section flush to the viewport edge -- including the
+   "As of <year>: ..." caption -- while the legend and everything else on the page, in a plain
+   .wrap with no such override, kept its indent (found while in this area, owner, 2026-09-28). */
+.tracker { padding-top: 8px; padding-bottom: 8px; display: flex; flex-direction: column; gap: 8px; }
+.tracker .bar { height: 10px; }
+.tracker-sites { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 8px; }
+@media (min-width: 720px) { .tracker-sites { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; } }
+/* Explicit rows/placement, not auto-placement: a spanning row (the bar) between two
+   auto-placed siblings is exactly the case grid auto-placement doesn't handle the way it
+   looks like it should (the second column of row 1 goes unused and "detail" drops to its
+   own row 3 instead), which read as the site name and the next site's row visually
+   colliding under some font metrics. */
+.tracker-site { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; align-items: center; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--text-2); }
+.tracker-site:hover { text-decoration: none; color: var(--text); }
+.tracker-site-name { grid-column: 1; grid-row: 1; display: flex; align-items: center; gap: 10px; font-weight: 500; min-width: 0; }
+.tracker-site-name .pin { width: 22px; height: 22px; font-size: 11px; }
+.tracker-site .bar { grid-column: 1 / -1; grid-row: 2; }
+.tracker-site-detail { grid-column: 2; grid-row: 1; font: 12px var(--mono); color: var(--faint); text-align: right; }
+/* Capped at 760px -- status_composition_curve()'s own native viewBox width (sitegen/pages.py) --
+   so it never upscales past the resolution it was actually drawn at. Without this, width:100%
+   on a wide desktop .wrap (up to 1344px) stretched the chart well past its own detail, and since
+   height:auto follows the SVG's fixed 4:1 viewBox aspect ratio, the chart grew proportionally
+   taller too -- 360px tall at 1728px, nearly half a laptop's fold, flagged directly as "huge on
+   desktop." Below 760px (including every mobile width, where this wasn't flagged) nothing
+   changes: width:100% still scales it down same as before. */
+.tracker-curve { margin-top: 8px; max-width: 760px; }
+.tracker-curve h3 { font: 500 13px var(--mono); letter-spacing: .04em; color: var(--soft); text-transform: uppercase; margin-bottom: 8px; }
+.tracker-curve .curve { display: block; width: 100%; height: auto; }
+.tracker-curve .empty-note { color: var(--faint); margin-top: 6px; }
+
+/* site cards */
+.sites { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px 36px; padding: 32px 0 56px; }
+@media (min-width: 960px) { .sites { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.site-card { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 110px; min-width: 0; }
+.site-card header { display: flex; align-items: center; gap: 12px; }
+.pin { width: 30px; height: 30px; border-radius: 50%; background: none; border: 1.5px solid var(--terracotta); color: var(--text); display: inline-flex; align-items: center; justify-content: center; font: 500 13px var(--mono); flex-shrink: 0; }
+.pin.placeholder { background: none; border: 1.5px dashed var(--soft); color: var(--text-2); }
+.site-card h2 { font: 500 24px/1.2 var(--serif); flex-grow: 1; }
+.site-lead-card { margin: 0; }
+.site-lead-card img { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; background: var(--ink-3); }
+.site-lead-card figcaption { margin-top: 4px; }
+.site-card h2 a { color: var(--text); }
+.site-card .meta { display: flex; justify-content: space-between; gap: 12px; font: 12px var(--mono); color: var(--text-2); }
+.site-card .meta .done { color: var(--text-2); font-weight: 600; }
+.site-card .map-frame .pp-map { aspect-ratio: 654 / 380; }
+.tenant-count-line { font: 13px var(--mono); color: var(--text-2); margin: -4px 0 0; }
+.site-card footer { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; font-size: 14px; color: var(--text-2); }
+/* "Open site →" is the card's one action, so it is the one thing on the card that looks like a button. */
+.site-card footer > a { flex-shrink: 0; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--line-3); border-radius: 8px; font-weight: 500; color: var(--brass); white-space: nowrap; }
+.site-card footer > a:hover { border-color: var(--brass); text-decoration: none; }
+.placeholder-panel { aspect-ratio: 654 / 380; border-radius: 12px; border: 1.5px dashed var(--line-3); background: repeating-linear-gradient(45deg, rgba(169,179,174,.07) 0 2px, transparent 2px 12px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px; text-align: center; color: var(--faint); }
+.placeholder-panel strong { font: 500 12px var(--mono); letter-spacing: .08em; color: var(--soft); }
+.placeholder-panel p { max-width: 44ch; font-size: 14px; }
+@media (max-width: 480px) { .placeholder-panel { aspect-ratio: auto; min-height: 260px; } }
+
+/* light editorial sections */
+.light { background: var(--paper); color: var(--paper-ink); }
+.light a { color: var(--paper-brass); }
+.light a:hover { color: #9c6f34; }
+.light .eyebrow { color: var(--paper-soft); }
+/* .light a (above) is more specific than .btn-primary, so a primary button on paper got the link
+   colour (2.91:1 on brass); its own label colour has to be restated inside .light (audit F2). */
+/* Same cause for the pager: the paper link colour (#7a5527) on a .btn's dark fill measured 2.34:1 (UX-03).
+   A link-shaped button keeps the brass label it has on the dark theme (6.81:1 on --ink-2). */
+.light a.btn:not(.btn-primary) { color: var(--brass); }
+.light a.btn:not(.btn-primary):hover { color: var(--brass-hi); }
+.light .btn-primary, .light .btn-primary:hover { color: var(--ink); }
+/* Map keys and captions are styled for the dark map band; /near/ draws its map on paper, where
+   that grey text measured 1.82:1 (key) and 2.68:1 (caption). Paper text colours: 5.3:1 and up
+   (UX audit 2026-10-05, L4). */
+.light .legend-compact, .light .legend, .light .tenant-legend { color: var(--paper-soft); }
+.light .legend b { color: var(--paper-ink); }
+.light .map-caption, .light .tenant-legend-note { color: var(--paper-faint); }
+/* The brass focus ring is 1.94:1 on paper; the ink one is 12.36:1. */
+.light :focus-visible { outline-color: var(--paper-ink); }
+.light .source { color: var(--paper-faint); }
+.light .basis-note { color: var(--paper-faint); }
+.section { padding-top: 56px; padding-bottom: 56px; }
+.section h2.title { font: 500 clamp(28px, 3.4vw, 38px)/1.1 var(--serif); margin-top: 8px; }
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.feed { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--paper-ink); }
+.feed li { display: grid; grid-template-columns: 130px 110px minmax(0, 1fr); gap: 8px 24px; padding: 18px 0; border-bottom: 1px solid var(--paper-line); }
+.feed time { font: 13px var(--mono); }
+.feed .kind { align-self: start; justify-self: start; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 4px; background: #e8e1d0; color: var(--paper-soft); }
+.feed .kind.correction { background: #f1e4cd; color: var(--paper-brass); }
+.feed .kind.coverage, .feed .kind.open_space { background: #e3ecdf; color: #2b6a45; }
+.feed .kind.status, .feed .kind.coming_up { background: #f6e3cc; color: #8a4f0d; }
+.feed .body { display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.55; }
+/* A 72-character reading measure for feeds and lists (design review D-05), the same as the prose pages:
+   at 1440 a change entry ran about 150 characters a line. The date, kind and site columns keep their
+   widths; the spare width becomes margin on the right. */
+.feed .body, .questions, .prose, .next-up li, .box-intro, .legend-note { max-width: 72ch; }
+@media (min-width: 1100px) {
+  .feed li { grid-template-columns: 130px 110px minmax(0, 72ch); justify-content: start; }
+  .feed.changes li { grid-template-columns: 110px 96px 100px minmax(0, 72ch); }
+}
+@media (max-width: 719px) { .feed li { grid-template-columns: auto 1fr; } .feed .body { grid-column: 1 / -1; } }
+.section.overdue { padding-top: 0; }
+.overdue-note { max-width: 64ch; margin: -8px 0 20px; }
+.feed.compact li { grid-template-columns: auto 1fr; }
+.feed.compact .body { grid-column: 1 / -1; }
+
+/* changes tabs, filters and the combined changelog+milestone feed (/changes/, docs/briefs/changes-ux.md) */
+.tabs { display: flex; gap: 4px; margin-top: 20px; border-bottom: 1px solid var(--paper-line); }
+.tabs a { padding: 10px 4px; margin-bottom: -1px; color: var(--paper-soft); font-weight: 500; font-size: 14px; border-bottom: 2px solid transparent; }
+.tabs a:hover { text-decoration: none; color: var(--paper-ink); }
+.tabs a[aria-current="page"] { color: var(--paper-ink); border-bottom-color: var(--paper-brass); }
+.tabs a + a { margin-left: 16px; }
+/* Recent's two views (On the ground | Record upkeep), a second row of tabs under the section's own */
+.tabs-sub { margin-top: 0; }
+.tabs-sub .count { font: 12px var(--mono); color: var(--paper-soft); margin-left: 4px; }
+.recent-intro { margin: 0 0 12px; }
+.feed time .when-event { display: block; color: var(--paper-soft); }
+.feed.changes li { grid-template-columns: 110px 96px 100px minmax(0, 1fr); }
+/* .feed li sets display: grid, which overrides the browser's native [hidden] behaviour the same
+   way .btn and .zoom-controls do above -- app.js sets a filtered-out <li>'s hidden property, and
+   without this it would keep rendering in the grid regardless. */
+.feed.changes li[hidden] { display: none; }
+@media (max-width: 719px) { .feed.changes li { grid-template-columns: auto 1fr; } .feed.changes .chip-group { grid-column: 2; } }
+.site-chip { align-self: start; justify-self: start; background: none; border: 1px solid var(--paper-line); color: var(--paper-faint); font-size: 12px; font-weight: 500; padding: 3px 8px; }
+/* A nearby-project record's own tag (pages.py's NEARBY_TAG) used to sit inline in the entry's
+   body text; grouped here with its site chip instead, since it's the same kind of label, not
+   part of the sentence. Column, not row: the 100px-wide site_chip column is too narrow for both
+   chips side by side without wrapping mid-word. */
+.chip-group { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.feed-details { margin-top: 4px; }
+.feed-details summary { cursor: pointer; font: 12px var(--mono); color: var(--paper-brass); }
+.feed-details p { margin-top: 6px; color: var(--paper-soft); font-size: 14px; }
+.changes-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; padding: 20px; margin: 20px 0; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 12px; }
+.filter-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.filter-field label, .filter-field-label { color: var(--paper-faint); font-weight: 600; }
+.filter-field select, .filter-field input { min-height: 40px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--paper-line); background: var(--paper-2); color: var(--paper-ink); font: 16px var(--sans); }
+.filter-dropdown { position: relative; }
+.filter-dropdown summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; min-width: 160px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--paper-line); background: var(--paper-2); color: var(--paper-ink); font: 14px var(--sans); cursor: pointer; }
+.filter-dropdown summary::-webkit-details-marker, .filter-dropdown summary::marker { display: none; content: ''; }
+.filter-dropdown summary::after { content: '▾'; color: var(--paper-faint); font-size: 11px; }
+.filter-dropdown[open] summary { border-color: var(--paper-brass); }
+.filter-dropdown-panel { position: absolute; top: calc(100% + 6px); left: 0; z-index: 5; display: flex; flex-direction: column; gap: 8px; min-width: 220px; padding: 14px 16px; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 10px; box-shadow: 0 8px 24px rgba(0, 0, 0, .16); }
+.filter-check { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 400; color: var(--paper-ink); cursor: pointer; white-space: nowrap; }
+.filter-check input { min-height: auto; width: auto; }
+.filter-radio-group { display: flex; gap: 14px; flex-wrap: wrap; min-height: 40px; align-items: center; }
+.changes-filters .btn { align-self: flex-end; }
+/* /changes/all/'s pager (docs/briefs/changes-paging.md): a count and page size above the list,
+   Newer / Older below. [hidden] restated because display: flex beats the browser's own rule. */
+.pager-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 4px 0 8px; }
+.pager-count { font-size: 14px; color: var(--paper-soft); margin: 0; }
+.pager-per { font-size: 14px; color: var(--paper-soft); display: inline-flex; align-items: center; gap: 8px; }
+.pager-per select { min-height: 36px; padding: 0 8px; border-radius: 8px; border: 1px solid var(--paper-line); background: var(--paper-2); color: var(--paper-ink); font: 14px var(--sans); }
+.pager-nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 20px 0 0; }
+.pager-where { font-size: 14px; color: var(--paper-soft); }
+/* An end of the list with nothing beyond it: an outlined, empty button with a muted label (5.3:1), so it
+   reads as "no more this way" and not as a control that failed to load. */
+.light .pager a.btn[aria-disabled="true"] { background: transparent; border: 1px dashed var(--paper-soft); color: var(--paper-soft); cursor: default; pointer-events: none; }
+.pager-count:focus { outline: none; }
+.pager-count:focus-visible { outline: 2px solid var(--paper-brass); outline-offset: 2px; }
+[data-changes-list][aria-busy="true"] { opacity: .5; }
+.pager-top[hidden], .pager[hidden], .pager-nav[hidden], .include-upkeep[hidden], .include-expected[hidden], .pager-per[hidden] { display: none; }
+/* .btn itself sets display: inline-flex, which -- like .zoom-controls above -- overrides the
+   browser's native [hidden] behaviour (an author display value always beats the UA stylesheet's
+   [hidden] { display: none }, whatever the selector's specificity), so it needs the same explicit
+   override before app.js un-hides it. */
+.changes-filters .btn[hidden] { display: none; }
+.category-legend { margin: -4px 0 20px; }
+.category-legend summary { cursor: pointer; font: 13px var(--mono); color: var(--paper-brass); }
+.legend-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; padding: 16px; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 10px; }
+@media (min-width: 640px) { .legend-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.legend-row { display: flex; align-items: baseline; gap: 10px; font-size: 13px; color: var(--paper-soft); }
+.legend-row .kind { flex-shrink: 0; }
+
+/* record + site pages */
+.page-head { padding-top: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--paper-line); }
+.page-head.tabbed { border-bottom: 0; padding-bottom: 0; }
+.page-head.tabbed + .section { padding-top: 24px; }
+.page-head-lead { display: flex; gap: 32px; flex-wrap: wrap-reverse; align-items: center; }
+.page-head-lead .page-head-text { flex: 1 1 360px; min-width: 0; }
+.site-lead-page { flex: 1 1 260px; max-width: 320px; margin: 0; }
+.site-lead-page img { height: 190px; }
+/* On a phone the title comes first and the photo after the header text (UX audit 2026-10-05,
+   F8: wrap-reverse put a 190px photo and its credit above the H1, at y=502 of 844). */
+@media (max-width: 719px) { .site-lead-page { max-width: none; } .page-head-lead { flex-wrap: wrap; } }
+.crumbs { font: 12px var(--mono); color: var(--paper-faint); display: flex; flex-wrap: wrap; gap: 8px; }
+.page-head h1 { font: 500 clamp(32px, 5vw, 56px)/1.04 var(--serif); letter-spacing: -.015em; margin: 12px 0 8px; }
+.page-head .sub { color: var(--paper-soft); font-size: 17px; }
+.feed-links { display: flex; align-items: center; gap: 14px; font-size: 14px !important; }
+.page-status { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 18px; }
+/* The status is the second thing a reader looks for, after the name (design review D-03): a 16 px
+   label with a square swatch and a border in the status colour (--st, written by pages.py's
+   status_chip()). The border is decoration on paper, not text: the label carries the meaning. */
+.page-head .page-status .chip { font: 600 16px/1.25 var(--sans); white-space: normal; gap: 10px; padding: 9px 14px 9px 12px; border-radius: 6px; border: 1.5px solid var(--st, var(--paper-line)); background: var(--paper-2); }
+.page-head .page-status .chip .dot { width: 14px; height: 14px; border-radius: 3px; }
+/* "since Jan 2022" (recommendation R1): the date of the milestone that set the current status. */
+.page-since { font: 500 16px/1.2 var(--sans); color: var(--paper-ink); }
+.page-fresh { font: 13px var(--mono); color: var(--paper-faint); }
+.page-about { margin-top: 10px; max-width: 72ch; font-size: 13px; color: var(--paper-faint); }
+.page-fallback { font-size: 13px; color: var(--paper-faint); }
+/* What's next (sitegen/pages.py whats_next_block, next_short_html, next_up_section): the earliest
+   future expected step, always with "Expected, not confirmed"; a legal deadline reads as a plain,
+   quieter box so it never looks like a schedule. */
+.whats-next { margin-top: 14px; max-width: 72ch; padding: 12px 14px; border: 1px solid var(--paper-brass); border-radius: 8px; background: var(--paper-2); color: var(--paper-ink); }
+.whats-next-label { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--paper-soft); margin: 0 0 4px; }
+.whats-next-main { margin: 0; font-size: 16px; line-height: 1.45; overflow-wrap: anywhere; }
+.whats-next-meta { margin: 4px 0 6px; font: 13px var(--mono); color: var(--paper-soft); }
+.whats-next-completion { margin-top: 10px; }
+.whats-next-legal { border-style: dashed; border-color: var(--paper-line); }
+.whats-next-legal .whats-next-label { color: var(--paper-soft); }
+.whats-next-none .whats-next-main { color: var(--paper-soft); }
+.next-line { display: block; margin-top: 2px; font-size: 13px; line-height: 1.45; color: var(--paper-soft); overflow-wrap: anywhere; }
+.next-line b { color: var(--paper-ink); }
+.next-meta, .next-src { font-family: var(--mono); font-size: 12px; color: var(--paper-faint); }
+.next-legal { font-style: italic; }
+.next-up { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.next-up li { line-height: 1.5; overflow-wrap: anywhere; }
+.next-up .next-for { display: block; font-size: 14px; }
+.legal-note { font-style: italic; }
+.page-head .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.page-head .docs { margin-top: 16px; max-width: 72ch; }
+.light .chip { background: var(--paper-2); border-color: var(--paper-line); color: var(--paper-ink); }
+/* The gallery band and the map band (sitegen/pages.py's gallery_section()/map_band(), shared by site
+   and record pages). The map band is dark like the page itself; it only needs spacing. */
+.gallery-band { padding-top: 24px; padding-bottom: 40px; }
+.gallery-body { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; max-width: 760px; }
+.map-band { padding-top: 24px; }
+.map-legends { padding-bottom: 32px; }
+.box-row { margin-top: 40px; }
+.grid-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; padding-top: 40px; padding-bottom: 72px; }
+@media (min-width: 1000px) { .grid-main { grid-template-columns: minmax(0, 1fr) 380px; } }
+.stack { display: flex; flex-direction: column; gap: 48px; min-width: 0; }
+/* A record page's own two-column grid (sitegen/build.py's per-record loop) collapses to one
+   column below 1000px, and document order would then put the whole main column -- gallery,
+   map, milestones, retail, costs, notes -- before "At a glance" ever shows up, since that card
+   lives in the second (sidebar) column on desktop. display:contents on the two column wrappers
+   here promotes their own children (.page-main, .page-glance/.page-aside-rest) to be
+   direct grid-main items instead, so `order` can put "At a glance" right after the map without
+   touching the desktop layout at all -- those wrappers stay real flex columns (with their own
+   gap) above 1000px, where source order already matches the two visual columns. */
+@media (max-width: 999px) {
+  .grid-main > .stack, .grid-main > aside { display: contents; }
+  .page-glance { order: 2; }
+  .page-main { order: 3; }
+  .page-aside-rest { order: 4; }
+}
+/* One section-heading style on paper (design review D-08): a 24 px serif title, a mono count, a 1 px ink
+   rule under it. At a glance is a section like the others, not a card; "Cite this page" (.cite) keeps its
+   dark card because it is an object to copy, not a section. */
+.card { display: flex; flex-direction: column; gap: 14px; }
+.grid-main h2.h2, .box > .box-head h2, .card > h2, .by-use h3 { font: 500 24px/1.2 var(--serif); letter-spacing: 0; text-transform: none; color: var(--paper-ink); margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--paper-ink); display: flex; align-items: baseline; gap: 10px; }
+.card > h2 { margin-bottom: 0; }
+.box > .box-head h2 { margin-bottom: 0; }
+.grid-main h2.h2 .count, .box > .box-head h2 .count, .card > h2 .count { font: 13px var(--mono); color: var(--paper-faint); }
+/* "At a glance" (design review D-06): a small mono label over a full-width value, a hairline between
+   facts. The old 110 px label column left the values about 200 px (170 px on a phone). */
+.facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin: 0; font-size: 14px; }
+.facts dt { font: 500 11px/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--paper-faint); padding-top: 12px; border-top: 1px solid var(--paper-line); }
+.facts dt:first-of-type { border-top: 0; padding-top: 0; }
+.facts dd { margin: 0; padding: 5px 0 12px; line-height: 1.5; overflow-wrap: anywhere; }
+/* "Nearest intersection" (docs/briefs/address-search.md): the distance under the corner's name. */
+.facts .fact-note { display: block; font-size: 12px; color: var(--paper-faint); }
+/* By use (docs/briefs/next-five.md): a site page's records by use category and status, inside At a glance. */
+.by-use { padding-top: 14px; }
+.by-use h3 { font-size: 18px; border-bottom-color: var(--paper-line); margin-bottom: 8px; }
+.by-use-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.by-use-table th, .by-use-table td { padding: 5px 0; border-bottom: 1px solid var(--paper-line); text-align: right; }
+.by-use-table thead th { font: 12px var(--mono); color: var(--paper-faint); }
+.by-use-table th[scope="row"], .by-use-table thead th:first-child { text-align: left; font: 14px var(--sans); color: var(--paper-ink); }
+.by-use-table thead th:first-child { font: 12px var(--mono); color: var(--paper-faint); }
+.by-use-table .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+.by-use .empty-note { margin-top: 8px; font-size: 12px; }
+.follow { font-size: 14px; margin: 0; }
+.follow span { display: block; color: var(--paper-soft); font-size: 13px; margin-top: 2px; }
+.new-since { margin: 0 0 12px; font: 13px var(--mono); color: var(--paper-brass); }
+.feed li.is-new > time::after { content: 'New'; display: block; width: max-content; margin-top: 4px; padding: 1px 6px; border-radius: 999px; font: 600 11px var(--sans); background: var(--paper-brass); color: var(--paper-2); }
+.sources { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; overflow-wrap: anywhere; }
+.cite { background: var(--paper-ink); color: var(--text); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.cite h2 { font: 500 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.cite code { font: 12px var(--mono); background: var(--ink); color: var(--soft); padding: 10px 12px; border-radius: 6px; overflow-wrap: anywhere; }
+.cite p { font-size: 14px; color: var(--text-2); }
+.gallery-lead, .gallery-thumbs { display: grid; gap: 16px; }
+.gallery-lead figure, .gallery-thumbs figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.gallery-frame { display: block; border-radius: 12px; position: relative; }
+/* A thumbnail's kind (site-ux follow-up): most records have only one or two images per kind, so
+   a heading over each group stacked the page far more than the photos warranted -- a small badge
+   on the thumbnail itself carries the same information without a heading of its own. */
+.thumb-kind { position: absolute; left: 6px; bottom: 6px; font: 600 10px var(--mono); letter-spacing: .04em;
+              text-transform: uppercase; color: #fff; background: rgba(0, 0, 0, .65); padding: 2px 7px; border-radius: 999px; }
+/* A rendering or a document says so on the image itself (recommendation R4): the same badge a thumbnail
+   has, a little larger on a lead image, on the image's corner and never on the credit line beneath it. */
+.gallery-lead .thumb-kind, .lead-frame .thumb-kind { font-size: 11px; left: 10px; bottom: 10px; padding: 3px 9px; }
+.lead-frame { position: relative; display: block; }
+/* On the 56 px tenant thumbnail the badge is a strip across the foot of the image. */
+.tenant-media { position: relative; }
+.tenant-media .thumb-kind { left: 0; right: 0; bottom: 0; border-radius: 0; text-align: center; font-size: 8.5px; letter-spacing: 0; padding: 2px 0; }
+.gallery-lead img, .gallery-thumbs img { display: block; border-radius: 12px; width: 100%; object-fit: cover; background: var(--paper-line); }
+.gallery-lead img { max-height: 640px; }
+.gallery-frame:hover img, .gallery-frame:focus-visible img { filter: brightness(1.08); }
+.gallery-lead figcaption { font: 12px/1.5 var(--mono); color: var(--paper-faint); }
+.figure-scope { font: 600 11px var(--mono); letter-spacing: .04em; color: var(--brass); margin: 0; text-transform: uppercase; }
+.figure-caption { font: 13px/1.5 var(--sans); color: var(--paper-soft); margin: 0; }
+/* A thumbnail's own caption/scope-note/figcaption stay in the DOM (app.js's lightbox reads them
+   when that thumbnail is opened) but are never shown at thumbnail size -- a credit line doesn't
+   fit under a 96px-tall crop, and showing it there is exactly the "too much real estate" this
+   thumbnail row replaced (docs/briefs/site-ux.md). */
+.gallery-thumbs { grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 8px; }
+.gallery-thumbs img { height: 88px; }
+.gallery-thumbs figcaption, .gallery-thumbs .figure-caption, .gallery-thumbs .figure-scope { display: none; }
+@media (min-width: 480px) { .gallery-thumbs { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); } .gallery-thumbs img { height: 104px; } }
+
+/* Lightbox carousel (app.js): one image at a time, arrows/keyboard/swipe to page across every
+   image on the record page in the same order the lead + thumbnails above are laid out in.
+   Always the dark theme regardless of the page's own light/dark section, the same choice
+   .cite already makes, since an image viewer reads better against a near-black backdrop. */
+.lightbox { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: rgba(9, 14, 15, .97); padding: 56px 16px; }
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; max-width: min(1100px, 100%); max-height: 100%; display: flex; flex-direction: column; gap: 10px; }
+.lightbox img { max-width: 100%; max-height: 74vh; object-fit: contain; border-radius: 8px; margin: 0 auto; -webkit-user-drag: none; user-select: none; touch-action: none; transform-origin: 50% 50%; will-change: transform; cursor: zoom-in; }
+.lightbox.is-zoomed img { cursor: grab; position: relative; z-index: 2; }
+.lightbox figure { position: relative; }
+.lightbox-zoom { position: absolute; right: 16px; bottom: 16px; z-index: 3; display: flex; gap: 8px; }
+.lightbox-zoom button { width: 44px; height: 44px; border: 1px solid var(--line-3); background: rgba(29,37,40,.92); color: var(--text); border-radius: 8px; cursor: pointer; font: 600 22px var(--mono); line-height: 1; }
+.lightbox-zoom button:hover, .lightbox-zoom button:focus-visible { border-color: var(--brass); color: var(--brass-hi); }
+.lightbox figcaption { font: 12px/1.5 var(--mono); color: var(--soft); text-align: center; }
+.lightbox-count { font: 12px var(--mono); color: var(--faint); text-align: center; margin: 0; }
+.lightbox-close, .lightbox-prev, .lightbox-next { position: absolute; border: 1px solid var(--line-3); background: rgba(29,37,40,.92); color: var(--text); border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; font: 600 20px var(--mono); line-height: 1; }
+.lightbox-close { top: 16px; right: 16px; width: 40px; height: 40px; }
+.lightbox-prev, .lightbox-next { top: 50%; transform: translateY(-50%); width: 48px; height: 48px; font-size: 26px; }
+.lightbox-prev { left: 16px; }
+.lightbox-next { right: 16px; }
+.lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover, .lightbox-close:focus-visible, .lightbox-prev:focus-visible, .lightbox-next:focus-visible { border-color: var(--brass); color: var(--brass-hi); }
+/* Kind filter chips (site-ux follow-up): fixed to the top of the overlay, not the figure, so they
+   don't shift position as the caption below changes length between images. */
+.lightbox-kinds { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); z-index: 1;
+                  display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; max-width: calc(100% - 120px); }
+.lightbox-kind { font: 600 11px var(--mono); letter-spacing: .03em; text-transform: uppercase; padding: 6px 12px;
+                 border-radius: 999px; border: 1px solid var(--line-3); background: rgba(29,37,40,.92); color: var(--faint); cursor: pointer; }
+.lightbox-kind[aria-pressed="true"] { color: var(--brass-hi); border-color: var(--brass); background: rgba(184,140,74,.18); }
+.lightbox-kind:hover, .lightbox-kind:focus-visible { border-color: var(--brass); }
+@media (max-width: 479px) { .lightbox-prev, .lightbox-next { width: 38px; height: 38px; font-size: 22px; } .lightbox { padding: 56px 8px; }
+  .lightbox-kinds { max-width: calc(100% - 90px); top: 12px; } .lightbox-kind { font-size: 10px; padding: 5px 9px; } }
+.prose { font-size: 15px; line-height: 1.65; color: var(--paper-soft); overflow-wrap: anywhere; }
+.prose p + p { margin-top: 12px; }
+details.notes { border: 1px solid var(--paper-line); border-radius: 12px; padding: 0 20px; background: var(--paper-2); }
+details.notes summary { cursor: pointer; padding: 16px 0; font-weight: 600; list-style: none; }
+details.notes summary::-webkit-details-marker { display: none; }
+details.notes[open] summary { border-bottom: 1px solid var(--paper-line); margin-bottom: 16px; }
+details.notes .prose { padding-bottom: 20px; }
+details.notes h3 { font: 600 13px var(--mono); color: var(--paper-soft); margin: 12px 0 4px; }
+.h2 { font: 500 clamp(24px, 3vw, 32px)/1.15 var(--serif); margin: 6px 0 16px; }
+.empty-note { color: var(--paper-faint); font-size: 15px; }
+.finder-count { color: var(--paper-faint); font-size: 15px; margin: 8px 0; }
+.finder-count:empty { margin: 0; }
+.light .map-frame { border-color: var(--paper-line); }
+.record-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--paper-ink); }
+.record-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--paper-line); align-items: baseline; }
+.record-list .what { display: flex; align-items: center; gap: 10px; font-weight: 500; min-width: 0; }
+.record-list .what a { overflow-wrap: anywhere; }
+.record-list .detail { font: 12px var(--mono); color: var(--paper-faint); text-align: right; }
+/* Below 720px the name gets the whole row and the status · shape · use line sits under it: side by
+   side, the detail column took its full width and squeezed the name to a letter or two per line. */
+@media (max-width: 719px) {
+  .record-list li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .record-list li:not(.near-item) .detail { text-align: left; padding-left: 20px; }
+}
+.box-intro { margin: 10px 0 0; font-size: 14px; color: var(--paper-soft); }
+.record-preview[hidden], .record-list[hidden] { display: none; }
+.record-preview .thumb.thumb-none { display: inline-block; background: none; }
+.record-preview .detail { display: flex; align-items: center; gap: 6px; padding-left: 0; }
+.record-preview .detail .dot { width: 8px; height: 8px; flex-shrink: 0; }
+.status-group + .status-group { margin-top: 32px; }
+.status-group h3 { display: flex; align-items: center; gap: 10px; font: 600 15px var(--sans); margin-bottom: 10px; }
+.status-group h3 .count { font: 13px var(--mono); color: var(--paper-faint); font-weight: 400; }
+
+/* jump nav (docs/briefs/page-sections.md): every collapsible section on the page, reachable
+   whether it's currently open or not -- see app.js's revealHashTarget(). Named .section-jump,
+   not .jump: that name is already the home page's own "jump to a site" nav (above), a different
+   component (dark theme, grid layout, numbered pins) that a shared class name would collide with. */
+.section-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.section-jump a { display: inline-flex; align-items: baseline; gap: 6px; font: 500 13px var(--sans); color: var(--paper-ink); background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 999px; padding: 6px 12px; }
+.section-jump a:hover { border-color: var(--paper-brass); color: var(--paper-brass); text-decoration: none; }
+.section-jump a .n { font: 11px var(--mono); color: var(--paper-faint); }
+.section-jump a:hover .n { color: inherit; }
+
+/* the collapsible box pattern shared by Sources, Changes, Retail and Costs (docs/briefs/
+   box-pattern.md): a plain <section>, not a <details> -- the chip row below is interactive,
+   and interactive content inside a <summary> toggles the details on every tap, which is what
+   made the pattern's own old peek pills look tappable but do nothing. Collapse/expand and
+   category filtering are both app.js state (the box IIFE), not a native open attribute. */
+.box-list { padding-top: 16px; }
+/* No margin-top here on purpose: a block margin on a section's first child collapses straight
+   through an unpadded wrapping <section>, escaping onto the dark body background between it and
+   the previous (also .light) section instead of staying inside either one's own painted
+   background -- the section that wraps this in sitegen/build.py carries the top spacing as
+   padding instead, which doesn't collapse. */
+.box-pair { display: grid; grid-template-columns: 1fr; gap: 40px; }
+@media (min-width: 900px) { .box-pair { grid-template-columns: 1fr 1fr; gap: 56px; } }
+.tenant[hidden], .feed li[hidden], .record-list li[hidden], .tenant-group[hidden], .sources li[hidden], .costs tr[hidden] { display: none; }
+
+/* The chip row (docs/briefs/box-pattern.md): single-select category filter, one pill per
+   category that actually has entries. Server-rendered as plain text (.bx-chip span); app.js
+   reveals the matching <button> in its place and hides the span, so a visitor with JavaScript
+   off sees an honest, non-interactive breakdown instead of a dead-looking button. */
+.bx-chips { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 12px 0 2px; }
+.bx-chip { font: 12px var(--mono); color: var(--paper-soft); background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 999px; padding: 4px 11px; }
+button.bx-chip { cursor: pointer; }
+button.bx-chip[aria-pressed="true"] { background: var(--paper-ink); border-color: var(--paper-ink); color: var(--paper); }
+
+/* The bar (docs/briefs/box-pattern.md): one full-width, left-text/right-action button that both
+   discloses the box's current state and toggles it. Hidden by default -- a box with JavaScript
+   off, or at or under BOX_THRESHOLD items, always shows its complete list, so there's nothing
+   for a bar to control. */
+.bx-bar { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; padding: 11px 14px; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 8px; font: 13px var(--mono); color: var(--paper-soft); text-align: left; cursor: pointer; }
+.bx-bar-r { color: var(--paper-brass); font-weight: 500; white-space: nowrap; }
+
+/* Changes' own "All filters →" link (docs/briefs/box-pattern.md): the last row of the expanded
+   list, pointing at /changes/all/ pre-filtered to this record or site -- hidden along with every
+   other row while the box is collapsed (app.js), never counted as an item or filtered by category. */
+.box-tail { margin-top: 16px; font: 500 13px var(--mono); }
+
+/* Key documents (data/site_documents.csv, docs/briefs/page-sections.md): a short, curated,
+   per-site list of the primary planning documents -- not a data-driven feed, so it never gets
+   the .box treatment. Renders nothing when a site has none. */
+.docs-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.docs-list li { display: flex; gap: 10px; align-items: baseline; padding: 10px 14px; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 9px; font-size: 14px; }
+.docs-list li a { font-weight: 600; color: var(--paper-ink); }
+.docs-list li a:hover { color: var(--paper-brass); }
+.docs-list li span { font: 12px var(--mono); color: var(--paper-faint); white-space: nowrap; }
+
+/* Glossary (data/glossary.csv, docs/briefs/glossary.md): the /glossary/ reference page. */
+.glossary-list { max-width: 72ch; padding-top: 24px; padding-bottom: 60px; display: flex; flex-direction: column; }
+.glossary-entry { padding: 18px 0; border-bottom: 1px solid var(--paper-line); scroll-margin-top: 24px; }
+.glossary-entry h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; font: 500 19px var(--serif); color: var(--paper-ink); }
+.glossary-entry .glossary-expansion { font: 500 13px var(--mono); color: var(--paper-brass); }
+.glossary-entry p { font-size: 15px; color: var(--paper-soft); margin-top: 8px; }
+
+/* existing "About this shape" / "Research notes" pattern: prose, not a counted list, so it
+   keeps its own bordered-card skin and never adopts .box -- there's nothing for a chip row to
+   break down and no item count to threshold against; they stay collapsed unconditionally. */
+details.notes summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+details.notes summary:hover .chevron { color: #9c6f34; }
+
+/* Every collapsible summary's own disclosure label: an explicit "Show all"/"Hide", not a bare
+   arrow glyph -- a lone chevron reads as decoration more than a control, easy to miss as the
+   only clickable cue on an otherwise plain heading row (flagged directly against the shipped
+   page). CSS-only content swap on [open], so it needs no JavaScript and updates the instant a
+   native <details> toggles. */
+details.notes summary .chevron { font: 500 13px var(--mono); color: var(--paper-brass); flex-shrink: 0; }
+details.notes summary .chevron::before { content: "Show all ›"; }
+details.notes[open] summary .chevron::before { content: "Hide ‹"; }
+
+/* retail tenants (data/retail_confirmed.csv, docs/briefs/retail-layer.md): site page section,
+   record page section and the /retail/ directory all share this list markup. */
+.tenant-group { margin-top: 24px; }
+.tenant-group:first-child { margin-top: 0; }
+.tenant-group h3 { display: flex; align-items: center; gap: 10px; font: 600 15px var(--sans); margin-bottom: 10px; color: var(--paper-ink); }
+.tenant-group h3 .count { font: 13px var(--mono); color: var(--paper-faint); font-weight: 400; }
+.tenant-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.tenant { display: flex; gap: 14px; padding: 12px 10px; margin: 0 -10px; border-radius: 8px; border-bottom: 1px solid var(--paper-line); scroll-margin-top: 16px; }
+/* Landed on via a tenant marker's "Open record" link (#tenant-<slug>, docs/briefs/
+   tenant-markers.md) -- marks which row it is, since arriving here can otherwise look like it
+   scrolled to nothing in particular. */
+.tenant:target { background: var(--paper-2); border-bottom-color: transparent; box-shadow: inset 3px 0 0 var(--brass); }
+.tenant-media { flex-shrink: 0; width: 56px; height: 56px; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: var(--paper-2); border: 1px solid var(--paper-line); }
+.tenant-photo { width: 100%; height: 100%; object-fit: cover; }
+.tenant-icon { font: 600 11px var(--mono); letter-spacing: .02em; color: var(--paper-brass); }
+.tenant-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tenant-name { font-size: 15px; font-weight: 600; color: var(--paper-ink); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tenant-record { font-size: 12px; font-weight: 500; color: var(--paper-brass); }
+.tenant-meta { overflow-wrap: anywhere; }
+.chip.tenant-status-open { background: #e3ecdf; color: #2b6a45; border-color: transparent; }
+.chip.tenant-status-announced { background: #f6e3cc; color: #8a4f0d; border-color: transparent; }
+.chip.tenant-status-closed { background: #e8e1d0; color: var(--paper-soft); border-color: transparent; }
+.tenant-closed { margin-top: 16px; }
+.tenant-closed summary { cursor: pointer; font: 600 13px var(--mono); color: var(--paper-faint); }
+.tenant-closed .tenant-list { margin-top: 12px; }
+.tenant-directory-link { margin-top: 20px; font-weight: 500; }
+.retail-site + .retail-site { margin-top: 48px; padding-top: 48px; border-top: 1px solid var(--paper-line); }
+.prose-page { max-width: 72ch; padding-top: 48px; padding-bottom: 80px; font-size: 17px; line-height: 1.7; color: var(--paper-soft); }
+.prose-page h1 { font: 500 clamp(32px, 5vw, 52px)/1.06 var(--serif); color: var(--paper-ink); margin: 10px 0 20px; }
+.prose-page h2 { font: 500 26px/1.2 var(--serif); color: var(--paper-ink); margin: 40px 0 12px; }
+.prose-page p + p, .prose-page ul { margin-top: 14px; }
+.prose-page .draft { background: #f6e3cc; color: #8a4f0d; border-radius: 8px; padding: 12px 16px; font-size: 15px; margin-bottom: 24px; }
+
+/* footer */
+.site-footer { border-top: 1px solid var(--line); padding: 40px 0 48px; font-size: 14px; color: var(--soft); }
+.site-footer .wrap { display: grid; gap: 24px; }
+@media (min-width: 900px) { .site-footer .wrap { grid-template-columns: 1.4fr 1fr 1fr; } }
+.footer-tagline { grid-column: 1 / -1; color: var(--text-2); font-size: 14px; margin: 0; }
+.site-footer nav { display: flex; flex-direction: column; gap: 8px; }
+.site-footer nav a { color: var(--text-2); }
+/* .feed-menu reuses .filter-dropdown/.filter-dropdown-panel's own (paper-theme) look by default
+   -- correct as-is inside a .light section (the /changes/ pages). Inside the dark footer it
+   needs the ink-theme colors instead, scoped below so the two contexts don't fight. */
+.feed-menu summary::after { content: ' ▾'; }
+.feed-menu[open] summary::after { content: ' ▴'; }
+.feed-menu .filter-dropdown-panel { gap: 6px; }
+.feed-menu .filter-dropdown-panel a { font-size: 14px; white-space: nowrap; }
+.site-footer .feed-menu summary { color: var(--text-2); background: none; border: none; padding: 0; min-height: auto; min-width: auto; display: inline-flex; justify-content: flex-start; }
+.site-footer .feed-menu { display: inline-block; }
+.site-footer .feed-menu summary::after { color: var(--faint); font-size: 11px; }
+.site-footer .feed-menu .filter-dropdown-panel { top: auto; bottom: calc(100% + 6px); background: var(--ink-2); border-color: var(--line-3); box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+.site-footer .feed-menu .filter-dropdown-panel a { color: var(--text-2); }
+.site-footer .feed-menu .filter-dropdown-panel a:hover { color: var(--brass); }
+.site-footer .small { font: 12px var(--mono); color: var(--faint); grid-column: 1 / -1; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; border-top: 1px solid var(--line); padding-top: 20px; }
+
+@media (prefers-reduced-motion: reduce) { .bar span { transition: none; } html { scroll-behavior: auto; } }
+
+/* email capture (footer on every page) */
+.site-footer .newsletter { grid-column: 1 / -1; display: grid; gap: 16px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+@media (min-width: 900px) { .site-footer .newsletter { grid-template-columns: 1.4fr 1fr; align-items: center; } }
+.newsletter h2 { font: 500 20px/1.2 var(--serif); color: var(--text); margin-bottom: 6px; }
+.newsletter p { font-size: 14px; color: var(--soft); max-width: 56ch; }
+.newsletter-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.newsletter input[type=email] { flex: 1 1 200px; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line-3); background: var(--ink-2); color: var(--text); font: 15px var(--sans); }
+.newsletter input[type=email]::placeholder { color: var(--faint); }
+.newsletter .btn { flex-shrink: 0; }
+.newsletter-prefs { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; }
+.newsletter-prefs legend { font: 500 13px var(--sans); color: var(--faint); text-transform: uppercase; letter-spacing: .04em; padding: 0 0 8px; }
+.newsletter-topics { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 10px; }
+.newsletter-prefs .filter-check { color: var(--soft); font-size: 14px; }
+.newsletter-alert-check { align-items: flex-start; white-space: normal; max-width: 56ch; }
+
+/* feedback page form */
+.feedback-form { display: flex; flex-direction: column; gap: 6px; max-width: 60ch; margin-top: 14px; }
+.feedback-form label { font-size: 14px; font-weight: 600; color: var(--paper-ink); margin-top: 12px; }
+.feedback-form input, .feedback-form textarea { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--paper-line); background: var(--paper-2); color: var(--paper-ink); font: 15px var(--sans); }
+.feedback-form textarea { resize: vertical; }
+.feedback-form .btn { align-self: flex-start; margin-top: 16px; }
+.feedback-form .form-note { font-size: 13px; color: var(--paper-faint); }
+.prose-page code { font: 15px var(--mono); background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 6px; padding: 2px 8px; }
+.prose-page ul { padding-left: 22px; }
+.prose-page li + li { margin-top: 8px; }
+.prose-page h2[id] { scroll-margin-top: 24px; }
+
+/* record dossiers (data/records/*.json on the record page) */
+.page-head .summary { max-width: 72ch; margin-top: 14px; font-size: 17px; line-height: 1.55; color: var(--paper-ink); }
+.page-head .aliases { font: 13px var(--mono); color: var(--paper-faint); margin-top: 6px; }
+sup.cites { font: 11px var(--mono); line-height: 0; margin-left: 2px; }
+sup.cites a { text-decoration: none; }
+.costs { width: 100%; border-collapse: collapse; font-size: 15px; margin-bottom: 12px; }
+.costs td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
+.costs tr:first-child td { border-top: 1px solid var(--paper-ink); }
+.costs .amount { font: 500 15px var(--mono); white-space: nowrap; }
+/* The site page's Costs box: two groups, each under a small subheading (the box chips are the
+   standard .bx-chip row; docs/briefs/costs-box-pills.md). */
+.costs-group[hidden] { display: none; }
+.costs-pane-head { margin: 16px 0 8px; font: 600 15px var(--sans); }
+.costs-pane-head .count { font: 13px var(--mono); color: var(--paper-faint); }
+.costs .cost-covers { display: block; font-size: 13px; color: var(--paper-soft); margin-bottom: 2px; }
+.costs .cost-kind { font: 12px var(--mono); color: var(--paper-soft); border: 1px solid var(--paper-line); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+.costs .when { font: 13px var(--mono); color: var(--paper-faint); white-space: nowrap; text-align: right; padding-right: 0; }
+/* Building permits (docs/briefs/watch-rules.md): reuses the .costs table wholesale (same row
+   shape -- a date column, a description column); this is the one addition, a muted inline label
+   so a permit's own declared valuation doesn't read as a vetted cost figure like the Costs box
+   above it. */
+.permit-valuation { font-size: 13px; color: var(--paper-faint); }
+/* Every date a permit has, each labelled (docs/briefs/permit-dates.md). Under the description, so it
+   wraps with the text on a phone; each date stays whole and the " · " between them is the break point. */
+.permit-dates { display: block; margin-top: 4px; font: 13px/1.6 var(--mono); color: var(--paper-faint); }
+.permit-date { white-space: nowrap; }
+.questions, .questions li, .prose ul, .prose-page li, .feed .body, .page-head .summary { overflow-wrap: anywhere; }
+.questions { margin: 0 0 12px; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.55; color: var(--paper-soft); }
+.gallery-kind { font: 600 13px var(--mono); color: var(--paper-soft); margin: 4px 0 -4px; }
+.sources li:target { background: #f6e3cc; border-radius: 4px; }
+
+/* /near/ (docs/briefs/near-me.md): the locate button, the local map's "you are here" dot and
+   250 m highlight, the nearby list, the far-away arrow and line, and the crawlable finder. */
+.near-locate { padding: 24px 0 4px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+/* .near-locate's own display: flex above otherwise beats the browser's default [hidden] {
+   display: none } regardless of specificity (the same reasoning as .zoom-controls[hidden] and
+   the other overrides in this file) -- without this, app.js hiding the button once a position
+   comes back (a manual click, or the already-granted auto-resume) had no visible effect at all. */
+.near-locate[hidden] { display: none; }
+.near-privacy { font-size: 13px; color: var(--paper-faint); max-width: 58ch; }
+/* Address and cross-street search (docs/briefs/address-search.md), under the locate button. */
+.near-place { display: flex; flex-direction: column; gap: 8px; padding: 14px 0 4px; }
+/* The same neutral form-label style as the finder's filter labels (.filter-field label): brass is for what to act on (D-07). */
+.near-place label { font-size: 13px; font-weight: 600; color: var(--paper-faint); }
+.near-place-row { display: flex; gap: 8px; flex-wrap: wrap; max-width: 560px; }
+.near-place-row input { flex: 1 1 240px; min-width: 0; min-height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--paper-line); background: var(--paper-2); color: var(--paper-ink); font: 16px var(--sans); }
+.near-status { font-size: 14px; font-weight: 600; color: var(--paper-brass); }
+.near-map-frame { margin-top: 20px; }
+.near-map-frame[hidden] { display: none; }
+.near-you-dot { fill: var(--brass); stroke: #161d1f; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.near-accuracy-ring { fill: rgba(211, 163, 94, .18); stroke: var(--brass); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.pp-map .rec.near-highlight { stroke: var(--brass-hi) !important; stroke-width: 2.6px !important; }
+.near-arrow path { fill: var(--brass); }
+/* One nearby list: the nearest few, a quiet full-width control for the rest within 250 m, then "Further away". */
+.near-nearest { padding: 24px 0 8px; }
+.near-nearest[hidden] { display: none; }
+.near-nearest .record-list { margin-top: 12px; }
+.record-list li.near-extra[hidden] { display: none; }
+.near-more { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 10px 0; background: none; border: 0; border-top: 1px solid var(--paper-line); color: var(--paper-ink); font: 600 15px var(--sans); text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.near-more[hidden] { display: none; }
+.near-further { margin-top: 16px; }
+.near-further summary { cursor: pointer; font: 600 13px var(--mono); color: var(--paper-brass); }
+.near-further[hidden] { display: none; }
+#near-finder[hidden] { display: none; }
+/* .near-item overrides .record-list li's own grid (name/detail side by side, sized against a
+   fixed-width thumbnail) with a simple flex row -- a thumbnail's fixed width otherwise starves
+   the name column at phone width, which with .record-list .what a's overflow-wrap: anywhere
+   wraps every letter of the name onto its own line. */
+.record-list li.near-item { display: flex; gap: 12px; align-items: flex-start; }
+.near-item .thumb { width: 40px; height: 40px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: var(--paper-line); }
+.near-item .thumb-empty { display: inline-block; border: 1px dashed var(--paper-line); }
+.near-item-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.near-item-body a { font-weight: 500; overflow-wrap: anywhere; }
+.near-item-body .detail { text-align: left; }
+/* The other name or tenant a finder search matched (docs/briefs/search-aliases.md). */
+.near-item-body .finder-match { font-size: 13px; color: var(--paper-brass); }
+.near-item-body .finder-match[hidden] { display: none; }
+/* As specific as `.record-list li.near-item { display: flex }` above and more, or that rule wins and
+   a filtered-out row stays on screen: every finder search showed all records until 2026-10-11. */
+.record-list li.finder-item[hidden] { display: none; }
+#finder-controls .btn[hidden] { display: none; }
+/* /near/ order. The markup is the phone's order (map, locate button, nearest, address search, heading,
+   legend and caption), so keyboard and screen-reader order match what a phone shows. From 720 px up
+   .near-page is a flex column that puts the page back in the older order: heading, locate button,
+   address search, status, nearest, then the map, its legend, the finder. A phone does that too until
+   app.js shows the map section (with JavaScript off it stays hidden and the heading leads). */
+.near-page { display: flex; flex-direction: column; }
+.near-page > .page-head { order: 1; }
+.near-locate { order: 2; }
+.near-place { order: 3; }
+.near-status { order: 4; }
+.near-nearest { order: 5; }
+#near-map-section { order: 6; }
+#near-map-notes { order: 7; }
+#near-map-section[hidden] ~ #near-map-notes { display: none; }
+#near-finder { order: 11; }
+.near-accuracy-note { order: 12; }
+@media (max-width: 719px) {
+  /* The map section leads the page here, so it needs the room under the header that .page-head's own
+     36px top padding gives every other page (the control row sat flush against the nav's underline). */
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-section { order: 1; padding-top: 36px; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-section > #near-map-frame { margin-top: 8px; }
+  /* Tall enough to read, short enough that the first nearest row peeks in on a 740 px screen. */
+  #near-map-frame { height: clamp(250px, 36vh, 320px); }
+  #near-map-frame .pp-map.ov-narrow { height: 100%; }
+  /* Map showing, nothing found yet: the button, then "Or type an address" straight after it, then the key.
+     With a result: the status line under the map, the key, the nearest records, and then the button and its
+     address form together ("Or" always follows the button). */
+  .near-page:has(> #near-map-section:not([hidden])) > .near-locate { order: 2; padding-top: 12px; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-place { order: 3; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-status { order: 4; margin-top: 8px; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-notes { order: 5; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-nearest { order: 6; padding-top: 16px; border-bottom: 1px solid var(--paper-line); margin-bottom: 20px; }
+  .near-page:has(> #near-map-section:not([hidden])) > .page-head { order: 7; margin-top: 12px; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-status { order: 2; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > #near-map-notes { order: 3; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-nearest { order: 4; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-locate { order: 5; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-place { order: 6; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-finder { order: 11; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-accuracy-note { order: 12; }
+}
+.near-accuracy-note { color: var(--paper-faint); font-size: 13px; max-width: 62ch; margin-top: 32px; padding-bottom: 8px; }
+
+/* founder portrait on the independence page */
+.prose-page img.portrait { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; float: left; margin: 4px 24px 12px 0; border: 1px solid var(--paper-line); }
+@media (max-width: 600px) { .prose-page img.portrait { float: none; display: block; margin: 0 0 16px; width: 120px; height: 120px; } }
+/* Status | Use | None + Tenants + Satellite must stay on one row on a phone: turning Satellite on adds
+   the None segment, which used to push the Satellite chip itself onto a second line. */
+@media (max-width: 719px) {
+  .map-toolbar { gap: 6px; }
+  .toggle-seg { padding: 0 9px; }
+  .toggle-chip { padding: 0 12px; }
+}
+/* A zoomed image grows over the whole overlay; its controls stay on top of it and tappable. */
+.lightbox-close, .lightbox-prev, .lightbox-next, .lightbox-kinds { z-index: 4; }
+
+/* Print (docs/briefs/next-five.md, A9): the record's text, facts, What's next, changes and sources
+   on paper, without the screen chrome. Maps, the timeline and the gallery don't print usefully
+   in ink; every row of a collapsible box prints, since paper can't expand one. */
+/* How complete is the record? (docs/briefs/completeness.md) */
+.table-scroll { overflow-x: auto; margin: 18px 0 8px; }
+.completeness-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.completeness-table th, .completeness-table td { padding: 8px 10px; border-bottom: 1px solid var(--paper-line); text-align: right; vertical-align: top; }
+.completeness-table thead th { font: 12px var(--mono); color: var(--paper-faint); border-bottom: 1px solid var(--paper-ink); }
+.completeness-table th[scope="row"], .completeness-table thead th:first-child { text-align: left; }
+.completeness-table th[scope="row"] { font-weight: 500; color: var(--paper-ink); }
+.completeness-table th[scope="row"] span { display: block; font-weight: 400; font-size: 12px; color: var(--paper-soft); margin-top: 2px; }
+.completeness-table td:last-child { font-weight: 600; }
+.print-foot { display: none; }
+@media print {
+  .site-header, .site-footer, .skip, .map-band, .gallery-band, .timeline, nav.section-jump, .bx-bar, .bx-chips,
+  [data-box-preview], .box-tail, .zoom-controls, .page-about, .newsletter, form, .pager, .pager-per, .include-upkeep, .include-expected { display: none !important; }
+  html, body, section.light, .card, .whats-next, .cite { background: #fff !important; color: #000 !important; box-shadow: none !important; }
+  .cite * { color: #000 !important; }
+  a { color: #000 !important; }
+  .box-list li[hidden] { display: list-item !important; }
+  /* A paged Changes box prints its page of rows and the count line, not just the lead row. */
+  .box [data-paged][hidden] { display: block !important; }
+  .box .box-list ul.feed[data-box-lead-list] { display: none !important; }
+  .box-list ul[hidden]:not([data-box-preview]), .box-list div[hidden] { display: block !important; }
+  .box-list tr[hidden] { display: table-row !important; }
+  .grid-main { display: block !important; }
+  .grid-main > aside { margin-top: 24px; }
+  li, tr, .card, .whats-next { break-inside: avoid; }
+  .print-foot { display: block; margin: 24px 0 0; padding-top: 6px; border-top: 1px solid #000; font: 9pt var(--mono); color: #000; }
+}
+
+/* Glossary A-Z jump row (UX-18) */
+.glossary-jump { display: flex; flex-wrap: wrap; gap: 2px 4px; margin: 0 0 20px; font: 600 15px var(--mono); }
+.glossary-jump a, .glossary-jump span { min-width: 32px; min-height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; }
+.glossary-jump a { text-decoration: none; }
+.glossary-jump a:hover, .glossary-jump a:focus-visible { background: var(--paper-line); }
+.glossary-jump span { color: var(--paper-faint); }
+.glossary-entry { scroll-margin-top: 16px; }
+/* The finder's result count and empty line take focus when a header search lands here (UX-04). */
+.finder-count, #finder-empty { scroll-margin-top: 12px; }
+.finder-count:focus, #finder-empty:focus { outline: none; }
+/* The parcel tap card takes focus when it opens (so a screen reader announces it); no ring on the card itself. */
+.parcel-card:focus { outline: none; }
+
+/* ===== Phone fixes, sitewide (docs/briefs/phone-fix-sitewide.md): PH-11, PH-15, PH-20 =====
+   One block, so it can be read and merged on its own. Rules here come last and restate only what
+   they change. Visible sizes stay as designed wherever a control is small on purpose; the hit area is
+   padded to 44 px with an invisible ::after instead (WCAG 2.5.5 and the owner's own standard). */
+
+/* PH-11: a 44 px hit area. The ::after sits inside its neighbours' gaps so two hit areas never overlap.
+   An absolutely placed ::after is positioned from the padding box, inside any border, so a bordered
+   control's inset is one pixel more than the padding it adds. */
+.site-nav a { position: relative; display: flex; align-items: center; min-height: 44px; padding: 0; }
+.site-nav a::after { content: ''; position: absolute; inset: 0 -8px; }
+.site-nav a.beta { min-height: 0; }
+.beta { position: relative; }
+.beta::after { content: ''; position: absolute; inset: -8px 0; }
+/* `.site-nav a::after` (0,1,2) outranks `.beta::after` (0,1,1) and gave the desktop pill a 34 px hit area. */
+.site-nav a.beta::after { inset: -8px -6px; }
+@media (max-width: 719px) {
+  /* 12 px text makes the "Beta · Feedback" pill 129 px; with the 44 px search target it needs the
+     tighter padding to stay on the logo's row at 390 px (it wrapped to a second row without). */
+  .beta-mobile { padding: 5px 7px; }
+  .header-search label { width: 44px; height: 44px; }
+  .header-search:focus-within label { width: auto; height: auto; }
+  .header-search:focus-within button { height: 44px; }
+  /* 48 px was the pill's old height; with the 44 px button inside it the button touched the border.
+     56 px leaves 5 px above and below it, and the same centre line (top 4 + 28 = 8 + 24). */
+  .header-search:focus-within { top: 4px; height: 56px; }
+}
+.header-search input { height: 44px; }
+.toggle-seg, .toggle-chip, .zoom-btn, .lightbox-kind { position: relative; }
+.toggle-seg::after { content: ''; position: absolute; inset: -8px -3px; }
+.toggle-chip::after { content: ''; position: absolute; inset: -5px 0; }
+.map-toolbar { row-gap: 8px; }
+.zoom-controls { gap: 12px; }
+.zoom-btn::after { content: ''; position: absolute; inset: -6px; }
+.lightbox-close { width: 44px; height: 44px; }
+@media (max-width: 479px) { .lightbox-prev, .lightbox-next { width: 44px; height: 44px; } }
+.lightbox-kind { padding: 8px 12px; }
+.lightbox-kind::after { content: ''; position: absolute; inset: -7px 0; }
+.lightbox-kinds { row-gap: 14px; }
+/* Footer links and the feed menu: real padding, since they stack in a column with nothing to spare. */
+@media (max-width: 899px), (pointer: coarse) {
+  .site-footer nav { gap: 0; }
+  .site-footer nav a { display: flex; align-items: center; min-height: 44px; }
+  .site-footer .feed-menu summary { min-height: 44px; align-items: center; }
+}
+/* Disclosure summaries. The 13 px summaries are 20 px of text, so 12 px each side makes 44. */
+.feed-details summary, .category-legend summary, .near-further summary, .tenant-closed summary { padding: 13px 0; min-height: 44px; }
+.filter-dropdown summary { min-height: 44px; }
+.bx-bar { min-height: 44px; }
+/* .bx-bar sets display: flex, which beat the hidden attribute: an empty bar showed on every box with
+   nothing to expand (seen with JavaScript off, PH-15). */
+.bx-bar[hidden] { display: none; }
+
+/* PH-20: a 12 px floor for text people read. Map text is a separate item (UX-09). */
+.brand-text small { font-size: 12px; letter-spacing: .3em; }
+.beta-mobile, .sat-credit, .timeline .hint, .timeline .years, .tracker-site-name .pin, .filter-dropdown summary::after,
+.site-footer .feed-menu summary::after, .gallery-lead .thumb-kind, .lead-frame .thumb-kind, .lightbox-kind { font-size: 12px; }
+.thumb-kind, .tenant-media .thumb-kind, .facts dt, .figure-scope, .section-jump a .n, .tenant-icon, sup.cites { font-size: 12px; }
+/* The brand "&": #b4694c is 4.12:1 on the header's #161d1f. #b87156 computes to 4.5009:1, which rounds
+   to the 4.5 line with nothing to spare; #b97156 is 4.52:1. The logo mark itself, and --terracotta
+   elsewhere, are untouched. */
+.brand-text strong span { color: #b97156; }
+
+/* PH-13: the tenant badge's tap area (app.js adds an invisible rect of at least 44 px under it). */
+.tenant-pill-hit { fill: transparent; }
+
+/* PH-15: with JavaScript off these cannot do anything (the site has no server), so they are not shown.
+   Unsupported browsers ignore the query and show them, as before. */
+@media (scripting: none) {
+  .header-search, .near-locate, .near-place-row, .near-place > label, .near-place > .near-privacy,
+  .changes-filters, .bx-bar { display: none; }
+  /* /changes/all/ wraps the form in details.filter-panel (phone-fix-near-changes); its
+     `.filter-panel .changes-filters { display: grid }` has the same specificity as `.changes-filters` above,
+     so the form came back, and its "Filters" summary would be left with nothing under it. These carry one
+     more element in the selector so they win whichever block comes last. The category legend inside
+     the panel is reading, not a control, and stays. */
+  details.filter-panel .changes-filters, details.filter-panel > summary { display: none; }
+  /* The same for /near/'s finder: phone-fix-near-changes gives `.finder-controls` display: grid. */
+  .changes-filters.finder-controls { display: none; }
+}
+
+/* Review round: hit areas that were still under 44 px. Each is an invisible ::after (or a taller
+   box that costs no layout), so the drawn control keeps its size. */
+.brand { min-height: 44px; }
+.timeline input[type=range] { top: 8px; height: 44px; }
+.timeline input[type=range]::-webkit-slider-runnable-track { height: 44px; }
+.timeline input[type=range]::-webkit-slider-thumb { margin-top: 11px; }
+.section-jump { row-gap: 18px; }
+.section-jump a { position: relative; }
+.section-jump a::after { content: ''; position: absolute; inset: -9px 0; }
+.filter-field select, .filter-field input, .pager-per select { min-height: 44px; }
+.site-card footer > a { min-height: 44px; }
+.footer-policy a, .spot-error > a, .follow a, .feed-links > a { position: relative; }
+.footer-policy a::after, .follow a::after, .feed-links > a::after { content: ''; position: absolute; inset: -14px -4px; }
+/* The fallback link sits about 9 px under "Spot an error?", so its pad grows upward and stops short of it. */
+.spot-error > a::after { content: ''; position: absolute; inset: -18px -4px -8px; }
+
+/* ==== Phone fixes for record and site pages (docs/briefs/phone-fix-records-sites.md): PH-06, 07, 08, 12, 14, 19 ====
+   Everything below belongs to that thread; the rules above are left as they were and these override them. */
+
+/* Header (PH-06, PH-07). The markup is now in reading order (title, status, What's next, lead image, summary,
+   independence note, documents, jump nav), the same order on a phone and for the Tab key. On a wide screen the
+   lead image still sits in a right-hand column: a grid puts it there without moving it in the markup. */
+.page-head-lead { display: block; }
+.page-head-lead .page-head-text { display: grid; grid-template-columns: minmax(0, 1fr); }
+.page-head-text > .gallery-lead { margin-top: 16px; }
+.page-head-lead .site-lead-page { max-width: none; }
+.page-head-top { padding-bottom: 20px; border-bottom: 0; }
+.page-head-after-map { padding-top: 28px; }
+.page-head .summary { margin-top: 16px; }
+.page-about { margin-top: 14px; }
+@media (min-width: 720px) {
+  .page-head-lead .page-head-text { grid-template-columns: minmax(0, 1fr) minmax(240px, 320px); column-gap: 32px; }
+  .page-head-lead .page-head-text > * { grid-column: 1; }
+  .page-head-lead .page-head-text > .gallery-lead { grid-column: 2; grid-row: 1 / span 8; align-self: start; margin-top: 0; }
+}
+
+/* What's next (PH-08): three lines and "More" (app.js adds the button only when the text is longer), and the
+   date's label as a chip of its own: it qualifies the date, so it must never read as the end of the sentence. */
+.whats-next-body.is-clamped:not(.is-open) { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.whats-next-more { display: inline-flex; align-items: center; min-height: 44px; margin: 2px 0 -6px; padding: 0; border: 0; background: none;
+                   font: 600 14px var(--sans); color: var(--paper-brass); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.exp-chip { display: inline-block; font: 12px/1.3 var(--mono); color: var(--paper-soft); border: 1px solid var(--paper-line); border-radius: 999px; padding: 2px 9px; background: var(--paper); }
+.whats-next-meta .exp-chip { font-size: 13px; }
+.next-qual { display: block; margin-top: 4px; font: 12px/1.6 var(--mono); color: var(--paper-faint); }
+.next-up .next-qual { font-size: 12px; }
+
+/* Costs (PH-19): on a phone the amount and the date share the first line and the description runs full width beneath. */
+@media (max-width: 599px) {
+  .costs, .costs tbody { display: block; }
+  .costs tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--paper-line); }
+  .costs tr:first-child { border-top: 1px solid var(--paper-ink); }
+  .costs td, .costs tr:first-child td { display: block; padding: 0; border: 0; }
+  .costs .amount { grid-column: 1; grid-row: 1; }
+  .costs .when { grid-column: 2; grid-row: 1; }
+  .costs td:not(.amount):not(.when) { grid-column: 1 / -1; grid-row: 2; margin-top: 4px; }
+}
+
+/* Parcel and tenant cards on a phone map (PH-12): a one-line (parcel) or two-line (tenant) strip along the bottom of
+   the map, not a panel over half of it. The close button keeps its 44 px target. */
+@media (max-width: 719px) {
+  .tenant-card.parcel-card, .tenant-card.tenant-card-dock { left: 8px !important; right: 8px; bottom: 8px; top: auto !important; width: auto; max-width: none; padding: 0 0 0 12px; border-radius: 8px; transform: none; }
+  .tenant-card.parcel-card-top { top: 8px !important; bottom: auto; right: 56px; }
+  .tenant-card .tenant-card-body { display: flex; align-items: center; gap: 4px 10px; padding-right: 44px; min-height: 48px; }
+  .tenant-card .tenant-card-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  /* Parcel strip: name · status · Open, on one line; the name gives way first (ellipsis). */
+  .parcel-card .tenant-card-meta { flex: 0 0 auto; margin: 0; font-size: 12px; white-space: nowrap; }
+  .parcel-card .tenant-card-open-rest, .parcel-card .tenant-card-count { display: none; }
+  /* The name may take two lines before it is cut: the strip is as high as 48 px allows, and the name is what the reader needs. */
+  .parcel-card .tenant-card-name { font-size: 13px; line-height: 1.25; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .tenant-card .tenant-card-links { margin: 0; flex: 0 0 auto; }
+  .tenant-card .tenant-card-links a { padding: 0 6px; min-height: 44px; color: var(--brass-hi); }
+  .tenant-card .tenant-card-close { top: 2px; right: 2px; width: 44px; height: 44px; }
+  .tenant-card-media { display: none; }
+  /* Tenant card: name and links on the first line, the category and status on the second. */
+  .tenant-card.tenant-card-dock .tenant-card-body { flex-wrap: wrap; row-gap: 0; min-height: 0; }
+  .tenant-card.tenant-card-dock .tenant-card-name { flex: 1 1 calc(100% - 190px); }
+  .tenant-card.tenant-card-dock .tenant-card-meta, .tenant-card.tenant-card-dock .tenant-card-loc { flex: 0 1 auto; margin: 0 0 8px; order: 3; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tenant-card.tenant-card-dock .tenant-card-name { order: 1; }
+  .tenant-card.tenant-card-dock .tenant-card-links { order: 2; }
+  .tenant-card.tenant-card-dock .tenant-card-loc { display: none; } /* the parent complex is on the record the card opens */
+  .tenant-card.tenant-card-dock .tenant-card-links { margin-left: auto; }
+}
+
+/* Lightbox (PH-14): the photo fits the screen and the controls sit on it, 44 px. On a phone the picture runs edge to
+   edge and as tall as the screen allows; the zoom buttons are placed on its lower corner by app.js. */
+.lightbox-close, .lightbox-prev, .lightbox-next { width: 44px; height: 44px; }
+.lightbox figcaption { font-size: 12px; }
+@media (max-width: 719px) {
+  .lightbox { padding: 52px 0 12px; }
+  .lightbox figure { max-width: 100%; width: 100%; }
+  .lightbox img { max-height: calc(100vh - 150px); max-height: calc(100dvh - 150px); width: 100%; border-radius: 0; }
+  .lightbox figcaption, .lightbox-count { padding: 0 16px; }
+  .lightbox-prev, .lightbox-next { width: 44px; height: 44px; font-size: 24px; background: rgba(29,37,40,.8); }
+  .lightbox-prev { left: 8px; } .lightbox-next { right: 8px; }
+  .lightbox-close { top: 4px; right: 8px; }
+  .lightbox-zoom { right: 8px; }
+}
+
+/* phone-fix-near-changes (PH-02, PH-03, PH-05): /near/'s key and finder. */
+/* The key and map notes, one row under the map (and under the status line, which says where you are):
+   closed, it shows the status colours as a preview; open, the full key, tenant key and the caption. */
+.near-key { margin-top: 4px; }
+.near-key summary { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; font: 600 13px var(--mono); color: var(--paper-brass); }
+.near-key-dots { display: inline-flex; gap: 4px; }
+.near-key-dots .swatch { border-radius: 50%; }
+.near-key[open] summary { border-bottom: 1px solid var(--paper-line); margin-bottom: 4px; }
+/* The finder: Search full width, Site and Status side by side, Sort tucked into one line. */
+.finder-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
+.finder-controls .finder-search, .finder-controls .finder-sort, .finder-controls .btn { grid-column: 1 / -1; }
+.finder-controls .filter-field { min-width: 0; }
+.finder-controls .filter-field select, .finder-controls .filter-field input { width: 100%; min-height: 44px; }
+.finder-sort summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 6px; font: 13px var(--mono); color: var(--paper-brass); }
+.finder-sort summary::after { content: '▾'; font-size: 11px; }
+.finder-sort[open] summary::after { content: '▴'; }
+.finder-sort[open] summary { margin-bottom: 4px; }
+@media (min-width: 720px) {
+  .finder-controls { grid-template-columns: 2fr 1fr 1fr; }
+  .finder-controls .finder-search { grid-column: auto; }
+}
+
+/* phone-fix-near-changes (PH-04, PH-09, PH-10, PH-16, PH-18): /changes/ and its tabs, change rows, batch pages. */
+/* PH-04: /changes/all/'s filters. From 720 px up the panel is the open form it always was and its
+   summary is not shown; on a phone app.js folds it behind one control that says what is applied. */
+.filter-panel > summary { display: none; }
+@media (max-width: 719px) {
+  .filter-panel { margin: 14px 0 8px; border: 1px solid var(--paper-line); border-radius: 12px; background: var(--paper-2); }
+  .filter-panel > summary { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 44px; padding: 8px 40px 8px 14px; position: relative; cursor: pointer; list-style: none; }
+  .filter-panel > summary::-webkit-details-marker { display: none; }
+  .filter-panel > summary::after { content: '▾'; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--paper-faint); }
+  .filter-panel[open] > summary::after { content: '▴'; }
+  .filter-panel-label { font: 600 12px var(--mono); color: var(--paper-brass); }
+  .filter-panel-summary { font-size: 14px; color: var(--paper-ink); }
+  .filter-panel-summary:empty { display: none; }
+  .filter-panel[open] > summary { border-bottom: 1px solid var(--paper-line); }
+  .filter-panel .changes-filters { display: grid; grid-template-columns: 1fr 1fr; margin: 0; padding: 14px; border: 0; border-radius: 0; background: none; }
+  .filter-panel .changes-filters > .filter-field:nth-of-type(-n+3), .filter-panel .changes-filters > .btn { grid-column: 1 / -1; }
+  .filter-panel .filter-field { min-width: 0; }
+  .filter-panel .filter-field select, .filter-panel .filter-field input[type="date"], .filter-panel .filter-dropdown summary { width: 100%; min-height: 44px; }
+  .filter-panel .category-legend { margin: 0; padding: 0 14px 14px; }
+  /* Apply takes the visitor to the count; leave the panel's own row above it in view. */
+  .filter-panel ~ .paged > .pager-top { scroll-margin-top: 64px; }
+}
+/* PH-09: Coming up. A rule and space end the intro; a row's sentence folds to two lines (app.js adds .is-clamped
+   and the "More" button only where it overflows, so with JavaScript off every row reads in full). */
+#decisions-ahead > .section-head + .empty-note, #milestones-ahead > .section-head + .empty-note { margin: 0 0 16px; }
+.row-text.is-clamped { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.row-more { display: block; min-width: 44px; padding: 14px 0; margin: -10px 0 -10px; text-align: left; background: none; border: 0; font: 12px var(--mono); color: var(--paper-brass); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+/* PH-10: on a phone a change row's date, kind and site are one wrapping row, then the text. */
+@media (max-width: 719px) {
+  .feed li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+  .feed li .chip-group { display: contents; }
+  .feed li > .kind { align-self: center; }
+  .feed li > .kind-quiet { display: none; }
+  .feed li > .body { flex: 1 1 100%; }
+}
+/* PH-18: a batch page's list starts under the intro with the list's own rule, not two rules and a blank band. */
+.page-head.batch-head { border-bottom: 0; padding-bottom: 8px; }
+.page-head.batch-head + .section { padding-top: 12px; }
+/* PH-16: from 720 px up, once the map is showing (a position, an address), /near/ leads with it as a phone does:
+   heading, map, then the nearest records right under it. From 1100 px the map and the list sit side by side.
+   Before the map is showing, the order above is unchanged. */
+@media (min-width: 720px) {
+  .near-page:has(> #near-map-section:not([hidden])) > .page-head { order: 1; margin-top: 0; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-section { order: 2; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-locate { order: 3; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-place { order: 4; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-status { order: 5; margin-top: 8px; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-notes { order: 6; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-nearest { order: 7; padding-top: 16px; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-finder { order: 11; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-accuracy-note { order: 12; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-section > #near-map-frame { margin-top: 8px; height: clamp(320px, 46vh, 520px); }
+  .near-page #near-map-frame .pp-map.ov-wide { height: 100%; }
+  /* With a result, the status leads and the button and address form follow the records, together. */
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-status { order: 3; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > #near-map-notes { order: 4; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-nearest { order: 5; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-locate { order: 6; }
+  .near-page:has(> #near-map-section:not([hidden])):has(> .near-status:not([hidden]), > .near-nearest:not([hidden])) > .near-place { order: 7; }
+}
+/* From 1100 px the map and the list sit side by side whenever the map shows, located or not: map on the left,
+   status and the nearest records on the right, the key under the map; the button and address form run
+   full width under both. */
+@media (min-width: 1100px) {
+  .near-page:has(> #near-map-section:not([hidden])) { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto min-content 1fr auto auto auto auto auto; column-gap: 40px; align-items: start; }
+  .near-page:has(> #near-map-section:not([hidden])) > .page-head,
+  .near-page:has(> #near-map-section:not([hidden])) > .near-locate,
+  .near-page:has(> #near-map-section:not([hidden])) > .near-place,
+  .near-page:has(> #near-map-section:not([hidden])) > #near-finder,
+  .near-page:has(> #near-map-section:not([hidden])) > .near-accuracy-note { grid-column: 1 / -1; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-section > #near-map-frame { height: min(62vh, 640px); }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-section { grid-column: 1; grid-row: 2 / span 2; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-status { grid-column: 2; grid-row: 2; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-nearest { grid-column: 2; grid-row: 3 / span 2; padding-top: 0; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-map-notes { grid-column: 1; grid-row: 4; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-locate { grid-row: 5; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-place { grid-row: 6; }
+  .near-page:has(> #near-map-section:not([hidden])) > #near-finder { grid-row: 7; }
+  .near-page:has(> #near-map-section:not([hidden])) > .near-accuracy-note { grid-row: 8; }
+}
+
+/* Fix-up round: touch targets and Decisions ahead on a phone. */
+.row-more { min-height: 44px; margin: 0; padding: 14px 0; position: relative; z-index: 1; }
+.also-records summary { display: flex; align-items: center; gap: 6px; min-height: 44px; cursor: pointer; list-style: none; }
+.also-records summary::-webkit-details-marker { display: none; }
+.also-records summary::before { content: '\25B8'; color: var(--paper-faint); }
+.also-records[open] > summary::before { content: '\25BE'; }
+#decisions-ahead > .section-head { margin-bottom: 8px; }
+@media (max-width: 719px) {
+  /* The date is its own line, so the separator would only dangle at the end of it. */
+  #decisions-ahead .next-up li > strong { display: block; }
+  #decisions-ahead .next-up li > .row-dot { display: none; }
+}
+
+/* Phone leftovers (tap targets under 44 px, and the year control away from its map). Phones only: a
+   mouse needs none of it. Each rule says what it pushes down. */
+@media (max-width: 719px) {
+  /* Nearest rows: the whole row is the link (a row-sized hit area), so the list is no longer than before. */
+  .record-list li.near-item { position: relative; }
+  .near-item-body > a::after { content: ''; position: absolute; inset: 0; }
+  /* A row can carry a second link ("What we looked for"); it stays its own target, above the row link. */
+  .near-item-body .next-line a { position: relative; z-index: 1; display: inline-block; padding: 12px 0; margin: -12px 0; }
+  /* Breadcrumbs: padding that is cancelled by an equal negative margin, so the hit area is 44 px tall
+     and nothing moves. */
+  .crumbs a { position: relative; padding: 15px 8px; margin: -15px -8px; }
+  /* Glossary A-Z: 44 px squares; the index is about three rows taller. */
+  .glossary-jump a, .glossary-jump span { min-width: 44px; min-height: 44px; }
+  /* Record-page filter chips: 44 px tall, about 19 px more per row of chips. */
+  button.bx-chip { min-height: 44px; display: inline-flex; align-items: center; }
+  button.bx-chip[hidden] { display: none; }
+  /* The compact year control under a site map (app.js makes it): Play, the slider and the date. */
+  .map-year { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+  .map-year[hidden] { display: none; }
+  .map-year .btn { min-width: 44px; padding: 0 14px; flex: none; }
+  .map-year input[type=range] { flex: 1 1 auto; min-width: 0; height: 44px; margin: 0; accent-color: var(--brass); }
+  .map-year-date { flex: none; min-width: 5.5em; text-align: right; font: 500 14px var(--mono); }
+}
+@media (min-width: 720px) { .map-year { display: none; } }
+
+/* Phone polish 2 (LO-03): on a site page the map and its Play/slider/date row end inside the first screen of a
+   phone with its browser bars showing (390x664, 360x640). Nothing is hidden or overlaid: the space above the map is
+   tightened and the map is a little shorter, as Near me's is. The map's own height was set by its width alone
+   (269 px at 390), so the row sat at 722-748 px. Site pages only (#page-head holds .page-head-top there); below 720 px. */
+@media (max-width: 719px) {
+  #page-head:has(.page-head-top) .page-head-top { padding-top: 14px; padding-bottom: 10px; }
+  #page-head:has(.page-head-top) h1 { margin: 6px 0 2px; }
+  #page-head:has(.page-head-top) .sub { line-height: 1.35; }
+  #page-head:has(.page-head-top) .page-status { margin-top: 10px; gap: 6px 12px; }
+  #page-head:has(.page-head-top) .page-status .chip { font-size: 14px; padding: 6px 12px 6px 10px; }
+  #page-head:has(.page-head-top) + #map-band { padding-top: 12px; }
+  #page-head:has(.page-head-top) + #map-band .map-toolbar { margin-bottom: 8px; }
+  /* The height is on the map itself, not the frame: the frame also holds the satellite credit strip under the
+     photo, which a fixed frame height clipped. */
+  #page-head:has(.page-head-top) + #map-band .map-frame .pp-map { height: clamp(190px, 32vh, 269px); }
+  #page-head:has(.page-head-top) + #map-band .map-year { margin-top: 6px; }
+}
+
+/* Phone polish 2: Coming up reads as two sections. Both lists carry the same rule above them and the same
+   row separators (Decisions ahead's rows had none), and a rule with space ends the first section. */
+#decisions-ahead .next-up { gap: 0; border-top: 1px solid var(--paper-ink); }
+#decisions-ahead .next-up li { padding: 18px 0; border-bottom: 1px solid var(--paper-line); }
+#decisions-ahead + #milestones-ahead { margin-top: 8px; padding-top: 48px; border-top: 1px solid var(--paper-ink); }
+#milestones-ahead > .section-head { margin-bottom: 8px; }

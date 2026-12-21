@@ -1,0 +1,360 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "700_indiana_st",
+  "slug": "700-indiana-st",
+  "name": "700 Indiana St",
+  "permalink": "https://craneandshore.org/parcels/700-indiana-st/",
+  "api": "https://craneandshore.org/api/v1/records/700-indiana-st.json",
+  "names": [
+   "700 Indiana Street"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/"
+  },
+  "status": "planned",
+  "status_label": "Planned",
+  "use": "commercial",
+  "relation": "adjacent",
+  "adjacent_to": "pier-70",
+  "distance_note": "About 360m (357m, measured edge to edge on 2026-10-12 between this record's Assessor lot and the nearest tracked Pier 70 feature, the PKN frontage open space on 20th Street; some Pier 70 outlines are drawn shapes, so the figure is approximate) and about 480m (477m, to Potrero Power Station's Block 13) from the nearest tracked Potrero Power Station feature -- Dogpatch, between 19th and 20th St near Indiana St/I-280.",
+  "how_to_comment": [
+   {
+    "channel": "SF Planning Property Information Map",
+    "detail": "Case No. 2023-001074ENX",
+    "url": "https://sfplanninggis.org/pim/"
+   },
+   {
+    "channel": "Clerk of the Board of Supervisors",
+    "detail": "District 10 (Supervisor Shamann Walton)",
+    "url": "https://sfbos.org/clerk-board"
+   }
+  ],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A proposed 3-story-plus-basement laboratory building at 700 Indiana St in Dogpatch, replacing an existing one-story building. SF YIMBY (February 2025) names Dewey Land Company and MBC BioLabs as responsible for the application; no source read says a lease has been signed. The SF Planning Commission approved the project in June 2024. The Board of Supervisors rejected a neighborhood appeal of its CEQA exemption in September 2024, which affirmed the exemption only: Potrero View (November 2024) reported a separate Board of Appeals hearing on whether the project can proceed, and its outcome was not found. No building permit had been issued as of September 2026.",
+  "summary_sources": [
+   "src-ceqanet-700indiana",
+   "src-citizenportal-boslupheld",
+   "src-sfyimby-700indiana",
+   "src-potreroview-2024-11"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL Assessor parcel geometry (not approximate).",
+    "digitized_from": "The real DataSF Assessor parcel for blklot 4062007 (700 Indiana St, Dogpatch), taken from DataSF's Assessor parcel data on 2026-09-28. The polygon itself is the real, unmodified Assessor shape.",
+    "regulatory_context": "SF Planning Case No. 2023-001074ENX. Planning Commission approved the project 2024-06-13 (Motion No. 21576): a 3-story-plus-basement, ~70,650-72,350 gross sq ft lab/office building (sources give slightly different figures) replacing an existing ~15,068 sq ft one-story building, for MBC BioLabs. On 2024-09-24 the Board of Supervisors affirmed the Planning Department's CEQA general plan evaluation exemption, rejecting a neighborhood appeal of it, by 9-1 with Supervisor Walton dissenting (Motion No. M24-089; Board of Supervisors minutes of 2024-09-24, File 240778: 'Ayes: 9' and 'Noes: 1 - Walton'). Potrero View (Nov 2024) reported an 'eight-to-two vote'; the minutes record eight Noes on the separate motions to table and to reverse, which failed. A separate Board of Appeals appeal of the Planning Commission's approval (Appeal No. 24-040, filed 2024-06-28 by the Dogpatch Neighborhood Association and Potrero Boosters) was still to be heard in late October 2024; Potrero View reported on 2025-01-27 that the two groups withdrew it, but the Board of Appeals' own record of the withdrawal was not read. No DataSF building permit found as of 2026-09-28, so construction has apparently not yet started."
+   }
+  },
+  "centroid": {
+   "lon": -122.391784,
+   "lat": 37.761048
+  },
+  "facts": [
+   {
+    "key": "developer",
+    "value": "Dewey Land Company (purchased the site in 2022 for $15,000,000)",
+    "sources": [
+     "src-sfyimby-700indiana"
+    ]
+   },
+   {
+    "key": "architect",
+    "value": "MBH Architects",
+    "sources": [
+     "src-sfyimby-700indiana"
+    ]
+   },
+   {
+    "key": "tenant",
+    "value": "MBC BioLabs, named with Dewey Land Company as responsible for the application; no source read states a lease has been signed",
+    "sources": [
+     "src-sfyimby-700indiana"
+    ]
+   },
+   {
+    "key": "gross_sqft",
+    "value": "Sources differ (70,650 or 72,349 gross sq ft)",
+    "sources": [
+     "src-ceqanet-700indiana",
+     "src-bos-agenda-2024-09-24",
+     "src-bos-m24-089",
+     "src-sfyimby-700indiana"
+    ]
+   },
+   {
+    "key": "height_ft",
+    "value": "48 ft north side, 33 ft south side; 54 ft and 39 ft including rooftop equipment and elevator penthouse",
+    "sources": [
+     "src-ceqanet-700indiana",
+     "src-bos-m24-089",
+     "src-bos-agenda-2024-09-24",
+     "src-sfyimby-700indiana"
+    ]
+   },
+   {
+    "key": "blklot",
+    "value": "4062007",
+    "sources": [
+     "src-datasf-parcels-2026-09-28"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 40000000,
+    "what": "Estimated construction cost, per secondary reporting -- not independently confirmed against a primary Planning or permit document",
+    "date": "2025",
+    "approximate": true,
+    "kind": "construction",
+    "scope": "record",
+    "sources": [
+     "src-sfyimby-700indiana"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2024-06-13",
+    "date_label": "Jun 13, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "SF Planning Commission approves the project (Case No. 2023-001074ENX, Motion No. 21576).",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-ceqanet-700indiana",
+      "title": "700 Indiana Street Project, Notice of Exemption",
+      "publisher": "City and County of San Francisco, via California CEQAnet Web Portal",
+      "date": "2025-01-24",
+      "url": "https://ceqanet.lci.ca.gov/2025010779",
+      "accessed": "2026-09-28",
+      "overview": true
+     },
+     {
+      "id": "src-bos-m24-089",
+      "title": "Motion No. M24-089 (File No. 240778): Affirming the General Plan Evaluation - Proposed 700 Indiana Street Project",
+      "publisher": "San Francisco Board of Supervisors",
+      "date": "2024-09-24",
+      "url": "https://www.sfbos.org/sites/default/files/m24-0089.pdf",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "City and County of San Francisco, via California CEQAnet Web Portal, 2025-01-24; San Francisco Board of Supervisors, 2024-09-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "700_indiana_st",
+     "slug": "700-indiana-st",
+     "name": "700 Indiana St",
+     "permalink": "https://craneandshore.org/parcels/700-indiana-st/",
+     "api": "https://craneandshore.org/api/v1/records/700-indiana-st.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2024-09-24",
+    "date_label": "Sep 24, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "SF Board of Supervisors approves Motion No. M24-089 (File No. 240778) 9-1, affirming the Planning Department's CEQA general plan evaluation exemption and rejecting a neighborhood appeal of the exemption (Board of Supervisors File No. 240777); Supervisor Walton (District 10) cast the dissenting vote and Supervisor Peskin was excused. The Board's minutes of September 24, 2024 also record an earlier 8-2 vote on the same file: Supervisor Walton's motion to table M24-089 failed, 2 ayes (Ronen, Walton) to 8 noes.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-bos-m24-089",
+      "title": "Motion No. M24-089 (File No. 240778): Affirming the General Plan Evaluation - Proposed 700 Indiana Street Project",
+      "publisher": "San Francisco Board of Supervisors",
+      "date": "2024-09-24",
+      "url": "https://www.sfbos.org/sites/default/files/m24-0089.pdf",
+      "accessed": "2026-10-12"
+     },
+     {
+      "id": "src-bos-minutes-2024-09-24",
+      "title": "Board of Supervisors Meeting Minutes, September 24, 2024 (Special Order 3:00 p.m., File Nos. 240777-240780)",
+      "publisher": "San Francisco Board of Supervisors",
+      "date": "2024-09-24",
+      "url": "https://sfbos.org/sites/default/files/bag092424_minutes.pdf",
+      "accessed": "2026-10-12"
+     },
+     {
+      "id": "src-ceqanet-700indiana",
+      "title": "700 Indiana Street Project, Notice of Exemption",
+      "publisher": "City and County of San Francisco, via California CEQAnet Web Portal",
+      "date": "2025-01-24",
+      "url": "https://ceqanet.lci.ca.gov/2025010779",
+      "accessed": "2026-09-28",
+      "overview": true
+     },
+     {
+      "id": "src-citizenportal-boslupheld",
+      "title": "Board upholds Planning Department's General Plan Evaluation for proposed Dogpatch biotech lab after heated CEQA appeal",
+      "publisher": "Citizen Portal",
+      "date": "2024-09-24",
+      "url": "https://citizenportal.ai/articles/6596036/california/san-francisco-county/board-upholds-planning-departments-general-plan-evaluation-for-proposed-dogpatch-biotech-lab-after-heated-ceqa-appeal",
+      "accessed": "2026-09-28"
+     }
+    ],
+    "source": "San Francisco Board of Supervisors, 2024-09-24; San Francisco Board of Supervisors, 2024-09-24; City and County of San Francisco, via California CEQAnet Web Portal, 2025-01-24; Citizen Portal, 2024-09-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "700_indiana_st",
+     "slug": "700-indiana-st",
+     "name": "700 Indiana St",
+     "permalink": "https://craneandshore.org/parcels/700-indiana-st/",
+     "api": "https://craneandshore.org/api/v1/records/700-indiana-st.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "Two different named appeal bodies appear in sources on this project: the Board of Supervisors (which heard and rejected the CEQA exemption appeal, resolved 2024-09-24, the event recorded above) and a separate Board of Appeals item (Appeal No. 24-040, continued to a Nov 13, 2024 hearing) whose subject and outcome could not be confirmed -- not established here whether it is the same matter under a different docket or a genuinely separate appeal.",
+   "No construction start date or building permit has been found as of 2026-09-28; status is recorded as planned rather than under_construction pending better evidence.",
+   "The gross square footage is given as 70,650 (Board of Supervisors agenda, September 24, 2024) and as 72,349 (CEQA Notice of Exemption and Motion M24-089; SF YIMBY, February 2025, says around 72,350); both are kept in facts rather than resolved to one number. The height figures agree once rooftop equipment is counted (48 ft north side, 54 ft with equipment).",
+   "The $40,000,000 estimated construction cost is from secondary reporting only, not independently confirmed against a primary Planning or permit document.",
+   "Tenant: SF YIMBY (February 2025) names MBC BioLabs with Dewey Land Company as responsible for the application; no source read states that a lease has been signed. MBC BioLabs' flagship campus is at 953 Indiana St, which SF YIMBY calls close to the site.",
+   "Gross square footage: the Board of Supervisors agenda for the September 24, 2024 hearing (File No. 240777) says \"construct a new 70,650 gross square foot, three-story, 48-foot tall non-life science laboratory building\"; the CEQA Notice of Exemption and Motion M24-089 say \"72,349 gross square feet of laboratory use\", and SF YIMBY (February 2025) says \"around 72,350 square feet\". The sources disagree by about 1,700 sq ft. The building would replace an existing approximately 15,068 sq ft one-story building on a 0.71-acre (31,090 sq ft) lot.",
+   "Height: the CEQA Notice of Exemption and Motion M24-089 give 48 ft on the north side and 33 ft on the south side, or 54 ft and 39 ft including rooftop mechanical equipment and elevator penthouse. SF YIMBY (February 2025) calls it \"The 54-foot tall structure\", the north side's height with equipment; the Board of Supervisors agenda says \"48-foot tall\".",
+   "No source dated within the last 12 months describes this project. The newest are SF YIMBY (February 2, 2025) and the CEQA notice (January 24, 2025). On October 13, 2026 the City's building-permit dataset showed no permit for new construction at 700 Indiana St (the latest permit listed there is a 2012 sign permit), and the outcome of the Board of Appeals matter is still not found."
+  ],
+  "sources": [
+   {
+    "id": "src-ceqanet-700indiana",
+    "title": "700 Indiana Street Project, Notice of Exemption",
+    "publisher": "City and County of San Francisco, via California CEQAnet Web Portal",
+    "date": "2025-01-24",
+    "url": "https://ceqanet.lci.ca.gov/2025010779",
+    "accessed": "2026-09-28",
+    "overview": true
+   },
+   {
+    "id": "src-bos-m24-089",
+    "title": "Motion No. M24-089 (File No. 240778): Affirming the General Plan Evaluation - Proposed 700 Indiana Street Project",
+    "publisher": "San Francisco Board of Supervisors",
+    "date": "2024-09-24",
+    "url": "https://www.sfbos.org/sites/default/files/m24-0089.pdf",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-bos-minutes-2024-09-24",
+    "title": "Board of Supervisors Meeting Minutes, September 24, 2024 (Special Order 3:00 p.m., File Nos. 240777-240780)",
+    "publisher": "San Francisco Board of Supervisors",
+    "date": "2024-09-24",
+    "url": "https://sfbos.org/sites/default/files/bag092424_minutes.pdf",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-bos-agenda-2024-09-24",
+    "title": "Board of Supervisors Meeting Agenda, September 24, 2024 (Special Order 3:00 p.m., File No. 240777: Appeal of Determination of Exemption From Environmental Review, Proposed 700 Indiana Street Project)",
+    "publisher": "San Francisco Board of Supervisors",
+    "date": "2024-09-24",
+    "url": "https://sfbos.org/sites/default/files/bag092424_agenda.pdf",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-potreroview-2024-11",
+    "title": "Short Cuts (item on MBC BioLabs' proposed 700 Indiana Street project)",
+    "publisher": "Potrero View",
+    "date": "2024-11-20",
+    "url": "https://www.potreroview.net/short-cuts-95/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-citizenportal-boslupheld",
+    "title": "Board upholds Planning Department's General Plan Evaluation for proposed Dogpatch biotech lab after heated CEQA appeal",
+    "publisher": "Citizen Portal",
+    "date": "2024-09-24",
+    "url": "https://citizenportal.ai/articles/6596036/california/san-francisco-county/board-upholds-planning-departments-general-plan-evaluation-for-proposed-dogpatch-biotech-lab-after-heated-ceqa-appeal",
+    "accessed": "2026-09-28"
+   },
+   {
+    "id": "src-sfyimby-700indiana",
+    "title": "Environmental Streamlining for 700 Indiana Street in Dogpatch, San Francisco",
+    "publisher": "San Francisco YIMBY",
+    "date": "2025-02-02",
+    "url": "https://sfyimby.com/2025/02/environmental-streamlining-for-700-indiana-street-in-dogpatch-san-francisco.html",
+    "accessed": "2026-09-28"
+   },
+   {
+    "id": "src-datasf-parcels-2026-09-28",
+    "title": "Parcels - Active and Retired (blklot 4062007, 700 Indiana St)",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json",
+    "accessed": "2026-09-28"
+   },
+   {
+    "id": null,
+    "title": "sf.gov/sites/default/files/2024-10/Item%205,%20Appeal%20No.%2024-040%20at%20700%20Indiana%20Street.pdf",
+    "url": "https://www.sf.gov/sites/default/files/2024-10/Item%205,%20Appeal%20No.%2024-040%20at%20700%20Indiana%20Street.pdf"
+   },
+   {
+    "id": null,
+    "title": "potreroview.net/short-cuts-97",
+    "url": "https://www.potreroview.net/short-cuts-97/"
+   }
+  ],
+  "notes": "Developer: Dewey Land Company (purchased the site 2022 for $15M). Applicant and operator: MBC BioLabs (the project would provide laboratory, office, conference and community rental space for biotechnology startups; no source read names a single end tenant). Architect: MBH Architects.",
+  "has_record_file": true,
+  "last_verified": "2026-09-28",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.391931376,
+      37.761479797
+     ],
+     [
+      -122.391666861,
+      37.761495753
+     ],
+     [
+      -122.391560716,
+      37.760401671
+     ],
+     [
+      -122.391830196,
+      37.760385415
+     ],
+     [
+      -122.391931376,
+      37.761479797
+     ]
+    ]
+   ]
+  }
+ }
+}

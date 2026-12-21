@@ -1,0 +1,160 @@
+{
+  "record_id": "mission_bay_mb360_1200_4th",
+  "names": [
+    "MB360 (1200 4th St)"
+  ],
+  "summary": "MB360 (1200 4th St) is a residential building (177 units per the DataSF Assessor roll), part of a two-block Mission Bay apartment development (the other block is 701 China Basin St, tracked as its own record) originally built by BRE Properties (now Essex Property Trust), with MVE + Partners as prime architect. The architect's project page gives different unit counts (Block 5 = 170, Block 11 = 190) and does not say which block is 1200 4th St. DataSF Assessor records give 2016 as this parcel's year built, and the architect's project page gives 'Completion 2016' for the development.",
+  "summary_sources": [
+    "src-datasf-assessor-mb360-4th",
+    "src-ignitionarch-mb360",
+    "src-datasf-assessor-mb360-cb"
+  ],
+  "milestones": [
+    {
+      "date": "2013",
+      "status": "under_construction",
+      "text": "BRE Properties' ~360-unit MB360 development (Blocks 5 and 11 of Mission Bay, per the architect's project page) is reported to have begun vertical construction. The Registry, published May 1, 2013, says BRE \"has begun vertical construction on its 360-unit MB360 apartment development\"; that is an announcement, so the start date itself is not known and only the year is shown. No source read ties the start to this address in particular",
+      "sources": [
+        "src-registry-2013",
+        "src-ignitionarch-mb360"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2016",
+      "status": "complete",
+      "text": "This block (1200 4th St) is completed: the Assessor roll (DataSF, parcel 8711017) gives year built 2016 and 177 units, and the architect's project page (Ignition Architecture, undated) gives \"Completion 2016\" for the development; neither is a report written after the completion, so only the year is shown",
+      "sources": [
+        "src-datasf-assessor-mb360-4th",
+        "src-ignitionarch-mb360"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "address",
+      "value": "1200 4th St",
+      "sources": [
+        "src-datasf-address-2026-10-17"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22; publisher name re-read 2026-09-29.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+      "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-assessor-mb360-4th",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 1200 4th St (block 8711, lot 017)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8711&lot=017",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ignitionarch-mb360",
+      "title": "MB 360º -- Mission Bay, Blocks 5/11, San Francisco, CA",
+      "publisher": "Ignition Architecture (associate design architect on the project)",
+      "url": "https://ignitionarch.com/project/mb360/",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-registry-2013",
+      "title": "BRE Starts Construction on Mission Bay Project",
+      "publisher": "The Registry (Northern California real estate news)",
+      "date": "2013-05-01",
+      "url": "https://news.theregistrysf.com/bre-starts-construction-on-mission-bay-project/",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-fire-sfgate-2014",
+      "title": "Huge San Francisco fire destroys six-story apartment project",
+      "publisher": "SFGate",
+      "date": "2014-03",
+      "url": "https://www.sfgate.com/bayarea/article/huge-san-francisco-fire-destroys-six-story-5308589.php",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-fire-cbs-2014",
+      "title": "Investigators Report San Francisco Mission Bay Fire Was Accidental, Likely Caused By Welding | CBS News SF | 2014-05-07",
+      "publisher": "CBS News San Francisco",
+      "date": "2014-05-07",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/investigators-report-san-francisco-mission-bay-fire-at-mb360-development-was-accidental-likely-caused-by-welding/",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-datasf-assessor-mb360-cb",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 701 China Basin St (block 8710, lot 009)",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8710&lot=009",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-datasf-address-2026-10-17",
+      "title": "DataSF Parcels - Active and Retired (Assessor): lot 8711017, active, address range 1200 4th St",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8711017",
+      "accessed": "2026-10-17"
+    }
+  ],
+  "open_questions": [
+    "The 2016 year rests on the Assessor's year-built field and the architect's undated project page (\"Completion 2016\"); no report written after the completion was found, and no source read gives a different year for this block.",
+    "CBS News San Francisco (May 7, 2014) reported that the March 11, 2014 five-alarm fire was at a construction site \"at Fourth and China Basins streets, where a 172-unit building was being built as part of the MB360 development project\" and that \"the unfinished building was destroyed and demolished\"; SFGate (March 2014) reported the five-alarm fire at a building on Fourth Street near China Basin Street, part of a 360-unit complex (it gives no unit count for the building itself). The 172 count is close to this block's 177-unit Assessor count, but no source found gives the destroyed building's street address explicitly, so the fire is not asserted here as having happened to this specific block.",
+    "Precise month of this block's actual completion/first occupancy is not sourced beyond the bare Assessor year.",
+    "Not yet researched: developer of record beyond BRE Properties/Essex Property Trust, and any subsequent sale history."
+  ],
+  "last_verified": "2026-09-29"
+}

@@ -1,0 +1,1147 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8704004",
+  "slug": "mission-bay-by-windsor",
+  "name": "Mission Bay by Windsor",
+  "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+  "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json",
+  "names": [
+   "Mission Bay by Windsor",
+   "EVIVA Mission Bay"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "360 Berry St",
+  "address_sources": [],
+  "summary": "Mission Bay by Windsor is a 129-unit, 5-story apartment building at 360 Berry St, completed in 2017 per DataSF Assessor records and then known as \"Eviva at Mission Bay\"; GID announced on August 8, 2017 that it had acquired the property and that it would be known as Mission Bay by Windsor. City permit records show the original building permit (#201312265046) marked complete on June 15, 2017, and a later lobby-upgrade permit (#202106152477, $60,000 estimated cost) completed on October 7, 2022; both are permit-record dates, not opening dates.",
+  "summary_sources": [
+   "src-datasf-assessor-360berry",
+   "src-gid-2017",
+   "src-datasf-permits-360berry-all"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8704004",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.397485,
+   "lat": 37.77302
+  },
+  "facts": [],
+  "costs": [
+   {
+    "amount_usd": 34925500,
+    "what": "Revised construction cost on DBI permit #201312265046 to erect the 5-story, 129-unit residential building at 360 Berry St",
+    "kind": "permit_valuation",
+    "sources": [
+     "src-watch-dbi-building-permits-4",
+     "src-datasf-permits-360berry-all"
+    ],
+    "date": "2013-12-26"
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2013-12-26",
+    "date_label": "Dec 26, 2013",
+    "status": null,
+    "status_label": null,
+    "text": "SF Dept. of Building Inspection permit #201312265046 filed to erect a 5-story, 129-unit residential building at 360 Berry St",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-360berry",
+      "title": "Building Permits: permit #201312265046 (360 Berry St, block 8704 lot 004), filed 2013-12-26, \"erect a 5-stories, no basement, 129 units residential building\", completed 2017-06-15",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201312265046",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8704004",
+     "slug": "mission-bay-by-windsor",
+     "name": "Mission Bay by Windsor",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2015-02-19",
+    "date_label": "Feb 19, 2015",
+    "status": null,
+    "status_label": null,
+    "text": "DBI permit #201312265046 issued for the 5-story, 129-unit residential building at 360 Berry St (approved 2015-01-29)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "DBI permit-tracking page for permit 201312265046 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201312265046",
+      "accessed": "2026-09-24"
+     },
+     {
+      "id": "src-datasf-permits-360berry-all",
+      "title": "Building Permits: all permits on block 8704 lot 004 (360 Berry St), with description, filed, issued, completed and cost fields (dataset rows as of 2025-08-07, per the rows' data_as_of field)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?block=8704&lot=004",
+      "accessed": "2026-10-12",
+      "date": "2025-08-07"
+     }
+    ],
+    "source": "DBI (Building Permits); DataSF / SF Department of Building Inspection, 2025-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8704004",
+     "slug": "mission-bay-by-windsor",
+     "name": "Mission Bay by Windsor",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2015-05-20",
+    "date_label": "May 20, 2015",
+    "status": null,
+    "status_label": null,
+    "text": "First construction document issued under DBI permit #201312265046 at 360 Berry St",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "DBI permit-tracking page for permit 201312265046 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201312265046",
+      "accessed": "2026-09-24"
+     },
+     {
+      "id": "src-datasf-permits-360berry-all",
+      "title": "Building Permits: all permits on block 8704 lot 004 (360 Berry St), with description, filed, issued, completed and cost fields (dataset rows as of 2025-08-07, per the rows' data_as_of field)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?block=8704&lot=004",
+      "accessed": "2026-10-12",
+      "date": "2025-08-07"
+     }
+    ],
+    "source": "DBI (Building Permits); DataSF / SF Department of Building Inspection, 2025-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8704004",
+     "slug": "mission-bay-by-windsor",
+     "name": "Mission Bay by Windsor",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017",
+    "date_label": "~2017",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "360 Berry St apartment building (129 units) completed",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-datasf-assessor-360berry",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 360 Berry St (block 8704, lot 004)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8704&lot=004",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-rentcafe-windsor",
+      "title": "Mission Bay By Windsor Apartments, 360 Berry Street, San Francisco, CA",
+      "publisher": "RentCafe",
+      "url": "https://www.rentcafe.com/apartments/ca/san-francisco/mission-bay-by-windsor/default.aspx",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / San Francisco Office of the Assessor-Recorder; RentCafe",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8704004",
+     "slug": "mission-bay-by-windsor",
+     "name": "Mission Bay by Windsor",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017-06-15",
+    "date_label": "Jun 15, 2017",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "DBI permit #201312265046 for the 129-unit building at 360 Berry St reached 'complete' status",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "DBI permit-tracking page for permit 201312265046 -- 360 Berry St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201312265046",
+      "accessed": "2026-09-24"
+     },
+     {
+      "id": "src-datasf-permits-360berry-all",
+      "title": "Building Permits: all permits on block 8704 lot 004 (360 Berry St), with description, filed, issued, completed and cost fields (dataset rows as of 2025-08-07, per the rows' data_as_of field)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?block=8704&lot=004",
+      "accessed": "2026-10-12",
+      "date": "2025-08-07"
+     }
+    ],
+    "source": "DBI (Building Permits); DataSF / SF Department of Building Inspection, 2025-08-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8704004",
+     "slug": "mission-bay-by-windsor",
+     "name": "Mission Bay by Windsor",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_101856.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_101856.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 2,
+    "appeal_note": "The red-clad facade reads clearly, but dumpsters and a parked box truck crowd the foreground.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_101856.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260928_113801.jpg",
+    "kind": "now",
+    "taken": "2026-09-28",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_113801.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Red-clad residential building seen from the street, with a \"Now Leasing\" sign above the roof and a FedEx truck parked at the right.",
+    "url": "https://craneandshore.org/assets/img/owner_20260928_113801.jpg"
+   }
+  ],
+  "open_questions": [
+   "Precise month of completion/first occupancy in 2017 is not sourced beyond the bare Assessor year and RentCafe's 'Building constructed in 2017' listing text; a claim of an April 9, 2017 opening date was found only on an unrelated commercial blog (not a real-estate or news outlet) and was not used.",
+   "Trade press names The Integral Group as developer under its 'EVIVA' platform, and The Registry (news.theregistrysf.com) has an article announcing a groundbreaking ceremony for the project, but that article's date and details are behind a paywall and were not verified, so are not cited here.",
+   "No source checked as of 2026-09-29 confirms the architect.",
+   "The sale is reported two ways. GID's press release of August 8, 2017 says GID \"has acquired Eviva at Mission Bay\" and gives no closing date; The Registry reported on August 16, 2017 that GID bought the complex for $86.25 million \"according to sources aware of the transaction\", and on November 7, 2017 that the Oregon Public Employees Retirement Fund \"has acquired\" it for the same $86.25 million. The sources read do not say how the two reports relate, who holds title, or when the sale closed (added 2026-10-12).",
+   "No source read says when construction started or gives a status for 2015-2016. DataSF records permit 201312265046 only as 'complete' (completed 2017-06-15), with the permit filed 2013-12-26, issued 2015-02-19 and its first construction document issued 2015-05-20; the timeline therefore shows no status between the filing and the 2017 completion rather than 'planned' (corrected 2026-10-12)."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-assessor-360berry",
+    "title": "Assessor Historical Secured Property Tax Rolls -- 360 Berry St (block 8704, lot 004)",
+    "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8704&lot=004",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-rentcafe-windsor",
+    "title": "Mission Bay By Windsor Apartments, 360 Berry Street, San Francisco, CA",
+    "publisher": "RentCafe",
+    "url": "https://www.rentcafe.com/apartments/ca/san-francisco/mission-bay-by-windsor/default.aspx",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-gid-2017",
+    "title": "GID Acquires 129 Unit Luxury Community in San Francisco, CA",
+    "publisher": "GID",
+    "date": "2017-08-08",
+    "url": "https://gid.com/gid-acquires-129-unit-luxury-community-san-francisco-ca/",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permits-360berry-all",
+    "title": "Building Permits: all permits on block 8704 lot 004 (360 Berry St), with description, filed, issued, completed and cost fields (dataset rows as of 2025-08-07, per the rows' data_as_of field)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?block=8704&lot=004",
+    "accessed": "2026-10-12",
+    "date": "2025-08-07"
+   },
+   {
+    "id": "src-registry-2017-08-16",
+    "title": "GID buys San Francisco apartment complex for $86MM",
+    "publisher": "The Registry",
+    "date": "2017-08-16",
+    "url": "https://news.theregistrysf.com/gid-buys-san-francisco-apartment-complex-86mm/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-registry-2017-11-07",
+    "title": "Oregon pension fund pays $86MM to buy apartment complex in San Francisco's Mission Bay",
+    "publisher": "The Registry",
+    "date": "2017-11-07",
+    "url": "https://news.theregistrysf.com/oregon-pension-fund-pays-86mm-buy-apartment-complex-san-franciscos-mission-bay/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-datasf-permit-360berry",
+    "title": "Building Permits: permit #201312265046 (360 Berry St, block 8704 lot 004), filed 2013-12-26, \"erect a 5-stories, no basement, 129 units residential building\", completed 2017-06-15",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201312265046",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-watch-dbi-building-permits",
+    "title": "DBI permit-tracking page for permit 202105271222 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202105271222",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-2",
+    "title": "DBI permit-tracking page for permit 202106152477 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202106152477",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-3",
+    "title": "DBI permit-tracking page for permit 201608124922 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201608124922",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-4",
+    "title": "DBI permit-tracking page for permit 201312265046 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201312265046",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-5",
+    "title": "DBI permit-tracking page for permit 201507151572 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201507151572",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-watch-dbi-building-permits-6",
+    "title": "DBI permit-tracking page for permit M686247 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=M686247",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-7",
+    "title": "DBI permit-tracking page for permit 202203180298 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202203180298",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-8",
+    "title": "DBI permit-tracking page for permit 202205234742 -- 360 Berry St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202205234742",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": null,
+    "title": "apartments.com/mission-bay-by-windsor-apartments-san-francisco-ca/923ywp4",
+    "url": "https://www.apartments.com/mission-bay-by-windsor-apartments-san-francisco-ca/923ywp4/"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json"
+   }
+  ],
+  "notes": "Mission Bay by Windsor, 360 Berry St -- apartment community (1-2 bed/1-2 bath units per current listings). Real, distinct parcel from the already-tracked Edgewater (355 Berry St, blklot 8707003) -- on 2026-09-19 this record had wrongly concluded these were the same building (a 99.6% footprint-overlap check against the wrong candidate geometry) and folded Windsor's real extent into Edgewater's own record as an unexplained 'open-land strip' near I-280; this was later corrected (they are two separate buildings on distinct Assessor parcels), and the real DataSF Assessor parcel boundary confirms it: blklot 8704004 at 360 Berry St, 96.7% overlapping the very shape wrongly placed under Edgewater. Uses the real Assessor parcel boundary rather than an OSM footprint since no distinct OSM building outline was found for it.",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.397679701,
+      37.772463869
+     ],
+     [
+      -122.397723047,
+      37.772498445
+     ],
+     [
+      -122.397721417,
+      37.772505465
+     ],
+     [
+      -122.397719762,
+      37.77251248
+     ],
+     [
+      -122.397718079,
+      37.772519492
+     ],
+     [
+      -122.39771637,
+      37.772526499
+     ],
+     [
+      -122.397714635,
+      37.772533502
+     ],
+     [
+      -122.397712871,
+      37.772540502
+     ],
+     [
+      -122.397711081,
+      37.772547496
+     ],
+     [
+      -122.397709265,
+      37.772554487
+     ],
+     [
+      -122.397707421,
+      37.772561472
+     ],
+     [
+      -122.397705552,
+      37.772568454
+     ],
+     [
+      -122.397703654,
+      37.772575431
+     ],
+     [
+      -122.39770173,
+      37.772582404
+     ],
+     [
+      -122.39769978,
+      37.772589372
+     ],
+     [
+      -122.397697803,
+      37.772596335
+     ],
+     [
+      -122.397695799,
+      37.772603293
+     ],
+     [
+      -122.397693768,
+      37.772610246
+     ],
+     [
+      -122.397691711,
+      37.772617194
+     ],
+     [
+      -122.397689627,
+      37.772624138
+     ],
+     [
+      -122.397687517,
+      37.772631076
+     ],
+     [
+      -122.39768538,
+      37.772638009
+     ],
+     [
+      -122.397683216,
+      37.772644938
+     ],
+     [
+      -122.397681026,
+      37.77265186
+     ],
+     [
+      -122.397678809,
+      37.772658777
+     ],
+     [
+      -122.397676566,
+      37.77266569
+     ],
+     [
+      -122.397674296,
+      37.772672596
+     ],
+     [
+      -122.397672001,
+      37.772679497
+     ],
+     [
+      -122.397669678,
+      37.772686392
+     ],
+     [
+      -122.397667329,
+      37.772693282
+     ],
+     [
+      -122.397664954,
+      37.772700166
+     ],
+     [
+      -122.397662551,
+      37.772707045
+     ],
+     [
+      -122.397660123,
+      37.772713917
+     ],
+     [
+      -122.397657668,
+      37.772720784
+     ],
+     [
+      -122.397655188,
+      37.772727644
+     ],
+     [
+      -122.397652681,
+      37.772734499
+     ],
+     [
+      -122.397650147,
+      37.772741347
+     ],
+     [
+      -122.397647587,
+      37.77274819
+     ],
+     [
+      -122.397645002,
+      37.772755026
+     ],
+     [
+      -122.397642389,
+      37.772761856
+     ],
+     [
+      -122.397639751,
+      37.772768679
+     ],
+     [
+      -122.397637087,
+      37.772775496
+     ],
+     [
+      -122.397634396,
+      37.772782307
+     ],
+     [
+      -122.397631679,
+      37.772789112
+     ],
+     [
+      -122.397628936,
+      37.772795909
+     ],
+     [
+      -122.397626168,
+      37.7728027
+     ],
+     [
+      -122.397623374,
+      37.772809484
+     ],
+     [
+      -122.397620552,
+      37.772816261
+     ],
+     [
+      -122.397617706,
+      37.772823032
+     ],
+     [
+      -122.397614832,
+      37.772829795
+     ],
+     [
+      -122.397611934,
+      37.772836552
+     ],
+     [
+      -122.39760901,
+      37.772843301
+     ],
+     [
+      -122.397606059,
+      37.772850044
+     ],
+     [
+      -122.397603083,
+      37.772856779
+     ],
+     [
+      -122.39760008,
+      37.772863507
+     ],
+     [
+      -122.397597053,
+      37.772870228
+     ],
+     [
+      -122.397594,
+      37.772876942
+     ],
+     [
+      -122.397590919,
+      37.772883648
+     ],
+     [
+      -122.397587815,
+      37.772890347
+     ],
+     [
+      -122.397584684,
+      37.772897038
+     ],
+     [
+      -122.397581529,
+      37.772903721
+     ],
+     [
+      -122.397578345,
+      37.772910397
+     ],
+     [
+      -122.397575138,
+      37.772917065
+     ],
+     [
+      -122.397571906,
+      37.772923726
+     ],
+     [
+      -122.397568647,
+      37.772930378
+     ],
+     [
+      -122.397565363,
+      37.772937023
+     ],
+     [
+      -122.397562054,
+      37.772943659
+     ],
+     [
+      -122.397558718,
+      37.772950287
+     ],
+     [
+      -122.397555357,
+      37.772956909
+     ],
+     [
+      -122.397551972,
+      37.77296352
+     ],
+     [
+      -122.39754856,
+      37.772970124
+     ],
+     [
+      -122.397545124,
+      37.772976721
+     ],
+     [
+      -122.397541663,
+      37.772983308
+     ],
+     [
+      -122.397538176,
+      37.772989888
+     ],
+     [
+      -122.397534663,
+      37.772996458
+     ],
+     [
+      -122.397531126,
+      37.77300302
+     ],
+     [
+      -122.397527564,
+      37.773009574
+     ],
+     [
+      -122.397523975,
+      37.773016119
+     ],
+     [
+      -122.397520363,
+      37.773022655
+     ],
+     [
+      -122.397516726,
+      37.773029182
+     ],
+     [
+      -122.397513063,
+      37.773035701
+     ],
+     [
+      -122.397509375,
+      37.773042212
+     ],
+     [
+      -122.397505663,
+      37.773048712
+     ],
+     [
+      -122.397501925,
+      37.773055203
+     ],
+     [
+      -122.397498162,
+      37.773061687
+     ],
+     [
+      -122.397494376,
+      37.773068161
+     ],
+     [
+      -122.397490564,
+      37.773074625
+     ],
+     [
+      -122.397486726,
+      37.77308108
+     ],
+     [
+      -122.397482865,
+      37.773087526
+     ],
+     [
+      -122.397478979,
+      37.773093963
+     ],
+     [
+      -122.397475068,
+      37.77310039
+     ],
+     [
+      -122.397471132,
+      37.773106808
+     ],
+     [
+      -122.397467171,
+      37.773113216
+     ],
+     [
+      -122.397463187,
+      37.773119615
+     ],
+     [
+      -122.397459178,
+      37.773126003
+     ],
+     [
+      -122.397455145,
+      37.773132383
+     ],
+     [
+      -122.397451086,
+      37.773138752
+     ],
+     [
+      -122.397447003,
+      37.773145112
+     ],
+     [
+      -122.397442897,
+      37.773151461
+     ],
+     [
+      -122.397438765,
+      37.773157801
+     ],
+     [
+      -122.39743461,
+      37.773164132
+     ],
+     [
+      -122.39743043,
+      37.773170451
+     ],
+     [
+      -122.397426225,
+      37.77317676
+     ],
+     [
+      -122.397421997,
+      37.77318306
+     ],
+     [
+      -122.397417746,
+      37.773189349
+     ],
+     [
+      -122.397413469,
+      37.773195628
+     ],
+     [
+      -122.397409168,
+      37.773201896
+     ],
+     [
+      -122.397404844,
+      37.773208155
+     ],
+     [
+      -122.397400496,
+      37.773214402
+     ],
+     [
+      -122.397396123,
+      37.773220639
+     ],
+     [
+      -122.397391727,
+      37.773226865
+     ],
+     [
+      -122.397387307,
+      37.773233081
+     ],
+     [
+      -122.397382862,
+      37.773239286
+     ],
+     [
+      -122.397378395,
+      37.77324548
+     ],
+     [
+      -122.397373903,
+      37.773251664
+     ],
+     [
+      -122.397369388,
+      37.773257837
+     ],
+     [
+      -122.397364849,
+      37.773263999
+     ],
+     [
+      -122.397360286,
+      37.773270149
+     ],
+     [
+      -122.397355701,
+      37.773276289
+     ],
+     [
+      -122.397351092,
+      37.773282417
+     ],
+     [
+      -122.397346458,
+      37.773288534
+     ],
+     [
+      -122.397341801,
+      37.77329464
+     ],
+     [
+      -122.397337122,
+      37.773300736
+     ],
+     [
+      -122.397332419,
+      37.773306819
+     ],
+     [
+      -122.397327692,
+      37.773312891
+     ],
+     [
+      -122.397322943,
+      37.773318951
+     ],
+     [
+      -122.39731817,
+      37.773325001
+     ],
+     [
+      -122.397313374,
+      37.773331038
+     ],
+     [
+      -122.397308554,
+      37.773337065
+     ],
+     [
+      -122.397303712,
+      37.773343079
+     ],
+     [
+      -122.397298847,
+      37.773349082
+     ],
+     [
+      -122.397293958,
+      37.773355073
+     ],
+     [
+      -122.397289047,
+      37.773361052
+     ],
+     [
+      -122.397284113,
+      37.773367019
+     ],
+     [
+      -122.397279156,
+      37.773372974
+     ],
+     [
+      -122.397274176,
+      37.773378917
+     ],
+     [
+      -122.397269173,
+      37.773384848
+     ],
+     [
+      -122.397264148,
+      37.773390767
+     ],
+     [
+      -122.3972591,
+      37.773396674
+     ],
+     [
+      -122.397254029,
+      37.773402568
+     ],
+     [
+      -122.397248936,
+      37.77340845
+     ],
+     [
+      -122.397243821,
+      37.77341432
+     ],
+     [
+      -122.397238682,
+      37.773420178
+     ],
+     [
+      -122.397233521,
+      37.773426024
+     ],
+     [
+      -122.397228338,
+      37.773431856
+     ],
+     [
+      -122.397223133,
+      37.773437677
+     ],
+     [
+      -122.397217905,
+      37.773443484
+     ],
+     [
+      -122.397212655,
+      37.773449278
+     ],
+     [
+      -122.397207383,
+      37.77345506
+     ],
+     [
+      -122.397202089,
+      37.77346083
+     ],
+     [
+      -122.397196772,
+      37.773466586
+     ],
+     [
+      -122.397191434,
+      37.77347233
+     ],
+     [
+      -122.397186073,
+      37.773478061
+     ],
+     [
+      -122.397180691,
+      37.773483779
+     ],
+     [
+      -122.397175287,
+      37.773489483
+     ],
+     [
+      -122.39716986,
+      37.773495175
+     ],
+     [
+      -122.397164412,
+      37.773500854
+     ],
+     [
+      -122.397158942,
+      37.773506519
+     ],
+     [
+      -122.397153451,
+      37.773512171
+     ],
+     [
+      -122.397147938,
+      37.77351781
+     ],
+     [
+      -122.396748644,
+      37.773199304
+     ],
+     [
+      -122.397679701,
+      37.772463869
+     ]
+    ]
+   ]
+  }
+ }
+}

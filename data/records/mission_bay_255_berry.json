@@ -1,0 +1,84 @@
+{
+  "record_id": "mission_bay_255_berry",
+  "names": [
+    "255 Berry"
+  ],
+  "summary": "A seven-story building at 255 Berry St.",
+  "summary_sources": [
+    "src-osm-255-berry"
+  ],
+  "milestones": [
+    {
+      "date": "2004-08-10",
+      "text": "Construction permit completed: DBI recorded new-construction permit 200105159216 (7 stories, 100 dwelling units, 255 Berry St) as completed on this date. A permit's completion date is not an opening date.",
+      "sources": [
+        "src-dbi-permit-200105159216"
+      ],
+      "status": "complete",
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_102159.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102159.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "The whole building seen across a lawn under a clear sky, with a parked lift at the left edge."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_103301.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103301.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Seen from across Mission Creek",
+      "appeal": 3,
+      "appeal_note": "The full facade above the creek-side planting, reflected in the water."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260924_094603.jpg",
+      "kind": "now",
+      "taken": "2026-09-24",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260924_094603.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-24; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 2,
+      "appeal_note": "A close, upward view of one corner; only part of the building is in frame."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-osm-255-berry",
+      "title": "OpenStreetMap relation 3831604 (255 Berry Street, building:levels 7)",
+      "publisher": "OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/relation/3831604",
+      "accessed": "2026-09-27"
+    },
+    {
+      "id": "src-dbi-permit-200105159216",
+      "title": "DBI building permit 200105159216 (new construction, 255 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105159216",
+      "accessed": "2026-10-10"
+    }
+  ],
+  "open_questions": [
+    "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details given in this record's other notes (developer, architect, unit count, year built) were left out of the summary where that source didn't state them. Not yet researched: no milestones, costs or facts.",
+    "DBI files the permit under block 8708, lot 004. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+  ],
+  "last_verified": "2026-10-10"
+}

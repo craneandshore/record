@@ -1,0 +1,542 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "pier70_block2",
+  "slug": "pier-70-building-2-warehouse-no-2",
+  "name": "Pier 70 Building 2 (Warehouse No. 2)",
+  "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+  "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json",
+  "names": [
+   "Building 2",
+   "Warehouse No. 2"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/"
+  },
+  "status": "existing",
+  "status_label": "Existing",
+  "use": "mixed",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A six-story board-formed concrete warehouse of 1941-44 (256 ft by 77 ft, 98,804 sq ft) north of Building 12, one of the historic buildings addressed in the Pier 70 DDA; unlike Buildings 12 and 21, it is an option parcel that must be developed under a 99-year lease consistent with the Secretary of the Interior's Standards if the developer exercises its option. It is a Phase 1 option parcel to be held on a 99-year lease at an appraised rent; SF YIMBY's 2021 summary of the development-agreement filing described about 120 dwelling units in its shell (the Port's 2017 staff report assumed about 100 rental dwelling units), Brookfield's leasing page shows a Building 2 image captioned 'Creative office interior', and the Port's proposed 2026 amendments would have the developer assign its option and close escrow within six months of Board approval, with certain impact fees and special taxes waived. The Port's August 2026 report says construction of Phase 1 vertical projects 'has not moved forward'; no rehabilitation of Building 2 was found.",
+  "summary_sources": [
+   "src-nrhp-2014",
+   "src-port-9b-2017",
+   "src-sfyimby-2021-10",
+   "src-pier70sf-leasing",
+   "src-port-11a-2026"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "The outline is Assessor lot 4114009, so its edges are recorded lot lines, not a trace. The lot is Crane & Shore's reading of the plan diagram and the satellite imagery (the lot lies beside Parcel D and Building 12, where the D4D's Historic Building box labelled 2 is drawn); no document read names it. The lot is the legal boundary, not the building's footprint. Building 2 (Warehouse No. 2) is an existing building (the D4D draws it as a Historic Building).",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4114009 (recorded 2020-10-23; mapped 2021-07-07; active); cross-checked against Pier 70 Design for Development Figure 6.4.2 - Building Height Maximum (p.155).",
+    "why_no_real_parcel": "No document names the Assessor lot of Building 2. Lot 4114009 (active) was assigned to it from Crane & Shore's reading of the plan diagram, so its outline is that lot.",
+    "regulatory_context": "Officially 'Warehouse No. 2' per the D4D (Section 6.6.1), a historic industrial shop structure labelled 236 ft x 76 ft in the D4D's Figure 6.5.4 (the National Register registration form gives it as 256 ft long and 76 ft 9 in wide). Its use is not settled: the D4D treats it as a flexible parcel (Figure 2.1.1 stripes it Commercial-Office/Residential; the land-use scenarios in Figures 1.5.5-1.5.7 show it Residential in the Mid-Point baseline and Maximum Residential and Commercial-Office in Maximum Office), a 2021 development-agreement filing summarised about 120 dwelling units (SF YIMBY), and Brookfield's leasing page (pier70sf.com/leasing) shows 'creative office'. The NRHP gross area is 98,804 sq ft; a ~100,000 RSF brochure figure and a '~50,000 GSF, Arts/Maker' description formerly recorded here are uncited and have been dropped. No source read says whether rehabilitation has started. Port Item 11A (Aug 7, 2026, p.5) proposes that the developer assign its option on Building 2 and close escrow within 6 months of Board approval of the DDA amendments, and waive certain impact fees and special taxes for Building 2 'given the high costs of historic rehabilitation'; the text of the Port's June 2025 project update deck does not mention Building 2."
+   }
+  },
+  "centroid": {
+   "lon": -122.38462,
+   "lat": 37.759307
+  },
+  "facts": [
+   {
+    "key": "landowner",
+    "value": "Port of San Francisco; developer option under the DDA held by FC Pier 70, LLC (Brookfield Properties)",
+    "sources": [
+     "src-port-9b-2017",
+     "src-port-12b-2020"
+    ]
+   },
+   {
+    "key": "year_built",
+    "value": "1941 and 1944",
+    "sources": [
+     "src-nrhp-2014"
+    ]
+   },
+   {
+    "key": "dimensions",
+    "value": "Sources differ (256 or 236 ft long)",
+    "sources": [
+     "src-nrhp-2014",
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "gross_sqft",
+    "value": "98,804 (NRHP)",
+    "sources": [
+     "src-nrhp-2014"
+    ]
+   },
+   {
+    "key": "construction",
+    "value": "Six-story board-formed concrete warehouse, flat roof, 20 ft column grid, steel multi-pane sash; a bridge connects the fourth floor to the Building 12 mold loft",
+    "sources": [
+     "src-nrhp-2014"
+    ]
+   },
+   {
+    "key": "use",
+    "value": "Flexible in the D4D (commercial-office or residential); sources differ on the current program (about 120 homes or creative office)",
+    "sources": [
+     "src-pier70sf-leasing",
+     "src-sfyimby-2021-10",
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "rehabilitation_standard",
+    "value": "Secretary of the Interior's Standards for Rehabilitation (D4D S6.6.1)",
+    "sources": [
+     "src-d4d"
+    ]
+   },
+   {
+    "key": "ground_lease_term",
+    "value": "99 years (option parcel), rent by appraisal accounting for historic rehabilitation costs and tax credits",
+    "sources": [
+     "src-port-9b-2017"
+    ]
+   },
+   {
+    "key": "phase",
+    "value": "Phase 1 (Port's proposed 2026 phasing plan, Exhibit A)",
+    "sources": [
+     "src-port-11a-2026"
+    ]
+   },
+   {
+    "key": "prior_use",
+    "value": "Warehouse for the Building 12 complex and outfitting; commercial storage at the time of the nomination",
+    "sources": [
+     "src-nrhp-2014"
+    ]
+   },
+   {
+    "key": "adjacent_open_space",
+    "value": "Market Square, entered through 'an existing passageway through Buildings 2 and 12' and a 21st Street opening between Building 2 and Parcel D (D4D §3.9)",
+    "sources": [
+     "src-d4d"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "1941",
+    "date_label": "1941",
+    "status": "existing",
+    "status_label": "Existing",
+    "text": "Built during World War II as Warehouse No. 2 to support hull construction at the Building 12 complex; sixth floor with drafting room added 1944",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-nrhp-2014",
+      "title": "Union Iron Works Historic District, National Register of Historic Places registration form (NRIS 14000150, listed April 17, 2014)",
+      "publisher": "National Park Service / California Office of Historic Preservation (nomination prepared for the Port of San Francisco by Carey & Co.)",
+      "url": "https://npgallery.nps.gov/GetAsset/99f11ae6-3834-4f99-840a-0e8a097398e6",
+      "accessed": "2026-09-17",
+      "date": "2014-04-17",
+      "note": "236-page PDF; Section 7 building descriptions (dates, architects, dimensions, square footage) and 40 photographs taken October 2013."
+     }
+    ],
+    "source": "National Park Service / California Office of Historic Preservation (nomination prepared for the Port of San Francisco by Carey & Co.), 2014-04-17",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "pier70_block2",
+     "slug": "pier-70-building-2-warehouse-no-2",
+     "name": "Pier 70 Building 2 (Warehouse No. 2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2014-04-17",
+    "date_label": "Apr 17, 2014",
+    "status": null,
+    "status_label": null,
+    "text": "Listed as a contributing resource of the Union Iron Works Historic District",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-nrhp-2014",
+      "title": "Union Iron Works Historic District, National Register of Historic Places registration form (NRIS 14000150, listed April 17, 2014)",
+      "publisher": "National Park Service / California Office of Historic Preservation (nomination prepared for the Port of San Francisco by Carey & Co.)",
+      "url": "https://npgallery.nps.gov/GetAsset/99f11ae6-3834-4f99-840a-0e8a097398e6",
+      "accessed": "2026-09-17",
+      "date": "2014-04-17",
+      "note": "236-page PDF; Section 7 building descriptions (dates, architects, dimensions, square footage) and 40 photographs taken October 2013."
+     }
+    ],
+    "source": "National Park Service / California Office of Historic Preservation (nomination prepared for the Port of San Francisco by Carey & Co.), 2014-04-17",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_block2",
+     "slug": "pier-70-building-2-warehouse-no-2",
+     "name": "Pier 70 Building 2 (Warehouse No. 2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2017-09-26",
+    "date_label": "Sep 26, 2017",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission approves the Pier 70 project (Item 12B: 'On September 26, 2017, the Port Commission approved a mixed-use development project'). DDA terms as proposed in the Sept 22, 2017 staff report (Item 9B): Historic Building 2 is an option parcel to be developed under a 99-year lease consistent with the Secretary's Standards, at a fair market rent set by appraisal that takes into account historic rehabilitation costs and whether or not the developer obtained historic tax credits",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-09-22",
+      "note": "Table 3 'DDA Major Terms' sets the lease terms for Historic Buildings 2, 12 and 21."
+     },
+     {
+      "id": "src-port-12b-2020",
+      "title": "Port Commission staff report, Item 12B, and Resolution 20-07 (Parcels E2 and A)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+      "accessed": "2026-09-17",
+      "date": "2020-02-11"
+     }
+    ],
+    "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_block2",
+     "slug": "pier-70-building-2-warehouse-no-2",
+     "name": "Pier 70 Building 2 (Warehouse No. 2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-10-27",
+    "date_label": "Oct 27, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Development agreement filing summarized: Building 2 to be rehabilitated into approximately 120 dwelling units (approximately 110,000 gsf)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfyimby-2021-10",
+      "title": "New Renderings for Parcel A, Development Agreement Filed for Pier 70, San Francisco (Building 2: ~120 units, ~110,000 gsf)",
+      "publisher": "SF YIMBY (Andrew Nelson)",
+      "url": "https://sfyimby.com/2021/10/new-renderings-for-parcel-a-development-agreement-filed-for-pier-70-san-francisco.html",
+      "accessed": "2026-09-17",
+      "date": "2021-10-27",
+      "overview": true
+     }
+    ],
+    "source": "SF YIMBY (Andrew Nelson), 2021-10-27",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_block2",
+     "slug": "pier-70-building-2-warehouse-no-2",
+     "name": "Pier 70 Building 2 (Warehouse No. 2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-08-07",
+    "date_label": "Aug 7, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Port staff report (memo dated Aug 7, 2026) for the Aug 11, 2026 Port Commission meeting (informational item 11A) proposes a DDA amendment: developer to assign its Building 2 option and close escrow within six months of Board approval of the amendments; certain impact fees and special taxes waived 'given the high costs of historic rehabilitation'",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "overview": true
+     },
+     {
+      "id": "src-port-mtg-2026-08-11",
+      "title": "Port Commission meeting page, August 11, 2026 (agenda; lists item 11A, the Pier 70 project update)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/meetings/port-commission-august-11-2026",
+      "accessed": "2026-09-29",
+      "date": "2026-08-11"
+     }
+    ],
+    "source": "Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-08-11",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_block2",
+     "slug": "pier-70-building-2-warehouse-no-2",
+     "name": "Pier 70 Building 2 (Warehouse No. 2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/pier70_port_2026_08_phasing_exhibit_a.jpg",
+    "kind": "document",
+    "taken": "2026-08-07",
+    "credit": "Port of San Francisco, Port Commission Item 11A staff report (memo dated Aug 7, 2026), Exhibit A 'Proposed Phasing Plan' (the drawing bears the SITELAB urban studio logo)",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+    "license_evidence": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "positioning",
+    "appeal": 2,
+    "appeal_note": "A phasing diagram with colored phase outlines over a grayscale hatched base plan -- readable, but visible DocuSign scan artifacts and a page number reduce its polish.",
+    "url": "https://craneandshore.org/assets/img/pier70_port_2026_08_phasing_exhibit_a.jpg"
+   },
+   {
+    "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+    "kind": "rendering",
+    "scope": "site",
+    "taken": "2022-04-26",
+    "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022), Figure 1.1.2, p.5",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/media/8123/download?inline=",
+    "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+    "license_note": "A Port of San Francisco / SF Planning planning document (the Pier 70 Special Use District Design for Development), approved by the Planning Commission on Aug 24, 2017 (Resolution 19980, per Port Item 9B) and published by the Port at its own domain; treated as a public-record planning document. Read 2026-09-22.",
+    "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+    "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+    "focus": [
+     0.2,
+     0.28,
+     0.45,
+     0.45
+    ],
+    "appeal": 5,
+    "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
+    "url": "https://craneandshore.org/assets/img/d4d_p5_site_context.jpg"
+   }
+  ],
+  "open_questions": [
+   "No appraisal, lease, permit or construction record for Building 2 was found; the Port's June 2025 deck does not mention it and the 2026 report says no Phase 1 option has been exercised.",
+   "Which program is current: the 2021 filing summary's ~120 dwelling units (SF YIMBY, Oct 27, 2021; tenure not stated), the Port's 2017 staff report's ~100 rental dwelling units, or the leasing page's 'Creative office interior' image. No source read says the apartment plan was put on hold.",
+   "The RSF figure (~100,000) on Brookfield's brochure, formerly noted in this record's map data, could not be verified; the NRHP gross area is 98,804 sq ft.",
+   "The 2026 memo's 'assign its option' language implies a third-party vertical developer for Building 2; none is named.",
+   "The D4D's Figure 6.6.1/6.6.2 page (p.160) was hosted here, but its three building photos are credited in the D4D to Forest City / Shae Rocco and SITELAB urban studio, private parties, so the image was removed; the D4D stays linked in Sources.",
+   "Dimensions of Building 2: the National Register (NRHP) nomination gives 256 ft long by 76 ft 9 in wide by 79 ft 6 in high; D4D Figure 6.5.4 gives 236 ft by 76 ft, 82 ft."
+  ],
+  "sources": [
+   {
+    "id": "src-d4d",
+    "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+    "publisher": "Port of San Francisco / SF Planning (adopted planning document)",
+    "url": "https://www.sfport.com/media/8123/download?inline=",
+    "accessed": "2026-09-17",
+    "date": "2022-04-26",
+    "note": "S6.6.1 names Buildings 2, 12 and 21 for rehabilitation to the Secretary of the Interior's Standards; Figure 6.5.4 gives building dimensions.",
+    "overview": true
+   },
+   {
+    "id": "src-nrhp-2014",
+    "title": "Union Iron Works Historic District, National Register of Historic Places registration form (NRIS 14000150, listed April 17, 2014)",
+    "publisher": "National Park Service / California Office of Historic Preservation (nomination prepared for the Port of San Francisco by Carey & Co.)",
+    "url": "https://npgallery.nps.gov/GetAsset/99f11ae6-3834-4f99-840a-0e8a097398e6",
+    "accessed": "2026-09-17",
+    "date": "2014-04-17",
+    "note": "236-page PDF; Section 7 building descriptions (dates, architects, dimensions, square footage) and 40 photographs taken October 2013."
+   },
+   {
+    "id": "src-pier70sf-leasing",
+    "title": "Pier 70 office leasing page (Building 2 'creative office'; project totals 1.82M RSF new office, 250,000 RSF historic rehab)",
+    "publisher": "pier70sf.com (Brookfield, developer's own material)",
+    "url": "https://pier70sf.com/leasing/",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-11a-2026",
+    "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (memo dated August 7, 2026)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+    "accessed": "2026-09-17",
+    "date": "2026-08-07",
+    "overview": true
+   },
+   {
+    "id": "src-port-12b-2020",
+    "title": "Port Commission staff report, Item 12B, and Resolution 20-07 (Parcels E2 and A)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+    "accessed": "2026-09-17",
+    "date": "2020-02-11"
+   },
+   {
+    "id": "src-port-9b-2017",
+    "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+    "accessed": "2026-09-17",
+    "date": "2017-09-22",
+    "note": "Table 3 'DDA Major Terms' sets the lease terms for Historic Buildings 2, 12 and 21."
+   },
+   {
+    "id": "src-port-mtg-2026-08-11",
+    "title": "Port Commission meeting page, August 11, 2026 (agenda; lists item 11A, the Pier 70 project update)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/meetings/port-commission-august-11-2026",
+    "accessed": "2026-09-29",
+    "date": "2026-08-11"
+   },
+   {
+    "id": "src-sfyimby-2021-10",
+    "title": "New Renderings for Parcel A, Development Agreement Filed for Pier 70, San Francisco (Building 2: ~120 units, ~110,000 gsf)",
+    "publisher": "SF YIMBY (Andrew Nelson)",
+    "url": "https://sfyimby.com/2021/10/new-renderings-for-parcel-a-development-agreement-filed-for-pier-70-san-francisco.html",
+    "accessed": "2026-09-17",
+    "date": "2021-10-27",
+    "overview": true
+   },
+   {
+    "id": null,
+    "title": "sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf",
+    "url": "https://www.sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf"
+   }
+  ],
+  "notes": "Building 2's outline is Assessor lot 4114009 (see the accuracy note).",
+  "has_record_file": true,
+  "last_verified": "2026-09-18",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.384736841,
+      37.759034565
+     ],
+     [
+      -122.384737869,
+      37.75904552
+     ],
+     [
+      -122.38474603,
+      37.759132572
+     ],
+     [
+      -122.384772345,
+      37.759413256
+     ],
+     [
+      -122.384798659,
+      37.759693941
+     ],
+     [
+      -122.384520372,
+      37.75971036
+     ],
+     [
+      -122.384516475,
+      37.75966873
+     ],
+     [
+      -122.384500952,
+      37.759669646
+     ],
+     [
+      -122.384473675,
+      37.759378238
+     ],
+     [
+      -122.384489198,
+      37.759377322
+     ],
+     [
+      -122.384458652,
+      37.759050978
+     ],
+     [
+      -122.384458524,
+      37.759049609
+     ],
+     [
+      -122.384736714,
+      37.759033196
+     ],
+     [
+      -122.384736841,
+      37.759034565
+     ]
+    ]
+   ]
+  }
+ }
+}

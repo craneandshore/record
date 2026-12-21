@@ -1,0 +1,294 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_creek_park_pavilion",
+  "slug": "mission-creek-park-pavilion",
+  "name": "Mission Creek Park Pavilion",
+  "permalink": "https://craneandshore.org/parcels/mission-creek-park-pavilion/",
+  "api": "https://craneandshore.org/api/v1/records/mission-creek-park-pavilion.json",
+  "names": [
+   "Mission Creek Park Pavilion"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A San Francisco Recreation and Parks Department building at 290 Channel St within Mission Creek Park, with floor-to-ceiling windows and patios overlooking Mission Creek (SF Rec & Park: \"Mission Creek Pavilion and patios, featuring floor-to-ceiling windows with great views of Mission Creek\"), built as a space for a café. The structure was officially formalized in 2001 and received its certificate of completion in 2003, but Mission Local reports it was \"Empty from the early 2000s on\" as a cafe (it was used for storage and, in later years, for community use and rentals) until a coffee tenant, Zocalo Coffee, opened there on August 1, 2026 (reported September 5, 2026).",
+  "summary_sources": [
+   "src-missionlocal-pavilion",
+   "src-sfrecpark-creekpark"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL -- surveyed DataSF Building Footprints outline (mblr SF8710002), cross-referenced by position against an OpenStreetMap building/address point (way 188854480) for the name and street address; not a hand trace or plan estimate. ",
+    "digitized_from": "DataSF Building Footprints (mblr SF8710002); name/address from OpenStreetMap way 188854480 (290 Channel St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.393662,
+   "lat": 37.773116
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2001",
+    "date_label": "~2001",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Pavilion building officially formalized, per San Francisco building inspection records",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-missionlocal-pavilion",
+      "title": "22 years after it was built, a cafe on the shore of Mission Creek finally opens",
+      "publisher": "Mission Local",
+      "url": "https://missionlocal.org/2026/09/san-francisco-zocalo-coffee-opening-mission-bay/",
+      "date": "2026-09",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "Mission Local, 2026-09",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_creek_park_pavilion",
+     "slug": "mission-creek-park-pavilion",
+     "name": "Mission Creek Park Pavilion",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-pavilion/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-pavilion.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2003",
+    "date_label": "~2003",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Pavilion building receives its certificate of completion",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-missionlocal-pavilion",
+      "title": "22 years after it was built, a cafe on the shore of Mission Creek finally opens",
+      "publisher": "Mission Local",
+      "url": "https://missionlocal.org/2026/09/san-francisco-zocalo-coffee-opening-mission-bay/",
+      "date": "2026-09",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "Mission Local, 2026-09",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_creek_park_pavilion",
+     "slug": "mission-creek-park-pavilion",
+     "name": "Mission Creek Park Pavilion",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-pavilion/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-pavilion.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22; publisher name re-read 2026-09-29.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_103356.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103356.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 4,
+    "appeal_note": "The glass pavilion under its wide canted roof, with outdoor tables on the plaza, the whole structure in frame on a clear day.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_103356.jpg"
+   }
+  ],
+  "open_questions": [
+   "The source gives three close but distinct dates for the building's early history -- 'officially formalized' in 2001, a food-and-beverage handling license obtained in 2002, and a certificate of completion issued in 2003; 2003 (the certificate of completion) is used here as the completion milestone since it is the most construction-specific of the three.",
+   "Architect or landscape-architect credit for the pavilion building itself was not identified in the source checked (a 2004 Landscape Architect magazine piece is referenced by the article but was not independently located).",
+   "Why the space had no café tenant for over two decades before Zocalo Coffee's 2026 opening is discussed in the source but not summarized here, since it postdates this record's construction-status milestone and is not itself a status change for the building."
+  ],
+  "sources": [
+   {
+    "id": "src-sfrecpark-creekpark",
+    "title": "Parks and Facilities: Mission Creek Park (North and South)",
+    "publisher": "San Francisco Recreation and Parks Department",
+    "url": "https://sfrecpark.org/Facilities/Facility/Details/Mission-Creek-Park-North-and-South-449",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-missionlocal-pavilion",
+    "title": "22 years after it was built, a cafe on the shore of Mission Creek finally opens",
+    "publisher": "Mission Local",
+    "url": "https://missionlocal.org/2026/09/san-francisco-zocalo-coffee-opening-mission-bay/",
+    "date": "2026-09",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/1704/Mission-Creek-Park-Pavilion",
+    "url": "https://sfrecpark.org/1704/Mission-Creek-Park-Pavilion"
+   },
+   {
+    "id": null,
+    "title": "missionbayparks.com/venue/mission-creek-park-pavilion",
+    "url": "https://missionbayparks.com/venue/mission-creek-park-pavilion/"
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/1823/Mission-Creek-Pavilion-RFP",
+    "url": "https://sfrecpark.org/1823/Mission-Creek-Pavilion-RFP"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/188854480",
+    "url": "https://www.openstreetmap.org/way/188854480"
+   }
+  ],
+  "notes": null,
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.3936057,
+      37.7730479
+     ],
+     [
+      -122.3936183,
+      37.7730579
+     ],
+     [
+      -122.3936729,
+      37.7730123
+     ],
+     [
+      -122.3938257,
+      37.7731379
+     ],
+     [
+      -122.3938257,
+      37.7731386
+     ],
+     [
+      -122.3936681,
+      37.7732636
+     ],
+     [
+      -122.3936044,
+      37.7731995
+     ],
+     [
+      -122.3936452,
+      37.7731669
+     ],
+     [
+      -122.3935497,
+      37.7730915
+     ],
+     [
+      -122.3936057,
+      37.7730479
+     ]
+    ]
+   ]
+  }
+ }
+}

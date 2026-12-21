@@ -1,0 +1,794 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_1700_owens",
+  "slug": "1700-owens-street",
+  "name": "1700 Owens Street",
+  "permalink": "https://craneandshore.org/parcels/1700-owens-street/",
+  "api": "https://craneandshore.org/api/v1/records/1700-owens-street.json",
+  "names": [
+   "1700 Owens Street"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "institutional",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A five-story commercial/research building at 1700 Owens Street in Mission Bay South. DataSF's Assessor tax roll (block 8709, lot 007) records the building's construction year as 2007. UCSF's CFAR website has an event-location page for this address, but the page lists no events. No source read names its current occupants.",
+  "summary_sources": [
+   "src-datasf-assessor-8709007",
+   "src-cfar-location"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8709007 (3,991 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. Until 2026-10-12 this record showed the surveyed building footprint (DataSF Building Footprints (mblr SF8709007)); 99% of that outline lies inside the lot and it covered 83% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8709007 (mapped 2001-03-20; active); the earlier outline came from: DataSF Building Footprints (mblr SF8709007); name/address from OpenStreetMap way 27955297 (1700 Owens St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.39313,
+   "lat": 37.766859
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2004-12-28",
+    "date_label": "Dec 28, 2004",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "SF Dept. of Building Inspection permit #200412282235 filed to erect the research and development building at this address (block 8709, lot 007)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-1700-owens",
+      "title": "Building Permits: permit #200412282235 (1700 Owens St, block 8709 lot 007), filed 2004-12-28, \"to erect research and development in mission bay\", completed 2007-10-02, estimated cost $24,086,511",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200412282235",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_1700_owens",
+     "slug": "1700-owens-street",
+     "name": "1700 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1700-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1700-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2007",
+    "date_label": "~2007",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Building completed, per DataSF Assessor tax roll",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-datasf-assessor-8709007",
+      "title": "Assessor Historical Secured Property Tax Rolls (block 8709, lot 007 -- 1700 Owens St)",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / SF Office of the Assessor-Recorder",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_1700_owens",
+     "slug": "1700-owens-street",
+     "name": "1700 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1700-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1700-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22; publisher name re-read 2026-09-29.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Developer and architect not confirmed by any source found as of 2026-09-29.",
+   "The date any specific tenant first moved in is not confirmed by any source found -- only the Assessor's bare 2007 construction year is sourced.",
+   "Whether the UCSF-Bay Area Center for AIDS Research is based at 1700 Owens is not confirmed: the cited CFAR page is an event-location page that, when read on 2026-10-12, lists no events. A Gladstone page once cited for the Taube-Koret Center for Huntington's Disease Research being in this building is no longer available, so that claim was removed."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-assessor-8709007",
+    "title": "Assessor Historical Secured Property Tax Rolls (block 8709, lot 007 -- 1700 Owens St)",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-cfar-location",
+    "title": "1700 Owens Street (event location page)",
+    "publisher": "UCSF-Bay Area Center for AIDS Research (CFAR)",
+    "url": "https://cfar.ucsf.edu/event-location/1700-owens-street",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permit-1700-owens",
+    "title": "Building Permits: permit #200412282235 (1700 Owens St, block 8709 lot 007), filed 2004-12-28, \"to erect research and development in mission bay\", completed 2007-10-02, estimated cost $24,086,511",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200412282235",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/27955297",
+    "url": "https://www.openstreetmap.org/way/27955297"
+   }
+  ],
+  "notes": "Construction: DBI permit 200412282235 completed 2007-10-02 and Assessor year built 2007 (roll years 2009-2021); architect not confirmed by any source found. Use: the map shows this as institutional, but no source read names a UCSF or university occupant. The permit describes the building as 'research and development' with a proposed use of 'clinics-medic/dental', and the 2025 Assessor roll lists it as a commercial office, 'Medical- dental Office Building'. The CFAR page cited is only an event-location tag and does not show that CFAR is based here.",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.393645439,
+      37.767372355
+     ],
+     [
+      -122.393644114,
+      37.767371152
+     ],
+     [
+      -122.39364279,
+      37.767369947
+     ],
+     [
+      -122.393343587,
+      37.767097061
+     ],
+     [
+      -122.393305956,
+      37.767063822
+     ],
+     [
+      -122.393284731,
+      37.767045978
+     ],
+     [
+      -122.393263117,
+      37.767028431
+     ],
+     [
+      -122.393089133,
+      37.766889624
+     ],
+     [
+      -122.393087638,
+      37.766888395
+     ],
+     [
+      -122.393086821,
+      37.766887688
+     ],
+     [
+      -122.39308602,
+      37.766886971
+     ],
+     [
+      -122.393085234,
+      37.766886243
+     ],
+     [
+      -122.393084465,
+      37.766885504
+     ],
+     [
+      -122.393083711,
+      37.766884755
+     ],
+     [
+      -122.393082976,
+      37.766883995
+     ],
+     [
+      -122.393082255,
+      37.766883224
+     ],
+     [
+      -122.393081553,
+      37.766882445
+     ],
+     [
+      -122.393080868,
+      37.766881656
+     ],
+     [
+      -122.3930802,
+      37.766880857
+     ],
+     [
+      -122.39307955,
+      37.766880049
+     ],
+     [
+      -122.393078917,
+      37.766879233
+     ],
+     [
+      -122.393078303,
+      37.766878407
+     ],
+     [
+      -122.393077708,
+      37.766877573
+     ],
+     [
+      -122.393077129,
+      37.766876732
+     ],
+     [
+      -122.39307657,
+      37.766875882
+     ],
+     [
+      -122.393076031,
+      37.766875024
+     ],
+     [
+      -122.393075509,
+      37.766874159
+     ],
+     [
+      -122.393075007,
+      37.766873288
+     ],
+     [
+      -122.393074525,
+      37.766872409
+     ],
+     [
+      -122.39307406,
+      37.766871524
+     ],
+     [
+      -122.393073617,
+      37.766870633
+     ],
+     [
+      -122.393073193,
+      37.766869736
+     ],
+     [
+      -122.393072788,
+      37.766868832
+     ],
+     [
+      -122.393072403,
+      37.766867923
+     ],
+     [
+      -122.393072038,
+      37.766867009
+     ],
+     [
+      -122.393071693,
+      37.76686609
+     ],
+     [
+      -122.39307137,
+      37.766865167
+     ],
+     [
+      -122.393071066,
+      37.766864239
+     ],
+     [
+      -122.393070782,
+      37.766863307
+     ],
+     [
+      -122.39307052,
+      37.766862371
+     ],
+     [
+      -122.393070277,
+      37.766861433
+     ],
+     [
+      -122.393070056,
+      37.76686049
+     ],
+     [
+      -122.393069856,
+      37.766859545
+     ],
+     [
+      -122.393069675,
+      37.766858597
+     ],
+     [
+      -122.393069515,
+      37.766857647
+     ],
+     [
+      -122.393069378,
+      37.766856694
+     ],
+     [
+      -122.39306926,
+      37.766855741
+     ],
+     [
+      -122.393069164,
+      37.766854784
+     ],
+     [
+      -122.393069089,
+      37.766853827
+     ],
+     [
+      -122.393069035,
+      37.76685287
+     ],
+     [
+      -122.393069001,
+      37.766851912
+     ],
+     [
+      -122.393068989,
+      37.766850953
+     ],
+     [
+      -122.393068998,
+      37.766849994
+     ],
+     [
+      -122.393069028,
+      37.766849037
+     ],
+     [
+      -122.39306908,
+      37.766848078
+     ],
+     [
+      -122.393069152,
+      37.766847121
+     ],
+     [
+      -122.393069245,
+      37.766846166
+     ],
+     [
+      -122.39306936,
+      37.766845211
+     ],
+     [
+      -122.393069494,
+      37.766844259
+     ],
+     [
+      -122.393069651,
+      37.766843308
+     ],
+     [
+      -122.393069827,
+      37.766842359
+     ],
+     [
+      -122.393070026,
+      37.766841413
+     ],
+     [
+      -122.393070244,
+      37.766840472
+     ],
+     [
+      -122.393070483,
+      37.766839532
+     ],
+     [
+      -122.393070743,
+      37.766838596
+     ],
+     [
+      -122.393071023,
+      37.766837663
+     ],
+     [
+      -122.393071324,
+      37.766836734
+     ],
+     [
+      -122.393071646,
+      37.766835811
+     ],
+     [
+      -122.393071987,
+      37.766834891
+     ],
+     [
+      -122.393072349,
+      37.766833976
+     ],
+     [
+      -122.393072731,
+      37.766833067
+     ],
+     [
+      -122.393073132,
+      37.766832162
+     ],
+     [
+      -122.393073553,
+      37.766831264
+     ],
+     [
+      -122.393073995,
+      37.766830372
+     ],
+     [
+      -122.393074455,
+      37.766829486
+     ],
+     [
+      -122.393074935,
+      37.766828606
+     ],
+     [
+      -122.393075435,
+      37.766827734
+     ],
+     [
+      -122.393075953,
+      37.766826867
+     ],
+     [
+      -122.393076491,
+      37.766826009
+     ],
+     [
+      -122.393077047,
+      37.766825158
+     ],
+     [
+      -122.393077622,
+      37.766824315
+     ],
+     [
+      -122.393078215,
+      37.76682348
+     ],
+     [
+      -122.393078826,
+      37.766822654
+     ],
+     [
+      -122.393079457,
+      37.766821835
+     ],
+     [
+      -122.393080104,
+      37.766821027
+     ],
+     [
+      -122.393080769,
+      37.766820226
+     ],
+     [
+      -122.393081452,
+      37.766819436
+     ],
+     [
+      -122.393082152,
+      37.766818654
+     ],
+     [
+      -122.393082869,
+      37.766817883
+     ],
+     [
+      -122.393083603,
+      37.766817122
+     ],
+     [
+      -122.393084354,
+      37.766816371
+     ],
+     [
+      -122.39308512,
+      37.766815631
+     ],
+     [
+      -122.393085903,
+      37.766814901
+     ],
+     [
+      -122.393086702,
+      37.766814182
+     ],
+     [
+      -122.393087518,
+      37.766813474
+     ],
+     [
+      -122.393088347,
+      37.766812778
+     ],
+     [
+      -122.393089193,
+      37.766812094
+     ],
+     [
+      -122.393090053,
+      37.76681142
+     ],
+     [
+      -122.393090928,
+      37.76681076
+     ],
+     [
+      -122.393091817,
+      37.766810111
+     ],
+     [
+      -122.393092721,
+      37.766809475
+     ],
+     [
+      -122.393093638,
+      37.766808852
+     ],
+     [
+      -122.393094568,
+      37.766808241
+     ],
+     [
+      -122.393095512,
+      37.766807643
+     ],
+     [
+      -122.39309647,
+      37.766807059
+     ],
+     [
+      -122.39309744,
+      37.766806487
+     ],
+     [
+      -122.393098422,
+      37.76680593
+     ],
+     [
+      -122.393099416,
+      37.766805386
+     ],
+     [
+      -122.393100422,
+      37.766804856
+     ],
+     [
+      -122.39310144,
+      37.76680434
+     ],
+     [
+      -122.393102469,
+      37.766803838
+     ],
+     [
+      -122.393103509,
+      37.76680335
+     ],
+     [
+      -122.393104559,
+      37.766802877
+     ],
+     [
+      -122.393105619,
+      37.766802419
+     ],
+     [
+      -122.39310669,
+      37.766801975
+     ],
+     [
+      -122.39310777,
+      37.766801546
+     ],
+     [
+      -122.393108859,
+      37.766801132
+     ],
+     [
+      -122.393110766,
+      37.766800452
+     ],
+     [
+      -122.393111879,
+      37.766800079
+     ],
+     [
+      -122.393113,
+      37.766799723
+     ],
+     [
+      -122.393114129,
+      37.766799381
+     ],
+     [
+      -122.393115265,
+      37.766799056
+     ],
+     [
+      -122.393116408,
+      37.766798747
+     ],
+     [
+      -122.393117557,
+      37.766798453
+     ],
+     [
+      -122.393118713,
+      37.766798175
+     ],
+     [
+      -122.393119874,
+      37.766797913
+     ],
+     [
+      -122.393121042,
+      37.766797668
+     ],
+     [
+      -122.393122215,
+      37.766797439
+     ],
+     [
+      -122.393123392,
+      37.766797225
+     ],
+     [
+      -122.393124575,
+      37.766797029
+     ],
+     [
+      -122.39312576,
+      37.766796848
+     ],
+     [
+      -122.39312695,
+      37.766796684
+     ],
+     [
+      -122.393128143,
+      37.766796537
+     ],
+     [
+      -122.393129339,
+      37.766796407
+     ],
+     [
+      -122.393130539,
+      37.766796292
+     ],
+     [
+      -122.393131739,
+      37.766796194
+     ],
+     [
+      -122.393132943,
+      37.766796114
+     ],
+     [
+      -122.394056379,
+      37.76674046
+     ],
+     [
+      -122.394249922,
+      37.766894868
+     ],
+     [
+      -122.394010646,
+      37.767083601
+     ],
+     [
+      -122.393645439,
+      37.767372355
+     ]
+    ]
+   ]
+  }
+ }
+}

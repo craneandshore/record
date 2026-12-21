@@ -1,0 +1,226 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "ucsf_community_center_garage",
+  "slug": "community-center-garage-ucsf-mission-bay",
+  "name": "Community Center Garage (UCSF Mission Bay)",
+  "permalink": "https://craneandshore.org/parcels/community-center-garage-ucsf-mission-bay/",
+  "api": "https://craneandshore.org/api/v1/records/community-center-garage-ucsf-mission-bay.json",
+  "names": [
+   "Community Center Garage"
+  ],
+  "search_aliases": [
+   "Community Center Garage (UCSF Mission Bay)"
+  ],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "parking",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "1625 Owens St",
+  "address_sources": [
+   {
+    "id": "src-ucsf-btc-parking",
+    "title": "UCSF Mission Bay Campus (Parking Information)",
+    "publisher": "UCSF Brain Tumor Center",
+    "url": "https://braintumorcenter.ucsf.edu/contact/ucsf-mission-bay-campus"
+   }
+  ],
+  "summary": "UCSF lists a 'Community Center Garage' at 1625 Owens Street among its Mission Bay campus parking options, and DataSF's official address point for 1625 Owens St lies inside this record's outline. No source read says when, by whom or how it was built; the May 2000 Regents item for the neighbouring community center says an interim parking lot would be built beside it 'until a parking structure can be built in a later phase'.",
+  "summary_sources": [
+   "src-ucsf-btc-parking",
+   "src-datasf-eas-1625-owens",
+   "src-regents-2000-05"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "PARTIALLY REAL -- UCSF's June 2025 CAC map (updated December 2024) labels this 'COMMUNITY CENTER GARAGE (21A)' with a parking symbol and does not list it among the undeveloped parcels, which supports an existing garage here; the rooftop deck and painted parking-space striping are Crane & Shore's own reading of satellite imagery (not cited or saved here), and this record's own boundary was traced as the leftover open ground between DataSF's official street lines and neighbouring mapped shapes, as seen in satellite imagery, not a surveyed building footprint or parcel line; DataSF's Building Footprints dataset (the copy held in this project's data, loaded October 2026) does not separate this garage from the Rutter Center building: one footprint of about 8,100 sq m (map-block-lot reference SF8709011) covers the Rutter Center and about 40 percent of the area drawn here, so there is no official boundary between 21A and 21B -- the dividing line used here is the Rutter Center's own real west wall, extended, which is a reasonable but not authoritative choice.",
+    "digitized_from": "Traced as the leftover open ground between DataSF's official street lines and neighbouring mapped shapes in the Owens St / Rutter Center area, as seen in satellite imagery; several pieces were chosen and combined by hand, not taken from a surveyed parcel. First added on 2026-09-20 as part of the neighboring Rutter Community Center record and split out into this separate record on 2026-09-22."
+   }
+  },
+  "centroid": {
+   "lon": -122.394154,
+   "lat": 37.768231
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "1625 Owens St (as UCSF lists it)",
+    "sources": [
+     "src-ucsf-btc-parking"
+    ]
+   },
+   {
+    "key": "use",
+    "value": "Parking: UCSF lists it among its Mission Bay campus parking options; the page is undated",
+    "sources": [
+     "src-ucsf-btc-parking"
+    ]
+   },
+   {
+    "key": "city_address_point",
+    "value": "DataSF's official address point for 1625 Owens St lies inside this outline, 16.7 m from its nearest edge",
+    "sources": [
+     "src-datasf-eas-1625-owens",
+     "src-assessor-8709011"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2000-05",
+    "date_label": "May 2000",
+    "status": null,
+    "status_label": null,
+    "text": "UC Regents Committee on Grounds and Buildings item (May 17, 2000) for the Mission Bay community center building says an 'interim parking lot will be developed at the northwest corner of the building until a parking structure can be built in a later phase of campus development'; the item is about the community center, not the garage",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-regents-2000-05",
+      "title": "Committee on Grounds and Buildings, item 101D: Mission Bay Campus Community Center Building design approval",
+      "publisher": "UC Regents",
+      "date": "2000-05-17",
+      "url": "https://regents.universityofcalifornia.edu/regmeet/may00/101d.pdf",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "UC Regents, 2000-05-17",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "ucsf_community_center_garage",
+     "slug": "community-center-garage-ucsf-mission-bay",
+     "name": "Community Center Garage (UCSF Mission Bay)",
+     "permalink": "https://craneandshore.org/parcels/community-center-garage-ucsf-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/community-center-garage-ucsf-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "When was the Community Center Garage built, and is it a multi-level structure? UCSF's parking page (undated) offers parking at 1625 Owens St, and the city's address point is inside the outline, but no source read dates its construction or opening. A 2021 DBI permit record on the lot lists an existing public parking garage of 8 stories (see below).",
+   "STRUCTURE QUESTION: the May 2000 Regents item describes an interim parking lot beside the community center, to be replaced by a parking structure in a later phase. In UCSF's June 12, 2025 Mission Bay CAC figure (an image) the label 'COMMUNITY CENTER GARAGE (21A)' sits beside a flat, building-less parcel with a parking symbol, where it was viewed by eye, not as text. The map label alone does not settle whether a structure stands there. DBI permit 202111081961 (filed 2021-11-08, 1625 Owens St, block 8709 lot 011) records \"existing_use\": \"prkng garage/public\" and \"number_of_existing_stories\": \"8\", which indicates a multi-story public parking garage, but its description is of telecommunications equipment, not of the garage, and no source read gives a construction date. The geometry file's rooftop-deck reading comes from the project's own satellite review and is not corroborated by a document.",
+   "The Assessor's 2022 roll has one parcel (8709011, listed '1675 1625 OWENS') for the community center and the garage together, with no year built; a DBI permit search on block 8709 lot 011 returned two permits: a 2019 street-space permit (M1170767) and permit 202111081961 (filed 2021-11-08), an alteration to an existing T-Mobile telecommunications facility whose record lists the existing use as \"prkng garage/public\" with 8 existing stories. Neither is a new-construction permit for a garage, so no construction permit or date was found.",
+   "Architect, builder, space count and operator are not found. UCSF's Parking and Transportation pages were not opened (blocked).",
+   "The garage is distinct from the 1670 Owens garage (DBI permit 200801243180, 823 spaces), which has its own record.",
+   "No UC Regents capital item for a community-center garage was located."
+  ],
+  "sources": [
+   {
+    "id": "src-ucsf-btc-parking",
+    "title": "UCSF Mission Bay Campus (Parking Information)",
+    "publisher": "UCSF Brain Tumor Center",
+    "url": "https://braintumorcenter.ucsf.edu/contact/ucsf-mission-bay-campus",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-regents-2000-05",
+    "title": "Committee on Grounds and Buildings, item 101D: Mission Bay Campus Community Center Building design approval",
+    "publisher": "UC Regents",
+    "date": "2000-05-17",
+    "url": "https://regents.universityofcalifornia.edu/regmeet/may00/101d.pdf",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-assessor-8709011",
+    "title": "Assessor Historical Secured Property Tax Rolls, 2022 roll: parcel 8709011 (1625-1675 Owens St)",
+    "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8709011&closed_roll_year=2022",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-datasf-eas-1625-owens",
+    "title": "DataSF Addresses with Units (EAS), address ID 731845: 1625 OWENS ST, parcel 8709011 (point -122.39422443, 37.76822799)",
+    "publisher": "City and County of San Francisco (DataSF)",
+    "url": "https://data.sfgov.org/resource/ramy-di5m.json?eas_address_id=731845",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-dbi-202111081961",
+    "title": "Building Permits: permit #202111081961 (1625 Owens St, block 8709 lot 011), filed 2021-11-08: \"existing_use\": \"prkng garage/public\", \"number_of_existing_stories\": \"8\"",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "date": "2021-11-08",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202111081961",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": null,
+    "title": "sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf"
+   },
+   {
+    "id": null,
+    "title": "sfocii.org/sites/default/files/2025-06/Item%202%20-%20UCSF%20Mission%20Bay%20Development%20Overview.pdf",
+    "url": "https://sfocii.org/sites/default/files/2025-06/Item%202%20-%20UCSF%20Mission%20Bay%20Development%20Overview.pdf"
+   }
+  ],
+  "notes": "A parking garage labeled 'COMMUNITY CENTER GARAGE (21A)' on UCSF's own Dec 2024-updated campus map (June 2025 CAC presentation, page 3), immediately west of the block that map labels 'RUTTER CENTER (21B)'. UCSF's Brain Tumor Center parking page (undated) lists a 'Community Center Garage' at 1625 Owens St, which is the source of the address. That it has a rooftop deck and is connected to the Rutter Center by a walkway is Crane & Shore's own reading of satellite imagery, not stated on UCSF's map, and the building's full name and operator are not confirmed by a primary source.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.394744096,
+      37.768429472
+     ],
+     [
+      -122.39473428,
+      37.768431776
+     ],
+     [
+      -122.394046133,
+      37.768473253
+     ],
+     [
+      -122.39355608618375,
+      37.76850278474909
+     ],
+     [
+      -122.3934706418386,
+      37.76768354349588
+     ],
+     [
+      -122.393784623,
+      37.767664622
+     ],
+     [
+      -122.394744096,
+      37.768429472
+     ]
+    ]
+   ]
+  }
+ }
+}

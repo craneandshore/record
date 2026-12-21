@@ -1,0 +1,310 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_venue",
+  "slug": "venue",
+  "name": "Venue",
+  "permalink": "https://craneandshore.org/parcels/venue/",
+  "api": "https://craneandshore.org/api/v1/records/venue.json",
+  "names": [
+   "Venue"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "1151-1155 4th St",
+  "address_sources": [
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Parcels - Active and Retired (Assessor): lot 8711025, active, address range 1151-1155 4th St",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8711025"
+   }
+  ],
+  "summary": "Venue is a 147-149 unit apartment building at 1155 4th St, managed by Sares Regis Management; DataSF Assessor records and a RentCafe listing both give 2014 as the building's construction-completion year.",
+  "summary_sources": [
+   "src-datasf-assessor-venue",
+   "src-rentcafe-venue",
+   "src-datasf-permit-venue"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8711025 (4,417 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. Until 2026-10-12 this record showed the surveyed building footprint (DataSF Building Footprints (mblr SF8711025)); 97% of that outline lies inside the lot and it covered 95% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8711025 (mapped 2006-05-22; active); the earlier outline came from: DataSF Building Footprints (mblr SF8711025); name/address from OpenStreetMap way 255652150 (1155 4th St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.390874,
+   "lat": 37.773326
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "1151-1155 4th St",
+    "sources": [
+     "src-datasf-address-2026-10-17"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2011-08-04",
+    "date_label": "Aug 4, 2011",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "SF Dept. of Building Inspection permit #201108041792 filed to erect a new 6-story, 147-unit condominium building at 1155 4th St",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-venue",
+      "title": "Building Permits: permit #201108041792 (1155 4th St, block 8711 lot 025), filed 2011-08-04, \"erect new 6 stories of 147 units condo building\", completed 2014-10-01",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201108041792",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_venue",
+     "slug": "venue",
+     "name": "Venue",
+     "permalink": "https://craneandshore.org/parcels/venue/",
+     "api": "https://craneandshore.org/api/v1/records/venue.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2014",
+    "date_label": "~2014",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "1155 4th St apartment building (Venue) completed, 149 units per DataSF Assessor records",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-datasf-assessor-venue",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 1155 4th St (block 8711, lot 025)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8711&lot=025",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-rentcafe-venue",
+      "title": "Venue Apartments, 1155 4th Street, San Francisco, CA",
+      "publisher": "RentCafe",
+      "url": "https://www.rentcafe.com/apartments/ca/san-francisco/venue-0/default.aspx",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / San Francisco Office of the Assessor-Recorder; RentCafe",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_venue",
+     "slug": "venue",
+     "name": "Venue",
+     "permalink": "https://craneandshore.org/parcels/venue/",
+     "api": "https://craneandshore.org/api/v1/records/venue.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22; publisher name re-read 2026-09-29.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "The construction year is given as 2014 by the DataSF Assessor roll (year built 2014 from the 2016 roll on) and by RentCafe's listing text, and DBI's permit is recorded complete on 2014-10-01; no source read gives a different year. The Assessor rolls through 2015 show no year built and no units for this lot. Precise month of completion is not sourced.",
+   "Developer/architect not confirmed from any source checked as of 2026-09-29.",
+   "No opening date found for Joe & The Juice (1155 4th St): checked its own location page for a firm date; Crane & Shore's retail listing also has no opening date for it.",
+   "The RentCafe listing could not be checked again on 2026-09-29, so the Sares Regis Management attribution, the unit mix and RentCafe's 'Building constructed in 2014' text could not be re-confirmed; the 2014 year is independently supported by the Assessor roll and the DBI permit completed 2014-10-01."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-assessor-venue",
+    "title": "Assessor Historical Secured Property Tax Rolls -- 1155 4th St (block 8711, lot 025)",
+    "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8711&lot=025",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-rentcafe-venue",
+    "title": "Venue Apartments, 1155 4th Street, San Francisco, CA",
+    "publisher": "RentCafe",
+    "url": "https://www.rentcafe.com/apartments/ca/san-francisco/venue-0/default.aspx",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permit-venue",
+    "title": "Building Permits: permit #201108041792 (1155 4th St, block 8711 lot 025), filed 2011-08-04, \"erect new 6 stories of 147 units condo building\", completed 2014-10-01",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201108041792",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Parcels - Active and Retired (Assessor): lot 8711025, active, address range 1151-1155 4th St",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8711025",
+    "accessed": "2026-10-17"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/255652150",
+    "url": "https://www.openstreetmap.org/way/255652150"
+   },
+   {
+    "id": null,
+    "title": "sfyimby.com/2021/05/new-affordable-housing-reaches-completion-at-1150-3rd-street-mission-bay-san-francisco.html",
+    "url": "https://sfyimby.com/2021/05/new-affordable-housing-reaches-completion-at-1150-3rd-street-mission-bay-san-francisco.html"
+   }
+  ],
+  "notes": "The real, notable Edwin M. Lee Apartments (per SF YIMBY, May 2021: 118 units, about 123,700 sq ft, 62 units for formerly unhoused veterans and 56 for families, at 1150 3rd St, one block away) was investigated for this record but its address point sits ~37m (our own measurement) from this footprint's edge -- close enough to be the nearest available DataSF footprint, but not confidently its own separate outline in the building-footprint data checked. Left out rather than guessed; it should be re-checked with a dedicated satellite/plan comparison.",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [
+   {
+    "slug": "joe-and-the-juice-venue",
+    "name": "Joe & The Juice",
+    "category": "food and drink",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://content.joejuice.com/locations/1155-4th-street",
+    "unit_or_address": "1155 4th St (Venue)",
+    "record": {
+     "id": "mission_bay_venue",
+     "slug": "venue",
+     "name": "Venue",
+     "permalink": "https://craneandshore.org/parcels/venue/",
+     "api": "https://craneandshore.org/api/v1/records/venue.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   }
+  ],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.390617163,
+      37.773598467
+     ],
+     [
+      -122.390556104,
+      37.772959802
+     ],
+     [
+      -122.391259892,
+      37.772917406
+     ],
+     [
+      -122.391320955,
+      37.773556071
+     ],
+     [
+      -122.390617163,
+      37.773598467
+     ]
+    ]
+   ]
+  }
+ }
+}

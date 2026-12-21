@@ -1,0 +1,1773 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "sites": [
+  {
+   "slug": "mission-rock",
+   "name": "Mission Rock",
+   "short": "Mission Rock",
+   "url": "https://craneandshore.org/sites/mission-rock/",
+   "number": 1,
+   "owner": "Port-owned land · Giants and Tishman Speyer, developers",
+   "now": "Phase 1 was completed in 2025, including the 5-acre China Basin Park, and the City has accepted its public infrastructure; the Port Commission unanimously approved up to $10 million in Port Capital for Phase 2 pre-development on June 9, 2026, and Fieldwork Brewing opened its taproom at 300 Toni Stone Crossing in July 2026.",
+   "now_source": "https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf; https://www.sfport.com/media/11337/download?inline; https://www.einpresswire.com/article/929782480/fieldwork-opens-mission-rock-taproom-expanding-its-footprint-in-san-francisco",
+   "placeholder": false,
+   "counts": {
+    "complete": 7,
+    "under_construction": 0,
+    "planned": 13,
+    "existing": 1,
+    "being_removed": 0
+   },
+   "records": [
+    {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719B002",
+     "slug": "the-canyon",
+     "name": "The Canyon",
+     "permalink": "https://craneandshore.org/parcels/the-canyon/",
+     "api": "https://craneandshore.org/api/v1/records/the-canyon.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719A001",
+     "slug": "pier-48",
+     "name": "Pier 48",
+     "permalink": "https://craneandshore.org/parcels/pier-48/",
+     "api": "https://craneandshore.org/api/v1/records/pier-48.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719A008",
+     "slug": "building-g",
+     "name": "Building G",
+     "permalink": "https://craneandshore.org/parcels/building-g/",
+     "api": "https://craneandshore.org/api/v1/records/building-g.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719C003",
+     "slug": "building-b",
+     "name": "Building B",
+     "permalink": "https://craneandshore.org/parcels/building-b/",
+     "api": "https://craneandshore.org/api/v1/records/building-b.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719C004",
+     "slug": "channel-street-open-space",
+     "name": "Channel Street (open space)",
+     "permalink": "https://craneandshore.org/parcels/channel-street-open-space/",
+     "api": "https://craneandshore.org/api/v1/records/channel-street-open-space.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719B001",
+     "slug": "shared-public-way-paseo",
+     "name": "Shared Public Way paseo",
+     "permalink": "https://craneandshore.org/parcels/shared-public-way-paseo/",
+     "api": "https://craneandshore.org/api/v1/records/shared-public-way-paseo.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719A007",
+     "slug": "bridgeview-paseo-mission-rock",
+     "name": "Bridgeview paseo, Mission Rock",
+     "permalink": "https://craneandshore.org/parcels/bridgeview-paseo-mission-rock/",
+     "api": "https://craneandshore.org/api/v1/records/bridgeview-paseo-mission-rock.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_c",
+     "slug": "mission-rock-block-c",
+     "name": "Mission Rock Block C",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-c/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-c.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_d1",
+     "slug": "mission-rock-block-d1",
+     "name": "Mission Rock Block D1",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-d1/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-d1.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_d2",
+     "slug": "mission-rock-block-d2",
+     "name": "Mission Rock Block D2",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-d2/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-d2.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_e",
+     "slug": "mission-rock-block-e",
+     "name": "Mission Rock Block E",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-e/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-e.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_h",
+     "slug": "mission-rock-block-h",
+     "name": "Mission Rock Block H",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-h/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-h.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_i",
+     "slug": "mission-rock-block-i",
+     "name": "Mission Rock Block I",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-i/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-i.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_j",
+     "slug": "mission-rock-block-j",
+     "name": "Mission Rock Block J",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-j/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-j.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_block_k",
+     "slug": "mission-rock-block-k",
+     "name": "Mission Rock Block K",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-k/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-k.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_square",
+     "slug": "mission-rock-square",
+     "name": "Mission Rock Square",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-square/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-square.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_china_basin_park",
+     "slug": "china-basin-park",
+     "name": "China Basin Park",
+     "permalink": "https://craneandshore.org/parcels/china-basin-park/",
+     "api": "https://craneandshore.org/api/v1/records/china-basin-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_channel_lane",
+     "slug": "mission-rock-channel-lane",
+     "name": "Mission Rock Channel Lane",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-channel-lane/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-channel-lane.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_channel_wharf",
+     "slug": "mission-rock-channel-wharf",
+     "name": "Mission Rock Channel Wharf",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-channel-wharf/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-channel-wharf.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_rock_tafb_paseo",
+     "slug": "terry-a-francois-boulevard-paseo",
+     "name": "Terry A Francois Boulevard paseo",
+     "permalink": "https://craneandshore.org/parcels/terry-a-francois-boulevard-paseo/",
+     "api": "https://craneandshore.org/api/v1/records/terry-a-francois-boulevard-paseo.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "piers_38_40",
+     "slug": "piers-38-and-40",
+     "name": "Piers 38 & 40",
+     "permalink": "https://craneandshore.org/parcels/piers-38-and-40/",
+     "api": "https://craneandshore.org/api/v1/records/piers-38-and-40.json",
+     "status": "planned",
+     "relation": "adjacent"
+    }
+   ]
+  },
+  {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/",
+   "number": 2,
+   "owner": "OCII redevelopment area",
+   "now": "Mission Bay School, the neighborhood’s first public school campus, held its grand opening on Aug 6, 2026, and the SF Chronicle reported that nearly 200 students arrived for its first day of class on Monday, Aug 17; Block 12 West, the last remaining development parcel in Mission Bay South, is the subject of an OCII memorandum of understanding that an Aug 13, 2026 advisory committee item showed as not yet approved and that the OCII Commission voted to authorize on Oct 6, 2026 (agenda item 5(c); five commissioners voted yes per the minutes).",
+   "now_source": "https://sfocii.org/files/minutes/2026-10/20261006_OCII%20Minutes.pdf; https://www.kqed.org/news/12094176/; https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php; https://sfocii.org/files/2026-08/Item%202%20-%20MBS%2012%20West%20MOU%20and%20RFP.pdf; https://sfocii.org/files/agenda/2026-10/20261006_Agenda_6.pdf",
+   "placeholder": false,
+   "counts": {
+    "complete": 86,
+    "under_construction": 1,
+    "planned": 13,
+    "existing": 6,
+    "being_removed": 0
+   },
+   "records": [
+    {
+     "id": "8711029B",
+     "slug": "mission-bay-south-block-4-east",
+     "name": "Mission Bay South Block 4 East",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "8710006",
+     "slug": "mission-bay-south-block-12-west",
+     "name": "Mission Bay South Block 12 West",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-12-west/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-12-west.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719007",
+     "slug": "san-francisco-public-safety-building",
+     "name": "San Francisco Public Safety Building",
+     "permalink": "https://craneandshore.org/parcels/san-francisco-public-safety-building/",
+     "api": "https://craneandshore.org/api/v1/records/san-francisco-public-safety-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719003",
+     "slug": "mission-bay-south-block-9",
+     "name": "Mission Bay South Block 9",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-9/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-9.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719008",
+     "slug": "mission-bay-south-block-9a",
+     "name": "Mission Bay South Block 9A",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-9a/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-9a.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8719004",
+     "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+     "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+     "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+     "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json",
+     "status": "under_construction",
+     "relation": "tracked"
+    },
+    {
+     "id": "8709025",
+     "slug": "mission-bay-school",
+     "name": "Mission Bay School",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-school/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-school.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8727008",
+     "slug": "the-exchange-on-16th",
+     "name": "The Exchange on 16th",
+     "permalink": "https://craneandshore.org/parcels/the-exchange-on-16th/",
+     "api": "https://craneandshore.org/api/v1/records/the-exchange-on-16th.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8721035",
+     "slug": "uber-headquarters-at-1455-3rd-st",
+     "name": "Uber Headquarters at 1455 3rd St",
+     "permalink": "https://craneandshore.org/parcels/uber-headquarters-at-1455-3rd-st/",
+     "api": "https://craneandshore.org/api/v1/records/uber-headquarters-at-1455-3rd-st.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8721029",
+     "slug": "uber-headquarters-at-1515-3rd-st",
+     "name": "Uber Headquarters at 1515 3rd St",
+     "permalink": "https://craneandshore.org/parcels/uber-headquarters-at-1515-3rd-st/",
+     "api": "https://craneandshore.org/api/v1/records/uber-headquarters-at-1515-3rd-st.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8711013",
+     "slug": "azure-apartments",
+     "name": "Azure Apartments",
+     "permalink": "https://craneandshore.org/parcels/azure-apartments/",
+     "api": "https://craneandshore.org/api/v1/records/azure-apartments.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8709020",
+     "slug": "kaiser-permanente-san-francisco-mission-bay-medical-offices",
+     "name": "Kaiser Permanente San Francisco Mission Bay Medical Offices",
+     "permalink": "https://craneandshore.org/parcels/kaiser-permanente-san-francisco-mission-bay-medical-offices/",
+     "api": "https://craneandshore.org/api/v1/records/kaiser-permanente-san-francisco-mission-bay-medical-offices.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8711226",
+     "slug": "five88-mission-bay-south-block-7-west",
+     "name": "Five88 (Mission Bay South Block 7 West)",
+     "permalink": "https://craneandshore.org/parcels/five88-mission-bay-south-block-7-west/",
+     "api": "https://craneandshore.org/api/v1/records/five88-mission-bay-south-block-7-west.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8711505",
+     "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+     "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+     "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+     "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8708110",
+     "slug": "mission-bay-branch-library",
+     "name": "Mission Bay Branch Library",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-branch-library/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-branch-library.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "3806006",
+     "slug": "channel-pump-station",
+     "name": "Channel Pump Station",
+     "permalink": "https://craneandshore.org/parcels/channel-pump-station/",
+     "api": "https://craneandshore.org/api/v1/records/channel-pump-station.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "8709017",
+     "slug": "1450-owens-street",
+     "name": "1450 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1450-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1450-owens-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8709019",
+     "slug": "1470-owens-street",
+     "name": "1470 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "8704004",
+     "slug": "mission-bay-by-windsor",
+     "name": "Mission Bay by Windsor",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-by-windsor/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-by-windsor.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_creek_park",
+     "slug": "mission-creek-park",
+     "name": "Mission Creek Park",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_commons",
+     "slug": "mission-bay-commons",
+     "name": "Mission Bay Commons",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_bayfront_park",
+     "slug": "bayfront-park",
+     "name": "Bayfront Park",
+     "permalink": "https://craneandshore.org/parcels/bayfront-park/",
+     "api": "https://craneandshore.org/api/v1/records/bayfront-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_kids_park",
+     "slug": "mission-bay-kids-park",
+     "name": "Mission Bay Kids' Park",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-kids-park/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-kids-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_commons_p12",
+     "slug": "mission-bay-commons-p12-sff-soccer-and-fitness-court",
+     "name": "Mission Bay Commons P12: SFF Soccer and Fitness Court",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p12-sff-soccer-and-fitness-court/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p12-sff-soccer-and-fitness-court.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_commons_p13",
+     "slug": "mission-bay-commons-p13-community-garden-and-spark-social-sf",
+     "name": "Mission Bay Commons P13: Community Garden and SPARK Social SF",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p13-community-garden-and-spark-social-sf/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p13-community-garden-and-spark-social-sf.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_the_beacon",
+     "slug": "the-beacon",
+     "name": "The Beacon",
+     "permalink": "https://craneandshore.org/parcels/the-beacon/",
+     "api": "https://craneandshore.org/api/v1/records/the-beacon.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_avalon_phase_i",
+     "slug": "avalon-at-mission-bay-i",
+     "name": "Avalon at Mission Bay I",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-i/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-i.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_avalon_phase_ii",
+     "slug": "avalon-at-mission-bay-ii",
+     "name": "Avalon at Mission Bay II",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-ii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-ii.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_avalon_phase_iii",
+     "slug": "avalon-at-mission-bay-iii",
+     "name": "Avalon at Mission Bay III",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-iii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-iii.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_madrone",
+     "slug": "madrone",
+     "name": "Madrone",
+     "permalink": "https://craneandshore.org/parcels/madrone/",
+     "api": "https://craneandshore.org/api/v1/records/madrone.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_arden",
+     "slug": "arden",
+     "name": "Arden",
+     "permalink": "https://craneandshore.org/parcels/arden/",
+     "api": "https://craneandshore.org/api/v1/records/arden.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_one_mission_bay",
+     "slug": "one-mission-bay",
+     "name": "One Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/one-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/one-mission-bay.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_radiance",
+     "slug": "radiance",
+     "name": "Radiance",
+     "permalink": "https://craneandshore.org/parcels/radiance/",
+     "api": "https://craneandshore.org/api/v1/records/radiance.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_mission_bay_hospital",
+     "slug": "ucsf-medical-center-at-mission-bay",
+     "name": "UCSF Medical Center at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/ucsf-medical-center-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-medical-center-at-mission-bay.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_genentech_hall",
+     "slug": "genentech-hall",
+     "name": "Genentech Hall",
+     "permalink": "https://craneandshore.org/parcels/genentech-hall/",
+     "api": "https://craneandshore.org/api/v1/records/genentech-hall.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_rock_hall",
+     "slug": "arthur-and-toni-rembe-rock-hall",
+     "name": "Arthur and Toni Rembe Rock Hall",
+     "permalink": "https://craneandshore.org/parcels/arthur-and-toni-rembe-rock-hall/",
+     "api": "https://craneandshore.org/api/v1/records/arthur-and-toni-rembe-rock-hall.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_byers_hall",
+     "slug": "byers-hall",
+     "name": "Byers Hall",
+     "permalink": "https://craneandshore.org/parcels/byers-hall/",
+     "api": "https://craneandshore.org/api/v1/records/byers-hall.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_sandler_neurosciences",
+     "slug": "sandler-neurosciences-center",
+     "name": "Sandler Neurosciences Center",
+     "permalink": "https://craneandshore.org/parcels/sandler-neurosciences-center/",
+     "api": "https://craneandshore.org/api/v1/records/sandler-neurosciences-center.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_smith_cardiovascular",
+     "slug": "smith-cardiovascular-research-building",
+     "name": "Smith Cardiovascular Research Building",
+     "permalink": "https://craneandshore.org/parcels/smith-cardiovascular-research-building/",
+     "api": "https://craneandshore.org/api/v1/records/smith-cardiovascular-research-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_helen_diller_cancer_research",
+     "slug": "helen-diller-family-cancer-research-building",
+     "name": "Helen Diller Family Cancer Research Building",
+     "permalink": "https://craneandshore.org/parcels/helen-diller-family-cancer-research-building/",
+     "api": "https://craneandshore.org/api/v1/records/helen-diller-family-cancer-research-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_mission_hall",
+     "slug": "mission-hall-global-health-and-clinical-sciences-building",
+     "name": "Mission Hall (Global Health & Clinical Sciences Building)",
+     "permalink": "https://craneandshore.org/parcels/mission-hall-global-health-and-clinical-sciences-building/",
+     "api": "https://craneandshore.org/api/v1/records/mission-hall-global-health-and-clinical-sciences-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_rutter_community_center",
+     "slug": "william-j-rutter-center",
+     "name": "William J. Rutter Center",
+     "permalink": "https://craneandshore.org/parcels/william-j-rutter-center/",
+     "api": "https://craneandshore.org/api/v1/records/william-j-rutter-center.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_community_center_garage",
+     "slug": "community-center-garage-ucsf-mission-bay",
+     "name": "Community Center Garage (UCSF Mission Bay)",
+     "permalink": "https://craneandshore.org/parcels/community-center-garage-ucsf-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/community-center-garage-ucsf-mission-bay.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_utilities_plant",
+     "slug": "mission-bay-preliminary-utilities-plant",
+     "name": "Mission Bay Preliminary Utilities Plant",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-preliminary-utilities-plant/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-preliminary-utilities-plant.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_hearst_tower",
+     "slug": "hearst-tower",
+     "name": "Hearst Tower",
+     "permalink": "https://craneandshore.org/parcels/hearst-tower/",
+     "api": "https://craneandshore.org/api/v1/records/hearst-tower.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_housing_north",
+     "slug": "ucsf-mission-bay-housing-north-building",
+     "name": "UCSF Mission Bay Housing North Building",
+     "permalink": "https://craneandshore.org/parcels/ucsf-mission-bay-housing-north-building/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-mission-bay-housing-north-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_housing_west",
+     "slug": "ucsf-mission-bay-housing-west-building",
+     "name": "UCSF Mission Bay Housing West Building",
+     "permalink": "https://craneandshore.org/parcels/ucsf-mission-bay-housing-west-building/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-mission-bay-housing-west-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_student_housing",
+     "slug": "ucsf-student-housing",
+     "name": "UCSF Student Housing",
+     "permalink": "https://craneandshore.org/parcels/ucsf-student-housing/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-student-housing.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_third_street_garage",
+     "slug": "third-street-garage",
+     "name": "Third Street Garage",
+     "permalink": "https://craneandshore.org/parcels/third-street-garage/",
+     "api": "https://craneandshore.org/api/v1/records/third-street-garage.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_1670_owens_garage",
+     "slug": "1670-owens-garage",
+     "name": "1670 Owens Garage",
+     "permalink": "https://craneandshore.org/parcels/1670-owens-garage/",
+     "api": "https://craneandshore.org/api/v1/records/1670-owens-garage.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_arterra",
+     "slug": "arterra",
+     "name": "Arterra",
+     "permalink": "https://craneandshore.org/parcels/arterra/",
+     "api": "https://craneandshore.org/api/v1/records/arterra.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_park_terrace",
+     "slug": "park-terrace",
+     "name": "Park Terrace",
+     "permalink": "https://craneandshore.org/parcels/park-terrace/",
+     "api": "https://craneandshore.org/api/v1/records/park-terrace.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_edgewater",
+     "slug": "edgewater",
+     "name": "Edgewater",
+     "permalink": "https://craneandshore.org/parcels/edgewater/",
+     "api": "https://craneandshore.org/api/v1/records/edgewater.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_235_berry",
+     "slug": "235-berry",
+     "name": "235 Berry",
+     "permalink": "https://craneandshore.org/parcels/235-berry/",
+     "api": "https://craneandshore.org/api/v1/records/235-berry.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_255_berry",
+     "slug": "255-berry",
+     "name": "255 Berry",
+     "permalink": "https://craneandshore.org/parcels/255-berry/",
+     "api": "https://craneandshore.org/api/v1/records/255-berry.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_mb360",
+     "slug": "mb360-701-china-basin-st",
+     "name": "MB360 (701 China Basin St)",
+     "permalink": "https://craneandshore.org/parcels/mb360-701-china-basin-st/",
+     "api": "https://craneandshore.org/api/v1/records/mb360-701-china-basin-st.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_channel",
+     "slug": "channel-mission-bay",
+     "name": "Channel Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/channel-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/channel-mission-bay.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_gladstone_institutes",
+     "slug": "j-david-gladstone-institutes",
+     "name": "J. David Gladstone Institutes",
+     "permalink": "https://craneandshore.org/parcels/j-david-gladstone-institutes/",
+     "api": "https://craneandshore.org/api/v1/records/j-david-gladstone-institutes.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_crescent_cove",
+     "slug": "crescent-cove",
+     "name": "Crescent Cove",
+     "permalink": "https://craneandshore.org/parcels/crescent-cove/",
+     "api": "https://craneandshore.org/api/v1/records/crescent-cove.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_mission_walk_330",
+     "slug": "mission-walk-330-berry-st",
+     "name": "Mission Walk (330 Berry St)",
+     "permalink": "https://craneandshore.org/parcels/mission-walk-330-berry-st/",
+     "api": "https://craneandshore.org/api/v1/records/mission-walk-330-berry-st.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_mission_walk_335",
+     "slug": "mission-walk-335-berry-st",
+     "name": "Mission Walk (335 Berry St)",
+     "permalink": "https://craneandshore.org/parcels/mission-walk-335-berry-st/",
+     "api": "https://craneandshore.org/api/v1/records/mission-walk-335-berry-st.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_venue",
+     "slug": "venue",
+     "name": "Venue",
+     "permalink": "https://craneandshore.org/parcels/venue/",
+     "api": "https://craneandshore.org/api/v1/records/venue.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_500_terry_francois",
+     "slug": "500-terry-a-francois-boulevard",
+     "name": "500 Terry A. Francois Boulevard",
+     "permalink": "https://craneandshore.org/parcels/500-terry-a-francois-boulevard/",
+     "api": "https://craneandshore.org/api/v1/records/500-terry-a-francois-boulevard.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_1500_owens",
+     "slug": "1500-owens-street",
+     "name": "1500 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1500-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1500-owens-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_1700_owens",
+     "slug": "1700-owens-street",
+     "name": "1700 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1700-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1700-owens-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_creek_park_pavilion",
+     "slug": "mission-creek-park-pavilion",
+     "name": "Mission Creek Park Pavilion",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-pavilion/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-pavilion.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_490_499_illinois",
+     "slug": "409-499-illinois-street",
+     "name": "409/499 Illinois Street",
+     "permalink": "https://craneandshore.org/parcels/409-499-illinois-street/",
+     "api": "https://craneandshore.org/api/v1/records/409-499-illinois-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p26_interchange_wedge",
+     "slug": "mission-bay-open-space-parcel-p27",
+     "name": "Mission Bay Open Space Parcel P27",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p27/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p27.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p27_track_field",
+     "slug": "mariposa-park",
+     "name": "Mariposa Park",
+     "permalink": "https://craneandshore.org/parcels/mariposa-park/",
+     "api": "https://craneandshore.org/api/v1/records/mariposa-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_550_terry_francois",
+     "slug": "550-terry-a-francois-boulevard",
+     "name": "550 Terry A. Francois Boulevard",
+     "permalink": "https://craneandshore.org/parcels/550-terry-a-francois-boulevard/",
+     "api": "https://craneandshore.org/api/v1/records/550-terry-a-francois-boulevard.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_1180_4th",
+     "slug": "1180-fourth-street",
+     "name": "1180 Fourth Street",
+     "permalink": "https://craneandshore.org/parcels/1180-fourth-street/",
+     "api": "https://craneandshore.org/api/v1/records/1180-fourth-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_rich_sorro_commons",
+     "slug": "rich-sorro-commons",
+     "name": "Rich Sorro Commons",
+     "permalink": "https://craneandshore.org/parcels/rich-sorro-commons/",
+     "api": "https://craneandshore.org/api/v1/records/rich-sorro-commons.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_mb360_1200_4th",
+     "slug": "mb360-1200-4th-st",
+     "name": "MB360 (1200 4th St)",
+     "permalink": "https://craneandshore.org/parcels/mb360-1200-4th-st/",
+     "api": "https://craneandshore.org/api/v1/records/mb360-1200-4th-st.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_sister_lillian_murphy",
+     "slug": "sister-lillian-murphy-community",
+     "name": "Sister Lillian Murphy Community",
+     "permalink": "https://craneandshore.org/parcels/sister-lillian-murphy-community/",
+     "api": "https://craneandshore.org/api/v1/records/sister-lillian-murphy-community.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_1401_3rd",
+     "slug": "1401-third-street",
+     "name": "1401 Third Street",
+     "permalink": "https://craneandshore.org/parcels/1401-third-street/",
+     "api": "https://craneandshore.org/api/v1/records/1401-third-street.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_chase_parking_garage",
+     "slug": "chase-center-parking-garage-150-warriors-way",
+     "name": "Chase Center Parking Garage (150 Warriors Way)",
+     "permalink": "https://craneandshore.org/parcels/chase-center-parking-garage-150-warriors-way/",
+     "api": "https://craneandshore.org/api/v1/records/chase-center-parking-garage-150-warriors-way.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_family_house",
+     "slug": "nancy-and-stephen-grand-family-house",
+     "name": "Nancy & Stephen Grand Family House",
+     "permalink": "https://craneandshore.org/parcels/nancy-and-stephen-grand-family-house/",
+     "api": "https://craneandshore.org/api/v1/records/nancy-and-stephen-grand-family-house.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_15a",
+     "slug": "mission-bay-south-block-15a",
+     "name": "Mission Bay South Block 15A",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15a/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15a.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_15b",
+     "slug": "mission-bay-south-block-15b",
+     "name": "Mission Bay South Block 15B",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15b/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15b.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_16a",
+     "slug": "mission-bay-south-block-16a",
+     "name": "Mission Bay South Block 16A",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16a/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16a.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_16b",
+     "slug": "mission-bay-south-block-16b",
+     "name": "Mission Bay South Block 16B",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16b/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16b.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_18a",
+     "slug": "mission-bay-south-block-18a",
+     "name": "Mission Bay South Block 18A",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-18a/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-18a.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_18b",
+     "slug": "mission-bay-south-block-18b",
+     "name": "Mission Bay South Block 18B",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-18b/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-18b.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_18c",
+     "slug": "mission-bay-south-block-18c-ucsf-child-development-center",
+     "name": "Mission Bay South Block 18C (UCSF Child Development Center)",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-18c-ucsf-child-development-center/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-18c-ucsf-child-development-center.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_block_22",
+     "slug": "mission-bay-south-block-22-park",
+     "name": "Mission Bay South Block 22 (park)",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-22-park/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-22-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p8_open_space",
+     "slug": "mission-creek-park-south-extension-parcel-p8",
+     "name": "Mission Creek Park South Extension, Parcel P8",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p8/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p8.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p2_creek_channel",
+     "slug": "mission-creek-park-south-extension-parcel-p2",
+     "name": "Mission Creek Park South Extension, Parcel P2",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_creek_park_p1_p3",
+     "slug": "mission-creek-park-east-reach",
+     "name": "Mission Creek Park, east reach",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-east-reach/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-east-reach.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p11a_median",
+     "slug": "mission-bay-open-space-parcel-p11a",
+     "name": "Mission Bay Open Space Parcel P11A",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p11a/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p11a.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p11_connector",
+     "slug": "mission-bay-open-space-parcel-p11",
+     "name": "Mission Bay Open Space Parcel P11",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p11/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p11.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p10_roundabout_island",
+     "slug": "mission-bay-open-space-parcel-p10",
+     "name": "Mission Bay Open Space Parcel P10",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p10/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p10.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p9_open_space",
+     "slug": "mission-bay-open-space-parcel-p9",
+     "name": "Mission Bay Open Space Parcel P9",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p9/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p9.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p7_open_space",
+     "slug": "mission-bay-open-space-parcel-p7",
+     "name": "Mission Bay Open Space Parcel P7",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p7/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p7.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p23_chase_landscaped_area",
+     "slug": "mission-bay-open-space-parcel-p23",
+     "name": "Mission Bay Open Space Parcel P23",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p23/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p23.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_p24_waterfront_park",
+     "slug": "mission-bay-open-space-parcel-p24",
+     "name": "Mission Bay Open Space Parcel P24",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p24/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p24.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_25b_parking_lot",
+     "slug": "mission-bay-south-block-25b",
+     "name": "Mission Bay South Block 25B",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-25b/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-25b.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_3e_venue_east",
+     "slug": "edwin-m-lee-apartments-block-3-east",
+     "name": "Edwin M. Lee Apartments (Block 3 East)",
+     "permalink": "https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/",
+     "api": "https://craneandshore.org/api/v1/records/edwin-m-lee-apartments-block-3-east.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_weill_neurosciences",
+     "slug": "weill-neurosciences-building",
+     "name": "Weill Neurosciences Building",
+     "permalink": "https://craneandshore.org/parcels/weill-neurosciences-building/",
+     "api": "https://craneandshore.org/api/v1/records/weill-neurosciences-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_valley_center_for_vision_west",
+     "slug": "ucsf-wayne-and-gladys-valley-center-for-vision",
+     "name": "UCSF Wayne and Gladys Valley Center for Vision",
+     "permalink": "https://craneandshore.org/parcels/ucsf-wayne-and-gladys-valley-center-for-vision/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-wayne-and-gladys-valley-center-for-vision.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_bayfront_medical_building",
+     "slug": "ucsf-bayfront-medical-building",
+     "name": "UCSF Bayfront Medical Building",
+     "permalink": "https://craneandshore.org/parcels/ucsf-bayfront-medical-building/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-bayfront-medical-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "ucsf_illinois_street_garage",
+     "slug": "ucsf-illinois-street-garage",
+     "name": "UCSF Illinois Street Garage",
+     "permalink": "https://craneandshore.org/parcels/ucsf-illinois-street-garage/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-illinois-street-garage.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_sf_railyards",
+     "slug": "sf-railyards",
+     "name": "SF Railyards",
+     "permalink": "https://craneandshore.org/parcels/sf-railyards/",
+     "api": "https://craneandshore.org/api/v1/records/sf-railyards.json",
+     "status": "planned",
+     "relation": "adjacent"
+    },
+    {
+     "id": "mission_bay_chase_center",
+     "slug": "chase-center",
+     "name": "Chase Center",
+     "permalink": "https://craneandshore.org/parcels/chase-center/",
+     "api": "https://craneandshore.org/api/v1/records/chase-center.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "mission_bay_uber_3_4",
+     "slug": "uber-mission-bay-3-and-4",
+     "name": "Uber Mission Bay 3 & 4",
+     "permalink": "https://craneandshore.org/parcels/uber-mission-bay-3-and-4/",
+     "api": "https://craneandshore.org/api/v1/records/uber-mission-bay-3-and-4.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier_54",
+     "slug": "pier-54",
+     "name": "Pier 54",
+     "permalink": "https://craneandshore.org/parcels/pier-54/",
+     "api": "https://craneandshore.org/api/v1/records/pier-54.json",
+     "status": "existing",
+     "relation": "adjacent"
+    },
+    {
+     "id": "mission_bay_ferry_landing",
+     "slug": "mission-bay-ferry-landing",
+     "name": "Mission Bay Ferry Landing",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-ferry-landing/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-ferry-landing.json",
+     "status": "under_construction",
+     "relation": "adjacent"
+    }
+   ]
+  },
+  {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/",
+   "number": 3,
+   "owner": "28-acre site · Port-owned · Brookfield Properties, developer",
+   "now": "A one-day festival, Pier Play San Francisco, was held on Sep 19, 2026 on the future site of Elevation Sky Park, an interim entertainment venue at Pier 70; as of Oct 12, 2026, the venue's own page calls the site its future home and gives no opening date.",
+   "now_source": "https://elevationskypark.com/; https://sfport.com/media/10661/download?inline=",
+   "placeholder": false,
+   "counts": {
+    "complete": 7,
+    "under_construction": 0,
+    "planned": 20,
+    "existing": 2,
+    "being_removed": 0
+   },
+   "records": [
+    {
+     "id": "4114010",
+     "slug": "historic-building-12",
+     "name": "Historic Building 12",
+     "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+     "api": "https://craneandshore.org/api/v1/records/historic-building-12.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "building21_substation",
+     "slug": "pier-70-building-21-substation-no-5",
+     "name": "Pier 70 Building 21 (Substation No. 5)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-21-substation-no-5/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-21-substation-no-5.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_a",
+     "slug": "pier-70-parcel-a",
+     "name": "Pier 70 Parcel A",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_b",
+     "slug": "pier-70-parcel-b",
+     "name": "Pier 70 Parcel B",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-b/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-b.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_pkn",
+     "slug": "pier-70-parcel-k-north-pkn",
+     "name": "Pier 70 Parcel K North (PKN)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-k-north-pkn/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-k-north-pkn.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_pkn_frontage_plaza",
+     "slug": "pkn-frontage-open-space-20th-street",
+     "name": "PKN Frontage Open Space (20th Street)",
+     "permalink": "https://craneandshore.org/parcels/pkn-frontage-open-space-20th-street/",
+     "api": "https://craneandshore.org/api/v1/records/pkn-frontage-open-space-20th-street.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_waterfront_open_space",
+     "slug": "pier-70-waterfront-open-space",
+     "name": "Pier 70 Waterfront Open Space",
+     "permalink": "https://craneandshore.org/parcels/pier-70-waterfront-open-space/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-waterfront-open-space.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_crane_cove_park",
+     "slug": "crane-cove-park",
+     "name": "Crane Cove Park",
+     "permalink": "https://craneandshore.org/parcels/crane-cove-park/",
+     "api": "https://craneandshore.org/api/v1/records/crane-cove-park.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_building12_plaza",
+     "slug": "building-12-plaza-and-market-square",
+     "name": "Building 12 Plaza and Market Square",
+     "permalink": "https://craneandshore.org/parcels/building-12-plaza-and-market-square/",
+     "api": "https://craneandshore.org/api/v1/records/building-12-plaza-and-market-square.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_irish_hill_playground",
+     "slug": "irish-hill-playground-and-irish-hill-corner-plaza",
+     "name": "Irish Hill Playground and Irish Hill Corner Plaza",
+     "permalink": "https://craneandshore.org/parcels/irish-hill-playground-and-irish-hill-corner-plaza/",
+     "api": "https://craneandshore.org/api/v1/records/irish-hill-playground-and-irish-hill-corner-plaza.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_pks",
+     "slug": "pier-70-parcel-k-south-pks",
+     "name": "Pier 70 Parcel K South (PKS)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-k-south-pks/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-k-south-pks.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_hdy3",
+     "slug": "pier-70-hoedown-yard-3-hdy3",
+     "name": "Pier 70 Hoedown Yard 3 (HDY3)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-hoedown-yard-3-hdy3/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-hoedown-yard-3-hdy3.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_hdy1_2",
+     "slug": "pier-70-hoedown-yard-1-2-hdy1-2",
+     "name": "Pier 70 Hoedown Yard 1/2 (HDY1/2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-hoedown-yard-1-2-hdy1-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-hoedown-yard-1-2-hdy1-2.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_c1",
+     "slug": "pier-70-parcel-c1",
+     "name": "Pier 70 Parcel C1",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-c1/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-c1.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_c2",
+     "slug": "pier-70-parcel-c2",
+     "name": "Pier 70 Parcel C2",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-c2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-c2.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_d",
+     "slug": "pier-70-parcel-d",
+     "name": "Pier 70 Parcel D",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-d/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-d.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_e1",
+     "slug": "pier-70-parcel-e1",
+     "name": "Pier 70 Parcel E1",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e1/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e1.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_e2",
+     "slug": "pier-70-parcel-e2-block",
+     "name": "Pier 70 Parcel E2 (block)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e2-block/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e2-block.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_e3",
+     "slug": "pier-70-parcel-e3",
+     "name": "Pier 70 Parcel E3",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e3/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e3.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_e4",
+     "slug": "pier-70-parcel-e4",
+     "name": "Pier 70 Parcel E4",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e4/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e4.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_fg",
+     "slug": "pier-70-parcels-f-g",
+     "name": "Pier 70 Parcels F/G",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_h1",
+     "slug": "pier-70-parcel-h1",
+     "name": "Pier 70 Parcel H1",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-h1/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-h1.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_h2",
+     "slug": "pier-70-parcel-h2",
+     "name": "Pier 70 Parcel H2",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-h2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-h2.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_block2",
+     "slug": "pier-70-building-2-warehouse-no-2",
+     "name": "Pier 70 Building 2 (Warehouse No. 2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-2-warehouse-no-2.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_building_101",
+     "slug": "pier-70-building-101-bethlehem-steel-hq",
+     "name": "Pier 70 Building 101 (Bethlehem Steel HQ)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-101-bethlehem-steel-hq/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-101-bethlehem-steel-hq.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_building_102",
+     "slug": "pier-70-building-102-former-power-house",
+     "name": "Pier 70 Building 102 (former Power House)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-102-former-power-house/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-102-former-power-house.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_building_104",
+     "slug": "pier-70-building-104-uiw-headquarters",
+     "name": "Pier 70 Building 104 (UIW Headquarters)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-104-uiw-headquarters/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-104-uiw-headquarters.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_building_113_116",
+     "slug": "pier-70-buildings-113-116",
+     "name": "Pier 70 Buildings 113–116",
+     "permalink": "https://craneandshore.org/parcels/pier-70-buildings-113-116/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-buildings-113-116.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_building_14",
+     "slug": "pier-70-building-14",
+     "name": "Pier 70 Building 14",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-14/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-14.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json",
+     "status": "existing",
+     "relation": "adjacent"
+    },
+    {
+     "id": "700_indiana_st",
+     "slug": "700-indiana-st",
+     "name": "700 Indiana St",
+     "permalink": "https://craneandshore.org/parcels/700-indiana-st/",
+     "api": "https://craneandshore.org/api/v1/records/700-indiana-st.json",
+     "status": "planned",
+     "relation": "adjacent"
+    },
+    {
+     "id": "22nd_st_caltrain_ada",
+     "slug": "22nd-st-caltrain-station-ada-access-improvement",
+     "name": "22nd St Caltrain Station ADA Access Improvement",
+     "permalink": "https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/",
+     "api": "https://craneandshore.org/api/v1/records/22nd-st-caltrain-station-ada-access-improvement.json",
+     "status": "planned",
+     "relation": "adjacent"
+    }
+   ]
+  },
+  {
+   "slug": "potrero",
+   "name": "Potrero Power Station",
+   "short": "Potrero Station",
+   "url": "https://craneandshore.org/sites/potrero/",
+   "number": 4,
+   "owner": "Former power plant · Fifth Space (formerly Associate Capital), developer",
+   "now": "Block 2 · UCSF’s Clinical and Life Sciences Building is under construction; sources give different timing (SF Chronicle, Jul 2026: phased opening expected from 2028; Bisnow, May 2025: construction to be completed by 2029; SF YIMBY, Feb 2026: overall completion expected by 2030). The Board of Supervisors passed the amended and restated development agreement and the matching zoning changes on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes); the City’s legislative record lists both as approved by the Mayor and enacted on Oct 13, 2026, Enactment Nos. 208-26 and 209-26 (Files 260724 and 260770 and the Clerk of the Board's 'Leg Final' attachments to each, read Oct 17, 2026).",
+   "now_source": "https://www.sfchronicle.com/realestate/article/one-s-f-s-biggest-developments-changing-plans-22365461.php; https://sfgov.legistar.com/LegislationDetail.aspx?ID=8127453&GUID=CC4AC1DD-BF51-4585-86E8-0A5D44AA3745; https://sfgov.legistar.com/LegislationDetail.aspx?ID=8127456&GUID=998D0F6D-2280-47E5-ABBF-12FB5A9C2988; https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55; https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353",
+   "placeholder": false,
+   "counts": {
+    "complete": 1,
+    "under_construction": 1,
+    "planned": 18,
+    "existing": 3,
+    "being_removed": 0
+   },
+   "records": [
+    {
+     "id": "4232020",
+     "slug": "sophie-maxwell-building",
+     "name": "Sophie Maxwell Building",
+     "permalink": "https://craneandshore.org/parcels/sophie-maxwell-building/",
+     "api": "https://craneandshore.org/api/v1/records/sophie-maxwell-building.json",
+     "status": "complete",
+     "relation": "tracked"
+    },
+    {
+     "id": "4175027",
+     "slug": "block-2",
+     "name": "Block 2",
+     "permalink": "https://craneandshore.org/parcels/block-2/",
+     "api": "https://craneandshore.org/api/v1/records/block-2.json",
+     "status": "under_construction",
+     "relation": "tracked"
+    },
+    {
+     "id": "prequel_park_power_station_subarea",
+     "slug": "prequel-park",
+     "name": "Prequel Park",
+     "permalink": "https://craneandshore.org/parcels/prequel-park/",
+     "api": "https://craneandshore.org/api/v1/records/prequel-park.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_1",
+     "slug": "potrero-power-station-block-1",
+     "name": "Potrero Power Station Block 1",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-1/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-1.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_3",
+     "slug": "potrero-power-station-block-3",
+     "name": "Potrero Power Station Block 3",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-3/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-3.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_4",
+     "slug": "potrero-power-station-block-4",
+     "name": "Potrero Power Station Block 4",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-4/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-4.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_5",
+     "slug": "potrero-power-station-block-5",
+     "name": "Potrero Power Station Block 5",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_7remaining",
+     "slug": "potrero-power-station-block-7a",
+     "name": "Potrero Power Station Block 7A",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-7a/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-7a.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_9",
+     "slug": "potrero-power-station-block-9",
+     "name": "Potrero Power Station Block 9",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-9/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-9.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_11",
+     "slug": "potrero-power-station-block-11",
+     "name": "Potrero Power Station Block 11",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_12",
+     "slug": "potrero-power-station-block-12",
+     "name": "Potrero Power Station Block 12",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-12/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-12.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_13",
+     "slug": "potrero-power-station-block-13",
+     "name": "Potrero Power Station Block 13",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-13/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-13.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_14",
+     "slug": "potrero-power-station-block-14",
+     "name": "Potrero Power Station Block 14",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-14/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-14.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_15",
+     "slug": "potrero-power-station-block-15-station-a",
+     "name": "Potrero Power Station Block 15 / Station A",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-15-station-a/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-15-station-a.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_block_8",
+     "slug": "potrero-power-station-block-8",
+     "name": "Potrero Power Station Block 8",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-8/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-8.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_pge_switchyard",
+     "slug": "pg-and-e-southern-switchyard",
+     "name": "PG&E Southern Switchyard",
+     "permalink": "https://craneandshore.org/parcels/pg-and-e-southern-switchyard/",
+     "api": "https://craneandshore.org/api/v1/records/pg-and-e-southern-switchyard.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_the_stack",
+     "slug": "the-stack-unit-3-smokestack",
+     "name": "The Stack (Unit 3 smokestack)",
+     "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+     "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json",
+     "status": "existing",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_waterfront_park",
+     "slug": "waterfront-park",
+     "name": "Waterfront Park",
+     "permalink": "https://craneandshore.org/parcels/waterfront-park/",
+     "api": "https://craneandshore.org/api/v1/records/waterfront-park.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_the_point",
+     "slug": "the-point",
+     "name": "The Point",
+     "permalink": "https://craneandshore.org/parcels/the-point/",
+     "api": "https://craneandshore.org/api/v1/records/the-point.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_stack_plaza",
+     "slug": "stack-plaza",
+     "name": "Stack Plaza",
+     "permalink": "https://craneandshore.org/parcels/stack-plaza/",
+     "api": "https://craneandshore.org/api/v1/records/stack-plaza.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_louisiana_paseo",
+     "slug": "louisiana-paseo",
+     "name": "Louisiana Paseo",
+     "permalink": "https://craneandshore.org/parcels/louisiana-paseo/",
+     "api": "https://craneandshore.org/api/v1/records/louisiana-paseo.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_humboldt_street_plaza",
+     "slug": "humboldt-street-plaza",
+     "name": "Humboldt Street Plaza",
+     "permalink": "https://craneandshore.org/parcels/humboldt-street-plaza/",
+     "api": "https://craneandshore.org/api/v1/records/humboldt-street-plaza.json",
+     "status": "planned",
+     "relation": "tracked"
+    },
+    {
+     "id": "potrero_1215_michigan_data_center",
+     "slug": "1215-michigan-st",
+     "name": "1215 Michigan St",
+     "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+     "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json",
+     "status": "existing",
+     "relation": "adjacent"
+    }
+   ]
+  }
+ ]
+}

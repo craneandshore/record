@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "project_name": "Strata at Mission Bay",
+        "site": "Mission Bay South",
+        "status": "complete",
+        "use": "residential",
+        "geometry_type": "real",
+        "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8711033 (mapped 2010-07-13; active); the earlier outline came from: DataSF Building Footprints (mblr SF8711028); name/address from OpenStreetMap way 135103716 (555 Mission Rock St)",
+        "digitization_method": "ADDED 2026-09-19 for Mission Bay's third real-buildings pass (remaining uncovered footprints inside the official Mission Bay North/South redevelopment-area boundary): Strata at Mission Bay, a 5-story, 192-unit apartment building at 555 Mission Rock St, built 2009. 2026-09-29 accuracy audit: corrections to the description above. (1) 'A 5-story' is wrong: the cited OSM way 135103716 has building:levels 8, DBI permit 200607247440 reads '(8 stories)', and the Assessor roll gives number_of_stories 8.0; the record's own cost entry already says 8-story. (2) 'Built 2009' is supported by DBI permit 200607247440 (completed 2009-07-15) and the Assessor's year_property_built 2009, not by the stratasf.com page (403) or the SocketSite pages, which only forecast March 2009 move-ins. REPLACED 2026-10-12 (shape; status and use unchanged): the owner approved building records whose outline matches an Assessor lot at 85% or better, both ways, using the lot (CLAUDE.md, 'An official parcel beats our drawing'). DataSF's Assessor layer (data/raw/parcels.geojson) has Assessor lot 8711033 (6,097 m2, active, mapped 2010-07-13); the earlier outline of 6,189 m2 and the lot overlap with IoU 0.95 (97% of the earlier outline lies inside the lot and it covers 98% of the lot). The outline is now that lot using the lots' own vertices (no simplification). The lot is condominium-mapped: 194 Assessor lots share this outline (the map lots 8711028 and 8711033 and 192 per-unit lots), so the outline is the building's shared lot, not any one unit. geometry_type stays 'real'. Previous digitized_from: 'DataSF Building Footprints (mblr SF8711028); name/address from OpenStreetMap way 135103716 (555 Mission Rock St)'. Previous accuracy_caveat: 'REAL -- surveyed DataSF Building Footprints outline (mblr SF8711028), cross-referenced by position against an OpenStreetMap building/address point (way 135103716) for the name and street address; not a hand trace or plan estimate. '.",
+        "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8711033 (6,097 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 194 Assessor lots share this outline (the map lots 8711028 and 8711033 and 192 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (DataSF Building Footprints (mblr SF8711028)); 97% of that outline lies inside the lot and it covered 98% of the lot.",
+        "notes": "",
+        "source_doc_urls": [
+          "https://www.stratasf.com/",
+          "https://socketsite.com/archives/2009/02/the_pluggedin_scoop_on_strata_at_mission_bay_and_its_en.html",
+          "https://www.openstreetmap.org/way/135103716"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.390419661,
+              37.772793816
+            ],
+            [
+              -122.390347659,
+              37.772040655
+            ],
+            [
+              -122.391171321,
+              37.771991038
+            ],
+            [
+              -122.391243331,
+              37.772744199
+            ],
+            [
+              -122.390419661,
+              37.772793816
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

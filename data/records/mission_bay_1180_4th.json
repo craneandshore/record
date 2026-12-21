@@ -1,0 +1,194 @@
+{
+  "record_id": "mission_bay_1180_4th",
+  "names": [
+    "1180 Fourth Street"
+  ],
+  "summary": "A 150-unit affordable apartment building at 1180 Fourth Street in Mission Bay South for low-income families, 50 of them formerly homeless, built for Mercy Housing California (the client Mithun names, and the organization that announced the completion in December 2014) and designed by Mithun (formerly WRT/Solomon E.T.C.), with Kennerly Architecture and Planning as associate design architect. DataSF's Assessor tax roll records the parcel's construction year as 2015, and Mercy Housing held its official opening celebration on May 6, 2015.",
+  "summary_sources": [
+    "src-datasf-assessor-8711501",
+    "src-mercyhousing-2015-05",
+    "src-mithun-1180"
+  ],
+  "milestones": [
+    {
+      "date": "2010-12-03",
+      "status": "planned",
+      "text": "SF Dept. of Building Inspection permit #201012036075 filed to erect a 6-story, 150-dwelling-unit building at 1190/1110 Fourth Street (block 8711, lot 014); the permit does not name 1180 Fourth Street, and linking it to this building is our inference (same block, 150 units, permit completed 2015-04-02)",
+      "sources": [
+        "src-datasf-permit-1180-4th"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2015-05-06",
+      "status": "complete",
+      "text": "Mercy Housing California holds the official opening celebration / dedication for 1180 Fourth Street, attended by the Mayor and District 6 Supervisor",
+      "sources": [
+        "src-mercyhousing-2015-05",
+        "src-sfgovtv-2015-05-06"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2015",
+      "status": "complete",
+      "text": "DataSF's Assessor tax roll records the building's construction year",
+      "sources": [
+        "src-datasf-assessor-8711501"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center, Geospatial Enterprise Operations Branch) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22 and 2026-09-29.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_102739.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102739.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Seen from across Mission Creek",
+      "appeal": 3,
+      "appeal_note": "The building's full facade above the creek-side trees and the old wharf edge."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_103047.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103047.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "The building's angular dark-clad corner and ground-floor frontage from the crosswalk; the street takes up the lower third."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_103127.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103127.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "The long street frontage with its stepped upper floors, cars parked along the curb."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-assessor-8711501",
+      "title": "Assessor Historical Secured Property Tax Rolls (block 8711, lot 501 -- 1180 4th St)",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-mercyhousing-2015-05",
+      "title": "Mercy Housing California Hosts Official Opening Celebration at 1180 Fourth Street, a new 150-unit Apartment Building for Low-income and Formerly Homeless Families in San Francisco's Mission Bay Neighborhood",
+      "publisher": "Mercy Housing",
+      "date": "2015-05",
+      "url": "http://web.archive.org/web/20250215164210/https://www.mercyhousing.org/2015/05/mercy-housing-california-hosts-official-opening-celebration-at-1180-fourth-street-a-new-150-unit-apartment-building-for-low-income-and-formerly-homeless-families-in-san-franciscos-mission-ba/",
+      "accessed": "2026-09-21",
+      "original_url": "https://www.mercyhousing.org/2015/05/mercy-housing-california-hosts-official-opening-celebration-at-1180-fourth-street-a-new-150-unit-apartment-building-for-low-income-and-formerly-homeless-families-in-san-franciscos-mission-ba/"
+    },
+    {
+      "id": "src-datasf-permit-1180-4th",
+      "title": "Building Permits: permit #201012036075 (1190/1110 4th St, block 8711 lot 014), filed 2010-12-03, \"erect 6 stories of 150 dwelling unit\"",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201012036075",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-registry-2014-12",
+      "title": "Mercy Housing Completes 1180 Fourth Street Affordable Housing Designed by Mithun|Solomon and Kennerly Architecture in San Francisco",
+      "publisher": "The Registry",
+      "date": "2014-12",
+      "url": "https://news.theregistrysf.com/mercy-housing-completes-1180-fourth-street-affordable-housing-designed-mithunsolomon-kennerly-architecture-san-francisco/",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-mithun-1180",
+      "title": "1180 Fourth Street",
+      "publisher": "Mithun (architect, own material)",
+      "url": "https://mithun.com/project/1180-fourth-street/",
+      "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-sfgovtv-2015-05-06",
+      "title": "Mayor and Supervisor Jane Kim Join Mercy Housing to Celebrate Opening of 1180 4th Street (video clip)",
+      "publisher": "SFGovTV",
+      "date": "2015-05-06",
+      "url": "http://sanfrancisco.granicus.com/TranscriptViewer.php?view_id=18&clip_id=22700",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "open_questions": [
+    "The Registry's own December 2014 headline says construction was already complete by then, ahead of the May 2015 public opening/dedication; no source found pins down an exact construction-completion (certificate of occupancy) date distinct from the dedication event.",
+    "No source found for the total development cost, as of 2026-09-21.",
+    "Mercy Housing's May 2015 press page is no longer reachable and could not be checked in September 2026; the May 6 date and the attendees (the Mayor and the District 6 Supervisor) are not re-verified (an Internet Archive snapshot of the page exists but has not been checked). 'Very-low-income' was removed from the summary because no source read states it; Mithun says 'low-income'.",
+    "Mithun gives completion 2014 while DBI's permit 201012036075 shows completed 2015-04-02 and the Assessor year built is 2015; the record uses 2015 for the completion year.",
+    "Unit count: Mithun and the building permit give 150 units, while the Assessor roll for parcel 8711501 (2023 to 2025) shows 160; no source read explains the difference.",
+    "Developer: Mithun names Mercy Housing California as its client and The Registry (December 11, 2014) says Mercy Housing California announced the completion; no source read uses the word developer or names the entity that held the building permit."
+  ],
+  "last_verified": "2026-09-21"
+}

@@ -1,0 +1,452 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "potrero_the_stack",
+  "slug": "the-stack-unit-3-smokestack",
+  "name": "The Stack (Unit 3 smokestack)",
+  "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+  "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json",
+  "names": [
+   "The Stack",
+   "Boiler Stack",
+   "Unit 3 Boiler Stack"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "potrero",
+   "name": "Potrero Power Station",
+   "short": "Potrero Station",
+   "url": "https://craneandshore.org/sites/potrero/"
+  },
+  "status": "existing",
+  "status_label": "Existing",
+  "use": "entertainment",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A 300-foot concrete boiler exhaust stack next to the Unit 3 Power Block (the 2018 Draft EIR dates both to 1965; press reports give 1962 for the power plant); explicitly retained as an existing structure under the Design for Development, and proposed by the developer (May 2025) as a temporary art gallery within the interim Prequel Park.",
+  "summary_sources": [
+   "src-deir-vol1-stack",
+   "src-d4d-final-6.2.1",
+   "src-chronicle-2025-05",
+   "src-sfyimby-2025-10-24"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "APPROXIMATE -- Figure 6.2.3 marks this with a single point symbol and the label 'STACK / EXISTING STRUCTURE (~300')', not a footprint outline, but this polygon has been rebuilt 2026-09-16 (second revision) to trace the structure's actual visible footprint in satellite imagery (an earlier version read it as a fallen or lowered stack, which no source reports: the D4D, the 2018 Draft EIR and the Chronicle of May 22, 2025 all describe a standing ~300-ft Stack retained by the plan, so the polygon may instead trace the imaged lean of the standing Stack rather than its base; unconfirmed; details are in this shape's mapping log) rather than a diagram-derived placeholder. Treat as accurate to roughly 5-10m -- limited mainly by how precisely the lon/lat grid overlay could be read against the image, not by diagram-transform error. the active lots under this drawing are DataSF's active lot 4175028 (21,885 m2, 1241 Delaware St, PPS-MU zoning, recorded 2022-08-30) (253 m2 of it) and two thin roadside strips, 4232016 (614 m2, 71 m2 inside) and 4232015 (972 m2, 37 m2 inside), which are not the stack's own lots. DataSF also lists the retired lot 4232006 (38,592 m2) under it, and retired lots are not used. No active lot is the stack's own, so the drawing is kept.",
+    "digitized_from": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
+    "why_no_real_parcel": "This is an existing structure without its own subdivided Assessor parcel -- it sits within the larger, largely unaddressed former power-station site. DataSF Parcels (checked 2026-09-29) shows this polygon straddling active lots 4175028 (1241 Delaware St), 4232016 and 4232015; the 2018 Draft EIR lists the Power Station sub-area as Assessor's Block 4175 Lots 002/017 and Block 4232 Lots 001/006.",
+    "regulatory_context": "The historic ~300 ft tall smokestack from the power station's Unit 3 generating block, called out on the D4D's own Figure 6.2.3 as 'EXISTING STRUCTURE (~300')' the plan retains (Standard 6.2.1 sets its height limit at its existing height) -- a literal, physical landmark left standing amid the redevelopment, marked on Figure 6.2.3 in the open space just south of Block 9's outlined footprint, not inside it (see the Potrero Power Station Block 9 record for that block; D4D section 4.21 treats the land around the Stack as Stack Plaza, 'the signature public space of the Power Station'), at the site's waterfront edge. The Block 9 Building Configurations inset on the same figure shows two alternate massing options labeled 'WITH UNIT 3' and 'WITHOUT UNIT 3' -- meaning the adjacent Unit 3 power block building (distinct from the Stack itself) may or may not be retained; the diagram does not draw Unit 3's own footprint distinctly enough to trace separately, so it is not mapped here as its own feature."
+   }
+  },
+  "centroid": {
+   "lon": -122.381898,
+   "lat": 37.755918
+  },
+  "facts": [
+   {
+    "key": "height_ft",
+    "value": "300 ft (Draft EIR and Design for Development)",
+    "sources": [
+     "src-deir-vol1-stack",
+     "src-d4d-final-fig623",
+     "src-d4d-final-6.2.1"
+    ]
+   },
+   {
+    "key": "construction_date",
+    "value": "Sources differ (1965 in the 2018 Draft EIR; press gives 1962 for the power plant)",
+    "sources": [
+     "src-deir-vol1-stack",
+     "src-chronicle-2025-05",
+     "src-sfyimby-2025-10-24",
+     "src-d4d-final-history"
+    ]
+   },
+   {
+    "key": "material",
+    "value": "concrete",
+    "sources": [
+     "src-deir-vol1-stack"
+    ]
+   },
+   {
+    "key": "historic_status",
+    "value": "Contributor to the Third Street Industrial District; not individually significant (2018 DEIR)",
+    "sources": [
+     "src-deir-vol1-stack"
+    ]
+   },
+   {
+    "key": "status_under_d4d",
+    "value": "Retained as an 'Existing Structure'; its height limit is fixed at its existing height",
+    "sources": [
+     "src-d4d-final-6.2.1"
+    ]
+   },
+   {
+    "key": "planned_interim_use",
+    "value": "Proposed temporary art gallery in Prequel Park (developer, May 2025); ICA SF lists 'Opening Fall 2027' (expected)",
+    "sources": [
+     "src-chronicle-2025-05",
+     "src-ica-2025-10-28",
+     "src-ica-stack"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "1965",
+    "date_label": "~1965",
+    "status": null,
+    "status_label": null,
+    "text": "Unit 3 Power Block and the Boiler Stack dated 1965 in the 2018 Draft EIR ('both constructed in 1965'), which extended the Third Street Industrial District's period of significance to 1965 and added both as contributing resources; the DEIR's project description gives 'ca. 1965', and press reports give 1962 for the power plant (see open questions)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-deir-vol1-stack",
+      "title": "Draft Environmental Impact Report, Potrero Power Station Mixed-Use Development Project, Volume 1 (Case No. 2017-011878ENV) -- Project Description (Chapter 2) and Historic Architectural Resources (Section 4.D), Table 4.D-1",
+      "publisher": "SF Planning Department",
+      "date": "2018-10",
+      "url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     },
+     {
+      "id": "src-chronicle-2025-05",
+      "title": "Exclusive: S.F. developer to build waterfront park with gardens, amphitheater in emerging neighborhood",
+      "publisher": "San Francisco Chronicle (Laura Waxmann)",
+      "date": "2025-05-22",
+      "url": "https://www.sfchronicle.com/realestate/article/power-station-park-sf-20339020.php",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-sfyimby-2025-10-24",
+      "title": "Sophie Maxwell Affordable Housing Opens in Potrero Power Station, San Francisco (Andrew Nelson)",
+      "publisher": "SF YIMBY",
+      "date": "2025-10-24",
+      "url": "https://sfyimby.com/2025/10/sophie-maxwell-affordable-housing-opens-in-potrero-power-station-san-francisco.html",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "SF Planning Department, 2018-10; San Francisco Chronicle (Laura Waxmann), 2025-05-22; SF YIMBY, 2025-10-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_the_stack",
+     "slug": "the-stack-unit-3-smokestack",
+     "name": "The Stack (Unit 3 smokestack)",
+     "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+     "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "1965",
+    "date_label": "~1965",
+    "status": "existing",
+    "status_label": "Existing",
+    "text": "The Boiler Stack and the adjoining Unit 3 Power Block (dated 1965 in the 2018 Draft EIR; press reports give 1962 for the power plant) are covered by the final Design for Development (Feb 26, 2020) as existing structures: Standard 6.2.1, 'Height of Existing Structures', sets the Stack's height limit at its existing height and provides that a collapsed or irreparably damaged Stack is not replaced by a new structure of that height",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-deir-vol1-stack",
+      "title": "Draft Environmental Impact Report, Potrero Power Station Mixed-Use Development Project, Volume 1 (Case No. 2017-011878ENV) -- Project Description (Chapter 2) and Historic Architectural Resources (Section 4.D), Table 4.D-1",
+      "publisher": "SF Planning Department",
+      "date": "2018-10",
+      "url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     },
+     {
+      "id": "src-d4d-final-6.2.1",
+      "title": "Potrero Power Station Design for Development, final (February 26, 2020), Standard 6.2.1: Height of Existing Structures",
+      "publisher": "SF Planning",
+      "date": "2020-02-26",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning Department, 2018-10; SF Planning, 2020-02-26",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "potrero_the_stack",
+     "slug": "the-stack-unit-3-smokestack",
+     "name": "The Stack (Unit 3 smokestack)",
+     "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+     "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-02-26",
+    "date_label": "Feb 26, 2020",
+    "status": null,
+    "status_label": null,
+    "text": "Final Design for Development sets the Stack's height limit at its existing height, and provides that if the Stack collapses or is damaged beyond repair, the 300-ft height limit will not apply to a replacement and the land will instead be used as open space",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-d4d-final-6.2.1",
+      "title": "Potrero Power Station Design for Development, final (February 26, 2020), Standard 6.2.1: Height of Existing Structures",
+      "publisher": "SF Planning",
+      "date": "2020-02-26",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning, 2020-02-26",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_the_stack",
+     "slug": "the-stack-unit-3-smokestack",
+     "name": "The Stack (Unit 3 smokestack)",
+     "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+     "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2025-05-22",
+    "date_label": "May 22, 2025",
+    "status": null,
+    "status_label": null,
+    "text": "Developer announces plans, with Heatherwick Studio, to open the Stack as a temporary art gallery as part of Prequel Park; the Chronicle reports the park, if approved, could open by the first quarter of 2027",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-chronicle-2025-05",
+      "title": "Exclusive: S.F. developer to build waterfront park with gardens, amphitheater in emerging neighborhood",
+      "publisher": "San Francisco Chronicle (Laura Waxmann)",
+      "date": "2025-05-22",
+      "url": "https://www.sfchronicle.com/realestate/article/power-station-park-sf-20339020.php",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "San Francisco Chronicle (Laura Waxmann), 2025-05-22",
+    "origin": "record",
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "potrero_the_stack",
+     "slug": "the-stack-unit-3-smokestack",
+     "name": "The Stack (Unit 3 smokestack)",
+     "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+     "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/potrero_stack_deir_2018.jpg",
+    "kind": "before",
+    "taken": "2018",
+    "credit": "Draft EIR, Potrero Power Station Mixed-Use Development Project (Case No. 2017-011878ENV), existing-conditions figure of the Unit 3 Power Block and Boiler Stack",
+    "license": "public-record",
+    "source_url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+    "license_evidence": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+    "license_note": "CEQA (Cal. Pub. Res. Code Sec. 21000 et seq.) requires a Draft EIR to be made publicly available by the lead agency as part of the statutory environmental review process; this figure is a page of that public document, hosted at SF Planning's own environmental-review site. Read 2026-09-18.",
+    "appeal": 3,
+    "appeal_note": "Single clear photo of the boiler stack and adjoining structure under grey skies -- informative but a plain industrial composition.",
+    "url": "https://craneandshore.org/assets/img/potrero_stack_deir_2018.jpg"
+   },
+   {
+    "path": "data/manual/images/potrero/wikimedia_the_stack_unit3_2020.jpg",
+    "kind": "now",
+    "taken": "2020-02-17",
+    "credit": "Pi.1415926535, \"Old siding and Unit 3 at Potrero Generating Station, February 2020\", via Wikimedia Commons; CC BY-SA 3.0; downscaled to 1280 px (a Wikimedia thumbnail derivative)",
+    "license": "cc-by-sa",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Old_siding_and_Unit_3_at_Potrero_Generating_Station,_February_2020.JPG",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Old_siding_and_Unit_3_at_Potrero_Generating_Station,_February_2020.JPG",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC BY-SA 3.0, credited 'Own work' by Pi.1415926535. Read 2026-09-19.",
+    "appeal": 3,
+    "appeal_note": "Clear, well-lit street-level view of the full Stack and the adjoining Unit 3 structure behind a chain-link fence; the record's first standalone photograph, rather than one panel of a compressed DEIR figure page.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_the_stack_unit3_2020.jpg"
+   },
+   {
+    "path": "data/manual/images/potrero/d4d_p23_land_use_framework.jpg",
+    "kind": "document",
+    "scope": "site",
+    "taken": "2020-02-26",
+    "credit": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 1.6.1: Land Use Framework, p.23 (SF Planning; the D4D names no individual author)",
+    "license": "public-record",
+    "source_url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "license_evidence": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "license_note": "An adopted SF Planning Commission planning document (the Potrero Power Station Design for Development, final, February 26, 2020); an adopted D4D is a public-record planning document. Read 2026-09-22.",
+    "caption": "Figure 1.6.1: Land Use Framework, Potrero Power Station Design for Development, final (February 26, 2020), p.23",
+    "source_crop": "python3 src/extract_pdf_figure.py https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf 25 data/manual/images/potrero/d4d_p23_land_use_framework.jpg --rect 0.354,0.245,1.0,0.817 --dpi 300",
+    "focus": [
+     0.05,
+     0.0,
+     0.75,
+     0.6
+    ],
+    "appeal": 5,
+    "appeal_note": "A labeled 3D aerial illustration of the whole 21-acre site's land-use framework -- blocks, streets and open space in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
+    "figure": "illustrative",
+    "url": "https://craneandshore.org/assets/img/d4d_p23_land_use_framework.jpg"
+   }
+  ],
+  "open_questions": [
+   "The Stack's construction date differs between sources. The 2018 Draft EIR gives 1965 (Table 4.D-1, source line 'San Francisco Planning Department HRER, 2018', lists the Boiler Stack as 1965; section 4.D: 'both constructed in 1965'; project description, section 2.D.4: 'Boiler Stack (ca. 1965)'). The Chronicle (May 22, 2025) says 'a remnant of the retired power plant built in 1962' and SF YIMBY (Oct 24, 2025) says 'the retired 1962-built power plant'; neither gives the Stack's own year. The final Design for Development says PG&E added Unit 3 'in the 1960s' and captions a '1964 photo of Unit 3 and the Stack'. The DEIR says the Third Street Industrial District was documented in 2008 with a period of significance ending in 1958, and that the 2018 historic resource evaluation extended it to 1965, adding the Stack and Unit 3. This dossier gives the DEIR's date as the DEIR's and does not choose between the sources.",
+   "ICA SF's press release (Oct 28, 2025) says it will launch a public art initiative at 'The Stack at Prequel Park' in 2027, turning the Stack into 'a vertical gallery', and its exhibition page says 'Opening Fall 2027'. The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025 and that the developer hopes to open the park in the first quarter of 2027 (page 2) or the third quarter of 2027 (page 4). No source says whether that authorization covers opening the Stack itself to visitors. The DataSF building-permit applications for Prequel Park (202512051053, 202512051066, 202512081182) were all 'filed' with no issued date in the data read on 2026-10-12, and none of their descriptions mentions the Stack.",
+   "Structural condition: the 2018 Draft EIR (Mitigation Measure M-CR-5e) says a preservation plan 'shall include stabilization of the Boiler Stack prior to construction' only 'If deemed necessary upon further condition assessment of the resource'; no condition assessment was found. Ownership: the DEIR describes the Power Station sub-area as 'currently owned by the project sponsor' but does not say which lot holds the Stack, and no source read says who owns the Stack's parcel today. Landmark status: the DEIR says the Stack is a contributor to the Third Street Industrial District and 'is not considered to be individually significant'; no source read shows an individual landmark designation."
+  ],
+  "sources": [
+   {
+    "id": "src-deir-vol1-stack",
+    "title": "Draft Environmental Impact Report, Potrero Power Station Mixed-Use Development Project, Volume 1 (Case No. 2017-011878ENV) -- Project Description (Chapter 2) and Historic Architectural Resources (Section 4.D), Table 4.D-1",
+    "publisher": "SF Planning Department",
+    "date": "2018-10",
+    "url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-d4d-final-6.2.1",
+    "title": "Potrero Power Station Design for Development, final (February 26, 2020), Standard 6.2.1: Height of Existing Structures",
+    "publisher": "SF Planning",
+    "date": "2020-02-26",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-d4d-final-fig623",
+    "title": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 6.2.3 Building Height Plan",
+    "publisher": "SF Planning",
+    "date": "2020-02-26",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-chronicle-2025-05",
+    "title": "Exclusive: S.F. developer to build waterfront park with gardens, amphitheater in emerging neighborhood",
+    "publisher": "San Francisco Chronicle (Laura Waxmann)",
+    "date": "2025-05-22",
+    "url": "https://www.sfchronicle.com/realestate/article/power-station-park-sf-20339020.php",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-d4d-fig161",
+    "title": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 1.6.1: Land Use Framework, p.23",
+    "publisher": "SF Planning",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "accessed": "2026-09-22",
+    "date": "2020-02-26",
+    "overview": true
+   },
+   {
+    "id": "src-sfyimby-2025-10-24",
+    "title": "Sophie Maxwell Affordable Housing Opens in Potrero Power Station, San Francisco (Andrew Nelson)",
+    "publisher": "SF YIMBY",
+    "date": "2025-10-24",
+    "url": "https://sfyimby.com/2025/10/sophie-maxwell-affordable-housing-opens-in-potrero-power-station-san-francisco.html",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-d4d-final-history",
+    "title": "Potrero Power Station Design for Development, final (February 26, 2020), Section 1.3 site history, p.14 (text and Figure 1.3.1 captions)",
+    "publisher": "SF Planning",
+    "date": "2020-02-26",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-ica-2025-10-28",
+    "title": "Institute of Contemporary Art San Francisco Announces Nomadic Model to Activate Sites Across the City (press release)",
+    "publisher": "Institute of Contemporary Art San Francisco",
+    "date": "2025-10-28",
+    "url": "https://www.icasf.org/press/nomadic",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-ica-stack",
+    "title": "The Stack at Power Station (exhibition page: 'Opening Fall 2027')",
+    "publisher": "Institute of Contemporary Art San Francisco",
+    "url": "https://www.icasf.org/exhibitions/97-the-stack-at-power-station",
+    "accessed": "2026-10-12"
+   }
+  ],
+  "notes": "Traced from Figure 6.2.3 of the final D4D (Feb 26, 2020), which marks the Stack with a point symbol, not a footprint; the polygon was rebuilt 2026-09-16 to follow a feature seen in satellite imagery, so it is not a surveyed footprint -- see the accuracy note. Status 'existing': the D4D, the 2018 Draft EIR and the Chronicle (May 2025) describe a standing, retained Stack. Use 'entertainment': Table 3.1.1 permits only Retail Sales/Services and Entertainment, Arts and Recreation uses on The Stack.",
+  "has_record_file": true,
+  "last_verified": "2026-09-20",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.382,
+      37.75606
+     ],
+     [
+      -122.38191,
+      37.75609
+     ],
+     [
+      -122.38175,
+      37.7557
+     ],
+     [
+      -122.38183,
+      37.75568
+     ],
+     [
+      -122.382,
+      37.75606
+     ]
+    ]
+   ]
+  }
+ }
+}

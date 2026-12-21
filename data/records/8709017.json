@@ -1,0 +1,444 @@
+{
+  "record_id": "8709017",
+  "names": [
+    "1450 Owens Street",
+    "Alexandria Center for Science and Technology – 1450 Owens"
+  ],
+  "summary": "1450 Owens Street is a 7-story laboratory/office building (133,000 sq ft of laboratory, 49,999 sq ft of office and 2,600 sq ft of ground-floor retail, per SF YIMBY in February 2023; sources give different total areas, see open questions) at the Alexandria Center for Science and Technology's Mission Bay Megacampus, developed by Alexandria Real Estate Equities. Sources conflict on when it came online (see open questions); in March 2026 Gladstone Institutes announced a long-term lease of more than 105,000 sq ft as its anchor tenant, with about 20 labs opening there in early 2027. DBI permit records show a permit to build out offices and R&D labs on levels 1 and 5-7 was issued on July 14, 2026, and a further alterations permit amending it was filed on September 17, 2026 (permit events, not an opening).",
+  "summary_sources": [
+    "src-sfyimby-2023",
+    "src-gladstone-2026",
+    "src-bisnow-2026",
+    "src-datasf-permit-202512232555",
+    "src-datasf-permit-202608317416"
+  ],
+  "milestones": [
+    {
+      "date": "2021-08-31",
+      "text": "New building permits issued for the 7-story lab/office building (August 2021, per San Francisco YIMBY; DBI's record for permit 202012281760 gives an issued date of 2021-08-31); construction estimated at ~$70 million by YIMBY (the permit states $68,000,000). The sources date the permit, not the start of construction.",
+      "sources": [
+        "src-sfyimby-2023",
+        "src-datasf-permit-202012281760"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2023-02",
+      "status": "under_construction",
+      "text": "Construction had topped out on the seven-story structure by February 9, 2023, the date San Francisco YIMBY published its report; the article does not give the topping-out date, which could be earlier.",
+      "sources": [
+        "src-sfyimby-2023"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2026-03-25",
+      "text": "Gladstone Institutes announced it had secured 105,000+ sq ft of laboratory space in the building (about 20 labs for its data science and genomic immunology institutes), with move-in expected in early 2027; Alexandria's executive chairman called Gladstone the anchor tenant.",
+      "sources": [
+        "src-gladstone-2026",
+        "src-bisnow-2026"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2025-05-19",
+      "text": "DBI new-construction permit 202012281760 (7-story warm shell and core) reached 'complete' status.",
+      "sources": [
+        "src-watch-dbi-building-permits-4"
+      ],
+      "status": "complete",
+      "expected": false
+    },
+    {
+      "date": "2022-07-28",
+      "text": "First construction document issued under permit 202012281760.",
+      "sources": [
+        "src-watch-dbi-building-permits-4"
+      ],
+      "expected": false
+    }
+  ],
+  "costs": [
+    {
+      "amount_usd": 68000000,
+      "what": "Permit-stated construction cost for the 7-story warm shell and core (permit 202012281760)",
+      "kind": "permit_valuation",
+      "sources": [
+        "src-watch-dbi-building-permits-4"
+      ],
+      "date": "2021-08"
+    }
+  ],
+  "facts": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260923_104042.jpg",
+      "kind": "now",
+      "taken": "2026-09-23",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_104042.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "appeal": 3,
+      "appeal_note": "The building's glass exterior with work vehicles at its base, seen across a vacant dirt lot that fills the lower half of the frame."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-datasf-permit-202012281760",
+      "title": "Building Permits: permit 202012281760 (1450 Owens St, 7-story warm shell and core), filed 2020-12-28, approved 2021-06-30, issued 2021-08-31, completed 2025-05-19",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202012281760",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-cpe-2026",
+      "title": "Alexandria Lands Life Science Tenant in San Francisco",
+      "publisher": "Commercial Property Executive / Commercial Search",
+      "url": "https://www.commercialsearch.com/news/alexandria-lands-life-science-tenant-in-san-francisco/",
+      "date": "2026-03",
+      "accessed": "2026-10-06"
+    },
+    {
+      "id": "src-gladstone-2026",
+      "title": "Gladstone Expands Research Footprint With 105,000 Square Feet of New Laboratory Space",
+      "publisher": "Gladstone Institutes",
+      "url": "https://gladstone.org/news/gladstone-expands-research-footprint-105000-square-feet-new-laboratory-space",
+      "accessed": "2026-10-06",
+      "date": "2026-03-25"
+    },
+    {
+      "id": "src-bisnow-2026",
+      "title": "Gladstone Institutes Leases Additional 105K SF In Mission Bay",
+      "publisher": "Bisnow",
+      "url": "https://www.bisnow.com/san-francisco/news/life-sciences/gladstone-institutes-leases-105k-sf-mission-bay-133827",
+      "accessed": "2026-09-21",
+      "date": "2026-03-25"
+    },
+    {
+      "id": "src-sfyimby-2023",
+      "title": "Construction Tops Out for 1450 Owens Street in Mission Bay, San Francisco",
+      "publisher": "San Francisco YIMBY",
+      "url": "https://sfyimby.com/2023/02/construction-tops-out-for-1450-owens-street-in-mission-bay-san-francisco.html",
+      "date": "2023-02",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "Permit 202405303298 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202405303298",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-2",
+      "title": "Permit 202209061935 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202209061935",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-3",
+      "title": "Permit 202411014254 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202411014254",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-4",
+      "title": "Permit 202012281760 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202012281760",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-5",
+      "title": "Permit 202407166568 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202407166568",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-6",
+      "title": "Permit 202112063791 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202112063791",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-7",
+      "title": "Permit 202304196000 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202304196000",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-8",
+      "title": "Permit 202112214798 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202112214798",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-9",
+      "title": "Permit 202512232555 (issued) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202512232555",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-10",
+      "title": "Permit 202107194655 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202107194655",
+      "accessed": "2026-09-24"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-watch-dbi-building-permits-11",
+      "title": "Permit 202306018964 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202306018964",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-12",
+      "title": "Permit 202403087397 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202403087397",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-13",
+      "title": "Permit 202608317416 (filed) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202608317416",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-watch-dbi-building-permits-14",
+      "title": "Permit 201805290412 (complete) -- 1450 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201805290412",
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "src-datasf-permit-202512232555",
+      "title": "Building Permits: permit 202512232555 (1450 Owens St, interior build-out of offices and R&D laboratories, levels 1 and 5-7), filed 2026-01-05, issued 2026-07-14",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512232555",
+      "date": "2026-07-16",
+      "accessed": "2026-10-13"
+    },
+    {
+      "id": "src-datasf-permit-202608317416",
+      "title": "Building Permits: permit 202608317416 (1450 Owens St, alterations amending permit 202512232555), filed 2026-09-17",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202608317416",
+      "date": "2026-09-19",
+      "accessed": "2026-10-13"
+    }
+  ],
+  "open_questions": [
+    "Total building area is not settled: Bisnow (2026-03-25) calls it a \"208K SF facility\" (and separately mentions 110K SF of above-ground parking); the DBI new-construction permit 202012281760 describes \"a 7-story, type 1-a, warm shell and core for approximately 192,000 gross square feet\"; SF YIMBY (February 2023) lists 133,000 sq ft of laboratory, 49,999 sq ft of office and 2,600 sq ft of retail, which add to 185,599 sq ft. Commercial Property Executive (2026-03-27) is the source this record had used for \"~215,000 sq ft\"; its page refused access on 2026-10-12, so that figure is not shown.",
+    "Exact topping-out date is not sourced; only that it had occurred by the San Francisco YIMBY article's February 2023 publication.",
+    "When the building came online is in conflict: this record had taken 2024 from Commercial Property Executive's March 2026 coverage, which could not be read on 2026-10-12 (access blocked), so that year is not verified; Bisnow (2026-03-25) says the property \"is expected to come online in 2027\"; DBI new-construction permit 202012281760 (7-story warm shell and core) has status 'complete' with a completed date of 2025-05-19 (DataSF i98e-djp9), which records the permit's closure, not an opening or occupancy date. No month or day is sourced, and no source read states that the building came online in 2024.",
+    "Corrected 2026-10-06 (accuracy audit, October 2026): the summary dated Gladstone's anchor lease to 2024, a year this record had taken as the building's online year. Gladstone announced the lease on March 25, 2026 (labs opening early 2027) and Commercial Property Executive reported it on March 27, 2026; the summary now says so. A September 29, 2026 entry in the beta change log had reported this fixed, but the summary had not changed."
+  ],
+  "last_verified": "2026-09-26",
+  "permits": [
+    {
+      "permit_number": "202405303298",
+      "permit_type": "otc alterations permit",
+      "description": "Over-the-counter alterations permit (202405303298) for new irrigation and a foundation for a public artwork installation, filed May 2024 and issued August 6, 2024, reached 'complete' status.",
+      "completed_date": "2025-01-10",
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ]
+    },
+    {
+      "permit_number": "202411014254",
+      "permit_type": "additions alterations or repairs",
+      "description": "Permit for installation of a Notifier NFS2-3030 addressable voice fire alarm system in the building's core areas (as-built drawings for the high-rise lab and office construction) reached completed status; filed November 14, 2024 and issued November 20, 2024.",
+      "completed_date": "2025-02-27",
+      "sources": [
+        "src-watch-dbi-building-permits-3"
+      ]
+    },
+    {
+      "permit_number": "202407166568",
+      "permit_type": "additions alterations or repairs",
+      "description": "Permit 202407166568 for a 40.2 kW rooftop photovoltaic system completed (filed July 2024, issued September 2024).",
+      "completed_date": "2025-02-28",
+      "valuation": 200000,
+      "sources": [
+        "src-watch-dbi-building-permits-5"
+      ]
+    },
+    {
+      "permit_number": "202304196000",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit 202304196000 for main lobby improvements at the main entrance marked complete (issued June 22, 2023).",
+      "completed_date": "2025-05-19",
+      "valuation": 800000,
+      "sources": [
+        "src-watch-dbi-building-permits-7"
+      ]
+    },
+    {
+      "permit_number": "202512232555",
+      "permit_type": "additions alterations or repairs",
+      "description": "Building permit issued for interior tenant improvement to build out offices, R&D laboratories and support spaces on levels 1 and 5-7 of the existing 7-story core and shell building (filed January 2026, approved July 10, 2026).",
+      "issued_date": "2026-07-14",
+      "sources": [
+        "src-watch-dbi-building-permits-9"
+      ],
+      "valuation": 26400000
+    },
+    {
+      "permit_number": "202608317416",
+      "permit_type": "additions alterations or repairs",
+      "description": "Alterations permit 202608317416 filed for deferred mech and bulletin 1 wall location and ceiling updates for office and support space at levels 1 and 5-7.",
+      "filed_date": "2026-09-17",
+      "valuation": 1.0,
+      "sources": [
+        "src-watch-dbi-building-permits-13"
+      ]
+    },
+    {
+      "permit_number": "201805290412",
+      "permit_type": "otc alterations permit",
+      "description": "restripe (e) parking lot to add ada accessibile parking spot",
+      "filed_date": "2018-05-29",
+      "issued_date": "2018-06-18",
+      "completed_date": "2018-08-20",
+      "valuation": 25000.0,
+      "sources": [
+        "src-watch-dbi-building-permits-14"
+      ]
+    },
+    {
+      "permit_number": "202209061935",
+      "permit_type": "otc alterations permit",
+      "description": "Fire sprinkler water service permit (202209061935, filed September 2022 and issued September 13, 2022) reached complete status.",
+      "filed_date": "2022-09-06",
+      "issued_date": "2022-09-13",
+      "completed_date": "2024-01-30",
+      "sources": [
+        "src-watch-dbi-building-permits-2"
+      ],
+      "valuation": 30000
+    },
+    {
+      "permit_number": "202112063791",
+      "permit_type": "otc alterations permit",
+      "description": "OTC alterations permit (202112063791) issued for a test section of planned stone column ground improvements at the site.",
+      "filed_date": "2021-12-06",
+      "issued_date": "2022-01-26",
+      "completed_date": "2024-05-04",
+      "sources": [
+        "src-watch-dbi-building-permits-6"
+      ],
+      "valuation": 110000
+    },
+    {
+      "permit_number": "202112214798",
+      "permit_type": "otc alterations permit",
+      "description": "Over-the-counter alterations permit issued for a pile load test program for augered cast-in-place piles supporting the planned 7-story shell-and-core office/lab building (filed 2021-12-21).",
+      "filed_date": "2021-12-21",
+      "issued_date": "2022-01-26",
+      "completed_date": "2023-07-13",
+      "sources": [
+        "src-watch-dbi-building-permits-8"
+      ],
+      "valuation": 120000
+    },
+    {
+      "permit_number": "202107194655",
+      "permit_type": "grade or quarry or fill or excavate",
+      "description": "Grading permit (202107194655) issued for site grading in support of the planned 7-story shell & core lab/office high rise; filed July 19, 2021; Grading/excavation permit 202107194655 recorded as complete.",
+      "filed_date": "2021-07-19",
+      "issued_date": "2021-10-21",
+      "completed_date": "2024-03-14",
+      "sources": [
+        "src-watch-dbi-building-permits-10"
+      ]
+    },
+    {
+      "permit_number": "202306018964",
+      "permit_type": "otc alterations permit",
+      "description": "Alterations permit 202306018964 filed and issued on 2023-06-01 for 31 evacuation plan maps covering floors 1-7 and the penthouse, for fire review only; Over-the-counter alterations permit 202306018964 (evacuation plan maps) recorded as complete.",
+      "filed_date": "2023-06-01",
+      "issued_date": "2023-06-01",
+      "completed_date": "2024-06-26",
+      "sources": [
+        "src-watch-dbi-building-permits-11"
+      ]
+    },
+    {
+      "permit_number": "202403087397",
+      "permit_type": "additions alterations or repairs",
+      "description": "Alterations permit 202403087397 issued for revisions to incorporate final scp changes required by landscape & public art coordination.",
+      "filed_date": "2024-03-15",
+      "issued_date": "2024-04-10",
+      "completed_date": "2024-05-30",
+      "sources": [
+        "src-watch-dbi-building-permits-12"
+      ]
+    }
+  ]
+}

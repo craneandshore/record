@@ -1,0 +1,1290 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8719C001",
+  "slug": "verde",
+  "name": "Verde",
+  "permalink": "https://craneandshore.org/parcels/verde/",
+  "api": "https://craneandshore.org/api/v1/records/verde.json",
+  "names": [
+   "Verde",
+   "Mission Rock Parcel F",
+   "Building F"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-rock",
+   "name": "Mission Rock",
+   "short": "Mission Rock",
+   "url": "https://craneandshore.org/sites/mission-rock/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "1070 Bridgeview Way",
+  "address_sources": [
+   {
+    "id": "src-sfyimby-2024-04",
+    "title": "Mission Rock opens waterfront park, starts leasing for Verde, San Francisco",
+    "publisher": "SF YIMBY",
+    "url": "https://sfyimby.com/2024/04/mision-rock-opens-waterfront-park-starts-leasing-for-verde-san-francisco.html"
+   },
+   {
+    "id": "src-cpe-2026-07",
+    "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
+    "publisher": "Commercial Property Executive",
+    "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/"
+   }
+  ],
+  "summary": "Studio Gang's 23-story, 254-unit rental tower at 1070 Bridgeview Way, the fourth and last Phase 1 building. Construction started March 2022, leasing began April 2024, residents moved in from June 2024 and the ribbon was cut September 3, 2024; 59 of its units are below market rate after a 2024 re-mix toward 90% AMI. Chipotle's own location page for 365 Toni Stone Xing, Unit C gives an opening date of September 23, 2026 (a date stated by the business, on a page captured the next day).",
+  "summary_sources": [
+   "src-port-2023-10",
+   "src-sfyimby-2024-04",
+   "src-sfyimby-2024-09-verde",
+   "src-port-2024-04",
+   "src-port-2025-03",
+   "src-chipotle-location"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8719C001",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.38864,
+   "lat": 37.775196
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "1070 Bridgeview Way",
+    "sources": [
+     "src-sfyimby-2024-04",
+     "src-cpe-2026-07"
+    ]
+   },
+   {
+    "key": "developer",
+    "value": "Mission Rock Partners (San Francisco Giants and Tishman Speyer), joined by Mitsui Fudosan America; Parcel F lease tenant: Mission Rock Parcel F Owner, L.L.C.",
+    "sources": [
+     "src-port-2024-04",
+     "src-sfexaminer-2024-09",
+     "src-mfa-2024-04"
+    ]
+   },
+   {
+    "key": "landowner",
+    "value": "Port of San Francisco; 75-year prepaid parcel lease (Commercial Property Executive says it runs to 2095)",
+    "sources": [
+     "src-port-2023-10",
+     "src-cpe-2026-07"
+    ]
+   },
+   {
+    "key": "architect",
+    "value": "Studio Gang (design); Quezada Architecture (associate architect)",
+    "sources": [
+     "src-sfyimby-2024-09-verde",
+     "src-cpe-2026-07"
+    ]
+   },
+   {
+    "key": "general_contractor",
+    "value": "Webcor Builders",
+    "sources": [
+     "src-sfyimby-2024-09-verde",
+     "src-sfyimby-2024-04"
+    ]
+   },
+   {
+    "key": "structural_engineer",
+    "value": "Magnusson Klemencic Associates",
+    "sources": [
+     "src-sfyimby-2024-04"
+    ]
+   },
+   {
+    "key": "civil_engineer",
+    "value": "BKF Engineers",
+    "sources": [
+     "src-sfyimby-2024-04"
+    ]
+   },
+   {
+    "key": "landscape_architect",
+    "value": "GLS",
+    "sources": [
+     "src-sfyimby-2024-09-verde"
+    ]
+   },
+   {
+    "key": "units",
+    "value": "254 (sources differ slightly on the bedroom mix)",
+    "sources": [
+     "src-sfyimby-2024-09-verde",
+     "src-port-2025-03"
+    ]
+   },
+   {
+    "key": "affordable_units",
+    "value": "59 BMR units (23%): 35 at 90% AMI and 24 at 120% AMI, as approved April 9, 2024",
+    "sources": [
+     "src-port-2024-04",
+     "src-port-2025-03"
+    ]
+   },
+   {
+    "key": "stories",
+    "value": "23",
+    "sources": [
+     "src-sfyimby-2024-09-verde"
+    ]
+   },
+   {
+    "key": "height_ft",
+    "value": "240",
+    "sources": [
+     "src-sfyimby-2024-09-verde",
+     "src-sfyimby-2022-03"
+    ]
+   },
+   {
+    "key": "gross_sqft",
+    "value": "Sources differ (287,000 to 330,000 sq ft)",
+    "sources": [
+     "src-port-2019-09",
+     "src-mfa-2024-04",
+     "src-sfyimby-2022-03",
+     "src-cpe-2026-07"
+    ]
+   },
+   {
+    "key": "office_sqft",
+    "value": "21,600 sq ft of offices plus co-working (SF YIMBY); 25,000 sq ft co-working and event space (developer)",
+    "sources": [
+     "src-sfyimby-2024-09-verde",
+     "src-mfa-2024-04"
+    ]
+   },
+   {
+    "key": "retail",
+    "value": "Eight ground-level retail spaces; Arsicault Bakery is the tenant named for the base of the building. Chipotle is listed in the open questions",
+    "sources": [
+     "src-sfyimby-2024-09-verde",
+     "src-mfa-2024-04"
+    ]
+   },
+   {
+    "key": "leed",
+    "value": "Targeting LEED Gold certification; whether it was certified is unconfirmed",
+    "sources": [
+     "src-studiogang-verde",
+     "src-mfa-2024-04",
+     "src-cpe-2026-07"
+    ]
+   },
+   {
+    "key": "bicycle_parking",
+    "value": "266 spaces",
+    "sources": [
+     "src-sfyimby-2024-09-verde"
+    ]
+   },
+   {
+    "key": "ground_lease_term",
+    "value": "75 years, fully prepaid at execution (Lease No. L-16706, October 6, 2020)",
+    "sources": [
+     "src-port-2023-10",
+     "src-port-2018-01"
+    ]
+   },
+   {
+    "key": "phase_history",
+    "value": "Originally a later-phase block; swapped into Phase 1 for Parcel K in the 2019 Phase Submittal",
+    "sources": [
+     "src-mrp-2019-07",
+     "src-port-2019-09"
+    ]
+   },
+   {
+    "key": "permitted_units",
+    "value": "258 residential units proposed on DBI site permit 201910073784 (as built described elsewhere as 254)",
+    "sources": [
+     "src-datasf-permit-201910073784",
+     "src-watch-dbi-building-permits"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 23700000,
+    "what": "Appraised value of the 75-year prepaid Parcel F lease (development rights payment)",
+    "date": "2019-09",
+    "approximate": false,
+    "sources": [
+     "src-port-2019-09"
+    ],
+    "kind": "land_or_lease",
+    "scope": "record"
+   },
+   {
+    "amount_usd": 75600000,
+    "what": "Minimum Mission Rock Jobs Housing Equivalency Fee subsidy planned for Parcel F from the Phase 1 office parcels to fund its BMR units: the Port's September 2019 appraisal table (Table 4) lists 75.6 ($ millions) for Parcel F when it was planned with 106 BMR units (it now has 59), and the Port's October 2023 memo says fees were paid or received but gives no figure; no source read gives the amount Parcel F actually received",
+    "date": "2019-09",
+    "approximate": true,
+    "sources": [
+     "src-port-2019-09"
+    ],
+    "kind": "fee_or_subsidy",
+    "scope": "record"
+   },
+   {
+    "amount_usd": 116200000,
+    "what": "Construction loan, Wells Fargo (reported only by Commercial Property Executive, July 2026; page unreadable on 2026-10-12, unconfirmed)",
+    "date": "2022",
+    "approximate": true,
+    "sources": [
+     "src-cpe-2026-07"
+    ],
+    "kind": "financing",
+    "scope": "record"
+   },
+   {
+    "amount_usd": 117800000,
+    "what": "Loan from Ares Management (reported only by Commercial Property Executive, July 2026; page unreadable on 2026-10-12, unconfirmed)",
+    "date": "2026-07",
+    "approximate": true,
+    "sources": [
+     "src-cpe-2026-07"
+    ],
+    "kind": "financing",
+    "scope": "record"
+   },
+   {
+    "amount_usd": 99907840,
+    "what": "Estimated and revised cost (a filed permit valuation, not a construction cost) on DBI site permit 201910073784 for Building F",
+    "kind": "permit_valuation",
+    "sources": [
+     "src-datasf-permit-201910073784",
+     "src-watch-dbi-building-permits"
+    ],
+    "date": "2020-10-26"
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2018-01-30",
+    "date_label": "Jan 30, 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission adopts Resolutions 18-03 to 18-10, approving the Mission Rock DDA, Design Controls and related documents",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-min-2018-01-30",
+      "title": "Minutes of the Special Port Commission Meeting, January 30, 2018 (Item 11A, Resolutions 18-03 to 18-10 adopted)",
+      "publisher": "Port of San Francisco",
+      "date": "2018-01-30",
+      "url": "https://www.sfport.com/media/3353/download",
+      "accessed": "2026-09-29"
+     },
+     {
+      "id": "src-port-2018-01",
+      "title": "Mission Rock project approvals, staff report (Port Commission Calendar Item 11A, Resolutions 18-03 to 18-10)",
+      "publisher": "Port of San Francisco",
+      "date": "2018-01-26",
+      "url": "https://www.sfport.com/sites/default/files/Commission/Item%2011A%20Mission%20Rock%20Approvals%20Staff%20Report%201-26-18FINAL.pdf",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-2023-10",
+      "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-10-06",
+      "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Port of San Francisco, 2018-01-30; Port of San Francisco, 2018-01-26; Port of San Francisco, 2023-10-06",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-03-06",
+    "date_label": "Mar 6, 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Board of Supervisors affirms the Planning Commission's EIR certification (the Port's October 2023 memo gives Resolution 33-18; the Notice of Determination gives File No. 171286); Notice of Determination filed March 9, 2018",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-nod-2018",
+      "title": "Notice of Determination, Seawall Lot 337 and Pier 48 Mixed-Use Project (Case 2013.0208ENV), approval date March 6, 2018",
+      "publisher": "SF Planning",
+      "date": "2018-03-09",
+      "url": "https://sfplanning.s3.amazonaws.com/sfmea/2013.0208ENV-Seawall%20Lot%20337_NOD.pdf",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-2023-10",
+      "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-10-06",
+      "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning, 2018-03-09; Port of San Francisco, 2023-10-06",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-08-15",
+    "date_label": "Aug 15, 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Development Agreement and Disposition and Development Agreement take effect (DA term 30 years)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfplanning-mr",
+      "title": "Mission Rock project page (Development Agreement and DDA dated 8/15/2018; design review records by block)",
+      "publisher": "SF Planning",
+      "url": "https://sfplanning.org/project/mission-rock",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-factsheet-2021",
+      "title": "Mission Rock Development Agreement Fact Sheet, updated June 24, 2021",
+      "publisher": "Port of San Francisco",
+      "date": "2021-06-24",
+      "url": "https://www.sfport.com/sites/default/files/2021-07/Mission%20Rock%20Fact%20Sheet_24June2021.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning; Port of San Francisco, 2021-06-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2019-04",
+    "date_label": "~Apr 2019",
+    "status": null,
+    "status_label": null,
+    "text": "The developer's Phase 1 Phase Submittal proposes swapping Parcel F into Phase 1 in place of Parcel K, adding roughly 100 units (about 40 affordable) and a four-sided intersection instead of a linear street alignment. The Port's resolution says the Phase Submittal with this boundary change was submitted on April 4, 2019; the developer's Phase 1 overview (a document dated July 2, 2019) says the submittal was submitted on December 4, 2018 and revised on April 24, 2019, and describes the swap in the past tense without dating it",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-mrp-2019-07",
+      "title": "Mission Rock Phase 1 Overview, submitted 7/2/2019 by Mission Rock Partners (Port Commission Item 11D, Attachment 1)",
+      "publisher": "Mission Rock Partners (developer's submittal to the Port)",
+      "date": "2019-07-02",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2011D%20Attachment%201%20Mission%20Rock%20Draft%20Phase%201%20Submittal%20Summary_06%2027%2019_2.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     },
+     {
+      "id": "src-port-2019-09",
+      "title": "Mission Rock Phase 1 Budget and Parks Plan approval, staff report (Port Commission Item 7A, Resolution 19-39)",
+      "publisher": "Port of San Francisco",
+      "date": "2019-09-24",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%207A%20Mission%20Rock%20Phase%201%20Budget%20Approval%20%28003%29.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "Mission Rock Partners (developer's submittal to the Port), 2019-07-02; Port of San Francisco, 2019-09-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2019-09-24",
+    "date_label": "Sep 24, 2019",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission approves the Phase 1 budget with Parcel F in the phase (Resolution 19-39)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-2019-09",
+      "title": "Mission Rock Phase 1 Budget and Parks Plan approval, staff report (Port Commission Item 7A, Resolution 19-39)",
+      "publisher": "Port of San Francisco",
+      "date": "2019-09-24",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%207A%20Mission%20Rock%20Phase%201%20Budget%20Approval%20%28003%29.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2019-09-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-10-06",
+    "date_label": "Oct 6, 2020",
+    "status": null,
+    "status_label": null,
+    "text": "Port executes the 75-year prepaid Parcel F lease (Lease No. L-16706) with Mission Rock Parcel F Owner, L.L.C.; memorandum recorded October 7, 2020",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-2023-10",
+      "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-10-06",
+      "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-2024-04",
+      "title": "Leasing status at Mission Rock Parcel A and revised Phase 1 Submittal; amendments to the Parcel F VDDA and Lease (Port Commission Item 9A, Resolution 24-21)",
+      "publisher": "Port of San Francisco",
+      "date": "2024-04-05",
+      "url": "https://www.sfport.com/media/9595/download?inline=040924_9a_mission_rock_leasing_status_and_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-2019-09",
+      "title": "Mission Rock Phase 1 Budget and Parks Plan approval, staff report (Port Commission Item 7A, Resolution 19-39)",
+      "publisher": "Port of San Francisco",
+      "date": "2019-09-24",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%207A%20Mission%20Rock%20Phase%201%20Budget%20Approval%20%28003%29.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco, 2023-10-06; Port of San Francisco, 2024-04-05; Port of San Francisco, 2019-09-24",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-10-26",
+    "date_label": "Oct 26, 2020",
+    "status": null,
+    "status_label": null,
+    "text": "DBI site permit 201910073784 for new construction of Building F (23 stories, 258 residential units with retail, office, restaurant and assembly) approved; filed October 7, 2019",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-201910073784",
+      "title": "Building Permits dataset, permit 201910073784 (Building F, new construction)",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201910073784",
+      "accessed": "2026-10-12"
+     },
+     {
+      "id": "src-watch-dbi-building-permits",
+      "title": "Permit 201910073784 (approved) -- 365 Toni Stone Cg",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910073784",
+      "accessed": "2026-09-24"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DBI (Building Permits)",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022",
+    "date_label": "~2022",
+    "status": null,
+    "status_label": null,
+    "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $116.2M construction loan from Wells Fargo originated in 2022; the article could not be read when this record was checked, so the amount, lender and year are unconfirmed",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-cpe-2026-07",
+      "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
+      "publisher": "Commercial Property Executive",
+      "date": "2026-07-14",
+      "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Commercial Property Executive, 2026-07-14",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-03",
+    "date_label": "Mar 2022",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Construction starts (the Port says it started in March 2022 'due to the unique financial structure of the project, including the payment of Jobs Housing Equivalency Fees by the office projects to subsidize the below-market rate housing')",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-2023-10",
+      "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-10-06",
+      "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Port of San Francisco, 2023-10-06",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2023-10",
+    "date_label": "~Oct 2023",
+    "status": null,
+    "status_label": null,
+    "text": "The Port's October 6, 2023 memo reports Building F's structural elements as topped out (the topping-out date itself is not given)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-2023-10",
+      "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+      "publisher": "Port of San Francisco",
+      "date": "2023-10-06",
+      "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Port of San Francisco, 2023-10-06",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-04-09",
+    "date_label": "Apr 9, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission (Resolution 24-21) approves re-mixing Parcel F's BMR units from 97 (38%) to 59 (23%): 35 at 90% AMI, 24 at 120% AMI, none at 150%",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-2024-04",
+      "title": "Leasing status at Mission Rock Parcel A and revised Phase 1 Submittal; amendments to the Parcel F VDDA and Lease (Port Commission Item 9A, Resolution 24-21)",
+      "publisher": "Port of San Francisco",
+      "date": "2024-04-05",
+      "url": "https://www.sfport.com/media/9595/download?inline=040924_9a_mission_rock_leasing_status_and_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-2025-03",
+      "title": "Amendments to the Mission Rock Housing Plan, the Parcel A Lease and the Phase 1 Submittal (Port Commission Item 12A, Resolution 25-17)",
+      "publisher": "Port of San Francisco",
+      "date": "2025-03-07",
+      "url": "https://sfport.com/media/10228/download?inline=031125_12a_mission_rock_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Port of San Francisco, 2024-04-05; Port of San Francisco, 2025-03-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-04-23",
+    "date_label": "Apr 23, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "Leasing launch announced (SF YIMBY: two days before the April 25, 2024 China Basin Park opening next door)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfyimby-2024-04",
+      "title": "Mission Rock opens waterfront park, starts leasing for Verde, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2024-04-26",
+      "url": "https://sfyimby.com/2024/04/mision-rock-opens-waterfront-park-starts-leasing-for-verde-san-francisco.html",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-mfa-2024-04",
+      "title": "Construction Nearing Completion on New 254-Unit Multifamily Tower Verde in San Francisco's Mission Rock Neighborhood (Yield Pro article reposted on Mitsui Fudosan America's press page)",
+      "publisher": "Yield Pro (trade-press article reposted on Mitsui Fudosan America's press page)",
+      "date": "2024-04-30",
+      "url": "https://www.mfamerica.com/press/construction-nearing-completion-on-new-254-unit-multifamily-tower-verde-in-san-franciscos-mission-rock-neighborhood",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF YIMBY, 2024-04-26; Yield Pro (trade-press article reposted on Mitsui Fudosan America's press page), 2024-04-30",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-06",
+    "date_label": "~Jun 2024",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Residents begin moving in (SF YIMBY, September 4, 2024: \"the building has been open to new residents since June\"; the Port's April 2024 memo had forecast move-ins in June 2024, and its March 2025 memo says \"As of February 2025, seven months into lease-up\", which would put lease-up from about July 2024)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-sfyimby-2024-09-verde",
+      "title": "Ribbon cutting for 23-story Verde in Mission Rock, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2024-09-04",
+      "url": "https://sfyimby.com/2024/09/ribbon-cutting-for-23-story-verde-in-mission-rock-san-francisco.html",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-2024-04",
+      "title": "Leasing status at Mission Rock Parcel A and revised Phase 1 Submittal; amendments to the Parcel F VDDA and Lease (Port Commission Item 9A, Resolution 24-21)",
+      "publisher": "Port of San Francisco",
+      "date": "2024-04-05",
+      "url": "https://www.sfport.com/media/9595/download?inline=040924_9a_mission_rock_leasing_status_and_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF YIMBY, 2024-09-04; Port of San Francisco, 2024-04-05",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-09-03",
+    "date_label": "Sep 3, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "Ribbon cutting with Mayor London Breed; about 20% of units leased at that point",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfyimby-2024-09-verde",
+      "title": "Ribbon cutting for 23-story Verde in Mission Rock, San Francisco",
+      "publisher": "SF YIMBY",
+      "date": "2024-09-04",
+      "url": "https://sfyimby.com/2024/09/ribbon-cutting-for-23-story-verde-in-mission-rock-san-francisco.html",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-sfexaminer-2024-09",
+      "title": "Giants-led Mission Rock development team opens second apartment tower",
+      "publisher": "San Francisco Examiner",
+      "date": "2024-09-04",
+      "url": "https://www.sfexaminer.com/news/business/sf-giants-partners-open-second-mission-rock-apartment-tower/article_7718b5d6-6af1-11ef-814c-63697129954c.html",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF YIMBY, 2024-09-04; San Francisco Examiner, 2024-09-04",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2025-02",
+    "date_label": "Feb 2025",
+    "status": null,
+    "status_label": null,
+    "text": "Leasing status: 36 of 59 BMR units (61%) and 98 of 195 market-rate units (50%) leased",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-2025-03",
+      "title": "Amendments to the Mission Rock Housing Plan, the Parcel A Lease and the Phase 1 Submittal (Port Commission Item 12A, Resolution 25-17)",
+      "publisher": "Port of San Francisco",
+      "date": "2025-03-07",
+      "url": "https://sfport.com/media/10228/download?inline=031125_12a_mission_rock_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Port of San Francisco, 2025-03-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-07",
+    "date_label": "~Jul 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $117.8M loan from Ares Management, described there as refinancing the earlier construction loan; the article could not be read when this record was checked, so the amount, lender and what it replaced are unconfirmed, and the month shown is the article's publication month, not a closing date",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-cpe-2026-07",
+      "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
+      "publisher": "Commercial Property Executive",
+      "date": "2026-07-14",
+      "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "Commercial Property Executive, 2026-07-14",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_rock_aerial_2026.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2026-07-31",
+    "credit": "Lexi Mattick (Kognise), drone photograph, via Wikimedia Commons; CC BY 4.0; downscaled to 1600 px",
+    "license": "cc-by",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mission_Rock_Aerial_-_July_2026.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Mission_Rock_Aerial_-_July_2026.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC BY 4.0, attributed to Lexi Mattick (Kognise). Read 2026-09-18.",
+    "appeal": 4,
+    "appeal_note": "Sharp, colorful drone view of the finished Mission Rock towers, plaza and shoreline; a strong establishing shot of the whole site, though it's a wide site-level view rather than a photo of this specific record.",
+    "url": "https://craneandshore.org/assets/img/mission_rock_aerial_2026.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_rock/design_controls_fig1.1_p10.jpg",
+    "kind": "document",
+    "scope": "area",
+    "taken": "2018-04-24",
+    "credit": "Port of San Francisco, Mission Rock Design Controls (dated April 24, 2018), Figure 1.1 – Land Use Plan, p.10",
+    "license": "public-record",
+    "source_url": "https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf#page=10",
+    "license_evidence": "https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf",
+    "license_note": "Port of San Francisco planning document dated April 24, 2018 (Mission Rock Design Controls, p.10); a plan published by a public agency is public record. Read 2026-09-19.",
+    "caption": "FIGURE 1.1 - Land Use Plan (Mission Rock Design Controls, p.10)",
+    "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/sites/default/files/2025-07/Mission%20Rock%20Design%20Controls%204.24.18_FINAL_Reduced%20File.pdf 10 data/manual/images/mission_rock/design_controls_fig1.1_p10.jpg --rect auto",
+    "focus": [
+     0.2531,
+     0.3699,
+     0.1095,
+     0.1293
+    ],
+    "figure": "positioning",
+    "appeal": 2,
+    "appeal_note": "Color land-use plan of the Mission Rock district with every block lettered; this entry's crop is just Block F's small rectangle -- enough to locate the parcel but too small and plain to read as a designed illustration, so it stays a positioning figure.",
+    "url": "https://craneandshore.org/assets/img/design_controls_fig1.1_p10.jpg"
+   }
+  ],
+  "open_questions": [
+   "Commercial Property Executive's July 14, 2026 article (the only source for the $116.2 million Wells Fargo construction loan and the $117.8 million Ares Management loan) refused access on 2026-10-12, and a second page listed in a web search for the same loan (traded.co) did too, so neither amount, lender nor what the Ares loan replaced is confirmed by a page read here.",
+   "Jobs Housing Equivalency Fee subsidy received by Parcel F: the Port's September 2019 budget report lists a minimum of 75.6 ($ millions) for Parcel F when it was planned with 106 below-market units (it has 59), and says the residential projects \"will request a proportionate share of the JHEF when the residential building foundations have been completed\"; no source read gives the amount actually paid to Parcel F.",
+   "Construction cost: no source read states one. DBI permit 201910073784 carries a $99,907,840 estimated and revised cost, which is a filed permit valuation rather than a cost, and the only financing figure is the reported $116.2 million Wells Fargo loan, which is unconfirmed (see the first question).",
+   "Exact TCO date: the Port's October 2023 memo projected a June 2024 TCO, and its April 2024 memo said Parcel F \"is expected to receive a Temporary Certificate of Occupancy (TCO) in May\" with move-ins in June 2024 (both are projections); no document read gives the date the TCO was issued.",
+   "Topping-out date: the Port's October 2023 memo only says it had topped out; no dated press item found.",
+   "Total square footage disagrees across sources (287,000 / 314,508 / 315,000 / 330,000: a trade-press article reposted by Mitsui Fudosan America, the Port's 2019 appraisal table, the 2026 refinancing report, and SF YIMBY in March 2022); no document read says which is the gross floor area, and the DBI permit records read carry no floor area.",
+   "Images: no 'before' photo is hosted (until 2020 the parcel was the Seawall Lot 337 surface parking lot) and no rendering is hosted because the architects' renderings are not openly licensed; they are reachable through the architect sources listed here.",
+   "A Mapillary storefront photo of Ike's Love & Sandwiches (a sourced retail tenant, see the retail fact above) was hosted briefly and then removed: on review it read as too cluttered (a trash bin, a parked car and several pedestrians in front of the sign) to keep. Still on the shot list for a cleaner frame.",
+   "Arsicault Bakery's Verde shop is shown open on a March 11, 2025 release; it has not been re-confirmed since.",
+   "A business registration for BVNK at 365 Toni Stone Xing Fl 3 exists since 2025-03-30 (System Pay Services (Us), Inc., no end date, DataSF Registered Business Locations); no source read shows an office open there, so BVNK is not listed as a tenant. Searches found no page that names BVNK at Mission Rock.",
+   "Chipotle Mexican Grill is shown open from 2026-09-23. That date is the 'c_openDate' on Chipotle's own location page for 365 Toni Stone Xing (locations.chipotle.com, whose data carries a timestamp of 2026-09-24 and which was read on 2026-10-12); it is a date the company states, not one confirmed by a news report or a visit. The page lists daily hours of 10:45 a.m. to 10 p.m. and online ordering. DataSF has a registration for Chipotle Mexican Grill #5956 at suite C from 2026-08-25, which is a registration date, not an opening date.",
+   "First move-in month: SF YIMBY (September 4, 2024) says the building \"has been open to new residents since June\", while the Port's March 2025 memo says \"As of February 2025, seven months into lease-up\", which would put the start of lease-up around July 2024. No certificate of occupancy or lease document read dates the first move-in, so \"June 2024\" is approximate.",
+   "Resolution number for the Board of Supervisors' March 6, 2018 action: the Port's October 2023 memo gives Resolution 33-18 for the Board's affirmation of the EIR certification, but the same memo (and the Port's September 2019 and April 2024 reports) also cites Resolution 33-18 for the Board's February 2018 approval of the Development Agreement (with Resolution 42-18 for the DDA); the Notice of Determination gives only File No. 171286.",
+   "Unit mix of Verde: SF YIMBY (Sept 2024) gives 30 studios, 129 one-bedrooms, 91 two-bedrooms and 4 three-bedrooms; the Port's March 2025 memo, Table 2 'Parcel F Housing Table 2022', gives 30 studios, 132 one-bedrooms, 88 two-bedrooms and 4 three-bedrooms.",
+   "Total square footage of Verde, by source: 314,508 total per the 2019 Port appraisal table; 287,000 per a Yield Pro article of April 30, 2024 reposted by Mitsui Fudosan America; 330,000 per SF YIMBY (March 2022); 315,000 per the 2026 refinancing report, whose page was unreadable, so that figure is unconfirmed.",
+   "LEED rating of Verde: Mission Rock's April 2024 release (via Yield Pro) and Studio Gang's undated page, written after June 2024, both say \"targeting\" LEED Gold; the 2026 refinancing report is cited as calling it certified, but that page was unreadable, so certification is unconfirmed."
+  ],
+  "sources": [
+   {
+    "id": "src-cpe-2026-07",
+    "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
+    "publisher": "Commercial Property Executive",
+    "date": "2026-07-14",
+    "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-mfa-2024-04",
+    "title": "Construction Nearing Completion on New 254-Unit Multifamily Tower Verde in San Francisco's Mission Rock Neighborhood (Yield Pro article reposted on Mitsui Fudosan America's press page)",
+    "publisher": "Yield Pro (trade-press article reposted on Mitsui Fudosan America's press page)",
+    "date": "2024-04-30",
+    "url": "https://www.mfamerica.com/press/construction-nearing-completion-on-new-254-unit-multifamily-tower-verde-in-san-franciscos-mission-rock-neighborhood",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-mrp-2019-07",
+    "title": "Mission Rock Phase 1 Overview, submitted 7/2/2019 by Mission Rock Partners (Port Commission Item 11D, Attachment 1)",
+    "publisher": "Mission Rock Partners (developer's submittal to the Port)",
+    "date": "2019-07-02",
+    "url": "https://www.sfport.com/sites/default/files/Documents/Item%2011D%20Attachment%201%20Mission%20Rock%20Draft%20Phase%201%20Submittal%20Summary_06%2027%2019_2.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-nod-2018",
+    "title": "Notice of Determination, Seawall Lot 337 and Pier 48 Mixed-Use Project (Case 2013.0208ENV), approval date March 6, 2018",
+    "publisher": "SF Planning",
+    "date": "2018-03-09",
+    "url": "https://sfplanning.s3.amazonaws.com/sfmea/2013.0208ENV-Seawall%20Lot%20337_NOD.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-2018-01",
+    "title": "Mission Rock project approvals, staff report (Port Commission Calendar Item 11A, Resolutions 18-03 to 18-10)",
+    "publisher": "Port of San Francisco",
+    "date": "2018-01-26",
+    "url": "https://www.sfport.com/sites/default/files/Commission/Item%2011A%20Mission%20Rock%20Approvals%20Staff%20Report%201-26-18FINAL.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-2019-09",
+    "title": "Mission Rock Phase 1 Budget and Parks Plan approval, staff report (Port Commission Item 7A, Resolution 19-39)",
+    "publisher": "Port of San Francisco",
+    "date": "2019-09-24",
+    "url": "https://www.sfport.com/sites/default/files/Documents/Item%207A%20Mission%20Rock%20Phase%201%20Budget%20Approval%20%28003%29.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-port-2023-10",
+    "title": "Request approval of Phase 1 Revised Final Budget, Contribution of Port Capital and Parcel Lease Amendment, Mission Rock (Port Commission Item 8B, Resolution 23-46)",
+    "publisher": "Port of San Francisco",
+    "date": "2023-10-06",
+    "url": "https://www.sfport.com/files/2023-10/101023_8b_mission_rock_budget_port_capital_parcel_lease_amendment_final.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-2024-04",
+    "title": "Leasing status at Mission Rock Parcel A and revised Phase 1 Submittal; amendments to the Parcel F VDDA and Lease (Port Commission Item 9A, Resolution 24-21)",
+    "publisher": "Port of San Francisco",
+    "date": "2024-04-05",
+    "url": "https://www.sfport.com/media/9595/download?inline=040924_9a_mission_rock_leasing_status_and_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-2025-03",
+    "title": "Amendments to the Mission Rock Housing Plan, the Parcel A Lease and the Phase 1 Submittal (Port Commission Item 12A, Resolution 25-17)",
+    "publisher": "Port of San Francisco",
+    "date": "2025-03-07",
+    "url": "https://sfport.com/media/10228/download?inline=031125_12a_mission_rock_revised_phase_1_submittal_-_info_and_possible_action.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-factsheet-2021",
+    "title": "Mission Rock Development Agreement Fact Sheet, updated June 24, 2021",
+    "publisher": "Port of San Francisco",
+    "date": "2021-06-24",
+    "url": "https://www.sfport.com/sites/default/files/2021-07/Mission%20Rock%20Fact%20Sheet_24June2021.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-sfexaminer-2024-09",
+    "title": "Giants-led Mission Rock development team opens second apartment tower",
+    "publisher": "San Francisco Examiner",
+    "date": "2024-09-04",
+    "url": "https://www.sfexaminer.com/news/business/sf-giants-partners-open-second-mission-rock-apartment-tower/article_7718b5d6-6af1-11ef-814c-63697129954c.html",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-sfplanning-mr",
+    "title": "Mission Rock project page (Development Agreement and DDA dated 8/15/2018; design review records by block)",
+    "publisher": "SF Planning",
+    "url": "https://sfplanning.org/project/mission-rock",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-sfyimby-2022-03",
+    "title": "Three of four towers near topping out in Phase One of Mission Rock in Mission Bay, San Francisco",
+    "publisher": "SF YIMBY",
+    "date": "2022-03-07",
+    "url": "https://sfyimby.com/2022/03/three-of-four-towers-near-topping-out-in-phase-one-of-mission-rock-in-mission-bay-san-francisco.html",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-sfyimby-2024-04",
+    "title": "Mission Rock opens waterfront park, starts leasing for Verde, San Francisco",
+    "publisher": "SF YIMBY",
+    "date": "2024-04-26",
+    "url": "https://sfyimby.com/2024/04/mision-rock-opens-waterfront-park-starts-leasing-for-verde-san-francisco.html",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-sfyimby-2024-09-verde",
+    "title": "Ribbon cutting for 23-story Verde in Mission Rock, San Francisco",
+    "publisher": "SF YIMBY",
+    "date": "2024-09-04",
+    "url": "https://sfyimby.com/2024/09/ribbon-cutting-for-23-story-verde-in-mission-rock-san-francisco.html",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-studiogang-verde",
+    "title": "Studio Gang completes Verde, a mixed-use tower in San Francisco's new Mission Rock neighborhood",
+    "publisher": "Studio Gang (architect's own press release)",
+    "url": "https://studiogang.com/now/studio-gang-completes-verde-a-mixed-use-tower-in-san-franciscos-new-mission-rock-neighborhood/",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-datasf-permit-201910073784",
+    "title": "Building Permits dataset, permit 201910073784 (Building F, new construction)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201910073784",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-datasf-permit-202312293282",
+    "title": "Building Permits dataset, permit 202312293282 (Building F, revision addendum)",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202312293282",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-watch-dbi-building-permits",
+    "title": "Permit 201910073784 (approved) -- 365 Toni Stone Cg",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910073784",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-2",
+    "title": "Permit 202312293282 (approved) -- 365 Toni Stone Cg",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202312293282",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-port-min-2018-01-30",
+    "title": "Minutes of the Special Port Commission Meeting, January 30, 2018 (Item 11A, Resolutions 18-03 to 18-10 adopted)",
+    "publisher": "Port of San Francisco",
+    "date": "2018-01-30",
+    "url": "https://www.sfport.com/media/3353/download",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-chipotle-location",
+    "title": "Chipotle Mexican Grill, 365 Toni Stone Xing, San Francisco (location page; embedded c_openDate 2026-09-23, asOf 2026-09-24)",
+    "publisher": "Chipotle Mexican Grill",
+    "date": "2026-09-24",
+    "url": "https://locations.chipotle.com/ca/san-francisco/365-toni-stone-xing",
+    "accessed": "2026-10-13"
+   }
+  ],
+  "notes": "Verde, 1070 Bridgeview Way -- Mission Rock Parcel F (per the Port's April 2024 and March 2025 memos, the developer's 2019 Phase 1 submittal, and SF YIMBY's 'Mission Rock Parcel F' tag), 254-unit Studio Gang-designed residential tower at 1070 Bridgeview Way; leasing announced April 2024 (SF YIMBY 2024-04-26), open to new residents since June 2024 (SF YIMBY 2024-09-04)",
+  "has_record_file": true,
+  "last_verified": "2026-09-24",
+  "tenants": [
+   {
+    "slug": "arsicault-bakery-mission-rock",
+    "name": "Arsicault Bakery",
+    "category": "food and drink",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.citybiz.co/article/670677/celebrated-san-francisco-bakery-arsicault-opens-new-location-in-mission-rock-neighborhood/; https://www.arsicault-bakery.com/locations/",
+    "unit_or_address": "1070 Bridgeview Way Unit B (unit per DataSF registered business locations, g8m3-pdis)",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    }
+   },
+   {
+    "slug": "chipotle-mission-rock",
+    "name": "Chipotle Mexican Grill",
+    "category": "food and drink",
+    "status": "open",
+    "opened": "2026-09-23",
+    "closed": null,
+    "source": "https://locations.chipotle.com/ca/san-francisco/365-toni-stone-xing",
+    "unit_or_address": "365 Toni Stone Xing, Unit C (Chipotle location page; DataSF registered business locations also gives suite C)",
+    "record": {
+     "id": "8719C001",
+     "slug": "verde",
+     "name": "Verde",
+     "permalink": "https://craneandshore.org/parcels/verde/",
+     "api": "https://craneandshore.org/api/v1/records/verde.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    }
+   }
+  ],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.388911072,
+      37.775328134
+     ],
+     [
+      -122.388269294,
+      37.775366781
+     ],
+     [
+      -122.388233961,
+      37.774997087
+     ],
+     [
+      -122.388875737,
+      37.774958441
+     ],
+     [
+      -122.388911072,
+      37.775328134
+     ]
+    ]
+   ]
+  }
+ }
+}

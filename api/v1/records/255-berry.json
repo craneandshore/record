@@ -1,0 +1,228 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_255_berry",
+  "slug": "255-berry",
+  "name": "255 Berry",
+  "permalink": "https://craneandshore.org/parcels/255-berry/",
+  "api": "https://craneandshore.org/api/v1/records/255-berry.json",
+  "names": [
+   "255 Berry"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A seven-story building at 255 Berry St.",
+  "summary_sources": [
+   "src-osm-255-berry"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8708009 (3,989 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 100 Assessor lots share this outline (the map lot 8708009 and 99 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (OpenStreetMap (relation 3831604, 255 Berry St)); 94% of that outline lies inside the lot and it covered 91% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8708009 (mapped 2003-09-22; active); the earlier outline came from: OpenStreetMap (relation 3831604, 255 Berry St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.394743,
+   "lat": 37.774186
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2004",
+    "date_label": "~2004",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "255 Berry completed, about 2004: the DataSF Assessor roll (2025) gives year built 2004 for lot 8708009 and the building's per-unit lots, and the developer's own project page gives a 2001-2004 development date range (a range, not a completion date); the page also gives $60,000,000 project cost, 99 units, architect McLarand Vasquez Emsiek & Partners",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "Signature Development Group's own project page (signaturedevelopment.com/development/255-berry/); https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8708009"
+     }
+    ],
+    "source": "Signature Development Group's own project page (signaturedevelopment.com/development/255-berry/); https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8708009",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_255_berry",
+     "slug": "255-berry",
+     "name": "255 Berry",
+     "permalink": "https://craneandshore.org/parcels/255-berry/",
+     "api": "https://craneandshore.org/api/v1/records/255-berry.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2004-08-10",
+    "date_label": "Aug 10, 2004",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Construction permit completed: DBI recorded new-construction permit 200105159216 (7 stories, 100 dwelling units, 255 Berry St) as completed on this date. A permit's completion date is not an opening date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-permit-200105159216",
+      "title": "DBI building permit 200105159216 (new construction, 255 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105159216",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Department of Building Inspection, via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_255_berry",
+     "slug": "255-berry",
+     "name": "255 Berry",
+     "permalink": "https://craneandshore.org/parcels/255-berry/",
+     "api": "https://craneandshore.org/api/v1/records/255-berry.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102159.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102159.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 3,
+    "appeal_note": "The whole building seen across a lawn under a clear sky, with a parked lift at the left edge.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102159.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_103301.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103301.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Seen from across Mission Creek",
+    "appeal": 3,
+    "appeal_note": "The full facade above the creek-side planting, reflected in the water.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_103301.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260924_094603.jpg",
+    "kind": "now",
+    "taken": "2026-09-24",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260924_094603.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-24; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 2,
+    "appeal_note": "A close, upward view of one corner; only part of the building is in frame.",
+    "url": "https://craneandshore.org/assets/img/owner_20260924_094603.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details given in this record's other notes (developer, architect, unit count, year built) were left out of the summary where that source didn't state them. Not yet researched: no milestones, costs or facts.",
+   "DBI files the permit under block 8708, lot 004. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+  ],
+  "sources": [
+   {
+    "id": "src-osm-255-berry",
+    "title": "OpenStreetMap relation 3831604 (255 Berry Street, building:levels 7)",
+    "publisher": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/relation/3831604",
+    "accessed": "2026-09-27"
+   },
+   {
+    "id": "src-dbi-permit-200105159216",
+    "title": "DBI building permit 200105159216 (new construction, 255 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+    "publisher": "San Francisco Department of Building Inspection, via DataSF",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105159216",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "signaturedevelopment.com/development/255-berry",
+    "url": "https://signaturedevelopment.com/development/255-berry/"
+   }
+  ],
+  "notes": "99 lofts and condominium units and the architect (McLarand Vasquez Emsiek & Partners) per Signature Development Group's project page; the OSM relation itself gives only building=yes.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.394231757,
+      37.774239029
+     ],
+     [
+      -122.394812259,
+      37.773780529
+     ],
+     [
+      -122.395251541,
+      37.774130944
+     ],
+     [
+      -122.395255202,
+      37.774133865
+     ],
+     [
+      -122.394674701,
+      37.774592367
+     ],
+     [
+      -122.394231757,
+      37.774239029
+     ]
+    ]
+   ]
+  }
+ }
+}

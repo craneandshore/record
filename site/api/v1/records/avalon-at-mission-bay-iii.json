@@ -1,0 +1,273 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_avalon_phase_iii",
+  "slug": "avalon-at-mission-bay-iii",
+  "name": "Avalon at Mission Bay III",
+  "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-iii/",
+  "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-iii.json",
+  "names": [
+   "Avalon at Mission Bay III"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Avalon at Mission Bay III, an AvalonBay apartment community whose grand opening AvalonBay announced on June 18, 2009. The City's building-permit record for the tower (#200105300277, 17 stories, 260 dwellings) was closed as complete on August 14, 2009; that is the permit's closure date, not an opening date.",
+  "summary_sources": [
+   "src-avalonbay-iii",
+   "src-dbi-permit-200105300277"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL -- official DataSF Assessor parcel boundary (blklot 8705006), ~6093 sq m, not a hand trace or plan estimate. 353-383 King St and 260 units per the DataSF Assessor roll (parcel 8705006; AvalonBay's release also gives 260 units, and DataSF Parcels gives the address range 200-298 Berry St); grand opening June 18, 2009 per AvalonBay's own investor-relations press release. This is the whole site/land parcel, not just the building's rooftop -- it includes any courtyard, landscaping or parking within the lot line. Correction 2026-09-29: this is a single Assessor parcel; no per-unit condominium lots map to 8705006 in DataSF's Assessor parcel data (the earlier condo-mapping statement was wrong), and why this record is not tied directly to that Assessor lot is not established here.",
+    "digitized_from": "DataSF Parcels -- Active and Retired (blklot 8705006, real cadastral land-parcel boundary)"
+   }
+  },
+  "centroid": {
+   "lon": -122.395334,
+   "lat": 37.774536
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2007-12-07",
+    "date_label": "Dec 7, 2007",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Avalon at Mission Bay Phase III (addressed as 240 Berry St in this coverage, which does not mention 353 King St; DBI new-construction permit 200105300277 for 353 King St also describes 17 stories and 260 dwellings) under way: SocketSite's post 'Starts Its Ascent' notes a construction webcam and flyers advertising 260 apartments, a 17-story tower and an 8-story mid-rise, coming mid-2009",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "title": "https://socketsite.com/archives/2007/12/avalon_at_mission_bay_phase_iii_240_berry_starts_to_ris.html"
+     }
+    ],
+    "source": "https://socketsite.com/archives/2007/12/avalon_at_mission_bay_phase_iii_240_berry_starts_to_ris.html",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_avalon_phase_iii",
+     "slug": "avalon-at-mission-bay-iii",
+     "name": "Avalon at Mission Bay III",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-iii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-iii.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2009-06-18",
+    "date_label": "Jun 18, 2009",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Grand opening celebrated: AvalonBay's release of June 18, 2009 says it \"today is celebrating the grand opening of Avalon at Mission Bay III\" and will host a ceremony there \"this evening\". The release was written the same day, before the ceremony, and does not say when residents moved in or leasing began.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-avalonbay-iii",
+      "title": "AvalonBay Celebrates Grand Opening of Avalon at Mission Bay III, a Community Committed to Sustainable Living",
+      "publisher": "AvalonBay Communities",
+      "date": "2009-06-18",
+      "url": "https://investors.avalonbay.com/news-events/press-releases/detail/333/avalonbay-celebrates-grand-opening-of-avalon-at-mission-bay-iii-a-community-committed-to-sustainable-living",
+      "accessed": "2026-09-27"
+     }
+    ],
+    "source": "AvalonBay Communities, 2009-06-18",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_avalon_phase_iii",
+     "slug": "avalon-at-mission-bay-iii",
+     "name": "Avalon at Mission Bay III",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-iii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-iii.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2009-08-14",
+    "date_label": "Aug 14, 2009",
+    "status": null,
+    "status_label": null,
+    "text": "DBI recorded new-construction permit 200105300277 (17 stories, 260 dwellings, 353/383 King St) as completed. This is the permit's closure date, not an opening date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-permit-200105300277",
+      "title": "DBI building permit 200105300277 (new construction, 353/383 King St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105300277",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Department of Building Inspection, via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_avalon_phase_iii",
+     "slug": "avalon-at-mission-bay-iii",
+     "name": "Avalon at Mission Bay III",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-iii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-iii.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102212.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102212.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 3,
+    "appeal_note": "The tower and its lower brick-red wing both in frame from the street corner; the intersection fills the lower third.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102212.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102417.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102417.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Rear elevation",
+    "appeal": 3,
+    "appeal_note": "The rear elevation along a tree-lined walkway; street trees partly screen the facade.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102417.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260924_094535.jpg",
+    "kind": "now",
+    "taken": "2026-09-24",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260924_094535.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-24; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Seen across the park lawn",
+    "appeal": 4,
+    "appeal_note": "The tower and its brick-red wing seen across the park lawn, an open, uncluttered view.",
+    "url": "https://craneandshore.org/assets/img/owner_20260924_094535.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record was created on 2026-09-27 to carry Crane & Shore's own field photos. Architect, costs and the date residents first moved in are not established by any source read.",
+   "DBI lists the new-construction permit under block 8705, lot 002; this record's parcel is 8705/006 (later permits at the same addresses use lot 006). The permit closed on Aug 14, 2009, about two months after the June 18, 2009 grand-opening release. These are two different kinds of date: the opening is the status change, the permit closure is a separate fact."
+  ],
+  "sources": [
+   {
+    "id": "src-avalonbay-iii",
+    "title": "AvalonBay Celebrates Grand Opening of Avalon at Mission Bay III, a Community Committed to Sustainable Living",
+    "publisher": "AvalonBay Communities",
+    "date": "2009-06-18",
+    "url": "https://investors.avalonbay.com/news-events/press-releases/detail/333/avalonbay-celebrates-grand-opening-of-avalon-at-mission-bay-iii-a-community-committed-to-sustainable-living",
+    "accessed": "2026-09-27"
+   },
+   {
+    "id": "src-dbi-permit-200105300277",
+    "title": "DBI building permit 200105300277 (new construction, 353/383 King St), DataSF Building Permits dataset (i98e-djp9)",
+    "publisher": "San Francisco Department of Building Inspection, via DataSF",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105300277",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "data.sfgov.org/Geographic-Locations-and-Boundaries/Parcels-Active-and-Retired/acdm-wktn",
+    "url": "https://data.sfgov.org/Geographic-Locations-and-Boundaries/Parcels-Active-and-Retired/acdm-wktn"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8705006",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8705006"
+   }
+  ],
+  "notes": "Third phase of AvalonBay's Mission Bay development (AvalonBay press release, June 18, 2009), managed together with Avalon at Mission Bay North; the DataSF Assessor roll lists this parcel at 353-383 King St.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.395529124,
+      37.77416256
+     ],
+     [
+      -122.395943399,
+      37.774493019
+     ],
+     [
+      -122.395003518,
+      37.775235374
+     ],
+     [
+      -122.394589245,
+      37.774904913
+     ],
+     [
+      -122.395409562,
+      37.774256997
+     ],
+     [
+      -122.395529124,
+      37.77416256
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,1148 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "potrero_power_station_park",
+  "slug": "power-station-park",
+  "name": "Power Station Park",
+  "permalink": "https://craneandshore.org/parcels/power-station-park/",
+  "api": "https://craneandshore.org/api/v1/records/power-station-park.json",
+  "names": [
+   "Power Station Park",
+   "Power Station Park East",
+   "Power Station Park West"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "potrero",
+   "name": "Potrero Power Station",
+   "short": "Potrero Station",
+   "url": "https://craneandshore.org/sites/potrero/"
+  },
+  "status": "planned",
+  "status_label": "Planned",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Planned ~1.2-acre central park in two blocks either side of Maryland Street: East between Blocks 8 and 12 (multi-purpose lawn and plaza opening to Unit 3 and the Stack) and West between Blocks 7 and 11 (play plaza). Schematic design was approved by the Planning Director on June 23, 2022 (Case 2017-011878PHA-03). A Phase 1 open space delivered with Blocks 8 (East) and 11 (West); as of the March 2025 annual report neither block nor the park was under construction. Financing of $200 million for the Block 8 residential building, which delivers the park's east half, was reported on Aug 3, 2026 (the Chronicle says the building 'would rise', so construction has not started); the amended development agreement, which includes Phasing Plan amendments, passed the Board of Supervisors on first reading on Sept 29, 2026, and Legistar lists it as approved by the Mayor and enacted on Oct 13, 2026 (Enactment No. 208-26); its effect on the park's timing has not been read.",
+  "summary_sources": [
+   "src-d4d",
+   "src-dr-psp-2022",
+   "src-ar-2024",
+   "src-ar-2022",
+   "src-chron-2026-08-03"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "APPROXIMATE -- the outline is built from recorded Assessor lot lines except one cut. West part (between Blocks 7 and 11): the east arm of lot 4232011. The two lots 4232011 and 4232012 are Crane & Shore's reading of the plan diagrams: Louisiana Paseo is the north-south strip made of lot 4232012 and the west strip of lot 4232011, and Power Station Park West is the east-west arm of lot 4232011. The line between them, about 33 m long through lot 4232011, is not a recorded lot line: it is the straight extension of the strip's east edge, which the recorded vertices of both lots lie on to within 0.1 m. East part (between Blocks 8 and 12): all of lot 4232013, a recorded lot, with no cut. No document names the lot as the park; it is matched by location to the D4D's Power Station Park East. The park is planned and not yet built.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn): the east arm of lot 4232011 (recorded 2022-08-30; active), cut from the rest of that lot along a straight line, and all of lot 4232013 (recorded 2022-08-30; active). Cross-checked against Potrero Power Station Design for Development Figure 4.25.1 - Power Station Park and Louisiana Paseo: Concept Plan Overview (printed p.119), which labels the two park areas 'Power Station Park West' (2) and 'Power Station Park East' (1), and Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
+    "why_no_real_parcel": "The park is two areas on two sets of lots: the west part is the east arm of Assessor lot 4232011 (assigned from Crane & Shore's reading of the plan diagrams; its west edge is a straight extension, not a recorded lot line) and the east part is all of lot 4232013. Both lots are active, recorded 2022-08-30. No document names either lot as the park.",
+    "regulatory_context": "The site's central public open space, per the D4D's own Figure 6.2.3 label -- two rectangles, one between Blocks 7 and 11 (labelled 'POWER STATION PARK') and one between Blocks 8 and 12, on either side of Maryland Street; Block 9 lies east of Delaware Street and does not border it. Not yet built: consistent with the 2024 annual compliance report (March 2025) and the SF Chronicle of Aug 3, 2026 (Block 8 construction 'expected to begin in the fall'). Of the blocks around it, Block 7B (the Sophie Maxwell Building) sits 'between Humboldt Street, Maryland Street, Louisiana Paseo and Power Station Park' (2024 annual compliance report) and opened in October 2025 (SF YIMBY, Oct 24, 2025); the others are still planned."
+   }
+  },
+  "centroid": {
+   "lon": -122.383403,
+   "lat": 37.756243
+  },
+  "facts": [
+   {
+    "key": "developer",
+    "value": "California Barrel Company LLC (project sponsor of record); developer Fifth Space, formerly Associate Capital",
+    "sources": [
+     "src-dr-psp-2022",
+     "src-sfyimby-2025-10-24",
+     "src-sfstandard-2026-08"
+    ]
+   },
+   {
+    "key": "landscape_architect",
+    "value": "Plural Studio (inferred from a plan-sheet logo and CMG's credit; not named in text)",
+    "sources": [
+     "src-dr-psp-2022",
+     "src-d4d",
+     "src-cmg"
+    ]
+   },
+   {
+    "key": "use",
+    "value": "Public park: East block lawn (one U-6 youth soccer field) and plaza; West block play plaza with seating, planting and stormwater gardens",
+    "sources": [
+     "src-d4d",
+     "src-dr-psp-2022"
+    ]
+   },
+   {
+    "key": "lot_area",
+    "value": "Sources differ (about 1.2 to 1.26 acres, two blocks)",
+    "sources": [
+     "src-d4d",
+     "src-sfplanning-pps",
+     "src-deir",
+     "src-phase1-2020",
+     "src-imp",
+     "src-pres-020721"
+    ]
+   },
+   {
+    "key": "case_number",
+    "value": "2017-011878PHA-03 (Design Review Application, Power Station Park and Louisiana Paseo)",
+    "sources": [
+     "src-dr-psp-2022"
+    ]
+   },
+   {
+    "key": "block_lot",
+    "value": "4175/017, 4232/006 (per the design review staff memo)",
+    "sources": [
+     "src-dr-psp-2022"
+    ]
+   },
+   {
+    "key": "phase",
+    "value": "Phase 1 (both blocks); East delivered with Block 8 (originally Block 12 in the 2021 report), West delivered with Block 11",
+    "sources": [
+     "src-ar-2021",
+     "src-ar-2022",
+     "src-ar-2024",
+     "src-phase1-2020"
+    ]
+   },
+   {
+    "key": "design_details_2021",
+    "value": "Design review plans of 7.29.21: 51 benches, a 5,766 sq ft West playground, a 6,577 sq ft East lawn, Station A brick-module paving",
+    "sources": [
+     "src-dr-psp-2022"
+    ]
+   },
+   {
+    "key": "ownership_maintenance",
+    "value": "Owned and maintained by the Project Master Association (IMP 9.2); design review required before any construction permit (DA Section 3.5)",
+    "sources": [
+     "src-imp",
+     "src-da-2020"
+    ]
+   },
+   {
+    "key": "d4d_precedent",
+    "value": "'intended to be a neighborhood gathering-place similar to South Park in SoMa'",
+    "sources": [
+     "src-d4d"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2018-10",
+    "date_label": "Oct 2018",
+    "status": null,
+    "status_label": null,
+    "text": "Draft EIR: 'proposed 1.22-acre central green space' extending east-west from Louisiana Paseo to the waterfront; eastern lawn to fit two U-6 soccer fields",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-deir",
+      "title": "Potrero Power Station Mixed-Use Development Project Draft EIR, Volume 1 (Case No. 2017-011878ENV)",
+      "publisher": "SF Planning",
+      "date": "2018-10",
+      "url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning, 2018-10",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-01-30",
+    "date_label": "Jan 30, 2020",
+    "status": null,
+    "status_label": null,
+    "text": "Planning Commission votes 5-0 to certify the EIR and recommend approval of the project (D4D dated February 26, 2020)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfplanning-pps",
+      "title": "Potrero Power Station project page (program elements, approval timeline, implementation milestones)",
+      "publisher": "SF Planning",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-d4d",
+      "title": "Potrero Power Station Design for Development (final, dated February 26, 2020)",
+      "publisher": "SF Planning (hosts the D4D; the D4D names no author)",
+      "date": "2020-02-26",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning; SF Planning (hosts the D4D; the D4D names no author), 2020-02-26",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-04-21",
+    "date_label": "Apr 21, 2020",
+    "status": null,
+    "status_label": null,
+    "text": "Board of Supervisors approves the project and DA (Ordinance 62-20); DA effective May 25, 2020",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfplanning-pps",
+      "title": "Potrero Power Station project page (program elements, approval timeline, implementation milestones)",
+      "publisher": "SF Planning",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-port-memo-10a",
+      "title": "Port Commission memo, Calendar Item 10A (Nov 14, 2025): amendment to Lease L-16662 to allow interim open space improvements (Prequel Park); with Resolution No. 25-70 adopted Nov 18, 2025; Exhibits 1-3",
+      "publisher": "Port of San Francisco",
+      "date": "2025-11-14",
+      "url": "https://www.sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning; Port of San Francisco, 2025-11-14",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-10-07",
+    "date_label": "Oct 7, 2020",
+    "status": null,
+    "status_label": null,
+    "text": "Phase 1 application and Phasing Plan amendment approved: Phase 1 includes 'both blocks of the Power Station Park, totaling approximately 1.26 acres'; Power Station Park West moved from DA Phase 2 to Phase 1",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-phase1-2020",
+      "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications (October 2020), approval document",
+      "publisher": "California Barrel Company / SF Planning (M-Files: 'Potrero Power Station Phase 1 and Phasing Plan Amendment Applications')",
+      "date": "2020-10",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-ar-2021",
+      "title": "2021 Annual Report (March 2022), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2022-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "California Barrel Company / SF Planning (M-Files: 'Potrero Power Station Phase 1 and Phasing Plan Amendment Applications'), 2020-10; California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2022-03",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-02-07",
+    "date_label": "Feb 7, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Required first public (pre-application) meeting for Power Station Park and Louisiana Paseo (online, Sunday Feb 7, 10am)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dr-psp-2022",
+      "title": "Approval of the Design Review Application of Power Station Park and Louisiana Paseo (June 23, 2022), Case No. 2017-011878PHA-03, with staff memo of June 21, 2022 and Design Review Plans dated July 29, 2021",
+      "publisher": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)')",
+      "date": "2022-06-23",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17",
+      "overview": true
+     },
+     {
+      "id": "src-sfplanning-pps",
+      "title": "Potrero Power Station project page (program elements, approval timeline, implementation milestones)",
+      "publisher": "SF Planning",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-pres-020721",
+      "title": "Power Station Park & Louisiana Paseo pre-application community meeting slides, February 7, 2021",
+      "publisher": "California Barrel Company (developer's own material, posted by SF Planning)",
+      "date": "2021-02-07",
+      "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropowerstn_presentation-020721.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)'), 2022-06-23; SF Planning; California Barrel Company (developer's own material, posted by SF Planning), 2021-02-07",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-03-23",
+    "date_label": "Mar 23, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Design Review Application for Power Station Park and Louisiana Paseo first submitted to Planning (annual reports print the submittal date as '3.23.20')",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dr-psp-2022",
+      "title": "Approval of the Design Review Application of Power Station Park and Louisiana Paseo (June 23, 2022), Case No. 2017-011878PHA-03, with staff memo of June 21, 2022 and Design Review Plans dated July 29, 2021",
+      "publisher": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)')",
+      "date": "2022-06-23",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17",
+      "overview": true
+     },
+     {
+      "id": "src-ar-2021",
+      "title": "2021 Annual Report (March 2022), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2022-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)'), 2022-06-23; California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2022-03",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-07-29",
+    "date_label": "Jul 29, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Updated design review plans submitted in response to initial review comments (plan set dated 7.29.21)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dr-psp-2022",
+      "title": "Approval of the Design Review Application of Power Station Park and Louisiana Paseo (June 23, 2022), Case No. 2017-011878PHA-03, with staff memo of June 21, 2022 and Design Review Plans dated July 29, 2021",
+      "publisher": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)')",
+      "date": "2022-06-23",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)'), 2022-06-23",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-08-03",
+    "date_label": "Aug 3, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Design review approved, 8.3.21, per the developer's annual reports ('Design review approved, 8.3.21. Memo forthcoming'); the 2021 and 2022 reports do not say who approved it, while the 2023 report (November 2024) says 'Approved by Planning Department, 8.3.21; Planning Director Memo dated 6.23.22'. The City's own record shows the modified design still going to the required second public meeting on September 15, 2021 and the Planning Director approving it on June 23, 2022",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-ar-2021",
+      "title": "2021 Annual Report (March 2022), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2022-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-ar-2022",
+      "title": "2022 Annual Report (April 2023), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2023-04",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-ar-2023",
+      "title": "2023 Annual Report (November 2024): Power Station Development Agreement 2023 Annual Review",
+      "publisher": "California Barrel Company LLC and Found Middle L.P., filed with SF Planning",
+      "date": "2024-11-22",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2022-03; California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2023-04; California Barrel Company LLC and Found Middle L.P., filed with SF Planning, 2024-11-22",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2021-09-15",
+    "date_label": "Sep 15, 2021",
+    "status": null,
+    "status_label": null,
+    "text": "Required second public meeting on the modified design; no further modifications required",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dr-psp-2022",
+      "title": "Approval of the Design Review Application of Power Station Park and Louisiana Paseo (June 23, 2022), Case No. 2017-011878PHA-03, with staff memo of June 21, 2022 and Design Review Plans dated July 29, 2021",
+      "publisher": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)')",
+      "date": "2022-06-23",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)'), 2022-06-23",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-05-19",
+    "date_label": "May 19, 2022",
+    "status": null,
+    "status_label": null,
+    "text": "Site Permit Application for Block 8, including Power Station Park East, submitted",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-ar-2022",
+      "title": "2022 Annual Report (April 2023), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2023-04",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-ar-2024",
+      "title": "2024 Annual Report (March 2025), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2025-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2023-04; California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2025-03",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-06-23",
+    "date_label": "Jun 23, 2022",
+    "status": null,
+    "status_label": null,
+    "text": "Planning Director Richard Hillis approves the Design Review Application (Case No. 2017-011878PHA-03; staff memo June 21, 2022); no D4D modifications requested",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dr-psp-2022",
+      "title": "Approval of the Design Review Application of Power Station Park and Louisiana Paseo (June 23, 2022), Case No. 2017-011878PHA-03, with staff memo of June 21, 2022 and Design Review Plans dated July 29, 2021",
+      "publisher": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)')",
+      "date": "2022-06-23",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)'), 2022-06-23",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-07-28",
+    "date_label": "Jul 28, 2022",
+    "status": null,
+    "status_label": null,
+    "text": "Planning Commission Resolution 21156 notes the Department 'has approved horizontal development applications for Power Station Park and Louisiana Paseo'",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-cpc-21156",
+      "title": "Planning Commission Resolution No. 21156 (July 28, 2022): material change to the Phasing Plan removing the life-science requirement",
+      "publisher": "SF Planning Commission (M-Files)",
+      "date": "2022-07-28",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "SF Planning Commission (M-Files), 2022-07-28",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2023",
+    "date_label": "~2023",
+    "status": null,
+    "status_label": null,
+    "text": "Phase 1 Street Improvement Project (DeSilva Gates general contractor, $39M contract) begins throughout the Phase 1 project area; the 2024 annual report gives both June 2023 and April 2023 as the start and expects completion in Q4 2025; no source confirming completion found",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-ar-2024",
+      "title": "2024 Annual Report (March 2025), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2025-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2025-03",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2025-03",
+    "date_label": "Mar 2025",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "2024 annual report: no Privately-Owned Community Improvement yet required; Power Station Park East status 'Site Permit Application for Block 8 ... submitted, 5/19/22', West 'Design review approved, 8/3/21. Memo issued 6/23/22'; no park construction reported",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-ar-2024",
+      "title": "2024 Annual Report (March 2025), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2025-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2025-03",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2026-08-03",
+    "date_label": "Aug 3, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "JPMorgan $200 million financing reported for the Block 8 residential building (151 Humboldt St), which delivers Power Station Park East; the building 'would rise' (not yet started) (the link between Block 8 and Power Station Park East is stated in the 2024 annual report's phasing table)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-chron-2026-08-03",
+      "title": "JPMorgan makes $200 million bet that San Francisco's housing freeze is thawing (Laura Waxmann)",
+      "publisher": "San Francisco Chronicle",
+      "date": "2026-08-03",
+      "url": "https://www.sfchronicle.com/realestate/article/jpmorgan-housing-san-francisco-22367970.php",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-ar-2024",
+      "title": "2024 Annual Report (March 2025), DA annual compliance review",
+      "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+      "date": "2025-03",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     }
+    ],
+    "source": "San Francisco Chronicle, 2026-08-03; California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files), 2025-03",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2029",
+    "date_label": "~2029",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Completion expected: Power Station Park (both East and West blocks) is a Phase 1 open space, delivered with Blocks 8 and 11 respectively, whose development schedule runs 2020-2029 under the October 2020 Phase 1 approval",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-phase1-2020",
+      "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications (October 2020), approval document",
+      "publisher": "California Barrel Company / SF Planning (M-Files: 'Potrero Power Station Phase 1 and Phasing Plan Amendment Applications')",
+      "date": "2020-10",
+      "url": "https://sfplanning.org/potrero-power-station",
+      "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-socketsite-2020-10",
+      "title": "Revised Timing for Massive Power Plant Redevelopment",
+      "publisher": "SocketSite",
+      "date": "2020-10-09",
+      "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
+      "accessed": "2026-09-20"
+     },
+     {
+      "id": "src-port-memo-10a",
+      "title": "Port Commission memo, Calendar Item 10A (Nov 14, 2025): amendment to Lease L-16662 to allow interim open space improvements (Prequel Park); with Resolution No. 25-70 adopted Nov 18, 2025; Exhibits 1-3",
+      "publisher": "Port of San Francisco",
+      "date": "2025-11-14",
+      "url": "https://www.sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf",
+      "accessed": "2026-09-17",
+      "overview": true
+     }
+    ],
+    "source": "California Barrel Company / SF Planning (M-Files: 'Potrero Power Station Phase 1 and Phasing Plan Amendment Applications'), 2020-10; SocketSite, 2020-10-09; Port of San Francisco, 2025-11-14",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "potrero_power_station_park",
+     "slug": "power-station-park",
+     "name": "Power Station Park",
+     "permalink": "https://craneandshore.org/parcels/power-station-park/",
+     "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/potrero/deir_p156_power_station_park.jpg",
+    "kind": "rendering",
+    "taken": "2018-10",
+    "credit": "Steelblue LLC, Figure 2-29 'Rendering Looking East Along Proposed Power Station Park Towards Unit 3 Power Block, the Boiler Stack, and the Bay', Potrero Power Station Mixed-Use Development Project Draft EIR (Case No. 2017-011878ENV, October 2018), p.2-64",
+    "license": "public-record",
+    "source_url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf#page=156",
+    "license_evidence": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+    "license_note": "CEQA (Cal. Pub. Res. Code Sec. 21000 et seq.) requires a Draft EIR to be made publicly available by the lead agency as part of the statutory environmental review process; this figure is a page of that public document, hosted at SF Planning's own environmental-review site, same as this record's existing DEIR precedent. Read 2026-09-19.",
+    "caption": "Figure 2-29: Rendering Looking East Along Proposed Power Station Park Towards Unit 3 Power Block, the Boiler Stack, and the Bay",
+    "source_crop": "python3 src/extract_pdf_figure.py https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf 156 data/manual/images/potrero/deir_p156_power_station_park.jpg --rect auto",
+    "focus": [
+     0.15,
+     0.68,
+     0.7,
+     0.26
+    ],
+    "url": "https://craneandshore.org/assets/img/deir_p156_power_station_park.jpg"
+   },
+   {
+    "path": "data/manual/images/potrero_power_station_park_d4d_fig4251.jpg",
+    "kind": "document",
+    "taken": "2020-02-26",
+    "credit": "Figure 4.25.1 'Power Station Park and Louisiana Paseo: Concept Plan Overview', Potrero Power Station Design for Development, Feb 26 2020, printed p.119 (PDF p.121) (public record)",
+    "license": "public-record",
+    "source_url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "license_evidence": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+    "figure": "illustrative",
+    "appeal": 3,
+    "appeal_note": "Overview plan showing both halves of Power Station Park with numbered callouts for the lawn and plaza, though the surrounding buildings are left as blank outlines.",
+    "url": "https://craneandshore.org/assets/img/potrero_power_station_park_d4d_fig4251.jpg"
+   },
+   {
+    "path": "data/manual/images/potrero/d4d_p23_land_use_framework.jpg",
+    "kind": "document",
+    "scope": "site",
+    "taken": "2020-02-26",
+    "credit": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 1.6.1: Land Use Framework, p.23 (the D4D names no author)",
+    "license": "public-record",
+    "source_url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "license_evidence": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "license_note": "An adopted SF Planning Commission planning document (the Potrero Power Station Design for Development, final, February 26, 2020); an adopted D4D is a public-record planning document. Read 2026-09-22.",
+    "caption": "Figure 1.6.1: Land Use Framework, Potrero Power Station Design for Development, final (February 26, 2020), p.23",
+    "source_crop": "python3 src/extract_pdf_figure.py https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf 25 data/manual/images/potrero/d4d_p23_land_use_framework.jpg --rect 0.354,0.245,1.0,0.817 --dpi 300",
+    "focus": [
+     0.05,
+     0.0,
+     0.75,
+     0.6
+    ],
+    "appeal": 5,
+    "appeal_note": "A labeled 3D aerial illustration of the whole 21-acre site's land-use framework -- blocks, streets and open space in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building.",
+    "url": "https://craneandshore.org/assets/img/d4d_p23_land_use_framework.jpg"
+   }
+  ],
+  "open_questions": [
+   "No construction start, groundbreaking or completion date for either park block was found in any source through 2026-09-17; the park is tied to Blocks 8 and 11, and the Chronicle (Aug 3, 2026) says Block 8 construction is 'expected to begin in the fall' after JPMorgan agreed to finance about $200 million. The map shape's 'not yet built' note is consistent with the March 2025 annual report but nothing later confirms it. The expected-completion milestone uses Phase 1's overall schedule (2020-2029 in the October 2020 approval), not a park-specific date.",
+   "No cost figure for Power Station Park was found (annual reports give contract values only for streets, Unit 3, Sophie Maxwell, Station A).",
+   "Landscape architect identification rests on the 'plural' logo and 2724 17th Street address on the 7.29.21 plan sheets plus CMG's 'Affiliated Landscape Architect: Plural Studio'; no document names the firm in text; the Design for Development credits CMG Landscape Architecture on its open-space figures.",
+   "Annual reports 2021-2023 print the design review submittal date as '3.23.20'; the Planning staff memo says March 23, 2021. The memo date is used.",
+   "The 2021 annual report lists Power Station Park East as 'Design review approved, 8.3.21' delivered with Block 12; from 2022 it is listed as delivered with Block 8 with a site permit application. The reason for the change is not stated.",
+   "Phase 1 application table (Table 5) lists Power Station Park West as moved from DA Phase 2 to Phase 1; the East block does not appear in that change table (presumably already Phase 1) - not confirmed against DA Exhibit M.",
+   "BOS File 260724 (Amended and Restated DA) passed the Board of Supervisors on first reading on Sept 29, 2026 and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The Planning Commission's July 30, 2026 executive summary (Resolution No. 21945) describes the proposed Phasing Plan changes to park delivery: now 'Power Station Park East must be provided with Block 12' and 'West must be provided with Block 11'; proposed 'East may be provided with either Block 8 or 12' and 'West ... with either Block 7 or 11'. The final text sent to the Mayor was not read.",
+   "Whether the Phase 1 Street Improvement Project was completed: the 2024 annual report expected Q4 2025, and the Port Commission staff memo of Nov 14, 2025 says the developer 'anticipates receiving a Notice of Completion in the first quarter of 2026' (an expected date); no later source confirms completion. The start is given as both April 2023 and June 2023 within the 2024 report; DataSF shows the permit filed 2023-04-03 and issued 2023-06-23.",
+   "Area of Power Station Park, by source: about 1.2 acres, two blocks (D4D 4.1); ~1.2-acre (SF Planning); 1.22 acres (DEIR); approximately 1.26 acres (Phase 1 application). The IMP gives 1.92 acres under the combined heading 'Power Station Park and Louisiana Paseo' (the text calls it a 'proposed 1.92-acre central green space' and names the paseo separately, so whether the figure includes the paseo is not stated), and the pre-application slides give '2 acres' for park plus paseo."
+  ],
+  "sources": [
+   {
+    "id": "src-ar-2021",
+    "title": "2021 Annual Report (March 2022), DA annual compliance review",
+    "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+    "date": "2022-03",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-ar-2022",
+    "title": "2022 Annual Report (April 2023), DA annual compliance review",
+    "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+    "date": "2023-04",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-ar-2024",
+    "title": "2024 Annual Report (March 2025), DA annual compliance review",
+    "publisher": "California Barrel Company LLC (developer's compliance report, posted by SF Planning, M-Files)",
+    "date": "2025-03",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-chron-2026-08-03",
+    "title": "JPMorgan makes $200 million bet that San Francisco's housing freeze is thawing (Laura Waxmann)",
+    "publisher": "San Francisco Chronicle",
+    "date": "2026-08-03",
+    "url": "https://www.sfchronicle.com/realestate/article/jpmorgan-housing-san-francisco-22367970.php",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-cmg",
+    "title": "Potrero Power Station project page",
+    "publisher": "CMG Landscape Architecture (landscape architect's own material)",
+    "url": "https://www.cmgsite.com/places/potrero-power-station/",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-cpc-21156",
+    "title": "Planning Commission Resolution No. 21156 (July 28, 2022): material change to the Phasing Plan removing the life-science requirement",
+    "publisher": "SF Planning Commission (M-Files)",
+    "date": "2022-07-28",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-d4d",
+    "title": "Potrero Power Station Design for Development (final, dated February 26, 2020)",
+    "publisher": "SF Planning (hosts the D4D; the D4D names no author)",
+    "date": "2020-02-26",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-da-2020",
+    "title": "Development Agreement (September 2020), recorded, with exhibits",
+    "publisher": "City and County of San Francisco; posted by SF Planning (M-Files: 'Development Agreement (September 2020)')",
+    "date": "2020-09-22",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-deir",
+    "title": "Potrero Power Station Mixed-Use Development Project Draft EIR, Volume 1 (Case No. 2017-011878ENV)",
+    "publisher": "SF Planning",
+    "date": "2018-10",
+    "url": "https://sfmea.sfplanning.org/2017-011878ENV_DEIR_Volume_1.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-dr-psp-2022",
+    "title": "Approval of the Design Review Application of Power Station Park and Louisiana Paseo (June 23, 2022), Case No. 2017-011878PHA-03, with staff memo of June 21, 2022 and Design Review Plans dated July 29, 2021",
+    "publisher": "SF Planning (M-Files: 'Power Station Park and Louisiana Paseo (June 23, 2022)')",
+    "date": "2022-06-23",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-imp",
+    "title": "Potrero Power Station Infrastructure Master Plan (final)",
+    "publisher": "California Barrel Company / CBG Civil Engineers (project sponsor's plan document approved with the DA)",
+    "date": "2020",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_Infrastructure_Master_Plan_final.pdf",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-phase1-2020",
+    "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications (October 2020), approval document",
+    "publisher": "California Barrel Company / SF Planning (M-Files: 'Potrero Power Station Phase 1 and Phasing Plan Amendment Applications')",
+    "date": "2020-10",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-port-memo-10a",
+    "title": "Port Commission memo, Calendar Item 10A (Nov 14, 2025): amendment to Lease L-16662 to allow interim open space improvements (Prequel Park); with Resolution No. 25-70 adopted Nov 18, 2025; Exhibits 1-3",
+    "publisher": "Port of San Francisco",
+    "date": "2025-11-14",
+    "url": "https://www.sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-pres-020721",
+    "title": "Power Station Park & Louisiana Paseo pre-application community meeting slides, February 7, 2021",
+    "publisher": "California Barrel Company (developer's own material, posted by SF Planning)",
+    "date": "2021-02-07",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropowerstn_presentation-020721.pdf",
+    "accessed": "2026-09-17",
+    "overview": true
+   },
+   {
+    "id": "src-sfplanning-pps",
+    "title": "Potrero Power Station project page (program elements, approval timeline, implementation milestones)",
+    "publisher": "SF Planning",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-sfyimby-2025-10-24",
+    "title": "Sophie Maxwell Affordable Housing Opens in Potrero Power Station, San Francisco (Andrew Nelson)",
+    "publisher": "SF YIMBY",
+    "date": "2025-10-24",
+    "url": "https://sfyimby.com/2025/10/sophie-maxwell-affordable-housing-opens-in-potrero-power-station-san-francisco.html",
+    "accessed": "2026-09-17"
+   },
+   {
+    "id": "src-socketsite-2020-10",
+    "title": "Revised Timing for Massive Power Plant Redevelopment",
+    "publisher": "SocketSite",
+    "date": "2020-10-09",
+    "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
+    "accessed": "2026-09-20"
+   },
+   {
+    "id": "src-d4d-fig161",
+    "title": "Potrero Power Station Design for Development, final (February 26, 2020), Figure 1.6.1: Land Use Framework, p.23",
+    "publisher": "SF Planning (hosts the D4D; the D4D names no author)",
+    "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
+    "accessed": "2026-09-22",
+    "date": "2020-02-26"
+   },
+   {
+    "id": "src-sfstandard-2026-08",
+    "title": "JPMorgan commits $200 million to SF housing project, deepening its bet on the city",
+    "publisher": "The San Francisco Standard (Kevin V. Nguyen)",
+    "date": "2026-08-03",
+    "url": "https://sfstandard.com/2026/08/03/jpm-sf-housing-potrero-power-station/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-pc-res21945-2026",
+    "title": "Planning Commission Resolution No. 21945 (July 30, 2026) on the Amended and Restated Development Agreement, with the Planning Department Executive Summary (attached to BOS File 260724 as 'PC Transmittal 082426')",
+    "publisher": "SF Planning Commission / Planning Department",
+    "date": "2026-07-30",
+    "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15807606&GUID=2D132AF3-74D6-4275-8AB9-A23CD4E46247",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-legistar-260724",
+    "title": "BOS File 260724: Ordinance approving an Amended and Restated Development Agreement, California Barrel Company LLC, Potrero Power Station (introduced June 30, 2026; Board first reading Sept 29, 2026; Mayor approved and enacted Oct 13, 2026)",
+    "publisher": "SF Board of Supervisors (Legistar)",
+    "date": "2026-10-13",
+    "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8127453&GUID=CC4AC1DD-BF51-4585-86E8-0A5D44AA3745",
+    "accessed": "2026-10-14"
+   },
+   {
+    "id": "src-ar-2023",
+    "title": "2023 Annual Report (November 2024): Power Station Development Agreement 2023 Annual Review",
+    "publisher": "California Barrel Company LLC and Found Middle L.P., filed with SF Planning",
+    "date": "2024-11-22",
+    "url": "https://sfplanning.org/potrero-power-station",
+    "accessed": "2026-10-12"
+   }
+  ],
+  "notes": "Power Station Park of the Potrero Power Station Design for Development: West (between Blocks 7 and 11, on part of Assessor lot 4232011) and East (between Blocks 8 and 12, on Assessor lot 4232013).",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "MultiPolygon",
+   "coordinates": [
+    [
+     [
+      [
+       -122.384395842,
+       37.756339899
+      ],
+      [
+       -122.383516994,
+       37.756384642
+      ],
+      [
+       -122.383487648,
+       37.756102721
+      ],
+      [
+       -122.384365849,
+       37.756050753
+      ],
+      [
+       -122.384395842,
+       37.756339899
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       -122.382426766,
+       37.75613795
+      ],
+      [
+       -122.383264024,
+       37.756088413
+      ],
+      [
+       -122.383296219,
+       37.756397706
+      ],
+      [
+       -122.382458958,
+       37.756447244
+      ],
+      [
+       -122.382426766,
+       37.75613795
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

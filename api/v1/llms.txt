@@ -1,0 +1,334 @@
+# Crane & Shore
+
+> The cited record of development on San Francisco's central waterfront: what is built, under way and next on four sites (Mission Rock, Mission Bay, Pier 70, Potrero Power Station), parcel by parcel, with a source for every claim and every correction kept visible.
+
+Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not "no activity".
+
+Two levels of confidence: "parcel" records sit on a real DataSF Assessor parcel; "approximate" records are traced from adopted planning figures and carry their own accuracy note. Nothing is fabricated: a missing date or status means no source supports one. Crane & Shore takes no money from any developer, landowner or agency whose sites it covers.
+
+Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
+
+## Machine-readable data (static JSON, no key)
+
+- [All records](https://craneandshore.org/api/v1/records.json): every record with facts, costs, milestones, images, sources, open questions and GeoJSON geometry
+- [One record](https://craneandshore.org/api/v1/records/<slug>.json): the same, one file per record; the slug is the permalink's last segment
+- [Sites](https://craneandshore.org/api/v1/sites.json): the four sites and their records
+- [Milestones](https://craneandshore.org/api/v1/milestones.json): every dated event, sourced, with expected dates flagged
+- [Changes](https://craneandshore.org/api/v1/changes.json): every addition and correction Crane & Shore made to its own record since launch
+- [Beta changes](https://craneandshore.org/api/v1/changes-beta.json): the closed beta's change log (September and October 2026), archived unchanged
+- [Retail](https://craneandshore.org/api/v1/retail.json): confirmed ground-floor tenants, tied to their parcel
+- [Snapshot](https://craneandshore.org/api/v1/snapshot.json): build date, git commit and SHA-256 of records.json and llms.txt, attested independently at https://github.com/craneandshore/record
+- [RSS feed](https://craneandshore.org/api/v1/feed.xml): changes and milestones, newest first
+- [Public data repository](https://github.com/craneandshore/record): every file above, plus the schema and how to verify a publish's signature
+
+## Sites
+
+- [Mission Rock](https://craneandshore.org/sites/mission-rock/): Port-owned land · Giants and Tishman Speyer, developers; 21 tracked records, plus 1 nearby project outside the site
+- [Mission Bay](https://craneandshore.org/sites/mission-bay/): OCII redevelopment area; 106 tracked records, plus 3 nearby projects outside the site
+- [Pier 70](https://craneandshore.org/sites/pier-70/): 28-acre site · Port-owned · Brookfield Properties, developer; 29 tracked records, plus 3 nearby projects outside the site
+- [Potrero Power Station](https://craneandshore.org/sites/potrero/): Former power plant · Fifth Space (formerly Associate Capital), developer; 23 tracked records, plus 1 nearby project outside the site
+
+## Records
+
+- [Bridgeview paseo, Mission Rock](https://craneandshore.org/parcels/bridgeview-paseo-mission-rock/): Complete; park; Mission Rock; DataSF parcel
+- [Building B](https://craneandshore.org/parcels/building-b/): Complete; commercial; Mission Rock; DataSF parcel
+- [Building G](https://craneandshore.org/parcels/building-g/): Complete; commercial; Mission Rock; DataSF parcel
+- [Channel Street (open space)](https://craneandshore.org/parcels/channel-street-open-space/): Planned; park; Mission Rock; DataSF parcel
+- [China Basin Park](https://craneandshore.org/parcels/china-basin-park/): Complete; park; Mission Rock; approximate shape
+- [Mission Rock Block C](https://craneandshore.org/parcels/mission-rock-block-c/): Planned; commercial; Mission Rock; approximate shape
+- [Mission Rock Block D1](https://craneandshore.org/parcels/mission-rock-block-d1/): Planned; residential; Mission Rock; approximate shape
+- [Mission Rock Block D2](https://craneandshore.org/parcels/mission-rock-block-d2/): Planned; parking; Mission Rock; approximate shape
+- [Mission Rock Block E](https://craneandshore.org/parcels/mission-rock-block-e/): Planned; commercial; Mission Rock; approximate shape
+- [Mission Rock Block H](https://craneandshore.org/parcels/mission-rock-block-h/): Planned; mixed; Mission Rock; approximate shape
+- [Mission Rock Block I](https://craneandshore.org/parcels/mission-rock-block-i/): Planned; mixed; Mission Rock; approximate shape
+- [Mission Rock Block J](https://craneandshore.org/parcels/mission-rock-block-j/): Planned; mixed; Mission Rock; approximate shape
+- [Mission Rock Block K](https://craneandshore.org/parcels/mission-rock-block-k/): Planned; residential; Mission Rock; approximate shape
+- [Mission Rock Channel Lane](https://craneandshore.org/parcels/mission-rock-channel-lane/): Planned; park; Mission Rock; approximate shape
+- [Mission Rock Channel Wharf](https://craneandshore.org/parcels/mission-rock-channel-wharf/): Planned; park; Mission Rock; approximate shape
+- [Mission Rock Square](https://craneandshore.org/parcels/mission-rock-square/): Planned; park; Mission Rock; approximate shape
+- [Pier 48](https://craneandshore.org/parcels/pier-48/): Existing; entertainment; Mission Rock; DataSF parcel
+- [Piers 38 & 40](https://craneandshore.org/parcels/piers-38-and-40/): Planned; commercial; Mission Rock; approximate shape; nearby project, outside Mission Rock
+- [Shared Public Way paseo](https://craneandshore.org/parcels/shared-public-way-paseo/): Complete; park; Mission Rock; DataSF parcel
+- [Terry A Francois Boulevard paseo](https://craneandshore.org/parcels/terry-a-francois-boulevard-paseo/): Planned; park; Mission Rock; approximate shape
+- [The Canyon](https://craneandshore.org/parcels/the-canyon/): Complete; residential; Mission Rock; DataSF parcel
+- [Verde](https://craneandshore.org/parcels/verde/): Complete; residential; Mission Rock; DataSF parcel
+- [1180 Fourth Street](https://craneandshore.org/parcels/1180-fourth-street/): Complete; residential; Mission Bay; approximate shape
+- [1300 Fourth Street (Mission Bay South Block 6 East)](https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/): Complete; residential; Mission Bay; DataSF parcel
+- [1401 Third Street](https://craneandshore.org/parcels/1401-third-street/): Complete; commercial; Mission Bay; approximate shape
+- [1450 Owens Street](https://craneandshore.org/parcels/1450-owens-street/): Complete; commercial; Mission Bay; DataSF parcel
+- [1470 Owens Street](https://craneandshore.org/parcels/1470-owens-street/): Complete; commercial; Mission Bay; DataSF parcel
+- [1500 Owens Street](https://craneandshore.org/parcels/1500-owens-street/): Complete; institutional; Mission Bay; approximate shape
+- [1670 Owens Garage](https://craneandshore.org/parcels/1670-owens-garage/): Complete; parking; Mission Bay; approximate shape
+- [1700 Owens Street](https://craneandshore.org/parcels/1700-owens-street/): Complete; institutional; Mission Bay; approximate shape
+- [235 Berry](https://craneandshore.org/parcels/235-berry/): Complete; residential; Mission Bay; approximate shape
+- [255 Berry](https://craneandshore.org/parcels/255-berry/): Complete; residential; Mission Bay; approximate shape
+- [409/499 Illinois Street](https://craneandshore.org/parcels/409-499-illinois-street/): Complete; institutional; Mission Bay; approximate shape
+- [500 Terry A. Francois Boulevard](https://craneandshore.org/parcels/500-terry-a-francois-boulevard/): Complete; commercial; Mission Bay; approximate shape
+- [550 Terry A. Francois Boulevard](https://craneandshore.org/parcels/550-terry-a-francois-boulevard/): Complete; commercial; Mission Bay; approximate shape
+- [Arden](https://craneandshore.org/parcels/arden/): Complete; residential; Mission Bay; approximate shape
+- [Arterra](https://craneandshore.org/parcels/arterra/): Complete; residential; Mission Bay; approximate shape
+- [Arthur and Toni Rembe Rock Hall](https://craneandshore.org/parcels/arthur-and-toni-rembe-rock-hall/): Complete; institutional; Mission Bay; approximate shape
+- [Avalon at Mission Bay I](https://craneandshore.org/parcels/avalon-at-mission-bay-i/): Complete; residential; Mission Bay; approximate shape
+- [Avalon at Mission Bay II](https://craneandshore.org/parcels/avalon-at-mission-bay-ii/): Complete; residential; Mission Bay; approximate shape
+- [Avalon at Mission Bay III](https://craneandshore.org/parcels/avalon-at-mission-bay-iii/): Complete; residential; Mission Bay; approximate shape
+- [Azure Apartments](https://craneandshore.org/parcels/azure-apartments/): Complete; residential; Mission Bay; DataSF parcel
+- [Bayfront Park](https://craneandshore.org/parcels/bayfront-park/): Complete; park; Mission Bay; approximate shape
+- [Bridgeview Way midblock, Mission Bay (Blocks 9–9A)](https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/): Under construction; park; Mission Bay; DataSF parcel
+- [Byers Hall](https://craneandshore.org/parcels/byers-hall/): Complete; institutional; Mission Bay; approximate shape
+- [Channel Mission Bay](https://craneandshore.org/parcels/channel-mission-bay/): Complete; residential; Mission Bay; approximate shape
+- [Channel Pump Station](https://craneandshore.org/parcels/channel-pump-station/): Existing; institutional; Mission Bay; DataSF parcel
+- [Chase Center](https://craneandshore.org/parcels/chase-center/): Complete; entertainment; Mission Bay; approximate shape
+- [Chase Center Parking Garage (150 Warriors Way)](https://craneandshore.org/parcels/chase-center-parking-garage-150-warriors-way/): Complete; parking; Mission Bay; approximate shape
+- [Community Center Garage (UCSF Mission Bay)](https://craneandshore.org/parcels/community-center-garage-ucsf-mission-bay/): Complete; parking; Mission Bay; approximate shape
+- [Crescent Cove](https://craneandshore.org/parcels/crescent-cove/): Complete; residential; Mission Bay; approximate shape
+- [Edgewater](https://craneandshore.org/parcels/edgewater/): Complete; residential; Mission Bay; approximate shape
+- [Edwin M. Lee Apartments (Block 3 East)](https://craneandshore.org/parcels/edwin-m-lee-apartments-block-3-east/): Complete; residential; Mission Bay; approximate shape
+- [Five88 (Mission Bay South Block 7 West)](https://craneandshore.org/parcels/five88-mission-bay-south-block-7-west/): Complete; residential; Mission Bay; DataSF parcel
+- [Genentech Hall](https://craneandshore.org/parcels/genentech-hall/): Complete; institutional; Mission Bay; approximate shape
+- [Hearst Tower](https://craneandshore.org/parcels/hearst-tower/): Complete; residential; Mission Bay; approximate shape
+- [Helen Diller Family Cancer Research Building](https://craneandshore.org/parcels/helen-diller-family-cancer-research-building/): Complete; institutional; Mission Bay; approximate shape
+- [J. David Gladstone Institutes](https://craneandshore.org/parcels/j-david-gladstone-institutes/): Complete; institutional; Mission Bay; approximate shape
+- [Kaiser Permanente San Francisco Mission Bay Medical Offices](https://craneandshore.org/parcels/kaiser-permanente-san-francisco-mission-bay-medical-offices/): Complete; institutional; Mission Bay; DataSF parcel
+- [LUMA Hotel San Francisco](https://craneandshore.org/parcels/luma-hotel-san-francisco/): Complete; commercial; Mission Bay; DataSF parcel
+- [MB360 (1200 4th St)](https://craneandshore.org/parcels/mb360-1200-4th-st/): Complete; residential; Mission Bay; approximate shape
+- [MB360 (701 China Basin St)](https://craneandshore.org/parcels/mb360-701-china-basin-st/): Complete; residential; Mission Bay; approximate shape
+- [Madrone](https://craneandshore.org/parcels/madrone/): Complete; residential; Mission Bay; approximate shape
+- [Mariposa Park](https://craneandshore.org/parcels/mariposa-park/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Branch Library](https://craneandshore.org/parcels/mission-bay-branch-library/): Complete; institutional; Mission Bay; DataSF parcel
+- [Mission Bay Commons](https://craneandshore.org/parcels/mission-bay-commons/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Commons P12: SFF Soccer and Fitness Court](https://craneandshore.org/parcels/mission-bay-commons-p12-sff-soccer-and-fitness-court/): Existing; park; Mission Bay; approximate shape
+- [Mission Bay Commons P13: Community Garden and SPARK Social SF](https://craneandshore.org/parcels/mission-bay-commons-p13-community-garden-and-spark-social-sf/): Existing; park; Mission Bay; approximate shape
+- [Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens](https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/): Existing; park; Mission Bay; approximate shape
+- [Mission Bay Ferry Landing](https://craneandshore.org/parcels/mission-bay-ferry-landing/): Under construction; transit; Mission Bay; approximate shape; nearby project, outside Mission Bay
+- [Mission Bay Kids' Park](https://craneandshore.org/parcels/mission-bay-kids-park/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P10](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p10/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P11](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p11/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P11A](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p11a/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P23](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p23/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P24](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p24/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P27](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p27/): Planned; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P7](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p7/): Planned; park; Mission Bay; approximate shape
+- [Mission Bay Open Space Parcel P9](https://craneandshore.org/parcels/mission-bay-open-space-parcel-p9/): Planned; park; Mission Bay; approximate shape
+- [Mission Bay Preliminary Utilities Plant](https://craneandshore.org/parcels/mission-bay-preliminary-utilities-plant/): Complete; institutional; Mission Bay; approximate shape
+- [Mission Bay School](https://craneandshore.org/parcels/mission-bay-school/): Complete; institutional; Mission Bay; DataSF parcel
+- [Mission Bay South Block 12 West](https://craneandshore.org/parcels/mission-bay-south-block-12-west/): Planned; residential; Mission Bay; DataSF parcel
+- [Mission Bay South Block 15A](https://craneandshore.org/parcels/mission-bay-south-block-15a/): Planned; residential; Mission Bay; approximate shape
+- [Mission Bay South Block 15B](https://craneandshore.org/parcels/mission-bay-south-block-15b/): Planned; residential; Mission Bay; approximate shape
+- [Mission Bay South Block 16A](https://craneandshore.org/parcels/mission-bay-south-block-16a/): Planned; institutional; Mission Bay; approximate shape
+- [Mission Bay South Block 16B](https://craneandshore.org/parcels/mission-bay-south-block-16b/): Planned; institutional; Mission Bay; approximate shape
+- [Mission Bay South Block 18A](https://craneandshore.org/parcels/mission-bay-south-block-18a/): Planned; institutional; Mission Bay; approximate shape
+- [Mission Bay South Block 18B](https://craneandshore.org/parcels/mission-bay-south-block-18b/): Planned; parking; Mission Bay; approximate shape
+- [Mission Bay South Block 18C (UCSF Child Development Center)](https://craneandshore.org/parcels/mission-bay-south-block-18c-ucsf-child-development-center/): Existing; institutional; Mission Bay; approximate shape
+- [Mission Bay South Block 22 (park)](https://craneandshore.org/parcels/mission-bay-south-block-22-park/): Complete; park; Mission Bay; approximate shape
+- [Mission Bay South Block 25B](https://craneandshore.org/parcels/mission-bay-south-block-25b/): Planned; parking; Mission Bay; approximate shape
+- [Mission Bay South Block 4 East](https://craneandshore.org/parcels/mission-bay-south-block-4-east/): Planned; residential; Mission Bay; DataSF parcel
+- [Mission Bay South Block 9](https://craneandshore.org/parcels/mission-bay-south-block-9/): Complete; residential; Mission Bay; DataSF parcel
+- [Mission Bay South Block 9A](https://craneandshore.org/parcels/mission-bay-south-block-9a/): Complete; residential; Mission Bay; DataSF parcel
+- [Mission Bay by Windsor](https://craneandshore.org/parcels/mission-bay-by-windsor/): Complete; residential; Mission Bay; DataSF parcel
+- [Mission Creek Park](https://craneandshore.org/parcels/mission-creek-park/): Complete; park; Mission Bay; approximate shape
+- [Mission Creek Park Pavilion](https://craneandshore.org/parcels/mission-creek-park-pavilion/): Complete; park; Mission Bay; approximate shape
+- [Mission Creek Park South Extension, Parcel P2](https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/): Existing; park; Mission Bay; approximate shape
+- [Mission Creek Park South Extension, Parcel P8](https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p8/): Planned; park; Mission Bay; approximate shape
+- [Mission Creek Park, east reach](https://craneandshore.org/parcels/mission-creek-park-east-reach/): Complete; park; Mission Bay; approximate shape
+- [Mission Hall (Global Health & Clinical Sciences Building)](https://craneandshore.org/parcels/mission-hall-global-health-and-clinical-sciences-building/): Complete; institutional; Mission Bay; approximate shape
+- [Mission Walk (330 Berry St)](https://craneandshore.org/parcels/mission-walk-330-berry-st/): Complete; residential; Mission Bay; approximate shape
+- [Mission Walk (335 Berry St)](https://craneandshore.org/parcels/mission-walk-335-berry-st/): Complete; residential; Mission Bay; approximate shape
+- [Nancy & Stephen Grand Family House](https://craneandshore.org/parcels/nancy-and-stephen-grand-family-house/): Complete; institutional; Mission Bay; approximate shape
+- [One Mission Bay](https://craneandshore.org/parcels/one-mission-bay/): Complete; residential; Mission Bay; approximate shape
+- [Park Terrace](https://craneandshore.org/parcels/park-terrace/): Complete; residential; Mission Bay; approximate shape
+- [Pier 54](https://craneandshore.org/parcels/pier-54/): Existing; maritime_industrial; Mission Bay; approximate shape; nearby project, outside Mission Bay
+- [Radiance](https://craneandshore.org/parcels/radiance/): Complete; residential; Mission Bay; approximate shape
+- [Rich Sorro Commons](https://craneandshore.org/parcels/rich-sorro-commons/): Complete; residential; Mission Bay; approximate shape
+- [SF Railyards](https://craneandshore.org/parcels/sf-railyards/): Planned; mixed; Mission Bay; approximate shape; nearby project, outside Mission Bay
+- [San Francisco Public Safety Building](https://craneandshore.org/parcels/san-francisco-public-safety-building/): Complete; institutional; Mission Bay; DataSF parcel
+- [Sandler Neurosciences Center](https://craneandshore.org/parcels/sandler-neurosciences-center/): Complete; institutional; Mission Bay; approximate shape
+- [Sister Lillian Murphy Community](https://craneandshore.org/parcels/sister-lillian-murphy-community/): Complete; residential; Mission Bay; approximate shape
+- [Smith Cardiovascular Research Building](https://craneandshore.org/parcels/smith-cardiovascular-research-building/): Complete; institutional; Mission Bay; approximate shape
+- [Strata at Mission Bay](https://craneandshore.org/parcels/strata-at-mission-bay/): Complete; residential; Mission Bay; approximate shape
+- [The Beacon](https://craneandshore.org/parcels/the-beacon/): Complete; residential; Mission Bay; approximate shape
+- [The Exchange on 16th](https://craneandshore.org/parcels/the-exchange-on-16th/): Complete; commercial; Mission Bay; DataSF parcel
+- [Third Street Garage](https://craneandshore.org/parcels/third-street-garage/): Complete; parking; Mission Bay; approximate shape
+- [UCSF Bayfront Medical Building](https://craneandshore.org/parcels/ucsf-bayfront-medical-building/): Complete; institutional; Mission Bay; approximate shape
+- [UCSF Illinois Street Garage](https://craneandshore.org/parcels/ucsf-illinois-street-garage/): Complete; parking; Mission Bay; approximate shape
+- [UCSF Medical Center at Mission Bay](https://craneandshore.org/parcels/ucsf-medical-center-at-mission-bay/): Complete; institutional; Mission Bay; approximate shape
+- [UCSF Mission Bay Housing North Building](https://craneandshore.org/parcels/ucsf-mission-bay-housing-north-building/): Complete; residential; Mission Bay; approximate shape
+- [UCSF Mission Bay Housing West Building](https://craneandshore.org/parcels/ucsf-mission-bay-housing-west-building/): Complete; residential; Mission Bay; approximate shape
+- [UCSF Student Housing](https://craneandshore.org/parcels/ucsf-student-housing/): Complete; residential; Mission Bay; approximate shape
+- [UCSF Wayne and Gladys Valley Center for Vision](https://craneandshore.org/parcels/ucsf-wayne-and-gladys-valley-center-for-vision/): Complete; institutional; Mission Bay; approximate shape
+- [Uber Headquarters at 1455 3rd St](https://craneandshore.org/parcels/uber-headquarters-at-1455-3rd-st/): Complete; commercial; Mission Bay; DataSF parcel
+- [Uber Headquarters at 1515 3rd St](https://craneandshore.org/parcels/uber-headquarters-at-1515-3rd-st/): Complete; commercial; Mission Bay; DataSF parcel
+- [Uber Mission Bay 3 & 4](https://craneandshore.org/parcels/uber-mission-bay-3-and-4/): Complete; commercial; Mission Bay; approximate shape
+- [Venue](https://craneandshore.org/parcels/venue/): Complete; residential; Mission Bay; approximate shape
+- [Weill Neurosciences Building](https://craneandshore.org/parcels/weill-neurosciences-building/): Complete; institutional; Mission Bay; approximate shape
+- [William J. Rutter Center](https://craneandshore.org/parcels/william-j-rutter-center/): Complete; institutional; Mission Bay; approximate shape
+- [22nd St Caltrain Station ADA Access Improvement](https://craneandshore.org/parcels/22nd-st-caltrain-station-ada-access-improvement/): Planned; transit; Pier 70; approximate shape; nearby project, outside Pier 70
+- [700 Indiana St](https://craneandshore.org/parcels/700-indiana-st/): Planned; commercial; Pier 70; approximate shape; nearby project, outside Pier 70
+- [Building 12 Plaza and Market Square](https://craneandshore.org/parcels/building-12-plaza-and-market-square/): Planned; park; Pier 70; approximate shape
+- [Crane Cove Park](https://craneandshore.org/parcels/crane-cove-park/): Complete; park; Pier 70; approximate shape
+- [Historic Building 12](https://craneandshore.org/parcels/historic-building-12/): Complete; mixed; Pier 70; DataSF parcel
+- [Irish Hill Playground and Irish Hill Corner Plaza](https://craneandshore.org/parcels/irish-hill-playground-and-irish-hill-corner-plaza/): Planned; park; Pier 70; approximate shape
+- [PKN Frontage Open Space (20th Street)](https://craneandshore.org/parcels/pkn-frontage-open-space-20th-street/): Planned; park; Pier 70; approximate shape
+- [Pier 70 Building 101 (Bethlehem Steel HQ)](https://craneandshore.org/parcels/pier-70-building-101-bethlehem-steel-hq/): Complete; commercial; Pier 70; approximate shape
+- [Pier 70 Building 102 (former Power House)](https://craneandshore.org/parcels/pier-70-building-102-former-power-house/): Complete; commercial; Pier 70; approximate shape
+- [Pier 70 Building 104 (UIW Headquarters)](https://craneandshore.org/parcels/pier-70-building-104-uiw-headquarters/): Complete; commercial; Pier 70; approximate shape
+- [Pier 70 Building 14](https://craneandshore.org/parcels/pier-70-building-14/): Complete; commercial; Pier 70; approximate shape
+- [Pier 70 Building 2 (Warehouse No. 2)](https://craneandshore.org/parcels/pier-70-building-2-warehouse-no-2/): Existing; mixed; Pier 70; approximate shape
+- [Pier 70 Building 21 (Substation No. 5)](https://craneandshore.org/parcels/pier-70-building-21-substation-no-5/): Existing; mixed; Pier 70; approximate shape
+- [Pier 70 Buildings 113–116](https://craneandshore.org/parcels/pier-70-buildings-113-116/): Complete; commercial; Pier 70; approximate shape
+- [Pier 70 Hoedown Yard 1/2 (HDY1/2)](https://craneandshore.org/parcels/pier-70-hoedown-yard-1-2-hdy1-2/): Planned; mixed; Pier 70; approximate shape
+- [Pier 70 Hoedown Yard 3 (HDY3)](https://craneandshore.org/parcels/pier-70-hoedown-yard-3-hdy3/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcel A](https://craneandshore.org/parcels/pier-70-parcel-a/): Planned; commercial; Pier 70; approximate shape
+- [Pier 70 Parcel B](https://craneandshore.org/parcels/pier-70-parcel-b/): Planned; commercial; Pier 70; approximate shape
+- [Pier 70 Parcel C1](https://craneandshore.org/parcels/pier-70-parcel-c1/): Planned; mixed; Pier 70; approximate shape
+- [Pier 70 Parcel C2](https://craneandshore.org/parcels/pier-70-parcel-c2/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcel D](https://craneandshore.org/parcels/pier-70-parcel-d/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcel E1](https://craneandshore.org/parcels/pier-70-parcel-e1/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcel E2 (block)](https://craneandshore.org/parcels/pier-70-parcel-e2-block/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcel E3](https://craneandshore.org/parcels/pier-70-parcel-e3/): Planned; entertainment; Pier 70; approximate shape
+- [Pier 70 Parcel E4](https://craneandshore.org/parcels/pier-70-parcel-e4/): Planned; mixed; Pier 70; approximate shape
+- [Pier 70 Parcel H1](https://craneandshore.org/parcels/pier-70-parcel-h1/): Planned; mixed; Pier 70; approximate shape
+- [Pier 70 Parcel H2](https://craneandshore.org/parcels/pier-70-parcel-h2/): Planned; mixed; Pier 70; approximate shape
+- [Pier 70 Parcel K North (PKN)](https://craneandshore.org/parcels/pier-70-parcel-k-north-pkn/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcel K South (PKS)](https://craneandshore.org/parcels/pier-70-parcel-k-south-pks/): Planned; residential; Pier 70; approximate shape
+- [Pier 70 Parcels F/G](https://craneandshore.org/parcels/pier-70-parcels-f-g/): Planned; mixed; Pier 70; approximate shape
+- [Pier 70 Waterfront Open Space](https://craneandshore.org/parcels/pier-70-waterfront-open-space/): Planned; park; Pier 70; approximate shape
+- [Piers 68 & 70 Dry Docks](https://craneandshore.org/parcels/piers-68-and-70-dry-docks/): Existing; maritime_industrial; Pier 70; approximate shape; nearby project, outside Pier 70
+- [1215 Michigan St](https://craneandshore.org/parcels/1215-michigan-st/): Existing; industrial; Potrero Station; approximate shape; nearby project, outside Potrero Station
+- [Block 2](https://craneandshore.org/parcels/block-2/): Under construction; commercial; Potrero Station; DataSF parcel
+- [Humboldt Street Plaza](https://craneandshore.org/parcels/humboldt-street-plaza/): Planned; park; Potrero Station; approximate shape
+- [Louisiana Paseo](https://craneandshore.org/parcels/louisiana-paseo/): Planned; park; Potrero Station; approximate shape
+- [PG&E Southern Switchyard](https://craneandshore.org/parcels/pg-and-e-southern-switchyard/): Existing; commercial; Potrero Station; approximate shape
+- [Potrero Power Station Block 1](https://craneandshore.org/parcels/potrero-power-station-block-1/): Planned; mixed; Potrero Station; approximate shape
+- [Potrero Power Station Block 11](https://craneandshore.org/parcels/potrero-power-station-block-11/): Planned; commercial; Potrero Station; approximate shape
+- [Potrero Power Station Block 12](https://craneandshore.org/parcels/potrero-power-station-block-12/): Planned; commercial; Potrero Station; approximate shape
+- [Potrero Power Station Block 13](https://craneandshore.org/parcels/potrero-power-station-block-13/): Planned; mixed; Potrero Station; approximate shape
+- [Potrero Power Station Block 14](https://craneandshore.org/parcels/potrero-power-station-block-14/): Planned; mixed; Potrero Station; approximate shape
+- [Potrero Power Station Block 15 / Station A](https://craneandshore.org/parcels/potrero-power-station-block-15-station-a/): Existing; commercial; Potrero Station; approximate shape
+- [Potrero Power Station Block 3](https://craneandshore.org/parcels/potrero-power-station-block-3/): Planned; commercial; Potrero Station; approximate shape
+- [Potrero Power Station Block 4](https://craneandshore.org/parcels/potrero-power-station-block-4/): Planned; residential; Potrero Station; approximate shape
+- [Potrero Power Station Block 5](https://craneandshore.org/parcels/potrero-power-station-block-5/): Planned; mixed; Potrero Station; approximate shape
+- [Potrero Power Station Block 7A](https://craneandshore.org/parcels/potrero-power-station-block-7a/): Planned; mixed; Potrero Station; approximate shape
+- [Potrero Power Station Block 8](https://craneandshore.org/parcels/potrero-power-station-block-8/): Planned; residential; Potrero Station; approximate shape
+- [Potrero Power Station Block 9](https://craneandshore.org/parcels/potrero-power-station-block-9/): Planned; mixed; Potrero Station; approximate shape
+- [Power Station Park](https://craneandshore.org/parcels/power-station-park/): Planned; park; Potrero Station; approximate shape
+- [Prequel Park](https://craneandshore.org/parcels/prequel-park/): Planned; park; Potrero Station; approximate shape
+- [Sophie Maxwell Building](https://craneandshore.org/parcels/sophie-maxwell-building/): Complete; residential; Potrero Station; DataSF parcel
+- [Stack Plaza](https://craneandshore.org/parcels/stack-plaza/): Planned; park; Potrero Station; approximate shape
+- [The Point](https://craneandshore.org/parcels/the-point/): Planned; park; Potrero Station; approximate shape
+- [The Stack (Unit 3 smokestack)](https://craneandshore.org/parcels/the-stack-unit-3-smokestack/): Existing; entertainment; Potrero Station; approximate shape
+- [Waterfront Park](https://craneandshore.org/parcels/waterfront-park/): Planned; park; Potrero Station; approximate shape
+
+## Glossary (103 terms)
+
+Every acronym and term of art the site uses, expanded on first use and listed in full at [/glossary/](https://craneandshore.org/glossary/); also published as [data/glossary.csv](https://github.com/craneandshore/record/blob/main/data/glossary.csv) in the public data repository.
+
+- **ADA** (Americans with Disabilities Act): A federal civil-rights law that protects people with disabilities in many areas of public life, with published accessibility Design Standards.
+- **AFDM** (Auxiliary Floating Dry Dock, Medium): A US Navy type designation for a medium-sized floating dry dock, like the vessel now known as the Eureka Dry Dock.
+- **AIA** (American Institute of Architects): A national professional association for architects; some record pages cite its design awards.
+- **AMI** (Area Median Income): The median income for the region: half of households earn more, half less. Below-market-rate homes limit household income by reference to it.
+- **BCDC** (Bay Conservation and Development Commission): The state agency that issues permits for work within its jurisdiction around San Francisco Bay.
+- **BDA** (Bi-Directional Amplifier): A device that boosts radio signal strength inside a building so fire and police radios still work throughout it, often installed alongside an ERRCS.
+- **BLF** (Boat Launch Facility): A public ramp or dock for launching small boats, as California State Parks' boating division names it.
+- **BMR** (Below Market Rate): A home priced and restricted for lower- or moderate-income households under San Francisco's affordable-housing rules.
+- **BOS** (Board of Supervisors): San Francisco's elected city council, which sets city policy and adopts ordinances and resolutions.
+- **CAC** (Community Advisory Committee): A standing group of neighbors and stakeholders an agency consults as a project moves forward.
+- **CBP** (China Basin Park): An abbreviation in the Port's Phase 1 budget table ('Inland CBP'); read here as the inland part of China Basin Park.
+- **CC0** (CC0 1.0 Universal): A public-domain dedication: the copyright holder gives up all rights, so the work can be reused freely with no credit required.
+- **CEQA** (California Environmental Quality Act): The state law requiring public agencies to study and disclose a project's environmental effects before approving it.
+- **CFD** (Community Facilities District): An area where property owners pay a special tax, secured by bonds, to fund infrastructure like streets, parks and utilities.
+- **CIP** (Capital Improvement Program): An agency's multi-year plan for funding and building physical projects, like the Port's Five-Year CIP.
+- **CMBS** (Commercial Mortgage-Backed Securities): A loan on a commercial building that's bundled with other such loans and sold to investors as bonds.
+- **CPUC** (California Public Utilities Commission): The state agency that regulates privately owned utilities such as PG&E.
+- **D4D** (Design for Development): The illustrated rulebook a developer and the city agree on for a site: building heights, uses, streets and parks.
+- **DBI** (Department of Building Inspection): San Francisco's department that reviews and inspects construction to enforce the building code.
+- **DD2** (Dry Dock No. 2): The Port's shorthand for Dry Dock No. 2, the larger of the two floating dry docks at Piers 68 and 70.
+- **DDA** (Disposition and Development Agreement): The principal agreement between a public landowner, such as the Port, and a developer, setting out the overall program and timing of development and the public benefits to be delivered.
+- **DEIR** (Draft Environmental Impact Report): The draft version of a project's environmental impact report, issued before the final version.
+- **DRB** (Design Review Board): The Bay Conservation and Development Commission's advisory board of design experts, which reviews how a shoreline project treats public access and the water's edge.
+- **DSA** (Division of the State Architect): The California state agency that reviews and approves construction plans for public schools and certain other state-related buildings.
+- **DTSC** (Department of Toxic Substances Control): The California agency that oversees cleanup of contaminated land, common on former industrial waterfront sites.
+- **EIFD** (Enhanced Infrastructure Financing District): A district in which growth in property-tax revenue is set aside to pay for infrastructure; the Board of Supervisors created one at the Potrero Power Station.
+- **EIR** (Environmental Impact Report): The formal study, under the California Environmental Quality Act, of a project's potential adverse environmental effects.
+- **ENA** (Exclusive Negotiating Agreement): An agreement giving a developer the exclusive right to negotiate a deal on a public site for a set period, before any lease or sale is final.
+- **EPA** (Environmental Protection Agency): The federal agency that regulates pollution and oversees cleanup of contaminated sites.
+- **EPSG** (European Petroleum Survey Group (coordinate-system code registry)): A numbered code for a map coordinate system; EPSG:26910 is the metre-based grid used here for measuring areas and distances in San Francisco.
+- **ERRCS** (Emergency Responder Radio Coverage System): In-building equipment required by the fire code so police and fire radios work throughout a building, including basements and stairwells.
+- **ESER** (Earthquake Safety and Emergency Response): A series of San Francisco general-obligation bonds funding seismic upgrades to fire stations, police facilities and other emergency infrastructure.
+- **FTA** (Federal Transit Administration): The U.S. Department of Transportation agency that funds public transit projects nationwide.
+- **GCP** (Ground Control Point): A point on the ground whose real-world coordinates are known, used to align a scanned map or aerial photo to its true position.
+- **GDAL** (Geospatial Data Abstraction Library): A free, open-source (MIT-style licence) translator library for raster and vector geospatial data formats.
+- **GIS** (Geographic Information System): Software that stores and maps real-world locations and shapes – the kind of tool behind this site's own maps.
+- **GSF** (Gross Square Feet): The total floor area of a building, measured to the outside of its exterior walls.
+- **HABS** (Historic American Buildings Survey): A National Park Service program that records historic buildings with measured drawings and photographs, held by the Library of Congress.
+- **HAER** (Historic American Engineering Record): A National Park Service program, founded in 1969, that documents America's historic engineering and industrial sites.
+- **HPC** (Historic Preservation Commission): The San Francisco commission, established by the City Charter in 2008, that advises the Mayor, Board of Supervisors and City departments on historic preservation goals, policies and programs.
+- **HUD** (U.S. Department of Housing and Urban Development): The federal agency that publishes the area median income figures used to set income limits for affordable housing.
+- **HVAC** (Heating, Ventilation and Air Conditioning): The building systems that control indoor temperature, humidity and air quality.
+- **IFD** (Infrastructure Financing District): An area where growth in property-tax revenue is set aside to pay for new infrastructure, without raising tax rates.
+- **IRFD** (Infrastructure and Revitalization Financing District): A financing district authorized by state law in 2014 (Assembly Bill 229) to finance housing and other development projects.
+- **IRS** (Internal Revenue Service): The federal tax agency; its records list which organizations are tax-exempt nonprofits.
+- **JHEF** (Jobs Housing Equivalency Fee): A fee on new non-residential space at Mission Rock whose proceeds subsidize its below-market-rate homes.
+- **LBE** (Local Business Enterprise): A local business certified under San Francisco's Chapter 14B program, which helps small businesses compete for City contracts.
+- **LDDA** (Lease Disposition and Development Agreement): A Port of San Francisco development agreement paired with a master lease of Port land, as used for the Pier 70 Historic Core rehabilitation.
+- **LED** (Light Emitting Diode): A small, energy-efficient light source; cited here from a building permit's own description of fire-alarm signal hardware.
+- **LEED** (Leadership in Energy and Environmental Design): A widely used green-building certification, rated Certified, Silver, Gold or Platinum.
+- **LRDP** (Long Range Development Plan): UCSF's own campus-wide master plan – where it can build and how much – reviewed under state environmental law.
+- **LRPMP** (Long Range Property Management Plan): The plan a former redevelopment agency's successor, like OCII, submits for the disposition of the property it still holds.
+- **MBS** (Mission Bay South): The southern part of the Mission Bay redevelopment area; OCII numbers its blocks there, such as MBS 9 and MBS 9a.
+- **MEP** (Mechanical, Electrical and Plumbing): The building trades and engineering disciplines covering a building's heating, cooling, power and water systems.
+- **MFA** (Mitsui Fudosan America): A real-estate company whose press page reposts news about Mission Rock.
+- **MGD** (Million Gallons per Day): A standard way to measure how much water a treatment plant or pump station can handle.
+- **MOHCD** (Mayor's Office of Housing and Community Development): The San Francisco agency that supports affordable housing opportunities and manages the city's below-market-rate ownership programs.
+- **MOU** (Memorandum of Understanding): A written agreement laying out what two or more parties plan to do together, short of a binding contract.
+- **NAIP** (National Agriculture Imagery Program): A USDA program that photographs the continental United States from the air during growing seasons, on a multi-year cycle – a common public-domain source for aerial images on this site.
+- **NFPA** (National Fire Protection Association): A nonprofit focused on fire, electrical and related hazards; permit descriptions on this site cite its standards, such as NFPA 24 for underground fire-sprinkler water service.
+- **NHP** (National Historical Park): A US National Park Service unit preserving a historic site, like the San Francisco Maritime NHP.
+- **NOE** (Notice of Exemption): A filing an agency makes when it determines a project is exempt from full environmental review under CEQA.
+- **NRHP** (National Register of Historic Places): The federal government's official list of buildings, sites and districts worth preserving for their history.
+- **NRIS** (National Register Information System): The National Park Service's internal workflow system for tracking National Register of Historic Places documentation; its reports carry a reference number for each property.
+- **OCII** (Office of Community Investment and Infrastructure): San Francisco's successor to the Redevelopment Agency, which still oversees Mission Bay and other large approved project areas.
+- **OEWD** (Office of Economic and Workforce Development): San Francisco's department for business support, job training and local economic development.
+- **OPA** (Owner Participation Agreement): A redevelopment-era agreement between the former redevelopment agency and a master developer that authorized a development and set what the developer must build, as at Mission Bay in 1998.
+- **OSM** (OpenStreetMap): A free, editable map of the world built by volunteers; the background tiles of this site's interactive map come from it.
+- **OTC** (Over the Counter): A Department of Building Inspection permit reviewed over the counter, for smaller-scope work that doesn't need a full plan review.
+- **PCAD** (Pacific Coast Architecture Database): An online database of buildings, architects and dates on the US Pacific coast; some record pages cite its entries.
+- **PDR** (Production, Distribution and Repair): San Francisco's planning term for industrial uses that make, move or fix things, the subject of a Planning Department report on the city's remaining industrial land.
+- **PWP** (Pacific Waterfront Partners): The Port of San Francisco tenant and developer affiliate behind the Piers 38 & 40 redevelopment proposal.
+- **RFI** (Request for Information): An informal request an agency sends out to gather information before deciding how to proceed.
+- **RFP** (Request for Proposals): A public agency's formal invitation for companies to submit competing proposals for a project or contract.
+- **RFQ** (Request for Qualifications): A public agency's formal call for firms to submit their credentials, often the step before a full proposal.
+- **RMS** (Root Mean Square): A standard way to summarize error: the square root of the mean of the squared differences, here between a traced shape and its true position.
+- **RPD** (Recreation and Park Department): San Francisco's department that manages the city's parks.
+- **RSF** (Rentable Square Feet): The floor area a tenant is billed for, including a share of shared spaces like lobbies and hallways.
+- **SBA** (Small Business Administration): The federal agency that certifies and supports small businesses, including some contractors named on this site.
+- **SBE** (Small Business Enterprise): A small-business contracting category; on this site it appears in OCII's project contracting goals, alongside local hire.
+- **SCH** (State Clearinghouse): The California office that receives environmental review filings; each project is referenced by a State Clearinghouse Number (SCH#).
+- **SEC** (Securities and Exchange Commission): The federal agency that oversees the securities markets and protects investors; some facts here are sourced to a company's own SEC filings.
+- **SFCTA** (San Francisco County Transportation Authority): The city agency that plans and funds San Francisco's transportation projects, including some sales-tax (Prop L) funding decisions.
+- **SFF** (Sullivan Flood Farrell): The surnames of the three founders of SFF Soccer, the adult league whose fields are on Mission Bay Commons parcel P12.
+- **SFFD** (San Francisco Fire Department): San Francisco's fire department, which also responds to medical emergencies.
+- **SFMTA** (San Francisco Municipal Transportation Agency): San Francisco's transit and streets agency, running Muni and setting traffic and parking rules.
+- **SFPD** (San Francisco Police Department): San Francisco's police department.
+- **SFPL** (San Francisco Public Library): San Francisco's public library system.
+- **SFPW** (San Francisco Public Works): The city department that builds and maintains streets and public infrastructure.
+- **SFUSD** (San Francisco Unified School District): San Francisco's public school system.
+- **SFWP** (San Francisco Waterfront Partners): The Port of San Francisco's development partner for the Piers 38 & 40 redevelopment.
+- **SLR** (Sea Level Rise): The long-term rise in the bay's water level that waterfront projects have to design and build for.
+- **SUD** (Special Use District): An extra layer of zoning rules laid over a specific area, on top of or instead of the normal citywide rules.
+- **TCAC** (California Tax Credit Allocation Committee): The state committee that allocates low-income housing tax credits and sets the income and rent rules attached to them.
+- **TCO** (Temporary Certificate of Occupancy): A short-term permit letting a building be used before every last item of construction is finished.
+- **TPS** (Thin Plate Spline): A flexible way to stretch a scanned map onto real-world coordinates, allowing for small warps rather than just a shift and rotation.
+- **TSF** (Transportation Sustainability Fee): A San Francisco development impact fee, charged on new construction, that funds transit, walking and biking improvements.
+- **UCSF** (University of California, San Francisco): The public university's health-sciences campus, a major landowner and developer at Mission Bay.
+- **USDA** (United States Department of Agriculture): The federal department that runs the aerial-imagery program behind some of this site's satellite-style photos.
+- **UTM** (Universal Transverse Mercator): A map grid that measures positions in metres within numbered zones; San Francisco is in zone 10N.
+- **VDDA** (Vertical Disposition and Development Agreement): The agreement, attached as a form to a site's DDA, that sets the conditions for a vertical developer to acquire a development parcel's lease and build on it.
+- **WETA** (San Francisco Bay Area Water Emergency Transportation Authority): The regional public agency that runs Bay Area ferry service and builds ferry terminals.
+- **YIMBY** (Yes In My Backyard): A pro-housing-development political movement, and on this site also the name of a local construction-news site, SF YIMBY.
+
+## About
+
+- [Method](https://craneandshore.org/method/): how the record is kept and what the confidence levels mean
+- [Changes](https://craneandshore.org/changes/): the human-readable changelog
+- [Glossary](https://craneandshore.org/glossary/): acronyms and terms of art, expanded
+- [Independence](https://craneandshore.org/independence/): funding and conflict policy

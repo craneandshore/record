@@ -1,0 +1,500 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8715008",
+  "slug": "luma-hotel-san-francisco",
+  "name": "LUMA Hotel San Francisco",
+  "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+  "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json",
+  "names": [
+   "LUMA Hotel San Francisco",
+   "100 Channel St"
+  ],
+  "search_aliases": [
+   "Marriott SoMa Mission Bay Hotel (2018 working name)"
+  ],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "commercial",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "100 Channel St",
+  "address_sources": [],
+  "summary": "A 299-room hotel at 100 Channel Street designed by Hornberger + Worstell, which Potrero View reports opened in June 2022 as Mission Bay's first hotel after a March 2018 groundbreaking by developer Lawrence Lui (SOMA Hotel, a Stanford Hotel affiliate per Hoodline). A review published February 24, 2023 says the rooftop bar Cavaña opened on the 17th floor in late January 2023.",
+  "summary_sources": [
+   "src-pv-2022-luma",
+   "src-sfc-2018-hotel",
+   "src-hoodline-2018-hotel",
+   "src-perfectspot-2023-cavana"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8715008",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.390389,
+   "lat": 37.774834
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "100 Channel St, at the corner of Channel and Third Streets",
+    "sources": [
+     "src-pv-2022-luma",
+     "src-hoodline-2018-hotel"
+    ]
+   },
+   {
+    "key": "developer",
+    "value": "Lawrence Lui (SOMA Hotels president) per the San Francisco Chronicle; 'Stanford Hotel affiliate developer SOMA Hotel' per Hoodline",
+    "sources": [
+     "src-sfc-2018-hotel",
+     "src-hoodline-2018-hotel"
+    ]
+   },
+   {
+    "key": "architect",
+    "value": "Hornberger + Worstell",
+    "sources": [
+     "src-pv-2022-luma",
+     "src-sfc-2018-hotel"
+    ]
+   },
+   {
+    "key": "general_contractor",
+    "value": "Hathaway Dinwiddie (per Hoodline, 2018)",
+    "sources": [
+     "src-hoodline-2018-hotel"
+    ]
+   },
+   {
+    "key": "rooms",
+    "value": "299 guestrooms and suites at opening (Potrero View, 2022); 250 rooms in 2018 coverage and on the permit",
+    "sources": [
+     "src-pv-2022-luma",
+     "src-sfc-2018-hotel",
+     "src-dbi-luma-newcon"
+    ]
+   },
+   {
+    "key": "stories",
+    "value": "17 per the San Francisco Chronicle (2018) and the permit; Hoodline said 16",
+    "sources": [
+     "src-sfc-2018-hotel",
+     "src-dbi-luma-newcon",
+     "src-hoodline-2018-hotel"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 60000000,
+    "what": "Estimated cost stated on new-construction permit 201509227707",
+    "date": "2015-09",
+    "kind": "permit_valuation",
+    "scope": "record",
+    "approximate": false,
+    "sources": [
+     "src-dbi-luma-newcon"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2015-09-22",
+    "date_label": "Sep 22, 2015",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Department of Building Inspection new-construction permit application 201509227707 filed to erect a 17-story, 250-room hotel with no basement at 100 Channel St (estimated cost $60,000,000)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-luma-newcon",
+      "title": "Building permit 201509227707, new construction, 100 Channel St",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201509227707",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2016-10-05",
+    "date_label": "Oct 5, 2016",
+    "status": null,
+    "status_label": null,
+    "text": "New-construction permit 201509227707 issued",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-luma-newcon",
+      "title": "Building permit 201509227707, new construction, 100 Channel St",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201509227707",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-03-29",
+    "date_label": "Mar 29, 2018",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Groundbreaking ceremony with Mayor Mark Farrell for the hotel, then called Marriott SoMa Mission Bay, scheduled to open in 2020; Potrero View later wrote that the Marriott chain was never part of actual plans",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfc-2018-hotel",
+      "title": "Groundbreaking for SF hotel marks milestone for Mission Bay",
+      "publisher": "San Francisco Chronicle",
+      "date": "2018-03-31",
+      "url": "https://www.sfchronicle.com/bayarea/article/Groundbreaking-for-SF-hotel-marks-milestone-for-12795570.php",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-hoodline-2018-hotel",
+      "title": "'Marriott SOMA Mission Bay' Hotel Breaks Ground",
+      "publisher": "Hoodline",
+      "date": "2018-03",
+      "url": "https://hoodline.com/2018/03/marriott-soma-mission-bay-hotel-breaks-ground/",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-pv-2022-luma",
+      "title": "LUMA Becomes Mission Bay's First Hotel",
+      "publisher": "Potrero View",
+      "date": "2022-09",
+      "url": "https://www.potreroview.net/luma-becomes-mission-bays-first-hotel/",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Chronicle, 2018-03-31; Hoodline, 2018-03; Potrero View, 2022-09",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-06",
+    "date_label": "Jun 2022",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "LUMA Hotel opens at 100 Channel Street, Mission Bay's first hotel",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-pv-2022-luma",
+      "title": "LUMA Becomes Mission Bay's First Hotel",
+      "publisher": "Potrero View",
+      "date": "2022-09",
+      "url": "https://www.potreroview.net/luma-becomes-mission-bays-first-hotel/",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "Potrero View, 2022-09",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2022-09",
+    "date_label": "Sep 2022",
+    "status": null,
+    "status_label": null,
+    "text": "Potrero View (September 2022) reports the 17th-floor Sky Lounge rooftop bar planned to debut in the fall (a planned, not an actual, date); the hotel's June 28, 2022 opening release had said the lounge was 'set to open later this summer'; no source read says when or whether it opened",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-pv-2022-luma",
+      "title": "LUMA Becomes Mission Bay's First Hotel",
+      "publisher": "Potrero View",
+      "date": "2022-09",
+      "url": "https://www.potreroview.net/luma-becomes-mission-bays-first-hotel/",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-hotel-online-2022-luma",
+      "title": "LUMA Hotel San Francisco Opens in San Francisco, California's Mission Bay Neighborhood",
+      "publisher": "Hotel Online (LUMA press release datelined June 28, 2022)",
+      "date": "2022-06-28",
+      "url": "https://www.hotel-online.com/news/luma-hotel-san-francisco-opens-in-san-francisco-californias-mission-bay-neighborhood/",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "Potrero View, 2022-09; Hotel Online (LUMA press release datelined June 28, 2022), 2022-06-28",
+    "origin": "record",
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "Hospitality Net's opening announcement (cited in the map note) could not be read (access refused); its release is listed with the date July 4, 2022, which could not be checked. The opening month comes from Potrero View alone (article dated September 2022: 'In June, LUMA Hotel opened').",
+   "The hotel's June 28, 2022 opening release says 'Designed by Cole Martinez Curtis & Associates' but does not say what part of the design that covers; the architect named by Potrero View and the San Francisco Chronicle is Hornberger + Worstell, and no source read names an interior designer.",
+   "Construction cost, and why the opening moved from the 2020 target to 2022, are not stated in any source read.",
+   "The Department of Building Inspection shows the new-construction permit completed on 2024-05-07, long after the June 2022 opening; this is a permit closeout date and is not used as the completion date."
+  ],
+  "sources": [
+   {
+    "id": "src-pv-2022-luma",
+    "title": "LUMA Becomes Mission Bay's First Hotel",
+    "publisher": "Potrero View",
+    "date": "2022-09",
+    "url": "https://www.potreroview.net/luma-becomes-mission-bays-first-hotel/",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-sfc-2018-hotel",
+    "title": "Groundbreaking for SF hotel marks milestone for Mission Bay",
+    "publisher": "San Francisco Chronicle",
+    "date": "2018-03-31",
+    "url": "https://www.sfchronicle.com/bayarea/article/Groundbreaking-for-SF-hotel-marks-milestone-for-12795570.php",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-hotel-online-2022-luma",
+    "title": "LUMA Hotel San Francisco Opens in San Francisco, California's Mission Bay Neighborhood",
+    "publisher": "Hotel Online (LUMA press release datelined June 28, 2022)",
+    "date": "2022-06-28",
+    "url": "https://www.hotel-online.com/news/luma-hotel-san-francisco-opens-in-san-francisco-californias-mission-bay-neighborhood/",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-hoodline-2018-hotel",
+    "title": "'Marriott SOMA Mission Bay' Hotel Breaks Ground",
+    "publisher": "Hoodline",
+    "date": "2018-03",
+    "url": "https://hoodline.com/2018/03/marriott-soma-mission-bay-hotel-breaks-ground/",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-dbi-luma-newcon",
+    "title": "Building permit 201509227707, new construction, 100 Channel St",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201509227707",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-perfectspot-2023-cavana",
+    "title": "Latin Vibes, Tunes, Cocktails & Food with Stunning SF Views at New Rooftop Bar, Cavaña",
+    "publisher": "The Perfect Spot",
+    "date": "2023-02-24",
+    "url": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": null,
+    "title": "hospitalitynet.org/announcement/41008223/luma-hotel-san-francisco-opens-in-san-francisco-californias-mission-bay-neighborhood",
+    "url": "https://www.hospitalitynet.org/announcement/41008223/luma-hotel-san-francisco-opens-in-san-francisco-californias-mission-bay-neighborhood"
+   }
+  ],
+  "notes": "LUMA Hotel San Francisco, 100 Channel St (at the corner of Channel and 3rd Streets, per Hoodline's 2018 groundbreaking report) -- a 299-room independent hotel with a rooftop bar on its 17th floor (the 2018 groundbreaking coverage gave 16 stories, Hoodline, or 17, SF Chronicle), developed by SOMA Hotel, a Stanford Hotel affiliate (Hoodline, 2018), architect Hornberger + Worstell with Cole Martinez Curtis & Associates (named as designer in the hotel's June 2022 opening release), opened June 2022 as Mission Bay's first hotel. Confirmed inside the Mission Bay South project area: this parcel's zoning district in DataSF's Assessor parcel data is 'MISSION BAY REDEVELOPMENT' (zoning code MB-RA), and it sits on the Mission Bay South side of the Channel St boundary in DataSF's official redevelopment-area layer.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [
+   {
+    "slug": "cavana-luma",
+    "name": "Cavaña",
+    "category": "food and drink",
+    "status": "open",
+    "opened": "2023-01",
+    "closed": null,
+    "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/",
+    "unit_or_address": "100 Channel St (LUMA Hotel, 17th floor rooftop)",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
+    "slug": "trevino-wine-bar",
+    "name": "Trevino Wine Bar",
+    "category": "food and drink",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.lumahotels.com/san-francisco/dine/",
+    "unit_or_address": "100 Channel St (LUMA Hotel; hotel page lists Tuesday - Saturday from 5:00 pm)",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
+    "slug": "twyne",
+    "name": "Twyne",
+    "category": "food and drink",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.lumahotels.com/san-francisco/dine/twyne/",
+    "unit_or_address": "100 Channel St (LUMA Hotel, first-floor community space)",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   }
+  ],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.3906439,
+      37.774630951
+     ],
+     [
+      -122.390657973,
+      37.774778144
+     ],
+     [
+      -122.39046332,
+      37.774931824
+     ],
+     [
+      -122.390259169,
+      37.775093095
+     ],
+     [
+      -122.390047371,
+      37.775105852
+     ],
+     [
+      -122.390005647,
+      37.774669395
+     ],
+     [
+      -122.3906439,
+      37.774630951
+     ]
+    ]
+   ]
+  }
+ }
+}

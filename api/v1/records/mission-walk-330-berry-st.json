@@ -1,0 +1,383 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_mission_walk_330",
+  "slug": "mission-walk-330-berry-st",
+  "name": "Mission Walk (330 Berry St)",
+  "permalink": "https://craneandshore.org/parcels/mission-walk-330-berry-st/",
+  "api": "https://craneandshore.org/api/v1/records/mission-walk-330-berry-st.json",
+  "names": [
+   "Mission Walk (330 Berry St)"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "330 Berry St",
+  "address_sources": [
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Addresses (EAS): 330 Berry St (address ID 702079); the City's address point falls inside this record's outline",
+    "publisher": "City and County of San Francisco (DataSF)",
+    "url": "https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=702079"
+   }
+  ],
+  "summary": "Mission Walk is a below-market-rate condominium development at 330 and 335 Berry St: SocketSite (Oct 27, 2008) reported applications for its 131 BMR condos across both addresses, for buyers earning up to 80-100% of area median income, with applications due January 22, 2009 and a lottery scheduled for January 28, 2009; DataSF Assessor records give 2009 as the year this building (330 Berry St) was built. SocketSite wrote on November 11, 2009 that the 131-unit project was 'almost ready for occupancy and walkthroughs' and, on March 18, 2010 quoting the Examiner, called it a 'two-building project completed on Mission Bay's Berry Street in July'; no source read gives an exact completion date.",
+  "summary_sources": [
+   "src-datasf-assessor-330berry",
+   "src-socketsite-missionwalk-2008",
+   "src-socketsite-missionwalk-2009-11",
+   "src-socketsite-missionwalk-2010-03"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL -- surveyed DataSF Building Footprints outline (mblr SF8704278), cross-referenced by position against an OpenStreetMap building/address point (way 56656119) for the name and street address, but trimmed against the adjacent, already-committed Arterra footprint to remove a 712 sq m overlap. The trimmed shape may understate this building's true footprint along the shared edge with Arterra; not a hand trace or plan estimate otherwise. Updated 2026-09-20: extended north by a piece of leftover open ground between mapped shapes, sized to this building's own footprint width and cut by hand by Crane & Shore -- not independently sourced or verified against a building footprint of its own.",
+    "digitized_from": "DataSF Building Footprints (mblr SF8704278) for the building portion only (about 970 sq m of the ~2,863 sq m polygon, after trimming the Arterra overlap); the remaining ~1,893 sq m is a northward extension over leftover open ground, cut by hand on 2026-09-20, which no footprint or OSM outline supports (how it was traced is logged in this shape's mapping log); name/address from OpenStreetMap way 56656119 (330 Berry St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.396656,
+   "lat": 37.773503
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "330 Berry St",
+    "sources": [
+     "src-datasf-address-2026-10-17"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2008-10",
+    "date_label": "Oct 2008",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "Below-market-rate purchase applications open for the 131 condos that \"will compose Mission Walk (330/335 Berry Street)\", with a lottery set for January 28, 2009. SocketSite (Oct 27, 2008) says only that the site \"might still be wrapped in scaffolding\"; no source read states how far construction had gone",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-socketsite-missionwalk-2008",
+      "title": "Mission Walk (330/335 Berry): BMR Applications Now Available",
+      "publisher": "SocketSite",
+      "date": "2008-10-27",
+      "url": "https://socketsite.com/archives/2008/10/mission_walk_330335_berry_applications_now_available_du.html",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "SocketSite, 2008-10-27",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_mission_walk_330",
+     "slug": "mission-walk-330-berry-st",
+     "name": "Mission Walk (330 Berry St)",
+     "permalink": "https://craneandshore.org/parcels/mission-walk-330-berry-st/",
+     "api": "https://craneandshore.org/api/v1/records/mission-walk-330-berry-st.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2009",
+    "date_label": "~2009",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "330 Berry St building completed",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-datasf-assessor-330berry",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 330 Berry St (block 8704, lot 278)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8704&lot=278",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-sfcondomarket-330",
+      "title": "330 Berry St",
+      "publisher": "San Francisco Condo Market",
+      "url": "https://www.sanfranciscocondomarket.com/building/330-berry-st",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / San Francisco Office of the Assessor-Recorder; San Francisco Condo Market",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_mission_walk_330",
+     "slug": "mission-walk-330-berry-st",
+     "name": "Mission Walk (330 Berry St)",
+     "permalink": "https://craneandshore.org/parcels/mission-walk-330-berry-st/",
+     "api": "https://craneandshore.org/api/v1/records/mission-walk-330-berry-st.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery (published by the Farm Production and Conservation Business Center) sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0). Read 2026-09-22; publisher name re-read 2026-09-29.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Precise completion month in 2009 is not sourced beyond the bare Assessor year.",
+   "DataSF Assessor's own use_code/unit-count fields for this specific parcel (Single Family Residential, 0 units, 2 stories) look like a condo common-element or garage lot rather than the full building, while listing sites describe a larger residential building at this address; not reconciled here.",
+   "Unit count: SocketSite (October 27, 2008) says 131 below-market-rate condos \"will compose Mission Walk (330/335 Berry Street)\" (25 one-, 82 two- and 24 three-bedroom units), but San Francisco Condo Market describes 330 Berry St as \"a 41-unit condominium building\" and 335 Berry St as \"a 39-unit condominium building\", 80 units in all, which is fewer than 131. Which figure describes the two buildings is not settled by any source read: the 131 may include units elsewhere in the Mission Walk program (a 2023 city memo lists 131 units on Blocks N4-A and N4-A2), or the listing site's counts may be incomplete.",
+   "Developer/architect not confirmed from any source checked as of 2026-09-29.",
+   "Whether the 131 BMR units were actually allocated by the scheduled January 28, 2009 lottery, and which program they were sold under, are not stated by any source checked: SocketSite's post announces the lottery and names neither the program nor the Redevelopment Agency."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-assessor-330berry",
+    "title": "Assessor Historical Secured Property Tax Rolls -- 330 Berry St (block 8704, lot 278)",
+    "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8704&lot=278",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-socketsite-missionwalk-2008",
+    "title": "Mission Walk (330/335 Berry): BMR Applications Now Available",
+    "publisher": "SocketSite",
+    "date": "2008-10-27",
+    "url": "https://socketsite.com/archives/2008/10/mission_walk_330335_berry_applications_now_available_du.html",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-sfcondomarket-330",
+    "title": "330 Berry St",
+    "publisher": "San Francisco Condo Market",
+    "url": "https://www.sanfranciscocondomarket.com/building/330-berry-st",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-socketsite-missionwalk-2009-11",
+    "title": "Mission Walk (330/335 Berry) Prepares To Strut",
+    "publisher": "SocketSite",
+    "date": "2009-11-11",
+    "url": "https://socketsite.com/archives/2009/11/mission_walk_330335_berry_preparing_for_walkthroughs.html",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": "src-socketsite-missionwalk-2010-03",
+    "title": "Relaxing BMR Rules At Mission Walk To Compete With Bank-Owned",
+    "publisher": "SocketSite (quoting the Examiner)",
+    "date": "2010-03-18",
+    "url": "https://socketsite.com/archives/2010/03/relaxing_bmr_rules_at_mission_walk_to_compete_with_bank.html",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Addresses (EAS): 330 Berry St (address ID 702079); the City's address point falls inside this record's outline",
+    "publisher": "City and County of San Francisco (DataSF)",
+    "url": "https://data.sf.gov/resource/3mea-di5p.json?eas_address_id=702079",
+    "accessed": "2026-10-17"
+   },
+   {
+    "id": null,
+    "title": "apartmenthomeliving.com/apartment-finder/Mission-Walk-Condos-San-Francisco-CA-94158-18289912",
+    "url": "https://www.apartmenthomeliving.com/apartment-finder/Mission-Walk-Condos-San-Francisco-CA-94158-18289912"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/56656119",
+    "url": "https://www.openstreetmap.org/way/56656119"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json?block=8704",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8704"
+   }
+  ],
+  "notes": "This footprint's east edge originally overlapped the already-tracked Arterra building (300 Berry St) in DataSF's own footprint layer -- the two buildings sit immediately adjacent/share a party wall. Trimmed to the non-overlapping remainder rather than guessed; the true shared boundary could later be re-verified against a site plan or higher-resolution imagery. Year built 2009 per the Assessor's roll and sanfranciscocondomarket.com (a secondary listing site). The unit count is unsettled: that site lists 41 units, but the Assessor's 2025 roll has 64 condominium lots at 330 Berry, and SocketSite (October 27, 2008) reports 131 below-market-rate condos for 330 and 335 Berry together; the sources are not reconciled. The DataSF Assessor unit fields for the parcel look like a common-element lot (see the open questions on this record).",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.3964354,
+      37.773449
+     ],
+     [
+      -122.3964526,
+      37.7734331
+     ],
+     [
+      -122.3964738,
+      37.7734485
+     ],
+     [
+      -122.3964969,
+      37.7734307
+     ],
+     [
+      -122.3964858,
+      37.7734219
+     ],
+     [
+      -122.3964858,
+      37.7734218
+     ],
+     [
+      -122.3967606,
+      37.773204
+     ],
+     [
+      -122.3969047,
+      37.7733184
+     ],
+     [
+      -122.3969047,
+      37.7733185
+     ],
+     [
+      -122.3969035,
+      37.7733194
+     ],
+     [
+      -122.3969036717322,
+      37.77331927120085
+     ],
+     [
+      -122.39720504308436,
+      37.773562763286684
+     ],
+     [
+      -122.397182788,
+      37.773587052
+     ],
+     [
+      -122.396932634,
+      37.773814719
+     ],
+     [
+      -122.39684308907584,
+      37.77389050062129
+     ],
+     [
+      -122.39651504836809,
+      37.77364803575033
+     ],
+     [
+      -122.3965146,
+      37.7736484
+     ],
+     [
+      -122.3964891,
+      37.7736317
+     ],
+     [
+      -122.3964863,
+      37.7736339
+     ],
+     [
+      -122.3964829,
+      37.7736312
+     ],
+     [
+      -122.3963542,
+      37.7735289
+     ],
+     [
+      -122.3964448,
+      37.773457
+     ],
+     [
+      -122.3964354,
+      37.773449
+     ]
+    ]
+   ]
+  }
+ }
+}

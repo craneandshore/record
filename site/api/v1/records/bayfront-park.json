@@ -1,0 +1,340 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_bayfront_park",
+  "slug": "bayfront-park",
+  "name": "Bayfront Park",
+  "permalink": "https://craneandshore.org/parcels/bayfront-park/",
+  "api": "https://craneandshore.org/api/v1/records/bayfront-park.json",
+  "names": [
+   "Bayfront Park"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A 5.4-acre waterfront park at 16th Street and Terry A. Francois Boulevard, between Chase Center and San Francisco Bay, developed by the Mission Bay Development Group in partnership with the Office of Community Investment and Infrastructure and to be owned and maintained by the Port of San Francisco, with open lawns, a stretch of the Bay Trail, multiple plazas, and shade structures and other site furnishings made from reclaimed Bay Bridge steel; it had its public grand-opening celebration on October 22, 2024.",
+  "summary_sources": [
+   "src-sfgov-bayfront-open",
+   "src-sfport-bayfront"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL -- community-surveyed OSM polygon (way 1329130170). The way carries a website tag (sfport.com/bayfrontpark) and operator:wikidata=Q3398575 (the operator's Wikidata item, not the park's); it has no operator name tag or Wikidata tag of its own, so the confidence judgement is ours. Opened Oct 22, 2024 (5.4 acres at 16th St and Terry A. Francois Blvd, opposite Chase Center). Which plan parcels it occupies is not settled: Lotus Water's page calls it 'P-22'; that it also occupies P21 is not stated by any cited source (SF.gov notes a previously completed portion of Bayfront Park to the north).",
+    "digitized_from": "OpenStreetMap (way 1329130170, leisure=park, name=Bayfront Park, operator:wikidata=Q3398575, website=https://www.sfport.com/bayfrontpark)"
+   }
+  },
+  "centroid": {
+   "lon": -122.385722,
+   "lat": 37.768575
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2022-08-03",
+    "date_label": "Aug 3, 2022",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Groundbreaking ceremony for Bayfront Park, with Mayor London Breed, Supervisor Matt Dorsey and the Golden State Warriors, marking the start of construction ($19.1 million budget, OCII/FOCIL-MB LLC). The Mayor's release dated August 3, 2022 says she \"today joined Supervisor Matt Dorsey, the Golden State Warriors and other City and community leaders to celebrate the start of construction for Bayfront Park\"",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfgov-bayfront-groundbreaking",
+      "title": "Mayor London Breed Celebrates Groundbreaking of Bayfront Park in Mission Bay",
+      "publisher": "Office of the Mayor, City and County of San Francisco (sf.gov)",
+      "date": "2022-08-03",
+      "url": "https://www.sf.gov/news--mayor-london-breed-celebrates-groundbreaking-bayfront-park-mission-bay",
+      "accessed": "2026-10-12"
+     },
+     {
+      "id": "src-sfyimby-bayfront-groundbreaking",
+      "title": "San Francisco Celebrates Groundbreaking of Bayfront Park in Mission Bay",
+      "publisher": "SF YIMBY",
+      "url": "https://sfyimby.com/2022/08/san-francisco-celebrates-groundbreaking-of-bayfront-park-in-mission-bay.html",
+      "date": "2022-08-10",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "Office of the Mayor, City and County of San Francisco (sf.gov), 2022-08-03; SF YIMBY, 2022-08-10",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_bayfront_park",
+     "slug": "bayfront-park",
+     "name": "Bayfront Park",
+     "permalink": "https://craneandshore.org/parcels/bayfront-park/",
+     "api": "https://craneandshore.org/api/v1/records/bayfront-park.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-10-08",
+    "date_label": "Oct 8, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission consent-calendar item requesting Port Commission acceptance of the Mission Bay Park improvements for Bayfront Park",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-port-commission",
+      "title": "Port Commission - Oct 08, 2024",
+      "publisher": "Port Commission",
+      "url": "https://sanfrancisco.granicus.com/AgendaViewer.php?view_id=92&clip_id=47141",
+      "accessed": "2026-09-24"
+     }
+    ],
+    "source": "Port Commission",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_bayfront_park",
+     "slug": "bayfront-park",
+     "name": "Bayfront Park",
+     "permalink": "https://craneandshore.org/parcels/bayfront-park/",
+     "api": "https://craneandshore.org/api/v1/records/bayfront-park.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-10-22",
+    "date_label": "Oct 22, 2024",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Grand opening celebration held at Bayfront Park, with Mayor London Breed",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-sfgov-bayfront-open",
+      "title": "Mayor London Breed Celebrates Grand Opening of Bayfront Park in Mission Bay",
+      "publisher": "SF.gov",
+      "url": "https://www.sf.gov/news--mayor-london-breed-celebrates-grand-opening-bayfront-park-mission-bay",
+      "date": "2024-10-22",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "SF.gov, 2024-10-22",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_bayfront_park",
+     "slug": "bayfront-park",
+     "name": "Bayfront Park",
+     "permalink": "https://craneandshore.org/parcels/bayfront-park/",
+     "api": "https://craneandshore.org/api/v1/records/bayfront-park.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+    "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Reported size varies across sources (roughly 5.4 to 6 acres depending on the outlet); not resolved to one figure here.",
+   "October 22, 2024 is the public grand-opening celebration date; a separate physical-construction-completion date (permit final, certificate of occupancy) was not found in any source checked.",
+   "The groundbreaking ceremony is dated August 3, 2022 by the Mayor's release (written the day of the event: \"today joined ... to celebrate the start of construction\"); SF YIMBY's August 10, 2022 article, which said the ceremony was 'held last week', is consistent. The groundbreaking release's expected completion (\"When completed in fall 2023\") was superseded by the actual October 2024 opening, which is not itself explained in any source checked.",
+   "The notes on this record's map shape say the park occupies the Mission Bay South Design Controls Plan's former P21/P22 open-space parcels; OCII's own September 2023 open-space transition presentation (sfocii.org, Item 2) lists P21 as already Port-managed by that date but P22 as still 'when built' -- consistent with part of the site predating this park's 2024 completion, but not independently broken out here.",
+   "The Port of San Francisco's pre-event notice names 16th Street Plaza in Bayfront Park as the location of the October 22, 2024 grand-opening ceremony; the City's release about the event says only that the park has multiple plazas and names no venue. No source read confirms after the event which plaza hosted it."
+  ],
+  "sources": [
+   {
+    "id": "src-sfgov-bayfront-open",
+    "title": "Mayor London Breed Celebrates Grand Opening of Bayfront Park in Mission Bay",
+    "publisher": "SF.gov",
+    "url": "https://www.sf.gov/news--mayor-london-breed-celebrates-grand-opening-bayfront-park-mission-bay",
+    "date": "2024-10-22",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-sfgov-bayfront-groundbreaking",
+    "title": "Mayor London Breed Celebrates Groundbreaking of Bayfront Park in Mission Bay",
+    "publisher": "Office of the Mayor, City and County of San Francisco (sf.gov)",
+    "date": "2022-08-03",
+    "url": "https://www.sf.gov/news--mayor-london-breed-celebrates-groundbreaking-bayfront-park-mission-bay",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-sfport-bayfront",
+    "title": "Bayfront Park",
+    "publisher": "Port of San Francisco (sfport.com)",
+    "url": "https://www.sfport.com/bayfrontpark",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-sfyimby-bayfront-groundbreaking",
+    "title": "San Francisco Celebrates Groundbreaking of Bayfront Park in Mission Bay",
+    "publisher": "SF YIMBY",
+    "url": "https://sfyimby.com/2022/08/san-francisco-celebrates-groundbreaking-of-bayfront-park-in-mission-bay.html",
+    "date": "2022-08-10",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-watch-port-commission",
+    "title": "Port Commission - Oct 08, 2024",
+    "publisher": "Port Commission",
+    "url": "https://sanfrancisco.granicus.com/AgendaViewer.php?view_id=92&clip_id=47141",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/1329130170",
+    "url": "https://www.openstreetmap.org/way/1329130170"
+   },
+   {
+    "id": null,
+    "title": "sfstandard.com/2024/10/22/san-francisco-opens-two-new-waterfront-parks",
+    "url": "https://sfstandard.com/2024/10/22/san-francisco-opens-two-new-waterfront-parks/"
+   }
+  ],
+  "notes": "Opened Oct 22, 2024, per the SF.gov press release of that date; a public park to be owned and maintained by the Port of San Francisco (SF.gov).",
+  "has_record_file": true,
+  "last_verified": "2026-09-24",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.3862312,
+      37.7695963
+     ],
+     [
+      -122.386155,
+      37.7696449
+     ],
+     [
+      -122.38569,
+      37.7696693
+     ],
+     [
+      -122.3854569,
+      37.7696743
+     ],
+     [
+      -122.3850346,
+      37.7687659
+     ],
+     [
+      -122.3853462,
+      37.7679098
+     ],
+     [
+      -122.3853527,
+      37.7673664
+     ],
+     [
+      -122.3857576,
+      37.7667348
+     ],
+     [
+      -122.3859624,
+      37.7667876
+     ],
+     [
+      -122.3862312,
+      37.7695963
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+  "record_id": "mission_bay_kids_park",
+  "names": [
+    "Mission Bay Kids' Park"
+  ],
+  "summary": "A playground at Long Bridge and China Basin streets in Mission Bay, part of the Mission Bay Parks system (labeled P6 on OCII's current Mission Bay South open-space page), that opened to the public in 2016 after months of delay; the Urban Life Signs blog, in a post dated June 30, 2016, announced an opening on July 1, 2016 (an announced date, not a confirmed one), while Mission Bay Parks' own post, dated September 15, 2016, says the park is \"finally open\" and gives no day.",
+  "summary_sources": [
+    "src-mbp-kidspark-open",
+    "src-uls-kidspark",
+    "src-sfrp-kidspark",
+    "src-ocii-openspace-page"
+  ],
+  "milestones": [
+    {
+      "date": "2015",
+      "status": "under_construction",
+      "text": "Playground construction visibly complete (grass grown in, play equipment and nature huts installed) but fenced off and not yet open to the public. Urban Life Signs (June 30, 2016) says it \"appeared to be completed ... over a year ago\" and attributes the closure to \"transferring private redeveloped land over to the city\"; SFist (May 26, 2016) says work \"was finished months ago\" and cites Board of Supervisors approval and, in the developer's statement, completion and acceptance of the streets fronting the park (Long Bridge and China Basin)",
+      "sources": [
+        "src-uls-kidspark",
+        "src-sfist-kidspark"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2016",
+      "status": "complete",
+      "text": "Mission Bay Kids' Park playground opens to the public",
+      "sources": [
+        "src-mbp-kidspark-open",
+        "src-uls-kidspark"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "ocii_plan_label",
+      "value": "P6 (\"Kids Park\"), per OCII's current Mission Bay South open-space page",
+      "sources": [
+        "src-ocii-openspace-page"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the Wikimedia Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural (Alfred Twu). Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mbp-kidspark-open",
+      "title": "Kids' Park opens in Mission Bay",
+      "publisher": "Mission Bay Parks (missionbayparks.com)",
+      "url": "https://missionbayparks.com/kids-park-opens-mission-bay/",
+      "date": "2016-09",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-sfist-kidspark",
+      "title": "Completed Mission Bay Park Fenced Off For Months Due To Red Tape",
+      "publisher": "SFist",
+      "date": "2016-05-26",
+      "url": "https://sfist.com/2016/05/26/completed_park_fenced_off_for_month.php",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-uls-kidspark",
+      "title": "New Mission Bay Kids' Park Opens Friday!",
+      "publisher": "Urban Life Signs (community blog)",
+      "url": "https://urbanlifesigns.blogspot.com/2016/06/new-mission-bay-kids-playground-opens.html",
+      "date": "2016-06",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-openspace-page",
+      "title": "Mission Bay South: Open Space",
+      "publisher": "Office of Community Investment and Infrastructure (sfocii.org)",
+      "url": "https://sfocii.org/projects/mission-bay-south/open-space",
+      "accessed": "2026-09-21",
+      "overview": true
+    },
+    {
+      "id": "src-sfrp-kidspark",
+      "title": "Mission Bay Kids Park",
+      "publisher": "San Francisco Recreation and Parks (facility page)",
+      "url": "https://sfrecpark.org/Facilities/Facility/Details/Mission-Bay-Kids-Park-454",
+      "accessed": "2026-09-29"
+    }
+  ],
+  "open_questions": [
+    "Exact opening date is unresolved: the Urban Life Signs blog post, dated June 30, 2016, says the playground \"will open July 1, 2016\" (an announced date, written before the opening; a photo caption there reads \"Last piece being taken away on July 1, 2016\"); Mission Bay Parks' own post announcing the opening is dated September 15, 2016 and doesn't state a specific day, raising the possibility of a later or phased opening than the blog's July date -- flagged rather than picked.",
+    "Neither source says in its text who designed or built the park; Urban Life Signs credits RHAA as the source of two park images (\"Park design. Source: RHAA\") but does not call RHAA the designer, and no landscape architect or general contractor is named.",
+    "The 2015 under-construction/visibly-finished date is derived from the Urban Life Signs post (published June 2016), which describes the playground as having looked complete, with grass grown in, 'over a year ago' -- an approximate back-calculation, not a directly stated date. A separate SFist article (May 26, 2016, 'Completed Mission Bay Park Fenced Off For Months Due To Red Tape') says \"work on the park was finished months ago\" and describes a neighbor breaking the lock \"on a February day\", which implies completion before February 2016 but does not date it. An SF Chronicle article of June 12, 2016 cited earlier could not be located and is not relied on. The sources also give different reasons for the closure: Urban Life Signs says the transfer of redeveloped land to the city; SFist cites Board of Supervisors approval and, in the developer's statement, completing and getting the city's acceptance of Long Bridge and China Basin streets. Neither confirms 2015 versus early 2016; 2015 is used here as the more specific of the two estimates but is flagged as approximate."
+  ],
+  "last_verified": "2026-09-21"
+}

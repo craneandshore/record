@@ -1,0 +1,250 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8711013",
+  "slug": "azure-apartments",
+  "name": "Azure Apartments",
+  "permalink": "https://craneandshore.org/parcels/azure-apartments/",
+  "api": "https://craneandshore.org/api/v1/records/azure-apartments.json",
+  "names": [
+   "Azure Apartments",
+   "Azure at Mission Bay"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "690 Long Bridge St",
+  "address_sources": [],
+  "summary": "Azure Apartments, a 16-story, 273-unit rental apartment tower at 690 Long Bridge St, developed by Equity Residential.",
+  "summary_sources": [
+   "src-multifamilybiz-azure"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8711013",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.392842,
+   "lat": 37.772847
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2014-08",
+    "date_label": "~Aug 2014",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Azure Apartments (690 Long Bridge St) topped out",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://www.multifamilybiz.com/pressreleases/2525/equity_residential_and_nibbi_brothers_celebrate_the"
+     }
+    ],
+    "source": "https://www.multifamilybiz.com/pressreleases/2525/equity_residential_and_nibbi_brothers_celebrate_the",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8711013",
+     "slug": "azure-apartments",
+     "name": "Azure Apartments",
+     "permalink": "https://craneandshore.org/parcels/azure-apartments/",
+     "api": "https://craneandshore.org/api/v1/records/azure-apartments.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2015",
+    "date_label": "~2015",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Azure Apartments (690 Long Bridge St) completed: the DataSF Assessor roll gives year built 2015, and the developer's August 2014 topping-out release forecast opening in \"Spring of 2015\"",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8711013; https://www.multifamilybiz.com/pressreleases/2525/equity_residential_and_nibbi_brothers_celebrate_the"
+     }
+    ],
+    "source": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8711013; https://www.multifamilybiz.com/pressreleases/2525/equity_residential_and_nibbi_brothers_celebrate_the",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8711013",
+     "slug": "azure-apartments",
+     "name": "Azure Apartments",
+     "permalink": "https://craneandshore.org/parcels/azure-apartments/",
+     "api": "https://craneandshore.org/api/v1/records/azure-apartments.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2015-12-11",
+    "date_label": "Dec 11, 2015",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Construction permit completed: DBI recorded new-construction permit 201207054130 (16 stories, 273 units, 690 Long Bridge St) as completed on this date. A permit's completion date is not an opening date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-permit-201207054130",
+      "title": "DBI building permit 201207054130 (new construction, 690 Long Bridge St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201207054130",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Department of Building Inspection, via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8711013",
+     "slug": "azure-apartments",
+     "name": "Azure Apartments",
+     "permalink": "https://craneandshore.org/parcels/azure-apartments/",
+     "api": "https://craneandshore.org/api/v1/records/azure-apartments.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_103215.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103215.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 2,
+    "appeal_note": "The tower sits at the back of the frame; a lower building and a row of parked cars dominate the foreground.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_103215.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_103414.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_103414.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 4,
+    "appeal_note": "The full height of the tower's two-tone facade from the street corner.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_103414.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details given in this record's other notes (developer, architect, unit count, year built) were left out of the summary where that source didn't state them. Not yet researched: no milestones, costs or facts.",
+   "Opening month for Azure Apartments is not sourced: the only readable press item (Aug 2014 topping-out release) forecasts 'Opening in Spring of 2015', the operator page (equityapartments.com) could not be checked, and the DataSF Assessor roll gives only year built 2015.",
+   "DBI's completion date for the construction permit is Dec 11, 2015, on the same block and lot as this record (8711/013). It is a permit date, not an opening date; the Assessor roll's year built of 2015 is consistent with it."
+  ],
+  "sources": [
+   {
+    "id": "src-multifamilybiz-azure",
+    "title": "Equity Residential and Nibbi Brothers celebrate the topping out of Azure at Mission Bay",
+    "publisher": "MultifamilyBiz",
+    "url": "https://www.multifamilybiz.com/pressreleases/2525/equity_residential_and_nibbi_brothers_celebrate_the",
+    "accessed": "2026-09-27"
+   },
+   {
+    "id": "src-dbi-permit-201207054130",
+    "title": "DBI building permit 201207054130 (new construction, 690 Long Bridge St), DataSF Building Permits dataset (i98e-djp9)",
+    "publisher": "San Francisco Department of Building Inspection, via DataSF",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201207054130",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "equityapartments.com/san-francisco-bay/mission-bay/azure-apartments",
+    "url": "https://www.equityapartments.com/san-francisco-bay/mission-bay/azure-apartments"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8711013",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8711013"
+   }
+  ],
+  "notes": "Azure Apartments, 690 Long Bridge St -- a 16-story, 273-unit rental apartment tower (234,825 sq ft and year built 2015 per the DataSF Assessor tax roll; the developer's August 2014 press release gives 396,200 sq ft for the development, a figure not reconciled with the Assessor's), developed by Equity Residential with Nibbi Brothers as general contractor, architect HKS with NC2 Studio (interiors) and Cliff Lowe Associates (landscape). The same release forecast an opening in spring 2015; no post-opening source was read.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.392174514,
+      37.773010037
+     ],
+     [
+      -122.393049915,
+      37.77231863
+     ],
+     [
+      -122.393456505,
+      37.772642985
+     ],
+     [
+      -122.393534938,
+      37.772705555
+     ],
+     [
+      -122.392659536,
+      37.773396966
+     ],
+     [
+      -122.392174514,
+      37.773010037
+     ]
+    ]
+   ]
+  }
+ }
+}

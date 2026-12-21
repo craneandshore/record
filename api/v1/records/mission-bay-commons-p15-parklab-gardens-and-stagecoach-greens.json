@@ -1,0 +1,483 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_commons_interim_west",
+  "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+  "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+  "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+  "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json",
+  "names": [
+   "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens"
+  ],
+  "search_aliases": [
+   "Mission Bay Commons, Parcels P12, P13 and P15",
+   "Parklab Gardens & Mission Bay Commons (interim, west)",
+   "Mission Bay Commons parcels P12, P13, P15",
+   "Parklab Gardens"
+  ],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "existing",
+  "status_label": "Existing · change planned",
+  "use": "park",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Parcel P15, the eastern of the three west Mission Bay Commons parcels (between 4th St and 3rd St), holds Parklab Gardens and Stagecoach Greens mini golf, as OCII's November 14, 2024 update (PDF p.17 legend) labels its current uses. They began as interim uses (OCII's timeline gives 2017 for the P15 pilot), pending the Mission Bay Future Parks Project, which Rec and Park says will renovate parcels P12, P13 and P15 into a permanent park, with construction beginning late 2028 and opening early 2030 on Rec and Park's estimated schedule (expected dates, which differ by source). P12 and P13 have their own records.",
+  "summary_sources": [
+   "src-ocii-parks-2024",
+   "src-rpd-futureparks"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "The shape is approximate but its outer edge is real. The outer edge is OpenStreetMap way 446183018 (leisure=park, name 'Parklab', community-surveyed). The lines between the three parcels are not surveyed parcel lines: they are drawn at DataSF's official street centerlines for Merrimac St and 4th St, which are roadways across the strip, offset 6.8 m each side (checked on satellite imagery; at Merrimac St the paved crossing is only about 10-11 m wide with the centerline near its east edge, so the line on the P13 side falls about 2-3 m inside the community garden beds, leaving about 70-100 sq m of them out of P13), and the order of the parcels, P12 then P13 then P15 from west to east, is from OCII's November 14, 2024 update (PDF p.17), whose drawing is not to scale. This parcel is the easternmost of the three, between 4th St and the OSM outline's east end near 3rd St, about 4,450 sq m. The shape is not clipped to the street layer (street_clip_exempt): clipping a drawn outline against DataSF centerline buffers would cut P12 in two along DataSF's Long Bridge St segment, which crosses the soccer field where imagery shows no roadway, and would trim the north edges of P12 and P15, so the processed shape is the drawn one. This parcel has no Assessor lot of its own: Assessor lots 8732001 (1,415 sq m) and 8711005 (2,953 sq m), both active, each hold part of this parcel (about 19% and 45% of it; the parcel is about 61% and 68% of those lots), so neither lot is this parcel's own. The interim uses here are as OCII labels them (OCII's legend label \"Parklab Gardens & Stagecoach Greens\"); they are interim pending the Mission Bay Future Parks Project, which is planned to redesign parcels P12, P13 and P15 into a permanent park (expected dates differ by source; see the record page).",
+    "digitized_from": "OpenStreetMap way 446183018 (leisure=park, name=Parklab) outer edge, cut at DataSF's official centerlines of Merrimac St and 4th St, plus and minus 6.8 m (4th St's roadway is excluded; the Merrimac St line falls about 2-3 m inside P13's community garden beds) into OCII's parcels P12, P13 and P15 (OCII Nov 14, 2024 update, PDF p.17)"
+   }
+  },
+  "centroid": {
+   "lon": -122.390277,
+   "lat": 37.770879
+  },
+  "facts": [
+   {
+    "key": "parcels",
+    "value": "P15 (Rec and Park), part of Mission Bay Commons",
+    "sources": [
+     "src-rpd-futureparks",
+     "src-ocii-parks-2024"
+    ]
+   },
+   {
+    "key": "interim_uses",
+    "value": "Parklab Gardens and Stagecoach Greens (OCII's label)",
+    "sources": [
+     "src-ocii-parks-2024"
+    ]
+   },
+   {
+    "key": "funding",
+    "value": "Design and construction of the permanent project 'fully funded through OCII' (Rec and Park); Rec and Park will own and operate the parks on completion",
+    "sources": [
+     "src-rpd-futureparks"
+    ]
+   },
+   {
+    "key": "planned_schedule",
+    "value": "Planning 2024-2025, design mid 2026, construction begins late 2028, open to the public early 2030 (Rec and Park estimated schedule)",
+    "sources": [
+     "src-rpd-futureparks"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2017",
+    "date_label": "~2017",
+    "status": null,
+    "status_label": null,
+    "text": "Interim-use pilot begins on parcel P15 (OCII's November 14, 2024 Future Parks update, slide 9 timeline: \"MB Commons interim use pilots begin on P13 (2016), P15 (2017), P12 (2018)\"); the slide names no uses, and the PDF p.17 legend labels P15 \"Parklab Gardens & Stagecoach Greens\"",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-ocii-parks-2024",
+      "title": "Mission Bay Future Parks, CAC Update (Remaining Mission Bay Open Space Parcels Update)",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2024-11-14",
+      "url": "https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf",
+      "accessed": "2026-10-24"
+     }
+    ],
+    "source": "Office of Community Investment and Infrastructure (OCII), 2024-11-14",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-08",
+    "date_label": "~Aug 2018",
+    "status": "existing",
+    "status_label": "Existing",
+    "text": "Stagecoach Greens mini golf, one of the two uses OCII's November 2024 legend labels on P15 (with Parklab Gardens), is reported open: Hoodline, published August 20, 2018, says \"San Francisco's first outdoor mini-golf course, Stagecoach Greens, is now open at 1379 4th St. in Mission Bay\". The month is approximate because the report does not give the opening day, and no source written after the opening was found for Parklab Gardens' own opening, so this date is Stagecoach Greens' only.",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "Hoodline, \"Now open in Mission Bay: SF's first outdoor mini-golf course\" (Kathleen Ngo, published Aug 20, 2018; https://hoodline.com/2018/08/now-open-in-mission-bay-sf-s-first-outdoor-mini-golf-course/); OCII Mission Bay Future Parks CAC Update, Nov 14, 2024, PDF p.17 legend (https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf)"
+     }
+    ],
+    "source": "Hoodline, \"Now open in Mission Bay: SF's first outdoor mini-golf course\" (Kathleen Ngo, published Aug 20, 2018; https://hoodline.com/2018/08/now-open-in-mission-bay-sf-s-first-outdoor-mini-golf-course/); OCII Mission Bay Future Parks CAC Update, Nov 14, 2024, PDF p.17 legend (https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf)",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2023-07-01",
+    "date_label": "Jul 1, 2023",
+    "status": null,
+    "status_label": null,
+    "text": "Rec and Park assumes management and maintenance of Mission Bay's park spaces",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-rpd-futureparks",
+      "title": "Mission Bay Future Parks Project",
+      "publisher": "San Francisco Recreation and Park Department",
+      "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
+      "accessed": "2026-10-24",
+      "overview": true
+     }
+    ],
+    "source": "San Francisco Recreation and Park Department",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2024-11-14",
+    "date_label": "Nov 14, 2024",
+    "status": null,
+    "status_label": null,
+    "text": "OCII's Mission Bay Future Parks update to its Citizens Advisory Committee names the Commons (P11, P12, P13, P15, P16, P17) among the parks being planned and shows a transfer to Rec and Park 'end of 2028, upon completion'",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-ocii-parks-2024",
+      "title": "Mission Bay Future Parks, CAC Update (Remaining Mission Bay Open Space Parcels Update)",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2024-11-14",
+      "url": "https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf",
+      "accessed": "2026-10-24"
+     }
+    ],
+    "source": "Office of Community Investment and Infrastructure (OCII), 2024-11-14",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2025-08",
+    "date_label": "~Aug 2025",
+    "status": null,
+    "status_label": null,
+    "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date; no source read says whether a team was selected)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-rpd-futureparks",
+      "title": "Mission Bay Future Parks Project",
+      "publisher": "San Francisco Recreation and Park Department",
+      "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
+      "accessed": "2026-10-24",
+      "overview": true
+     }
+    ],
+    "source": "San Francisco Recreation and Park Department",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2028",
+    "date_label": "~2028",
+    "status": null,
+    "status_label": null,
+    "text": "Construction of the permanent park expected to begin 'late 2028' (Rec and Park estimated schedule)",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-rpd-futureparks",
+      "title": "Mission Bay Future Parks Project",
+      "publisher": "San Francisco Recreation and Park Department",
+      "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
+      "accessed": "2026-10-24",
+      "overview": true
+     }
+    ],
+    "source": "San Francisco Recreation and Park Department",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2030",
+    "date_label": "~2030",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Permanent park expected to open to the public 'early 2030' (Rec and Park estimated schedule); the same page also says the remaining parks 'are anticipated to be complete by 2028'",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-rpd-futureparks",
+      "title": "Mission Bay Future Parks Project",
+      "publisher": "San Francisco Recreation and Park Department",
+      "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
+      "accessed": "2026-10-24",
+      "overview": true
+     }
+    ],
+    "source": "San Francisco Recreation and Park Department",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "mission_bay_commons_interim_west",
+     "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+     "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [],
+  "open_questions": [
+   "The schedule differs between sources and is not resolved: Rec and Park's project page gives \"Construction begins, Late 2028\" and \"Open to the Public, Early 2030\" but also says the remaining parks \"are anticipated to be complete by 2028\", and slide 9 of OCII's November 14, 2024 update reads \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\". All of these are expected dates.",
+   "Which interim use on P15 started when is not settled: OCII's November 2024 timeline (slide 9) gives \"MB Commons interim use pilots begin on P13 (2016), P15 (2017), P12 (2018)\" and names no uses. Hoodline, published August 20, 2018, reports \"San Francisco's first outdoor mini-golf course, Stagecoach Greens, is now open at 1379 4th St. in Mission Bay\"; no source written after the event was found for the opening of Parklab Gardens, so it has no opening date here.",
+   "Which parcel Parklab Gardens sits on is given two ways by the same deck: the people-counts legend (PDF p.17) reads \"P15 Parklab Gardens & Stagecoach Greens\", while a survey slide (PDF p.31) reads \"P13 & P15: Food Truck Park with Outdoor Dining (SPARK Social SF & Parklab Gardens)\". This record follows the legend.",
+   "No official parcel boundary was found for P15: The outline is the OpenStreetMap park strip named Parklab (way 446183018), cut at 4th St along DataSF's street centerline plus 6.8 m; the lines between parcels are drawn from OCII's November 2024 drawing (PDF pp.5 and 17), which is not to scale, not from a survey. This parcel has no Assessor lot of its own: lots 8732001 and 8711005 each hold part of P15 (about 19% and 45% of it), and P15 is about 61% and 68% of those lots. Its east end is as OpenStreetMap has it: about 10.6 m from the centerline of 3rd St and 3-4 m from that street's west curb.",
+   "The Rec and Park project page is undated and shows 'Project update, October 2026' alongside August 2025; the schedule on it may be revised.",
+   "The OCII November 2024 deck's timeline (slide 9) is an image with no text layer; it was read on 2026-10-12 from a rendering of the slide. It gives \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\", which differ from Rec and Park's later page (construction beginning late 2028, opening early 2030)."
+  ],
+  "sources": [
+   {
+    "id": "src-rpd-futureparks",
+    "title": "Mission Bay Future Parks Project",
+    "publisher": "San Francisco Recreation and Park Department",
+    "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
+    "accessed": "2026-10-24",
+    "overview": true
+   },
+   {
+    "id": "src-ocii-parks-2024",
+    "title": "Mission Bay Future Parks, CAC Update (Remaining Mission Bay Open Space Parcels Update)",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2024-11-14",
+    "url": "https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf",
+    "accessed": "2026-10-24"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/446183018",
+    "url": "https://www.openstreetmap.org/way/446183018"
+   },
+   {
+    "id": null,
+    "title": "parklab.com",
+    "url": "https://www.parklab.com/"
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/DocumentCenter/View/25988/20240602-Workshop-1-Deck",
+    "url": "https://sfrecpark.org/DocumentCenter/View/25988/20240602-Workshop-1-Deck"
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/DocumentCenter/View/25989/20241029-Presentation-Workshop-2",
+    "url": "https://sfrecpark.org/DocumentCenter/View/25989/20241029-Presentation-Workshop-2"
+   },
+   {
+    "id": null,
+    "title": "sfrecpark.org/DocumentCenter/View/25986/20250429-PRESENTATION-Workshop-3",
+    "url": "https://sfrecpark.org/DocumentCenter/View/25986/20250429-PRESENTATION-Workshop-3"
+   }
+  ],
+  "notes": "Interim use pending the Mission Bay Future Parks Project; see the record page for the expected schedule and its sources.",
+  "has_record_file": true,
+  "last_verified": "2026-10-25",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.3897363,
+      37.7710337
+     ],
+     [
+      -122.3897067,
+      37.7710029
+     ],
+     [
+      -122.3896979,
+      37.7709112
+     ],
+     [
+      -122.3896858,
+      37.7707859
+     ],
+     [
+      -122.3897164,
+      37.7707516
+     ],
+     [
+      -122.389747,
+      37.7707173
+     ],
+     [
+      -122.3903332,
+      37.7706817
+     ],
+     [
+      -122.3905941,
+      37.7706658
+     ],
+     [
+      -122.3910174,
+      37.7706401
+     ],
+     [
+      -122.3910863,
+      37.7706361
+     ],
+     [
+      -122.3911168,
+      37.7709559
+     ],
+     [
+      -122.3910477,
+      37.7709646
+     ],
+     [
+      -122.3910169,
+      37.7709665
+     ],
+     [
+      -122.3905034,
+      37.7709977
+     ],
+     [
+      -122.3904232,
+      37.7710025
+     ],
+     [
+      -122.3900217,
+      37.7710269
+     ],
+     [
+      -122.3897955,
+      37.7710407
+     ],
+     [
+      -122.3897363,
+      37.7710337
+     ]
+    ]
+   ]
+  }
+ }
+}

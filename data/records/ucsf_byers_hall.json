@@ -1,0 +1,189 @@
+{
+  "record_id": "ucsf_byers_hall",
+  "names": [
+    "Byers Hall"
+  ],
+  "summary": "A research building at 1700 4th St, opened 2005, home to the California Institute for Quantitative Biosciences (QB3) director's office and central administration; a former project manager's portfolio page says it provides space for collaboration between academic researchers and the biotechnology industry.",
+  "summary_sources": [
+    "src-ucsf-history-1990s",
+    "src-qb3-wiki",
+    "src-wise-byers",
+    "src-osm-byers"
+  ],
+  "milestones": [
+    {
+      "date": "2002-03-14",
+      "status": "planned",
+      "text": "UC Regents Committee on Grounds and Buildings certifies a CEQA EIR addendum and approves the design of the California Institute for Bioengineering, Biotechnology, and Quantitative Biomedical Research (QB3) Building at Mission Bay -- this building, per QB3's own use of Byers Hall as its headquarters",
+      "sources": [
+        "src-ucregents-2002-03-qb3"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2005",
+      "status": "complete",
+      "text": "Byers Hall opens",
+      "sources": [
+        "src-ucsf-history-1990s"
+      ],
+      "expected": false,
+      "approximate": true
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "address",
+      "value": "1700 4th St",
+      "sources": [
+        "src-osm-byers"
+      ]
+    },
+    {
+      "key": "architect",
+      "value": "Bohlin Cywinski Jackson (corroborated by a former project manager's own portfolio and an architecture-press article, not confirmed directly on a UCSF-owned page)",
+      "sources": [
+        "src-wise-byers",
+        "src-arcca"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "QB3 director's office and central administration (Wikipedia); space for collaboration between academic researchers and the biotechnology industry (former project manager's portfolio page)",
+      "sources": [
+        "src-qb3-wiki",
+        "src-wise-byers"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/ucsf_regents_2008_byers_genentech.jpg",
+      "kind": "now",
+      "scope": "area",
+      "credit": "Byers Hall (left) and Genentech Hall (right), UCSF Mission Bay campus; \"UCSF Medical Center at Mission Bay,\" presentation to the Regents of the University of California, September 2008, \"Architectural Context\" slide",
+      "license": "public-record",
+      "source_url": "https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf#page=13",
+      "license_evidence": "https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf",
+      "license_note": "Slide from the presentation attached to the UC Regents' September 2008 meeting item requesting approval of the UCSF Medical Center at Mission Bay -- a public governing board's meeting record. Read 2026-09-19. The slide is undated; only the presentation (September 2008) is dated.",
+      "caption": "Byers Hall and Genentech Hall (photo date not stated; appears in a September 2008 presentation)",
+      "source_crop": "python3 src/extract_pdf_figure.py https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf 13 data/manual/images/mission_bay/ucsf_regents_2008_byers_genentech.jpg --rect 0.5985,0.0745,0.9371,0.3137",
+      "focus": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "appeal": 4,
+      "appeal_note": "Dusk campus shot showing Byers Hall's glass-and-stone facade at left next to Genentech Hall across a landscaped lawn, warmly lit and well composed even though Byers Hall itself takes up the smaller share of the frame."
+    },
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+      "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ucsf-history-1990s",
+      "title": "1990-2009",
+      "publisher": "A History of UCSF (UCSF-affiliated historical archive)",
+      "url": "https://history.library.ucsf.edu/1990.html",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-qb3-wiki",
+      "title": "California Institute for Quantitative Biosciences",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/California_Institute_for_Quantitative_Biosciences",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-wise-byers",
+      "title": "Byers Hall",
+      "publisher": "James G. Wise (identifies self as former Bohlin Cywinski Jackson project manager on the job)",
+      "url": "https://www.jamesgwise.com/byers-hall",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-arcca",
+      "title": "UC San Francisco: The DNA of a Campus",
+      "publisher": "arcCA Digest (architecture press)",
+      "date": "2006",
+      "url": "https://arccadigest.org/uc-san-francisco-dna-campus/",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-osm-byers",
+      "title": "Byers Hall (OpenStreetMap way 135103710)",
+      "publisher": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/135103710",
+      "accessed": "2026-09-18"
+    },
+    {
+      "id": "src-ucregents-2008-09-pp",
+      "title": "\"UCSF Medical Center at Mission Bay,\" presentation to the UC Regents, September 2008 (request for approval of design, EIR and project budget)",
+      "publisher": "The Regents of the University of California",
+      "date": "2008-09",
+      "url": "https://regents.universityofcalifornia.edu/regmeet/sept08/j1pp.pdf",
+      "accessed": "2026-09-19",
+      "overview": true
+    },
+    {
+      "id": "src-ucregents-2002-03-qb3",
+      "title": "Certification of Addendum to Environmental Impact Report and Approval of Design, California Institute for Bioengineering, Biotechnology, and Quantitative Biomedical Research (QB3) Building at Mission Bay, San Francisco Campus (Board meeting minutes, item 5.F, March 14, 2002)",
+      "publisher": "The Regents of the University of California",
+      "date": "2002-03-14",
+      "url": "https://regents.universityofcalifornia.edu/minutes/2002/bd302.pdf",
+      "accessed": "2026-09-21"
+    }
+  ],
+  "open_questions": [
+    "Architect not confirmed on any UCSF-owned page; sourced only to a former project manager's own portfolio and an architecture-press article.",
+    "Exact opening month and square footage not found in any source checked.",
+    "No openly licensed image was found; none is hosted here.",
+    "Images: the only photograph found of Byers Hall appears in a September 2008 UC Regents presentation slide (shared with its neighbor); the slide does not say when the photo was taken, so it is undated beyond 'by September 2008' and its 'now' kind is doubtful for a photo at least 18 years old. No site plan or architectural rendering specific to this building was found in a public-record source.",
+    "The March 2002 Regents design-approval item names the project 'the QB3 Building at Mission Bay,' not 'Byers Hall' -- the identification rests on QB3's own description of Byers Hall as its home building, not a direct name match in the Regents record.",
+    "No construction or development cost figure was found as of 2026-09-23. Sources searched: the March 2002 Regents design-approval item itself (which covers only the EIR addendum and design, not budget), UC Regents financing/capital-improvement agenda archives for a separate QB3 budget item, and a general web search for a press-reported figure. Unlike its neighbors (Genentech Hall, Rock Hall, Rutter Center), no earlier Regents budget item naming this project was located."
+  ],
+  "last_verified": "2026-09-21"
+}

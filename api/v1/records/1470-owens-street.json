@@ -1,0 +1,939 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8709019",
+  "slug": "1470-owens-street",
+  "name": "1470 Owens Street",
+  "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+  "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json",
+  "names": [
+   "1470 Owens Street",
+   "1470 Owens Parking Structure"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "commercial",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "1470 Owens Street is a parking structure at Mission Bay, designed by Watry Design to serve multiple UCSF life-science buildings and the adjacent Kaiser Permanente Mission Bay Medical Offices. DataSF Assessor records and Watry Design's own project page both date its completion to 2020.",
+  "summary_sources": [
+   "src-datasf-8709019",
+   "src-watry-1470"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8709019",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.396424,
+   "lat": 37.768495
+  },
+  "facts": [
+   {
+    "key": "proposed_use",
+    "value": "Parking garage/public (existing use: vacant lot), per DBI permit 201811065169",
+    "sources": [
+     "src-watch-dbi-building-permits-21",
+     "src-datasf-permits-1470-owens-all"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 6000000,
+    "what": "Revised (and estimated) cost on DBI permit #201806010826 to erect the parking garage",
+    "kind": "permit_valuation",
+    "sources": [
+     "src-watch-dbi-building-permits-23",
+     "src-datasf-permits-1470-owens-all"
+    ],
+    "date": "2018-06-01"
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2018-06-01",
+    "date_label": "Jun 1, 2018",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "SF Dept. of Building Inspection permit #201806010826 filed to erect the parking garage",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-1470-owens",
+      "title": "Building Permits: permit #201806010826 (1470 Owens St, block 8709 lot 019), filed 2018-06-01, \"erect a parking garage type 2b\", completed 2020-10-20",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201806010826",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8709019",
+     "slug": "1470-owens-street",
+     "name": "1470 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2018-10-03",
+    "date_label": "Oct 3, 2018",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "DBI permit #201806010826 issued for new construction of the parking garage (type 2b); first construction document dated 2019-01-24.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-23",
+      "title": "DBI permit-tracking page for permit 201806010826 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201806010826",
+      "accessed": "2026-09-24"
+     },
+     {
+      "id": "src-datasf-permits-1470-owens-all",
+      "title": "Building Permits: the permits cited on this record (1470 Owens St), with description, filed, issued, completed and cost fields",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?$where=permit_number%20in('201904178265','201904198486','202205023408','201811024884','201905241647','201907025019','201909252653','201810173418','201910083943','201907025020','201907025015','201810254096','201908078129','201904107626','201904238730','201908219414','201912260673','202002215136','201901241151','201902062205','201811065169','201910316042','201806010826','202001232577','201908078130','201909181910')&$limit=200",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "DBI (Building Permits); DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8709019",
+     "slug": "1470-owens-street",
+     "name": "1470 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020",
+    "date_label": "~2020",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Parking structure completed (4-story structure per the Assessor roll; the designer's (Watry Design's) own project page also lists 2020 as the completion year).",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-datasf-8709019",
+      "title": "Assessor Historical Secured Property Tax Rolls (blklot 8709019, 1470 Owens St): year property built 2020",
+      "publisher": "DataSF",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8709019",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-watry-1470",
+      "title": "1470 Owens Parking Structure",
+      "publisher": "Watry Design (designer, design-build)",
+      "url": "https://watrydesign.com/project/1470-owens-parking-structure",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF; Watry Design (designer, design-build)",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8709019",
+     "slug": "1470-owens-street",
+     "name": "1470 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2020-10-20",
+    "date_label": "Oct 20, 2020",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "DBI permit #201806010826 for the parking garage reached 'complete' status.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-dbi-building-permits-23",
+      "title": "DBI permit-tracking page for permit 201806010826 -- 1470 Owens St (plans and addenda summary only)",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201806010826",
+      "accessed": "2026-09-24"
+     },
+     {
+      "id": "src-datasf-permits-1470-owens-all",
+      "title": "Building Permits: the permits cited on this record (1470 Owens St), with description, filed, issued, completed and cost fields",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?$where=permit_number%20in('201904178265','201904198486','202205023408','201811024884','201905241647','201907025019','201909252653','201810173418','201910083943','201907025020','201907025015','201810254096','201908078129','201904107626','201904238730','201908219414','201912260673','202002215136','201901241151','201902062205','201811065169','201910316042','201806010826','202001232577','201908078130','201909181910')&$limit=200",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "DBI (Building Permits); DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8709019",
+     "slug": "1470-owens-street",
+     "name": "1470 Owens Street",
+     "permalink": "https://craneandshore.org/parcels/1470-owens-street/",
+     "api": "https://craneandshore.org/api/v1/records/1470-owens-street.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural (Alfred Twu, per the Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural; the Commons user page User:Firstcultural gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+    "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Exact month/day of the 2020 completion is not sourced, only the year.",
+   "A WRNS Studio project page titled 'UCSF Parking Structure' (wrnsstudio.com/projects/ucsf-parking-structure/) lists a completion of 2012 and describes a 10-story, 627-stall, 223,602 sq ft structure that it calls the 'Owens Street Parking Structure', without giving a street number. Watry Design's page for 1470 Owens lists completion 2020, 4 levels, 317 stalls and 109,200 sq ft, and the Assessor's year built for this parcel is also 2020, so the WRNS page is treated here as describing a different, earlier building, not this parcel. Which building the WRNS page depicts is not confirmed.",
+   "As of 2026-09-29, no source found dates the start of physical construction; the timeline carries the permit issue date (2018-10-03) and completion (2020) only. Watry Design's page lists its owner as 'Developer', so no source read names UCSF as the garage's owner.",
+   "WRNS Studio was earlier named as the designer; the only cited designer page (Watry Design) names Watry, and the WRNS 'UCSF Parking Structure' page has not been confirmed to be this garage, so WRNS is not stated here."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-8709019",
+    "title": "Assessor Historical Secured Property Tax Rolls (blklot 8709019, 1470 Owens St): year property built 2020",
+    "publisher": "DataSF",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8709019",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-watry-1470",
+    "title": "1470 Owens Parking Structure",
+    "publisher": "Watry Design (designer, design-build)",
+    "url": "https://watrydesign.com/project/1470-owens-parking-structure",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permit-1470-owens",
+    "title": "Building Permits: permit #201806010826 (1470 Owens St, block 8709 lot 019), filed 2018-06-01, \"erect a parking garage type 2b\", completed 2020-10-20",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=201806010826",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permits-1470-owens-all",
+    "title": "Building Permits: the permits cited on this record (1470 Owens St), with description, filed, issued, completed and cost fields",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?$where=permit_number%20in('201904178265','201904198486','202205023408','201811024884','201905241647','201907025019','201909252653','201810173418','201910083943','201907025020','201907025015','201810254096','201908078129','201904107626','201904238730','201908219414','201912260673','202002215136','201901241151','201902062205','201811065169','201910316042','201806010826','202001232577','201908078130','201909181910')&$limit=200",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-watch-dbi-building-permits",
+    "title": "DBI permit-tracking page for permit 201904178265 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904178265",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-2",
+    "title": "DBI permit-tracking page for permit 201904198486 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904198486",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-3",
+    "title": "DBI permit-tracking page for permit 202205023408 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202205023408",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-4",
+    "title": "DBI permit-tracking page for permit 201811024884 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201811024884",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-5",
+    "title": "DBI permit-tracking page for permit 201905241647 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201905241647",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-6",
+    "title": "DBI permit-tracking page for permit 201907025019 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201907025019",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-7",
+    "title": "DBI permit-tracking page for permit 201909252653 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201909252653",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-8",
+    "title": "DBI permit-tracking page for permit 201810173418 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201810173418",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-9",
+    "title": "DBI permit-tracking page for permit 201910083943 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910083943",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-10",
+    "title": "DBI permit-tracking page for permit 201907025020 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201907025020",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-11",
+    "title": "DBI permit-tracking page for permit 201907025015 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201907025015",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-12",
+    "title": "DBI permit-tracking page for permit 201810254096 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201810254096",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-13",
+    "title": "DBI permit-tracking page for permit 201908078129 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201908078129",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-14",
+    "title": "DBI permit-tracking page for permit 201904107626 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904107626",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-15",
+    "title": "DBI permit-tracking page for permit 201904238730 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201904238730",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-16",
+    "title": "DBI permit-tracking page for permit 201908219414 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201908219414",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-17",
+    "title": "DBI permit-tracking page for permit 201912260673 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201912260673",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-18",
+    "title": "DBI permit-tracking page for permit 202002215136 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202002215136",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-19",
+    "title": "DBI permit-tracking page for permit 201901241151 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201901241151",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-20",
+    "title": "DBI permit-tracking page for permit 201902062205 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201902062205",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-21",
+    "title": "DBI permit-tracking page for permit 201811065169 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201811065169",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-22",
+    "title": "DBI permit-tracking page for permit 201910316042 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201910316042",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-23",
+    "title": "DBI permit-tracking page for permit 201806010826 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201806010826",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-24",
+    "title": "DBI permit-tracking page for permit 202001232577 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202001232577",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-dbi-building-permits-25",
+    "title": "DBI permit-tracking page for permit 201908078130 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201908078130",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-watch-dbi-building-permits-26",
+    "title": "DBI permit-tracking page for permit 201909181910 -- 1470 Owens St (plans and addenda summary only)",
+    "publisher": "DBI (Building Permits)",
+    "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=201909181910",
+    "accessed": "2026-09-26"
+   },
+   {
+    "id": null,
+    "title": "parkchirp.com/facilities/1470-owens-parking",
+    "url": "https://parkchirp.com/facilities/1470-owens-parking/"
+   }
+  ],
+  "notes": "1470 Owens Street -- a parking structure serving multiple UCSF Mission Bay life-science buildings and the adjacent Kaiser Permanente Mission Bay Medical Offices, designed by Watry Design (its project page lists the owner only as 'Developer'; no source read names the garage's owner); garage entrance on Nelson Rising Street off Owens St (ParkChirp). Features a green-wall security screen and 25 EV charging spaces (per the designer's own project page); ParkChirp lists it as a parking facility. Identified by Crane & Shore during a map review of open ground between already-mapped sites. DataSF's Assessor data (dataset wv5m-vpq2) lists blklot 8709019 at 1470 Owens St; this record uses the real Assessor parcel boundary (the DataSF Building Footprints layer has no captured footprint at all for this parcel, likely a parking-structure gap in that dataset).",
+  "has_record_file": true,
+  "last_verified": "2026-09-26",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.395588947,
+      37.768394237
+     ],
+     [
+      -122.395637994,
+      37.768355493
+     ],
+     [
+      -122.395699002,
+      37.768404162
+     ],
+     [
+      -122.396067517,
+      37.768113065
+     ],
+     [
+      -122.396154481,
+      37.76818733
+     ],
+     [
+      -122.396161611,
+      37.768193434
+     ],
+     [
+      -122.396168721,
+      37.768199555
+     ],
+     [
+      -122.396175811,
+      37.76820569
+     ],
+     [
+      -122.396182881,
+      37.768211838
+     ],
+     [
+      -122.396189929,
+      37.768218003
+     ],
+     [
+      -122.396196958,
+      37.768224182
+     ],
+     [
+      -122.396203966,
+      37.768230376
+     ],
+     [
+      -122.396210954,
+      37.768236584
+     ],
+     [
+      -122.396217921,
+      37.768242807
+     ],
+     [
+      -122.396224868,
+      37.768249044
+     ],
+     [
+      -122.396231793,
+      37.768255296
+     ],
+     [
+      -122.396238697,
+      37.768261563
+     ],
+     [
+      -122.396245582,
+      37.768267843
+     ],
+     [
+      -122.396252445,
+      37.768274138
+     ],
+     [
+      -122.396259287,
+      37.768280447
+     ],
+     [
+      -122.39626611,
+      37.768286771
+     ],
+     [
+      -122.396272909,
+      37.768293109
+     ],
+     [
+      -122.396279689,
+      37.768299461
+     ],
+     [
+      -122.396286446,
+      37.768305827
+     ],
+     [
+      -122.396293185,
+      37.768312207
+     ],
+     [
+      -122.396299901,
+      37.768318602
+     ],
+     [
+      -122.396306595,
+      37.768325011
+     ],
+     [
+      -122.396313268,
+      37.768331433
+     ],
+     [
+      -122.396319921,
+      37.768337868
+     ],
+     [
+      -122.396326552,
+      37.768344319
+     ],
+     [
+      -122.396333161,
+      37.768350783
+     ],
+     [
+      -122.39633975,
+      37.768357261
+     ],
+     [
+      -122.396346316,
+      37.768363752
+     ],
+     [
+      -122.396352862,
+      37.768370257
+     ],
+     [
+      -122.396359384,
+      37.768376776
+     ],
+     [
+      -122.396365886,
+      37.768383308
+     ],
+     [
+      -122.396372366,
+      37.768389854
+     ],
+     [
+      -122.396378825,
+      37.768396414
+     ],
+     [
+      -122.396385261,
+      37.768402987
+     ],
+     [
+      -122.396391676,
+      37.768409573
+     ],
+     [
+      -122.396398069,
+      37.768416173
+     ],
+     [
+      -122.39640444,
+      37.768422785
+     ],
+     [
+      -122.39641079,
+      37.768429412
+     ],
+     [
+      -122.396417117,
+      37.768436052
+     ],
+     [
+      -122.396423422,
+      37.768442704
+     ],
+     [
+      -122.396429705,
+      37.76844937
+     ],
+     [
+      -122.396435966,
+      37.768456049
+     ],
+     [
+      -122.396442205,
+      37.768462742
+     ],
+     [
+      -122.396448421,
+      37.768469447
+     ],
+     [
+      -122.396454616,
+      37.768476165
+     ],
+     [
+      -122.396460787,
+      37.768482896
+     ],
+     [
+      -122.396466937,
+      37.76848964
+     ],
+     [
+      -122.396473065,
+      37.768496397
+     ],
+     [
+      -122.39647917,
+      37.768503166
+     ],
+     [
+      -122.396485252,
+      37.768509948
+     ],
+     [
+      -122.396491312,
+      37.768516743
+     ],
+     [
+      -122.39649735,
+      37.76852355
+     ],
+     [
+      -122.396503365,
+      37.768530371
+     ],
+     [
+      -122.396509356,
+      37.768537203
+     ],
+     [
+      -122.396515326,
+      37.768544048
+     ],
+     [
+      -122.396521273,
+      37.768550905
+     ],
+     [
+      -122.396527197,
+      37.768557775
+     ],
+     [
+      -122.396533098,
+      37.768564657
+     ],
+     [
+      -122.396538977,
+      37.768571552
+     ],
+     [
+      -122.396544833,
+      37.768578459
+     ],
+     [
+      -122.396550666,
+      37.768585378
+     ],
+     [
+      -122.396556475,
+      37.768592309
+     ],
+     [
+      -122.396562261,
+      37.768599253
+     ],
+     [
+      -122.396568026,
+      37.768606207
+     ],
+     [
+      -122.396573767,
+      37.768613175
+     ],
+     [
+      -122.396579484,
+      37.768620154
+     ],
+     [
+      -122.396585178,
+      37.768627146
+     ],
+     [
+      -122.396590849,
+      37.768634149
+     ],
+     [
+      -122.396596497,
+      37.768641163
+     ],
+     [
+      -122.396602122,
+      37.768648191
+     ],
+     [
+      -122.396607723,
+      37.768655229
+     ],
+     [
+      -122.396613301,
+      37.768662279
+     ],
+     [
+      -122.396618856,
+      37.768669341
+     ],
+     [
+      -122.396624387,
+      37.768676414
+     ],
+     [
+      -122.396629895,
+      37.768683499
+     ],
+     [
+      -122.396635379,
+      37.768690596
+     ],
+     [
+      -122.39664084,
+      37.768697703
+     ],
+     [
+      -122.396646277,
+      37.768704823
+     ],
+     [
+      -122.39665169,
+      37.768711953
+     ],
+     [
+      -122.39665708,
+      37.768719094
+     ],
+     [
+      -122.396662446,
+      37.768726247
+     ],
+     [
+      -122.396667789,
+      37.768733412
+     ],
+     [
+      -122.396673107,
+      37.768740587
+     ],
+     [
+      -122.396678402,
+      37.768747774
+     ],
+     [
+      -122.396683673,
+      37.768754971
+     ],
+     [
+      -122.39668892,
+      37.768762179
+     ],
+     [
+      -122.396694144,
+      37.768769399
+     ],
+     [
+      -122.396699342,
+      37.768776629
+     ],
+     [
+      -122.396704518,
+      37.76878387
+     ],
+     [
+      -122.39670967,
+      37.768791122
+     ],
+     [
+      -122.396714797,
+      37.768798385
+     ],
+     [
+      -122.3967199,
+      37.768805658
+     ],
+     [
+      -122.396724979,
+      37.768812942
+     ],
+     [
+      -122.396730034,
+      37.768820236
+     ],
+     [
+      -122.396735064,
+      37.768827542
+     ],
+     [
+      -122.396349885,
+      37.769001267
+     ],
+     [
+      -122.395588947,
+      37.768394237
+     ]
+    ]
+   ]
+  }
+ }
+}

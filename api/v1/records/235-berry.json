@@ -1,0 +1,248 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_235_berry",
+  "slug": "235-berry",
+  "name": "235 Berry",
+  "permalink": "https://craneandshore.org/parcels/235-berry/",
+  "api": "https://craneandshore.org/api/v1/records/235-berry.json",
+  "names": [
+   "235 Berry"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "A seven-story residential building at 235 Berry St.",
+  "summary_sources": [
+   "src-osm-235-berry"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8708111 (3,989 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 99 Assessor lots share this outline (the map lot 8708111 and 98 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (OpenStreetMap (way 46264105, 235 Berry St)); 100% of that outline lies inside the lot and it covered 86% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8708111 (mapped 2006-10-02; active); the earlier outline came from: OpenStreetMap (way 46264105, 235 Berry St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.394076,
+   "lat": 37.774784
+  },
+  "facts": [],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2006-09-26",
+    "date_label": "Sep 26, 2006",
+    "status": null,
+    "status_label": null,
+    "text": "235 Berry (Signature Development Group): SocketSite (Sept 26, 2006, headline 'Under 50% Sold?') noted that at least four of the six units released in June were still available and reported the developer was shooting for closings and occupancy by the end of 2006",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "title": "https://socketsite.com/archives/2006/09/235_berry_street_update_under_50_sold.html"
+     }
+    ],
+    "source": "https://socketsite.com/archives/2006/09/235_berry_street_update_under_50_sold.html",
+    "origin": "csv",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_235_berry",
+     "slug": "235-berry",
+     "name": "235 Berry",
+     "permalink": "https://craneandshore.org/parcels/235-berry/",
+     "api": "https://craneandshore.org/api/v1/records/235-berry.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2007",
+    "date_label": "~2007",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "235 Berry (Signature Development Group) completed: Skybox Realty's page says 'Built in 2007'",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://skyboxrealty.com/portfolio/235-berry/"
+     }
+    ],
+    "source": "https://skyboxrealty.com/portfolio/235-berry/",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_235_berry",
+     "slug": "235-berry",
+     "name": "235 Berry",
+     "permalink": "https://craneandshore.org/parcels/235-berry/",
+     "api": "https://craneandshore.org/api/v1/records/235-berry.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2007-10-04",
+    "date_label": "Oct 4, 2007",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Construction permit completed: DBI recorded new-construction permit 200103023320 (7 stories, residential with retail, 235 Berry St) as completed on this date. A permit's completion date is not an opening date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-permit-200103023320",
+      "title": "DBI building permit 200103023320 (new construction, 235 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200103023320",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Department of Building Inspection, via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_235_berry",
+     "slug": "235-berry",
+     "name": "235 Berry",
+     "permalink": "https://craneandshore.org/parcels/235-berry/",
+     "api": "https://craneandshore.org/api/v1/records/235-berry.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102523.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102523.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 3,
+    "appeal_note": "A close view of the building's red-panel and glass corner; the neighbouring dark-clad building fills the right half.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102523.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102831.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102831.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Seen from across Mission Creek",
+    "appeal": 4,
+    "appeal_note": "The red-and-dark facade and its reflection in the water, a clear waterfront view.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102831.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record was created on 2026-09-27 to carry Crane & Shore's own field photos. Its summary is limited to what its cited source confirmed when re-read that day; fuller details recorded elsewhere in Crane & Shore's data (developer, architect, unit count, year built) were left out where that source didn't state them. Not yet researched: no milestones, costs or facts.",
+   "DBI files the permit under block 8708, lot 005. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+  ],
+  "sources": [
+   {
+    "id": "src-osm-235-berry",
+    "title": "OpenStreetMap way 46264105 (235 Berry Street, building=residential, building:levels 7)",
+    "publisher": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/way/46264105",
+    "accessed": "2026-09-27"
+   },
+   {
+    "id": "src-dbi-permit-200103023320",
+    "title": "DBI building permit 200103023320 (new construction, 235 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+    "publisher": "San Francisco Department of Building Inspection, via DataSF",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200103023320",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "lmsarch.com/projects/235-berry-street",
+    "url": "https://lmsarch.com/projects/235-berry-street/"
+   },
+   {
+    "id": null,
+    "title": "skyboxrealty.com/portfolio/235-berry",
+    "url": "https://skyboxrealty.com/portfolio/235-berry/"
+   }
+  ],
+  "notes": null,
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.394020613,
+      37.77510898
+     ],
+     [
+      -122.39357767,
+      37.774755639
+     ],
+     [
+      -122.394158179,
+      37.774297143
+     ],
+     [
+      -122.394601122,
+      37.774650481
+     ],
+     [
+      -122.394020613,
+      37.77510898
+     ]
+    ]
+   ]
+  }
+ }
+}

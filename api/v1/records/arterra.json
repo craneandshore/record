@@ -1,0 +1,282 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_arterra",
+  "slug": "arterra",
+  "name": "Arterra",
+  "permalink": "https://craneandshore.org/parcels/arterra/",
+  "api": "https://craneandshore.org/api/v1/records/arterra.json",
+  "names": [
+   "Arterra"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "300 Berry St",
+  "address_sources": [
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Parcels - Active and Retired (Assessor): lot 8704008, active, address range 300 Berry St",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8704008"
+   }
+  ],
+  "summary": "Arterra, a residential building at 300 Berry St. OpenStreetMap tags it as an apartment building and the building permit lists apartments, but the Assessor's 2022 roll classes its unit parcels as condominiums.",
+  "summary_sources": [
+   "src-osm-arterra",
+   "src-dbi-permit-200509273964",
+   "src-assessor-arterra"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8704008 (3,887 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 270 Assessor lots share this outline (the map lot 8704008 and 269 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (OpenStreetMap (way 48569995, 300 Berry St)); 98% of that outline lies inside the lot and it covered 97% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8704008 (mapped 2008-07-29; active); the earlier outline came from: OpenStreetMap (way 48569995, 300 Berry St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.396091,
+   "lat": 37.773938
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "300 Berry St",
+    "sources": [
+     "src-datasf-address-2026-10-17"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2007-07",
+    "date_label": "~Jul 2007",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Arterra (300 Berry St) reported topped off at 16 floors (SocketSite, July 30, 2007, citing Intracorp; a reader comment dates the topping-off party about a week earlier). Intracorp expected completion and closing of escrows in spring 2008",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://socketsite.com/archives/2007/07/arterra_300_berry_tops_off_and_aims_for_a_spring_openin.html"
+     }
+    ],
+    "source": "https://socketsite.com/archives/2007/07/arterra_300_berry_tops_off_and_aims_for_a_spring_openin.html",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_arterra",
+     "slug": "arterra",
+     "name": "Arterra",
+     "permalink": "https://craneandshore.org/parcels/arterra/",
+     "api": "https://craneandshore.org/api/v1/records/arterra.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2009",
+    "date_label": "~2009",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Arterra (300 Berry St) completed: the per-unit condominium lots carry year built 2009 in the DataSF Assessor roll",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8704012"
+     }
+    ],
+    "source": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8704012",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_arterra",
+     "slug": "arterra",
+     "name": "Arterra",
+     "permalink": "https://craneandshore.org/parcels/arterra/",
+     "api": "https://craneandshore.org/api/v1/records/arterra.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2009-04-06",
+    "date_label": "Apr 6, 2009",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Construction permit completed: DBI recorded new-construction permit 200509273964 (16 stories, 268 dwelling units, 300 Berry St) as completed on this date. A permit's completion date is not an opening date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-permit-200509273964",
+      "title": "DBI building permit 200509273964 (new construction, 300 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200509273964",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "San Francisco Department of Building Inspection, via DataSF",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_arterra",
+     "slug": "arterra",
+     "name": "Arterra",
+     "permalink": "https://craneandshore.org/parcels/arterra/",
+     "api": "https://craneandshore.org/api/v1/records/arterra.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102245.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102245.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 4,
+    "appeal_note": "The tower's blue, white and orange facade at full height against a clear sky from the street corner -- distinctive and readable at card size.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102245.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260924_094642.jpg",
+    "kind": "now",
+    "taken": "2026-09-24",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260924_094642.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-24; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 3,
+    "appeal_note": "The tower's blue, white and orange side elevation rising above the trees.",
+    "url": "https://craneandshore.org/assets/img/owner_20260924_094642.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details already in Crane & Shore's map notes for this building (developer, architect, unit count, year built) were left out where that source didn't state them. Not yet researched: no milestones, costs or facts.",
+   "DBI files the permit under block 8704, lot 001. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+  ],
+  "sources": [
+   {
+    "id": "src-osm-arterra",
+    "title": "OpenStreetMap way 48569995 (300 Berry Street, building=apartments)",
+    "publisher": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/way/48569995",
+    "accessed": "2026-09-27"
+   },
+   {
+    "id": "src-dbi-permit-200509273964",
+    "title": "DBI building permit 200509273964 (new construction, 300 Berry St), DataSF Building Permits dataset (i98e-djp9)",
+    "publisher": "San Francisco Department of Building Inspection, via DataSF",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200509273964",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-assessor-arterra",
+    "title": "Assessor Historical Secured Property Tax Rolls, 2022 roll: unit parcels at 300 Berry St (property class Condominium, year built 2009)",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Parcels - Active and Retired (Assessor): lot 8704008, active, address range 300 Berry St",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8704008",
+    "accessed": "2026-10-17"
+   },
+   {
+    "id": null,
+    "title": "socketsite.com/archives/2006/04/the_arterra_cle.html",
+    "url": "https://socketsite.com/archives/2006/04/the_arterra_cle.html"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8704012",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8704012"
+   }
+  ],
+  "notes": null,
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.39573146,
+      37.774002745
+     ],
+     [
+      -122.395851022,
+      37.773908309
+     ],
+     [
+      -122.396335373,
+      37.773525737
+     ],
+     [
+      -122.396750256,
+      37.77385668
+     ],
+     [
+      -122.396146344,
+      37.77433369
+     ],
+     [
+      -122.39573146,
+      37.774002745
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_avalon_phase_ii",
+  "slug": "avalon-at-mission-bay-ii",
+  "name": "Avalon at Mission Bay II",
+  "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-ii/",
+  "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-ii.json",
+  "names": [
+   "Avalon at Mission Bay II",
+   "Avalon at Mission Bay North II"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": "301 King St",
+  "address_sources": [
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Parcels - Active and Retired (Assessor): lot 8705011, active, address range 301 King St",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8705011"
+   }
+  ],
+  "summary": "Avalon at Mission Bay II, on the Assessor land parcel at 301 King St (blklot 8705011). The Assessor roll for that parcel shows 313 units and a 2006 year built, matching AvalonBay's Q4 2006 report of Avalon at Mission Bay North II, a 313-home high-rise completed that quarter (the release gives no street address, so the tie rests on the unit count).",
+  "summary_sources": [
+   "src-datasf-parcels",
+   "src-datasf-assessor-8705011",
+   "src-avalonbay-4q06"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL -- official DataSF Assessor parcel boundary (blklot 8705011), ~6093 sq m, not a hand trace or plan estimate. 301 King St, 313 units and completed in Q4 2006 per AvalonBay's Q4 2006 earnings release (the Assessor roll for parcel 8705011 also shows 313 units and a 2006 year built); architect not confirmed by any source found. This is the whole site/land parcel, not just the building's rooftop -- it includes any courtyard, landscaping or parking within the lot line. In DataSF's Assessor parcel data, four lots (8705011, 8705012, 8705013 and 8705014), all addressed 301 King St, share this footprint, and the Assessor roll lists one parcel, 8705011, with 313 units; no per-unit condominium lots were found. A city building permit for this address (DBI 200105249986) lists 174 dwelling units where the Assessor roll and AvalonBay's release list 313; the difference is unresolved.",
+    "digitized_from": "DataSF Parcels -- Active and Retired (blklot 8705011, real cadastral land-parcel boundary)"
+   }
+  },
+  "centroid": {
+   "lon": -122.394292,
+   "lat": 37.775609
+  },
+  "facts": [
+   {
+    "key": "address",
+    "value": "301 King St",
+    "sources": [
+     "src-datasf-address-2026-10-17"
+    ]
+   }
+  ],
+  "costs": [],
+  "milestones": [
+   {
+    "date": "2005-01",
+    "date_label": "~Jan 2005",
+    "status": "under_construction",
+    "status_label": "Under construction",
+    "text": "Construction of Avalon at Mission Bay North II (313 units, $118.0M projected total capital cost, AvalonBay 25% JV equity) already under way, per AvalonBay's own Q1 2005 earnings-release development schedule (Attachment 7)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "AvalonBay Communities Q1 2005 earnings release, Attachment 7 (investors.avalonbay.com)"
+     }
+    ],
+    "source": "AvalonBay Communities Q1 2005 earnings release, Attachment 7 (investors.avalonbay.com)",
+    "origin": "csv",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_avalon_phase_ii",
+     "slug": "avalon-at-mission-bay-ii",
+     "name": "Avalon at Mission Bay II",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-ii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-ii.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2006-10-23",
+    "date_label": "Oct 23, 2006",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Construction permit completed: DBI recorded new-construction permit 200105249986 (17 stories, 301 King St) as completed on this date. A permit's completion date is not an opening date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-dbi-permit-200105249986",
+      "title": "DBI building permit 200105249986 (new construction, 301 King St), DataSF Building Permits dataset (i98e-djp9)",
+      "publisher": "San Francisco Department of Building Inspection, via DataSF",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105249986",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-datasf-assessor-8705011",
+      "title": "Assessor Historical Secured Property Tax Rolls (parcel 8705011, 301 King St: 313 units, year built 2006)",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8705011",
+      "accessed": "2026-09-29"
+     }
+    ],
+    "source": "San Francisco Department of Building Inspection, via DataSF; DataSF / SF Office of the Assessor-Recorder",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_avalon_phase_ii",
+     "slug": "avalon-at-mission-bay-ii",
+     "name": "Avalon at Mission Bay II",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-ii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-ii.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2006-12",
+    "date_label": "~Dec 2006",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "Avalon at Mission Bay II (301 King St) completed (AvalonBay's Q4 2006 release: initial occupancy Q3 2006, completion Q4 2006; month approximate)",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "title": "https://investors.avalonbay.com/_assets/_507c2c21b8248effea3ae857347c8cf4/avalonbay/db/2294/21588/earnings_release/4Q06-results.pdf"
+     }
+    ],
+    "source": "https://investors.avalonbay.com/_assets/_507c2c21b8248effea3ae857347c8cf4/avalonbay/db/2294/21588/earnings_release/4Q06-results.pdf",
+    "origin": "csv",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_avalon_phase_ii",
+     "slug": "avalon-at-mission-bay-ii",
+     "name": "Avalon at Mission Bay II",
+     "permalink": "https://craneandshore.org/parcels/avalon-at-mission-bay-ii/",
+     "api": "https://craneandshore.org/api/v1/records/avalon-at-mission-bay-ii.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102432.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102432.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 2,
+    "appeal_note": "The facade seen through overhanging branches, partly hidden and in shade.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102432.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102453.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102453.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 3,
+    "appeal_note": "The low-rise frontage along the street with the tower behind it; parked cars line the foreground.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102453.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260923_102622.jpg",
+    "kind": "now",
+    "taken": "2026-09-23",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260923_102622.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-23; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "appeal": 4,
+    "appeal_note": "The full height of the tower against a clear blue sky from the street corner, with the '4th St' sign in frame.",
+    "url": "https://craneandshore.org/assets/img/owner_20260923_102622.jpg"
+   }
+  ],
+  "open_questions": [
+   "This record was created on 2026-09-27 to carry Crane & Shore's own field photos. Developer, architect and costs are not established by any source read; the only dated event recorded is the building permit's completion.",
+   "The architect of this building is not confirmed: the Arquitectonica 'Avalon Mission Bay' page describes a 260-unit development that matches Avalon at Mission Bay North III, not this 313-unit building. The 'Avalon at Mission Bay II' name is Crane & Shore's label; AvalonBay's releases call it 'Avalon at Mission Bay North II'.",
+   "The DBI permit for 301 King St (200105249986) is filed under block 3796, lot 003, not this record's parcel (8705/011), and lists 174 dwelling units where the Assessor roll lists 313. The address matches and the permit's completion (Oct 23, 2006) falls in the same year as the Assessor's year built (2006), but the unit-count difference is unresolved."
+  ],
+  "sources": [
+   {
+    "id": "src-datasf-parcels",
+    "title": "Parcels - Active and Retired (blklot 8705011, 301 King St), filtered API query",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8705011",
+    "accessed": "2026-09-27"
+   },
+   {
+    "id": "src-datasf-assessor-8705011",
+    "title": "Assessor Historical Secured Property Tax Rolls (parcel 8705011, 301 King St: 313 units, year built 2006)",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8705011",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-avalonbay-4q06",
+    "title": "AvalonBay Communities, Inc. Announces Fourth Quarter and Full Year 2006 Operating Results",
+    "publisher": "AvalonBay Communities (company earnings release, own material)",
+    "date": "2007-01-31",
+    "url": "https://investors.avalonbay.com/_assets/_507c2c21b8248effea3ae857347c8cf4/avalonbay/db/2294/21588/earnings_release/4Q06-results.pdf",
+    "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-dbi-permit-200105249986",
+    "title": "DBI building permit 200105249986 (new construction, 301 King St), DataSF Building Permits dataset (i98e-djp9)",
+    "publisher": "San Francisco Department of Building Inspection, via DataSF",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200105249986",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-datasf-address-2026-10-17",
+    "title": "DataSF Parcels - Active and Retired (Assessor): lot 8705011, active, address range 301 King St",
+    "publisher": "DataSF / SF Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8705011",
+    "accessed": "2026-10-17"
+   },
+   {
+    "id": null,
+    "title": "data.sfgov.org/Geographic-Locations-and-Boundaries/Parcels-Active-and-Retired/acdm-wktn",
+    "url": "https://data.sfgov.org/Geographic-Locations-and-Boundaries/Parcels-Active-and-Retired/acdm-wktn"
+   }
+  ],
+  "notes": "AvalonBay's releases name this building 'Avalon at Mission Bay North II'. That it is one of three AvalonBay phases along King St is not stated by any source read, and 'Avalon at Mission Bay II' is Crane & Shore's label.",
+  "has_record_file": true,
+  "last_verified": "2026-10-10",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.394905414,
+      37.77531286
+     ],
+     [
+      -122.394258484,
+      37.775823818
+     ],
+     [
+      -122.393965489,
+      37.776055227
+     ],
+     [
+      -122.393964048,
+      37.776054078
+     ],
+     [
+      -122.393551216,
+      37.775724762
+     ],
+     [
+      -122.394491141,
+      37.774982398
+     ],
+     [
+      -122.394905414,
+      37.77531286
+     ]
+    ]
+   ]
+  }
+ }
+}

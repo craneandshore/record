@@ -1,0 +1,137 @@
+{
+  "record_id": "mission_bay_rich_sorro_commons",
+  "names": [
+    "Rich Sorro Commons"
+  ],
+  "summary": "Rich Sorro Commons is a 100-unit affordable housing building at 150 Berry St in Mission Bay for families and people living with HIV/AIDS, with a project page on Mission Housing's website (the organisation calls itself 'the community's affordable housing developer since 1971'; the page does not say in so many words that it developed this building). That page states the building opened in July 2002, the first affordable family housing development in Mission Bay. The page and DBI's permit give 100 units; the Assessor's roll for the residential lot records 101.",
+  "summary_sources": [
+    "src-missionhousing-richsorro"
+  ],
+  "milestones": [
+    {
+      "date": "2000-04-18",
+      "status": "planned",
+      "text": "SF Dept. of Building Inspection permit #200004187592 filed to erect a 5-story, 100-unit residential building at 150 Berry St",
+      "sources": [
+        "src-datasf-permit-richsorro"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2002-07",
+      "status": "complete",
+      "text": "Rich Sorro Commons opened -- the first affordable family housing development in Mission Bay.",
+      "sources": [
+        "src-missionhousing-richsorro"
+      ],
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "address",
+      "value": "150-152 Berry St",
+      "sources": [
+        "src-datasf-address-2026-10-17"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the Wikimedia Commons user page User:Firstcultural), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural, who states it is their own work; the Commons user page User:Firstcultural names the account holder as Alfred Twu. Read 2026-09-23 (file page) and 2026-09-29 (user page).",
+      "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-missionhousing-richsorro",
+      "title": "Rich Sorro Commons",
+      "publisher": "Mission Housing",
+      "url": "https://www.missionhousing.org/richsorro",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-datasf-8706264",
+      "title": "Assessor Historical Secured Property Tax Rolls (blklot 8706264, listed on the roll at 213 King St, year_property_built 2003): not this building's roll entry",
+      "publisher": "DataSF",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8706264",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-datasf-8706003",
+      "title": "Assessor Historical Secured Property Tax Rolls (blklot 8706003, 150 Berry St): Multi-Family Residential, 101 units, year_property_built 2002",
+      "publisher": "DataSF",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=8706003",
+      "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-datasf-permit-richsorro",
+      "title": "Building Permits: permit #200004187592 (150 Berry St, block 3795B lot 001 at filing), filed 2000-04-18, \"erect a 5 story 100 unit residential bldg\", completed 2002-10-21, estimated cost $16,766,000",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200004187592",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-landusemap-2019",
+      "title": "Mission Bay Land Use Map",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "date": "2019-12",
+      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+      "accessed": "2026-09-24",
+      "overview": true
+    },
+    {
+      "id": "src-datasf-address-2026-10-17",
+      "title": "DataSF Parcels - Active and Retired (Assessor): lot 8706003, active, address range 150-152 Berry St",
+      "publisher": "DataSF / SF Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8706003",
+      "accessed": "2026-10-17"
+    }
+  ],
+  "open_questions": [
+    "The DataSF Assessor's secured roll for 150 Berry St (lot 8706003: Multi-Family Residential, 101 units, year_property_built 2002) agrees with Mission Housing's stated July 2002 opening, and gives 101 units where Mission Housing and the permit say 100. The record had earlier read a 2003 year built from lot 8706264, but the roll lists that lot at 213 King St (Commercial Retail, no units, year built 2003), a different property, so that year is not used.",
+    "The 2000 construction permit's own block/lot (block 3795B, lot 001, an older pre-redevelopment block grid) differs from the Assessor's current lot for 150 Berry St (parcel 8706003); the address, 100-unit/5-story description, and October 2002 permit-completion date (DBI: completed 2002-10-21; Mission Housing states a July 2002 opening and the Assessor gives 2002 as year built for lot 8706003) line up with this building, so this is treated as Mission Bay's redevelopment-era block renumbering, not a different building. No source read states the renumbering."
+  ],
+  "last_verified": "2026-09-21"
+}

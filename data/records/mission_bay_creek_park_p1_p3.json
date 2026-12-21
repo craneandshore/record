@@ -1,0 +1,119 @@
+{
+  "record_id": "mission_bay_creek_park_p1_p3",
+  "names": [
+    "Mission Creek Park, east reach"
+  ],
+  "search_aliases": [
+    "Mission Creek Park -- east reach (Pavilion to 4th St bridge)"
+  ],
+  "summary": "The stretch of landscaped park -- paths, trees and grass -- between the already-tracked Mission Creek Park Pavilion and the 4th Street bridge, on the south/east (Channel St) bank of Mission Creek; already built, per satellite imagery, and hand-traced from that imagery after an earlier placement transferred from the plan PDF repeatedly mis-located the stretch. OCII's Nov 2024 CAC update map labels this stretch 'Mission Creek Park P1', and the same update's timeline says the first Mission Bay parks opened \"at Mission Creek P1\" (2002); whether this traced stretch is that P1 is not confirmed, and no source read dates this stretch itself.",
+  "summary_sources": [
+    "src-geom-p1p3"
+  ],
+  "milestones": [],
+  "costs": [],
+  "facts": [],
+  "images": [
+    {
+      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-05-20",
+      "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+      "license": "public-domain",
+      "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+      "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+      "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+      "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+      "aerial": true,
+      "focus": [
+        0.4,
+        0.05,
+        0.45,
+        0.75
+      ],
+      "appeal": 3,
+      "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood."
+    },
+    {
+      "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+      "kind": "now",
+      "scope": "site",
+      "taken": "2024-02-10",
+      "credit": "Firstcultural (Alfred Twu, per the photographer's Wikimedia Commons user page), via Wikimedia Commons; CC0; downscaled to 1600 px",
+      "license": "cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+      "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the author Firstcultural; the author's Commons user page (https://commons.wikimedia.org/wiki/User:Firstcultural) gives the name Alfred Twu. File page read 2026-09-23, user page read 2026-09-29.",
+      "caption": "Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area",
+      "aerial": true,
+      "focus": [
+        0.35,
+        0.45,
+        0.3,
+        0.25
+      ],
+      "appeal": 5,
+      "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260928_114906.jpg",
+      "kind": "now",
+      "taken": "2026-09-28",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_114906.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Open lawn beside the creek, with willows and other trees and apartment buildings across the water."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260928_114937.jpg",
+      "kind": "now",
+      "taken": "2026-09-28",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_114937.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Paved path curving through the park between planted beds and a lawn, with a residential tower behind the trees."
+    },
+    {
+      "path": "data/manual/images/mission_bay/owner_20260928_115043.jpg",
+      "kind": "now",
+      "taken": "2026-09-28",
+      "credit": "Pierre Rohel / Crane & Shore",
+      "license": "cc-by",
+      "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260928_115043.jpg",
+      "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+      "license_note": "Taken by Pierre Rohel on 2026-09-28; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+      "caption": "Path and lawn along the creek, with a curved stone seating step at the right and towers in the distance."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-geom-p1p3",
+      "title": "Mapping log for this record's shape",
+      "publisher": "Crane & Shore public data repository",
+      "accessed": "2026-09-21"
+    },
+    {
+      "id": "src-ocii-openspace-2024",
+      "title": "Mission Bay Future Parks (CAC Update, November 14, 2024)",
+      "publisher": "Office of Community Investment and Infrastructure (sfocii.org)",
+      "url": "https://sfocii.org/sites/default/files/2024-11/Item%205%20-%20Remaining%20Mission%20Bay%20Open%20Space%20Parcels%20Update.pdf",
+      "date": "2024-11-14",
+      "accessed": "2026-09-21",
+      "overview": true
+    }
+  ],
+  "open_questions": [
+    "No source read dates when this specific stretch was built. OCII's Nov 2024 timeline gives 2002 for the opening of \"Mission Creek P1\", but whether this traced stretch is that P1 is not confirmed. It was hand-traced from satellite imagery because it was visibly already landscaped, not because any source dated its construction.",
+    "Crane & Shore read OCII's plan labels P1 and P3 as both falling somewhere in this general stretch, based on the Nov 2024 CAC 'Remaining Mission Bay Open Space Parcels Update' -- but that deck's slide 3 is titled 'MISSION CREEK PARK (P3)', while its slide 2 map image labels 'MISSION CREEK PARK P1' on the south-bank strip and P3 separately; which label (if either) applies to this exact segment, versus to the separately tracked Mission Creek Park record's own P1 (an amphitheater, per OCII's current open-space page), is not resolved.",
+    "Name/operator: presumed to be part of the same SF Recreation and Park Department-managed Mission Creek Park system as its neighbors (the department's Mission Creek South list includes \"An esplanade (between 3rd and 4th streets)\"), but no source read names this specific segment.",
+    "As of 2026-09-22, flagged rather than resolved: this record is currently classified 'Mission Bay South' and its own sourcing leans on Mission Bay South's P1/P3 plan labels (see above). But this record's own coordinates sit at the same latitude as other already-tracked Mission Bay North records (The Beacon, Rich Sorro Commons), north of the core of the separately tracked, South-side Mission Creek Park record. A landscape architecture firm's own project page (Munden Fry Landscape Associates, mflastudio.com/mission-creek-park-north) describes \"Mission Creek Park North\" (client Catellus; \"TIMELINE 1999-2011\", \"STATUS Built\", 7.5 acres -- a project timeline, not an opening date) as framed \"on the north by mid-rise and tower residential developments and on the south by Mission Creek and a thriving, eclectic house boat community\", which matches this record's own traced bank; OCII's September 2023 transition presentation separately lists parcels 'NP1-NP5'. Whether this segment is actually part of Mission Bay North's NP system rather than South's P1/P3 is an open identity question bigger than a date, not resolved here -- flagged for a closer look, possibly including whether this record's site classification itself should change.",
+    "Corrected 2026-09-29: the summary previously said this stretch is on Mission Creek's north/west bank; the traced polygon sits on the Channel St side (south/east bank), as does the Pavilion, and OCII's Nov 2024 map shows the P1 label on the south-bank strip. Berry St, the north bank, is about 200 m away.",
+    "No source read gives a completion date for this stretch of park (OCII's 2002 date is for \"Mission Creek P1\", not confirmed to be this reach), and no building-permit search has been made for it."
+  ],
+  "last_verified": "2026-10-10"
+}

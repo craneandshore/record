@@ -1,0 +1,422 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "8711505",
+  "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+  "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+  "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+  "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json",
+  "names": [
+   "1300 Fourth Street",
+   "Mission Bay South Block 6 East"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "142 affordable apartments plus a manager's unit at 1300 Fourth Street (Mission Bay South Block 6 East), owned by Tenderloin Neighborhood Development Corporation (TNDC) per Ventura Partners, with TNDC named as the units' manager in SocketSite's 2016 report, and designed by Mithun Solomon and Studio VARA. SocketSite reported in August 2016 that construction was slated to commence in late September 2016, and Ventura Partners, the project's commercial property manager, lists it as completed in 2019. A business registration for SomiSomi at 1350 4th St carries a location start date of February 18, 2025 (DataSF Registered Business Locations); a registration date is not an opening date, and no source read shows the storefront operating.",
+  "summary_sources": [
+   "src-socketsite-2016-08",
+   "src-ventura-1300-4th",
+   "src-datasf-business-registry"
+  ],
+  "shape": {
+   "kind": "parcel",
+   "parcel": "8711505",
+   "display": "fill",
+   "display_reason": null,
+   "notes": {}
+  },
+  "centroid": {
+   "lon": -122.391716,
+   "lat": 37.771243
+  },
+  "facts": [
+   {
+    "key": "anticipated_schedule_2016",
+    "value": "Construction start late August/early September 2016 and completion April 2018 (expected dates given at OCII's May 2016 approval)",
+    "sources": [
+     "src-watch-ocii-commission"
+    ]
+   },
+   {
+    "key": "units",
+    "value": "143 total, including one manager's unit (low-income affordable family rental housing)",
+    "sources": [
+     "src-watch-ocii-commission"
+    ]
+   },
+   {
+    "key": "alternate_address",
+    "value": "626 Mission Bay Boulevard North (address used in OCII's 2016 ground lease authorization for Mission Bay South Block 6 East)",
+    "sources": [
+     "src-watch-ocii-commission"
+    ]
+   },
+   {
+    "key": "parking",
+    "value": "34 resident spaces (assigned by lottery, no extra fees) and 5 commercial spaces, two planned as car-share",
+    "sources": [
+     "src-watch-ocii-commission"
+    ]
+   },
+   {
+    "key": "contractor_named_2016",
+    "value": "Nibbi Bros., named by OCII staff in May 2016 as due to work on Mission Bay 6 East; no contract award stated",
+    "sources": [
+     "src-watch-ocii-commission"
+    ]
+   },
+   {
+    "key": "address",
+    "value": "OCII's 2016 authorizing resolution gives the address as 626 Mission Bay Boulevard North (Mission Bay South, Block 6 East)",
+    "sources": [
+     "src-watch-ocii-commission-2"
+    ]
+   },
+   {
+    "key": "units",
+    "value": "143, including one manager's unit (per OCII Resolution No. 41-2016)",
+    "sources": [
+     "src-watch-ocii-commission-2"
+    ]
+   },
+   {
+    "key": "ownership_entity",
+    "value": "1300 4th Street Associates, L.P., a California limited partnership (OCII ground lessee and borrower)",
+    "sources": [
+     "src-watch-ocii-commission-2"
+    ]
+   },
+   {
+    "key": "ocii_loan_terms",
+    "value": "OCII loan at 1.5%-3% interest; after 55 years it will be paid off or refinanced",
+    "sources": [
+     "src-watch-ocii-commission-2"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 35750000,
+    "what": "Aggregate OCII loan amount authorized under a Ground Lease Agreement and an Amended and Restated Loan Agreement with 1300 4th Street Associates, L.P. for the Block 6 East affordable housing development",
+    "kind": "financing",
+    "sources": [
+     "src-watch-ocii-commission-2"
+    ],
+    "date": "2016-08-16"
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2016-05-17",
+    "date_label": "May 17, 2016",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "OCII Commission adopts Resolution No. 21-2016, authorizing an Option to Ground Lease Agreement with 1300 4th Street Associates, L.P. for construction of a 143-unit (including one manager's unit) low-income affordable family rental development at Mission Bay South, Block 6 East (626 Mission Bay Boulevard North)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-ocii-commission",
+      "title": "20160517.pdf",
+      "publisher": "OCII Commission",
+      "url": "https://sfocii.org/files/minutes/2026-08/20160517.pdf",
+      "accessed": "2026-09-24"
+     }
+    ],
+    "source": "OCII Commission",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8711505",
+     "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+     "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+     "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+     "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2016-08",
+    "date_label": "Aug 2016",
+    "status": null,
+    "status_label": null,
+    "text": "SocketSite reports that construction of 1300 Fourth Street (Mission Bay South Block 6 East) is slated to commence in late September 2016; no report of the groundbreaking itself was found",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-socketsite-2016-08",
+      "title": "Affordable Mission Bay Development about to Break Ground",
+      "publisher": "SocketSite",
+      "date": "2016-08",
+      "url": "https://socketsite.com/archives/2016/08/affordable-mission-bay-development-about-to-break-ground.html",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "SocketSite, 2016-08",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8711505",
+     "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+     "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+     "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+     "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2016-08-16",
+    "date_label": "Aug 16, 2016",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "OCII Commission adopts Resolution No. 41-2016, authorizing a Ground Lease Agreement and an Amended and Restated Loan Agreement (aggregate loan amount $35,750,000) with 1300 4th Street Associates, L.P. for the 143-unit (including one manager's unit) low-income affordable family rental housing development at Mission Bay South Block 6 East",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-watch-ocii-commission-2",
+      "title": "20160816.pdf",
+      "publisher": "OCII Commission",
+      "url": "https://sfocii.org/files/minutes/2026-09/20160816.pdf",
+      "accessed": "2026-09-24"
+     }
+    ],
+    "source": "OCII Commission",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8711505",
+     "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+     "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+     "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+     "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2019",
+    "date_label": "~2019",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "1300 Fourth Street construction completed",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-ventura-1300-4th",
+      "title": "1300 -- 1360 Fourth Street project page",
+      "publisher": "Ventura Partners (commercial property manager and retail leasing agent)",
+      "url": "https://venturapartners.com/our-projects/1300-1360-fourth-street/",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "Ventura Partners (commercial property manager and retail leasing agent)",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "8711505",
+     "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+     "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+     "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+     "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural, aerial view, via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by the uploader Firstcultural. Read 2026-09-23.",
+    "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   }
+  ],
+  "open_questions": [
+   "Precise month of 2019 completion / certificate of occupancy not found; DataSF's Assessor tax roll records no year built for this parcel (block/lot 8711505), per this record's parcel notes.",
+   "Total development cost (this record's parcel notes cite ~$76M from unspecified reporting) has not been independently re-sourced.",
+   "As of 2026-09-29, no readable source was found reporting that the 1300 Fourth Street groundbreaking actually happened in September 2016 (SocketSite's Aug 2016 piece is a forecast). Happy Lemon (1320 4th St) and SomiSomi (1350 4th St) appear in DataSF's business registry (start dates 2019-07-01 and 2025-02-18), but no readable page shows either operating, so their opening dates and open status are unconfirmed.",
+   "A business registration for Happy Lemon at 1320 4th St exists since 2019-07-01 (DataSF Registered Business Locations, 'TAKE-OUTS'); no source read shows it open. DataSF also holds two earlier Happy Lemon registrations for the same address under other owners: one from 2019-08-18 to 2023-06-30 marked 'Administratively Closed', and one from 2019-06-18 to 2020-06-26. A Mission Bay listing on Uber Eats could not be read (access refused on 2026-10-12), and Happy Lemon's own locations page returned no content, so Happy Lemon is not listed as a tenant. A business registration for SomiSomi at 1350 4th St exists since 2025-02-18 (Sweet Swirl LLC); an earlier registration there by Sweet California Inc, 2022-02-17 to 2025-03-01, has ended. The only other page read for SomiSomi at this address is an undated travel-directory listing (intravel.net) that gives hours and no opening date; SomiSomi's own locations page loads without a store list. No source read shows SomiSomi open, so it is not listed as a tenant.",
+   "Contractor: at the May 17, 2016 OCII Commission meeting, staff said Nibbi Bros. 'would be working on Mission Bay 6 East and 3 East starting within 9-12 months'. The minutes do not say Nibbi had been awarded or put under contract for 6 East, and the 9-12 month start differs from the late summer 2016 construction start staff gave for this project."
+  ],
+  "sources": [
+   {
+    "id": "src-socketsite-2016-08",
+    "title": "Affordable Mission Bay Development about to Break Ground",
+    "publisher": "SocketSite",
+    "date": "2016-08",
+    "url": "https://socketsite.com/archives/2016/08/affordable-mission-bay-development-about-to-break-ground.html",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ventura-1300-4th",
+    "title": "1300 -- 1360 Fourth Street project page",
+    "publisher": "Ventura Partners (commercial property manager and retail leasing agent)",
+    "url": "https://venturapartners.com/our-projects/1300-1360-fourth-street/",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-watch-ocii-commission",
+    "title": "20160517.pdf",
+    "publisher": "OCII Commission",
+    "url": "https://sfocii.org/files/minutes/2026-08/20160517.pdf",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-watch-ocii-commission-2",
+    "title": "20160816.pdf",
+    "publisher": "OCII Commission",
+    "url": "https://sfocii.org/files/minutes/2026-09/20160816.pdf",
+    "accessed": "2026-09-24"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-datasf-business-registry",
+    "title": "Registered Business Locations - San Francisco (row for SomiSomi, 1350 4th St)",
+    "publisher": "DataSF",
+    "date": "2025-02-18",
+    "url": "https://data.sfgov.org/resource/g8m3-pdis.json?dba_name=Somisomi",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": null,
+    "title": "data.sf.gov/resource/wv5m-vpq2.json",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json"
+   }
+  ],
+  "notes": "1300 Fourth Street (Mission Bay South Block 6 East) -- 142 affordable apartments plus a manager's unit, owned by Tenderloin Neighborhood Development Corporation (TNDC) per Ventura Partners (SocketSite, 2016, names TNDC as the units' manager), designed by Mithun Solomon and Studio VARA, ~$76M cost. Serves households up to 50% of Area Median Income, with 20% of units reserved for formerly homeless families; includes a mews of 12 townhomes and 10 flats facing a mid-block walkway (up to three stories along the western edge) and up to seven ground-floor commercial spaces fronting 4th St. SocketSite (Aug 2016) reported construction slated to commence in late September 2016 and take two years (a forecast; no report of the groundbreaking itself found); Ventura Partners, its commercial property manager, lists the project as completed in 2019; DataSF's Assessor tax roll lists blklot 8711505 as 'Multi-Family Residential' with no year built recorded. OCII's 2016 resolutions give the whole 143-unit development the address 626 Mission Bay Boulevard North; the Assessor lists the separate parcel 8711506 as 626 Mission Bay Bl, Commercial Retail (not part of this parcel). DataSF's own Building Footprints layer only captures small fragments of this building's roof (a handful of small fragments, a few over 100 sq m, totaling well under the real footprint) rather than its full mass, confirmed visually against satellite imagery -- so this record uses the real Assessor parcel boundary (a single-building, single-parcel site) rather than the incomplete building-footprint layer, consistent with how every other real-parcel record here is drawn.",
+  "has_record_file": true,
+  "last_verified": "2026-09-29",
+  "tenants": [],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.391338911,
+      37.771049328
+     ],
+     [
+      -122.391606416,
+      37.771033212
+     ],
+     [
+      -122.391980776,
+      37.771010657
+     ],
+     [
+      -122.392132376,
+      37.771001523
+     ],
+     [
+      -122.392204386,
+      37.771754592
+     ],
+     [
+      -122.391410914,
+      37.771802397
+     ],
+     [
+      -122.391338911,
+      37.771049328
+     ]
+    ]
+   ]
+  }
+ }
+}

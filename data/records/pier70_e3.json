@@ -1,0 +1,549 @@
+{
+  "record_id": "pier70_e3",
+  "names": [
+    "Pier 70 Parcel E3"
+  ],
+  "search_aliases": [
+    "Elevation Sky Park San Francisco (interim use)"
+  ],
+  "summary": "Waterfront residential parcel at 22nd Street and the Bay, 70 ft under the D4D and assigned to Phase 3A in the Port's proposed 2026 phasing plan. Its D4D building has no construction record; instead Elevation XR, with Brookfield, is developing the interim Elevation Sky Park entertainment venue, announced in 2025 as three projection domes and a pyramid on about 165,000 sq ft for up to five years (2026 coverage mentions three domes and no pyramid). The Port places it where 22nd Street meets the Bay; Crane & Shore reads that as including this parcel, but no source names the parcel. A one-day festival, Pier Play San Francisco, was held on the site on September 19, 2026, and the venue's own page calls it 'the future home of Elevation Sky Park', with no opening date yet.",
+  "summary_sources": [
+    "src-d4d",
+    "src-port-11a-2026",
+    "src-esp-deck-2025",
+    "src-port-minutes-2025-07-08",
+    "src-beatportal-2026-07",
+    "src-esp-site-2026-09"
+  ],
+  "milestones": [
+    {
+      "date": "2017-08-24",
+      "text": "Planning Commission certifies the Pier 70 Mixed-Use Project Final EIR (Case 2014-001272ENV, Motion 19976) and approves the Design for Development (Resolution 19980)",
+      "sources": [
+        "src-port-9b-2017"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2017-09-26",
+      "stage": "approved",
+      "text": "Port Commission adopts Resolutions 17-43 to 17-52, unanimously: it approves the Disposition and Development Agreement with FC Pier 70, LLC (Resolution 17-43, as amended at the meeting), consents to the Pier 70 Special Use District zoning amendments and approves the D4D (17-45), and consents to the Development Agreement (17-47)",
+      "sources": [
+        "src-port-minutes-2017-09-26",
+        "src-port-9b-2017",
+        "src-port-12b-2020"
+      ],
+      "expected": false,
+      "approximate": false,
+      "status": "planned"
+    },
+    {
+      "date": "2017-11-15",
+      "text": "Mayor Lee signs the Development Agreement ordinance (Ordinance 224-17) and the rest of the project legislation; the Board of Supervisors passed it on first reading on October 31, 2017 and finally on November 14, 2017",
+      "sources": [
+        "src-bos-o224-17",
+        "src-port-12b-2020"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-05-02",
+      "text": "Disposition and Development Agreement dated as of May 2, 2018; the Port approves the Phase 1 Submittal the same month",
+      "sources": [
+        "src-port-12b-2020",
+        "src-port-11a-2026"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-05-10",
+      "text": "Groundbreaking for Phase 1 (horizontal infrastructure, Building 12, parks) announced by the Port",
+      "sources": [
+        "src-port-news-2018-05"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2018-08",
+      "text": "Phase 1 site preparation and demolition begin; utility and street construction on 20th, Maryland, Louisiana, 21st and 22nd Streets follows in March 2019",
+      "sources": [
+        "src-port-11a-2026"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2021-06",
+      "text": "Final appraisal of Parcel E2 comes in below its DDA threshold value, triggering a Phase 1 'down market delay' that tolls the developer's deadlines to close on option parcels",
+      "sources": [
+        "src-port-11a-2026",
+        "src-port-update-2025-06"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2022-04",
+      "text": "Brookfield halts construction on the 28-Acre Site: The Real Deal (Apr 27, 2022, citing the San Francisco Business Times) reports 'Brookfield has halted construction' because of economic conditions, and Bisnow (Oct 20, 2022) reports that after the first phase's infrastructure and roadwork were completed 'progress stalled in April, with officials citing market conditions'. The Port's Aug 2026 report says the balance of Phase 1 horizontal work, largely the parks, is still to be built, so this was not the end of all Phase 1 horizontal work; The Real Deal (Apr 17, 2023) adds that the developer 'halted construction last year toward the end of the first of three planned phases of construction'. The stall concerns the 28-Acre Site project, not this parcel specifically",
+      "sources": [
+        "src-trd-2022-04",
+        "src-bisnow-2022-10",
+        "src-trd-2023-04",
+        "src-port-11a-2026"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2022-11",
+      "text": "City issues Notice of Completion for the Phase 1 infrastructure, described by Brookfield as a $150 million investment",
+      "sources": [
+        "src-port-update-2025-06"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2024",
+      "text": "Phase 1 streets and utilities accepted by the City and Port; streets around Pier 70 opened to the public in May 2024",
+      "sources": [
+        "src-port-11a-2026",
+        "src-port-update-2025-06"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2026-06",
+      "text": "Phase 1 down market delay reaches its 60-month maximum; the parties extend it by six months to December 26, 2026 while DDA amendments are drafted",
+      "sources": [
+        "src-port-11a-2026"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
+      "date": "2026-08-11",
+      "text": "Port Commission hears an informational report (staff report dated Aug 7; no action taken) on proposed DDA amendments: parcel-specific outside dates, a Project-wide affordable rate of no less than 20% (327 stand-alone affordable units kept), 65-to-90 ft height increases on certain residential parcels, developer return cut from 18% to 14%, and a new phasing plan",
+      "sources": [
+        "src-port-11a-2026",
+        "src-port-minutes-2026-08-11",
+        "src-port-mtg-2026-08-11"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-12",
+      "window_end": "2027",
+      "event": "p70-dda-amendment-1-port-2026",
+      "text": "Port Commission: Port staff and the developer are drafting amendments to the DDA and related transaction documents \"for consideration by the Port Commission and Board of Supervisors by the end of this year or early next year\" (Item 11A, memo of Aug 7, 2026, p.2 and p.6). Port Commission minutes of Aug 11, 2026 (p.7): staff and Brookfield \"expect to return with proposed amendments in late 2026 or early 2027\". The source gives no hearing date. The date shown is the early end of that window (December 2026); \"early next year\" falls in 2027. The same report proposes extending the term of the DDA, Development Agreement and Master Lease by 5 years.",
+      "sources": [
+        "src-port-11a-2026",
+        "src-port-minutes-2026-08-11"
+      ],
+      "expected": true,
+      "approximate": true
+    },
+    {
+      "date": "2026-12",
+      "window_end": "2027",
+      "event": "p70-dda-amendment-2-bos-2026",
+      "text": "Then the Board of Supervisors: the same amendments are to go to the Board of Supervisors in the same window (Item 11A, p.6: \"for consideration by the Port Commission and Board of Supervisors by the end of this year or early next year\"). The source gives no separate date or order for the Board. The date shown is the early end of the window; \"early next year\" falls in 2027.",
+      "sources": [
+        "src-port-11a-2026"
+      ],
+      "expected": true,
+      "approximate": true
+    },
+    {
+      "date": "2025-06-10",
+      "text": "Elevation XR announces Elevation Sky Park at Pier 70: a 165,000 sq ft venue with three geodesic domes and a pyramid, about 2,500 combined capacity, targeted to open in early 2026 for up to five years",
+      "sources": [
+        "src-sfist-2025-06",
+        "src-esp-deck-2025"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2025-06-25",
+      "text": "Elevation Sky Park community engagement deck: interim activation on Phase 2/3 sites, target opening Q1 2026, five-year duration, to be fully permitted through the Port, 200+ new public parking spaces",
+      "sources": [
+        "src-esp-deck-2025"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2025-07-08",
+      "text": "Port Executive Director reports the venue as an interim use 'until we start building housing and other uses at Pier 70', located where 22nd Street meets the Bay, scheduled to open early 2026",
+      "sources": [
+        "src-port-minutes-2025-07-08"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-07-23",
+      "text": "Elevation XR announces the venue opens with Pier Play San Francisco on September 19, 2026, with dome programming and additional experiences rolling out in phases",
+      "sources": [
+        "src-businesswire-2026-07",
+        "src-beatportal-2026-07",
+        "src-bw-yahoo-2026-07"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-09-19",
+      "text": "Pier Play San Francisco, a one-day festival by RASA World headlined by BLOND:ISH, is held on the site; the venue's own page calls the site 'the future home of Elevation Sky Park', invites sign-ups for opening announcements and gives no date for the venue itself to open",
+      "sources": [
+        "src-esp-site-2026-09",
+        "src-beatportal-2026-07",
+        "src-businesswire-2026-07"
+      ],
+      "expected": false,
+      "approximate": false
+    }
+  ],
+  "costs": [],
+  "facts": [
+    {
+      "key": "master_developer",
+      "value": "FC Pier 70, LLC, an affiliate of Brookfield Properties (originally Forest City)",
+      "sources": [
+        "src-port-12b-2020",
+        "src-bos-o224-17"
+      ]
+    },
+    {
+      "key": "landowner",
+      "value": "Port of San Francisco (Seawall Lot 349; option parcels are ground-leased for 99 years except condominium parcels, which may be sold)",
+      "sources": [
+        "src-port-9b-2017"
+      ]
+    },
+    {
+      "key": "d4d_urban_designer",
+      "value": "SITELAB urban studio (lead author); Grimshaw Architecture (commercial), David Baker Architects (residential), James Corner Field Operations (landscape)",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "use",
+      "value": "Residential under the D4D land-use plan; interim entertainment venue (Elevation Sky Park) in the meantime",
+      "sources": [
+        "src-d4d",
+        "src-esp-deck-2025"
+      ]
+    },
+    {
+      "key": "max_height_ft",
+      "value": "70 (D4D Figure 6.4.2)",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "max_stories",
+      "value": "no more than six residential stories (D4D S6.4.2)",
+      "sources": [
+        "src-d4d"
+      ]
+    },
+    {
+      "key": "phase",
+      "value": "Phase 3A with H1 and H2 (Port's proposed 2026 phasing plan, Exhibit A)",
+      "sources": [
+        "src-port-11a-2026"
+      ]
+    },
+    {
+      "key": "interim_operator",
+      "value": "Elevation XR (CEO Sean Ahearn), in partnership with Brookfield Properties",
+      "sources": [
+        "src-sfist-2025-06",
+        "src-beatportal-2026-07"
+      ]
+    },
+    {
+      "key": "interim_venue_size",
+      "value": "Planned (June 25, 2025 deck): 165,000 sq ft with 200+ new public parking spaces to be built; dome capacities differ between sources",
+      "sources": [
+        "src-esp-deck-2025",
+        "src-beatportal-2026-07"
+      ]
+    },
+    {
+      "key": "interim_term",
+      "value": "Planned for up to five years (no lease or license term found)",
+      "sources": [
+        "src-esp-deck-2025",
+        "src-sfist-2025-06"
+      ]
+    },
+    {
+      "key": "adjacent_open_space",
+      "value": "Slipways Commons cafe terraces may sit at its northeastern and northwestern corners; Waterfront Promenade outdoor dining may adjoin its east face (D4D 3.6, 3.7)",
+      "sources": [
+        "src-d4d"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "data/manual/images/pier70_d4d_fig_6_4_2_building_height.jpg",
+      "kind": "document",
+      "taken": "2022-04-26",
+      "credit": "Pier 70 Design for Development (Port of San Francisco), Figure 6.4.2 'Building Height Maximum', p.155",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "Figure 6.4.2 of the Pier 70 Special Use District Design for Development (updated April 26, 2022), published by the Port at its own domain; Port Item 9B (September 2017) brought the Design for Development to the Port Commission for approval (Resolution No. 17-45). Hosted as a public-record planning document; whether consultant-drawn figures in it count as public-record is the owner's open question. Read 2026-10-06.",
+      "figure": "positioning",
+      "appeal": 3,
+      "appeal_note": "A clean, color-coded building-height-maximum diagram across the whole site with a legend -- legible, but a technical zoning diagram rather than a rendered scene."
+    },
+    {
+      "path": "data/manual/images/pier70_port_2026_08_phasing_exhibit_a.jpg",
+      "kind": "document",
+      "taken": "2026-08-07",
+      "credit": "Port of San Francisco, Port Commission Item 11A (Aug 11, 2026), Exhibit A 'Proposed Phasing Plan' (drawing by SITELAB urban studio)",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "license_evidence": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "positioning",
+      "appeal": 2,
+      "appeal_note": "A phasing diagram with colored phase outlines over a grayscale hatched base plan -- readable, but visible DocuSign scan artifacts and a page number reduce its polish."
+    },
+    {
+      "path": "data/manual/images/pier70_sud_land_use_plan_2018.jpg",
+      "kind": "document",
+      "taken": "2018-03-13",
+      "credit": "Port of San Francisco, Pier 70 SUD Land Use Plan, Exhibit A4-1 (03/13/2018)",
+      "license": "public-record",
+      "source_url": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
+      "license_evidence": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
+      "license_note": "Figure or photograph from an adopted Port/Planning regulatory document (a Design for Development, SUD Land Use Plan or Design Controls) or a Port Commission agenda exhibit, published by the agency itself at its own domain as the public record of the adopted plan or noticed meeting item. Read 2026-09-18.",
+      "figure": "positioning",
+      "appeal": 3,
+      "appeal_note": "A clean color-coded land-use plan with a legend of use categories -- legible and well organized, but a technical diagram rather than a rendered plan."
+    },
+    {
+      "path": "data/manual/images/pier70/d4d_p5_site_context.jpg",
+      "kind": "rendering",
+      "scope": "site",
+      "taken": "2022-04-26",
+      "credit": "Port of San Francisco / SF Planning, Pier 70 Special Use District Design for Development (D4D, updated April 26, 2022; approved in 2017 per Port Item 9B, Resolution 17-45), Figure 1.1.2, p.5",
+      "license": "public-record",
+      "source_url": "https://www.sfport.com/media/8123/download?inline=",
+      "license_evidence": "https://www.sfport.com/media/8123/download?inline=",
+      "license_note": "A Port of San Francisco / SF Planning planning document approved in 2017 (Port Item 9B, Resolution 17-45) (the Pier 70 Special Use District Design for Development); an adopted D4D is a public-record planning document. Read 2026-09-22.",
+      "caption": "Figure 1.1.2: Site Location and Context, Pier 70 Special Use District Design for Development (D4D), p.5",
+      "source_crop": "python3 src/extract_pdf_figure.py https://www.sfport.com/media/8123/download?inline= 21 data/manual/images/pier70/d4d_p5_site_context.jpg --rect auto --dpi 300",
+      "focus": [
+        0.2,
+        0.28,
+        0.45,
+        0.45
+      ],
+      "appeal": 5,
+      "appeal_note": "A labeled aerial illustration of the whole 28-acre site -- historic core, piers, shipyard and neighborhood context in one wide, colorful view -- reads well at card size and establishes the whole site rather than one building."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-beatportal-2026-07",
+      "title": "New San Francisco Venue to Open This Fall With Pier Play's Bay Area Debut, Headlined By BLOND:ISH",
+      "publisher": "Beatportal",
+      "url": "https://www.beatportal.com/articles/1536447-new-san-francisco-venue-to-open-this-fall-with-pier-plays-bay-area-debut-headlined-by-blondish",
+      "accessed": "2026-09-17",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "src-bisnow-2022-10",
+      "title": "Brookfield, Port Of San Francisco Want To Restart Pier 70 Project",
+      "publisher": "Bisnow (Joseph Gordon)",
+      "url": "https://www.bisnow.com/san-francisco/news/mixed-use/brookfield-properties-and-port-of-san-francisco-inch-closer-to-pier-70-completion-115959",
+      "accessed": "2026-09-17",
+      "date": "2022-10-20"
+    },
+    {
+      "id": "src-bos-o224-17",
+      "title": "Ordinance No. 224-17: Development Agreement between the City and County of San Francisco and FC Pier 70, LLC (File No. 170863)",
+      "publisher": "San Francisco Board of Supervisors",
+      "url": "https://sfbos.org/sites/default/files/o0224-17.pdf",
+      "accessed": "2026-09-17",
+      "date": "2017-11-14",
+      "note": "Date passed Nov 14, 2017 (final passage), as printed on the ordinance; its 'Date Approved' line is blank. The mayoral signing date of Nov 15, 2017 comes from Port Item 12B, not from this document."
+    },
+    {
+      "id": "src-businesswire-2026-07",
+      "title": "BLOND:ISH to Headline Pier Play San Francisco as Elevation Sky Park San Francisco Opens at Pier 70 on September 19 (press release)",
+      "publisher": "Business Wire (Elevation XR press release; operator's claim)",
+      "url": "https://www.businesswire.com/news/home/20260723971049/en/",
+      "accessed": "2026-09-17",
+      "date": "2026-07-23",
+      "note": "The release itself could not be checked; the headline and date were confirmed from the Business Wire / Morningstar listing and the Beatportal write-up of it."
+    },
+    {
+      "id": "src-d4d",
+      "title": "Pier 70 Special Use District Design for Development (D4D), updated April 26, 2022",
+      "publisher": "Port of San Francisco / SF Planning (planning document approved in 2017 per Port Item 9B, Resolution 17-45; project team SITELAB urban studio)",
+      "url": "https://www.sfport.com/media/8123/download?inline=",
+      "accessed": "2026-09-17",
+      "date": "2022-04-26",
+      "note": "292-page PDF. Figure 6.4.2 (p.155) gives per-parcel height maxima; Sections 3.4-3.13 the open-space zones; S6.6.1 the historic buildings to be rehabilitated.",
+      "overview": true
+    },
+    {
+      "id": "src-esp-deck-2025",
+      "title": "Elevation Sky Park SF, community engagement deck (short), June 25, 2025",
+      "publisher": "Elevation XR, hosted by the Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2025-06/Community%20Engagement%20Deck%20(SHORT)%206.25.25_ESP%20SF%20(1).pdf",
+      "accessed": "2026-09-17",
+      "date": "2025-06-25",
+      "overview": true
+    },
+    {
+      "id": "src-port-11a-2026",
+      "title": "Port Commission staff report, Item 11A: Informational presentation on updates to the Pier 70 28-Acre Site Project, including potential amendments to the transaction structure (meeting of August 11, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf",
+      "accessed": "2026-09-17",
+      "date": "2026-08-07",
+      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
+      "overview": true
+    },
+    {
+      "id": "src-port-12b-2020",
+      "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+      "accessed": "2026-09-17",
+      "date": "2020-02-07",
+      "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+    },
+    {
+      "id": "src-port-9b-2017",
+      "title": "Port Commission staff report, Item 9B: Pier 70 Mixed-Use Project approvals (Resolutions 17-43 through 17-52), meeting of September 26, 2017",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/Item%209B%20Pier%2070%20Approval%20092217.pdf",
+      "accessed": "2026-10-06",
+      "date": "2017-09-22",
+      "note": "184-page memo dated Sept 22, 2017 with the DDA major-terms table (Table 3), the Parcel K North sale process, the affordable housing plan and the financing plan."
+    },
+    {
+      "id": "src-port-minutes-2025-07-08",
+      "title": "Port Commission minutes, July 8, 2025 (Executive Director's report on Elevation Sky Park and Breadbelly)",
+      "publisher": "Port of San Francisco",
+      "url": "https://sfport.com/media/10661/download?inline=",
+      "accessed": "2026-09-17",
+      "date": "2025-07-08"
+    },
+    {
+      "id": "src-port-news-2018-05",
+      "title": "New Life for Pier 70 Historic Shipyard as Construction Begins on Expansive Waterfront District (news release)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/about/news/new-life-pier-70-historic-shipyard-construction-begins-expansive-waterfront-district",
+      "accessed": "2026-09-17",
+      "date": "2018-05-10"
+    },
+    {
+      "id": "src-port-update-2025-06",
+      "title": "Pier 70 Project Update, June 2025 (slide deck)",
+      "publisher": "Port of San Francisco / Brookfield Properties",
+      "url": "https://www.sfport.com/sites/default/files/2025-06/Pier%2070%20Update%20-%20June%202025%20v3.pdf",
+      "accessed": "2026-09-17",
+      "date": "2025-06"
+    },
+    {
+      "id": "src-sfist-2025-06",
+      "title": "Three Little Las Vegas Sphere-Style Geodesic Domes Are Coming to Pier 70",
+      "publisher": "SFist (Joe Kukura)",
+      "url": "https://sfist.com/2025/06/10/three-little-las-vegas-sphere-style-geodesic-domes-are-coming-to-pier-70/",
+      "accessed": "2026-09-17",
+      "date": "2025-06-10"
+    },
+    {
+      "id": "src-trd-2023-04",
+      "title": "Brookfield leases first seven tenants at Pier 70",
+      "publisher": "The Real Deal (citing SF Business Times)",
+      "url": "https://therealdeal.com/san-francisco/2023/04/17/brookfield-leases-first-seven-tenants-at-pier-70/",
+      "accessed": "2026-09-17",
+      "date": "2023-04-17"
+    },
+    {
+      "id": "src-port-minutes-2026-08-11",
+      "title": "Port Commission minutes, August 11, 2026 (Item 11A, Pier 70 28-Acre Site update: informational item, presented by Port staff; no action)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/11558/download?inline",
+      "accessed": "2026-09-29",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "src-esp-site-2026-09",
+      "title": "Elevation Sky Park (venue website): Pier Play recap page, published Sep 25, 2026",
+      "publisher": "Elevation XR (operator's own site; operator's claim)",
+      "url": "https://elevationskypark.com/",
+      "accessed": "2026-09-29",
+      "date": "2026-09-25",
+      "note": "Says: 'On September 19th, RASA World ... took over the future home of Elevation Sky Park for Pier Play: a one-day waterfront festival of music, art, and community headlined by BLOND:ISH.' Gives no date for the venue itself to open."
+    },
+    {
+      "id": "src-bw-yahoo-2026-07",
+      "title": "BLOND:ISH to Headline Pier Play San Francisco as Elevation Sky Park San Francisco Opens at Pier 70 on September 19 (Business Wire release, syndicated copy on Yahoo Finance)",
+      "publisher": "Business Wire via Yahoo Finance (Elevation XR press release; operator's claim)",
+      "url": "https://finance.yahoo.com/media-advertising/articles/blond-ish-headline-pier-play-190100358.html",
+      "accessed": "2026-09-29",
+      "date": "2026-07-23",
+      "note": "Says the venue is 'located at Pier 70 at the end of 22nd Street where it meets San Francisco Bay' and 'ESP SF opens in phases beginning September 2026'."
+    },
+    {
+      "id": "src-port-mtg-2026-08-11",
+      "title": "Port Commission meeting page, August 11, 2026 (agenda listing Item 11A, Pier 70 28-Acre Site update)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/meetings/port-commission-august-11-2026",
+      "accessed": "2026-09-29",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "src-port-minutes-2017-09-26",
+      "title": "Port Commission minutes, September 26, 2017 (Item 9B, Resolution Nos. 17-43 to 17-52)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "url": "https://www.sfport.com/media/2994/download?inline",
+      "accessed": "2026-10-12",
+      "date": "2017-09-26"
+    },
+    {
+      "id": "src-trd-2022-04",
+      "title": "Developer Hits Pause On $3.5B Mixed-Use Project On Pier 70",
+      "publisher": "The Real Deal (citing San Francisco Business Times)",
+      "url": "https://therealdeal.com/san-francisco/2022/04/27/brookfield-pauses-3-5b-mixed-use-project-on-pier-70/",
+      "accessed": "2026-10-12",
+      "date": "2022-04-27"
+    }
+  ],
+  "details": [
+    {"text": "Elevation Sky Park's planned dome heights: the June 25, 2025 community engagement deck gives 90 ft for the large dome, 70 ft for the medium dome, 60 ft for the small dome and 72 ft for the pyramid. These are planned figures.", "sources": ["src-esp-deck-2025"]}
+  ],
+  "open_questions": [
+    "No construction start, building permit or vertical DDA for this parcel was found in any Port Commission document through the August 11, 2026 informational report, which says the developer 'has not exercised an option of any Phase 1 option parcels'.",
+    "Per-parcel gross square footage and unit counts are not published in the D4D (which sets height, stories and land-use scenarios, not parcel programs); the SUD's per-parcel programs would be in the SUD ordinance (Planning Code Sec. 249.79) or the Phase Submittal, neither of which was retrieved.",
+    "Placement of Elevation Sky Park on Parcel E3 is Crane & Shore's own reading (Crane & Shore merged it into E3): the primary sources say only 'Phase 2/3 sites' and 'where 22nd Street meets the Bay', which is consistent with E3/H2 but not parcel-specific. A Port license or permit for the venue, which would settle it, was not found on any 2025-2026 Port Commission agenda.",
+    "Pier Play San Francisco, the venue's first public event, was held on Sept 19, 2026 per the venue's own page (published Sept 25, 2026), which calls the site 'the future home of Elevation Sky Park'; whether the venue is open on a continuing basis is not stated by any source read. The Business Wire release itself could not be checked; a syndicated copy on Yahoo Finance was read.",
+    "Lease or license terms (rent to Brookfield or the Port) for the interim venue: not found.",
+    "Elevation Sky Park's dome capacities differ between two sources: the Port-hosted community engagement deck of June 25, 2025 lists 200-350 (small dome and pyramid), 300-500 (medium dome) and 600-800 (large dome), while Beatportal (July 24, 2026) says 'the domes ranging in capacity from 150 to 750 guests'. Neither is shown as settled; both are planning-stage figures, not measured capacities.",
+    "When Elevation Sky Park itself opens (as a venue, not the Sept 19, 2026 one-day festival): its own page (checked 2026-09-29) still calls the site its future home and offers opening-announcement sign-ups.",
+    "The number of domes at Elevation Sky Park differs between sources: the June 25, 2025 deck and SFist's June 10, 2025 report describe three domes and a pyramid, Beatportal (July 24, 2026) describes 'three geodesic projection domes' and does not mention a pyramid, and the venue's own page headlines 'One Dome Park. Many worlds.' Neither count is shown as settled.",
+    "Term of Elevation Sky Park's interim use: this is a plan, not a lease term: the June 25, 2025 deck says 'Period of 5 years' and SFist quotes the press release, 'planned as an interim use for up to five years'; no lease or license term was found."
+  ],
+  "last_verified": "2026-10-12"
+}

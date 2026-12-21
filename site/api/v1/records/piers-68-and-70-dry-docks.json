@@ -1,0 +1,657 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "pier70_dry_docks",
+  "slug": "piers-68-and-70-dry-docks",
+  "name": "Piers 68 & 70 Dry Docks",
+  "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+  "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json",
+  "names": [
+   "Piers 68 & 70 Dry Docks",
+   "Dry Dock No. 2",
+   "Eureka Dry Dock"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "pier-70",
+   "name": "Pier 70",
+   "short": "Pier 70",
+   "url": "https://craneandshore.org/sites/pier-70/"
+  },
+  "status": "existing",
+  "status_label": "Existing",
+  "use": "maritime_industrial",
+  "relation": "adjacent",
+  "adjacent_to": "pier-70",
+  "distance_note": "The dry docks belong to the Pier 68/70 shipyard, next to Crane Cove Park and outside the tracked Pier 70 boundary (the Port's December 2025 park release describes new fencing along the Shipyard at the park's east side). Sources differ on when the shipyard closed: the Port's January and February 2026 memos say it operated until 2016 and has been inactive since, while a Port slide and Potrero View say 2017.",
+  "how_to_comment": [
+   {
+    "channel": "Port Commission meetings",
+    "detail": "Meeting schedule, agendas and public comment: items on the Pier 68/70 dry docks",
+    "url": "https://www.sfport.com/commission"
+   },
+   {
+    "channel": "Clerk of the Board of Supervisors",
+    "detail": "District 10 (the supplemental appropriation ordinance)",
+    "url": "https://sfbos.org/clerk-board"
+   }
+  ],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Two Port-owned floating dry docks at Piers 68 & 70 -- Dry Dock No. 2 and the Eureka Dry Dock -- that the Port Commission's President and the Port's Executive Director declared an emergency over on 2025-12-08 after hull tears and uncontrolled ballast-tank flooding caused Dry Dock No. 2 to list. The Port is carrying out emergency stabilization repairs to Dry Dock No. 2 and plans to demolish and dispose of both structures; no source reports that demolition has begun. Potrero View reported in July 2026 that the Port has directed the engineering firm GHD to prepare preliminary demolition plans and expects initial plans \"by next March\" and a demolition contract tendered \"the second half of 2027\" (the paper's wording, not a Port document). The total estimated cost is $61.2M; as of February 2026 about $20.0M was identified ($18.5M of a requested supplemental appropriation plus $1.5M of BAE settlement funds) and the remaining $41.2M was anticipated in the FY2026-27 budget.",
+  "summary_sources": [
+   "src-port-memo-2026-01",
+   "src-cpc-memo-2026-02",
+   "src-pv-2026-07"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "APPROXIMATE -- two hand-traced hull outlines from satellite imagery, accurate to a few metres at best, not a surveyed footprint and not a Port or Assessor geometry. Which hull is Dry Dock No. 2 and which is the Eureka is inferred from their measured lengths against the 900 ft the Port memo gives for Dry Dock No. 2 and the Eureka lengths Mission Local (528 ft) and Potrero View (570 ft) give, which disagree (Marine Log, 2025-07-24, reporting the Port's request-for-proposals notice for the dry docks, lists the Eureka's length over pontoons as 528 ft and its overall length as 569 ft); no source read places them. The outlines cover the two floating hulls only, not the shipyard as a whole (the Port's July 11, 2017 release describes the shipyard lease as 'nearly 15 acres of land with numerous buildings, over 17 acres of submerged land, and Port-owned equipment'): the Pier 68 wharf arms, the quay, the cranes, the sheds and four unidentified floating tank sections west of the Eureka are left out. Needs replacement with a real digitized footprint if a Port GIS layer or the Dry Dock Memorandum's own site figure becomes available.",
+    "digitized_from": "Assessor lot: both hulls lie inside lot 9900068 (98% of the outline). DataSF's 'Parcels - Active and Retired' dataset (acdm-wktn), queried by lot number on 2026-10-10 and read again on 2026-10-11, lists Assessor lot 9900068 in block 9900 (lot 068), marked active, with a recorded drop date of 2018-10-02. The dataset's own description of its recorded-drop-date column reads 'This is the date that the documents related the to dropping/retiring of the parcel was recorded, as tracked by Public Works.' The same row has no map-drop date, is flagged active, and is on the Assessor's secured roll in the copy dated 2026-10-01. The dataset does not say why a recorded drop date and an active flag appear together, so this record states only what the row shows. The lot is the whole shipyard lot, not an outline of the two hulls: the traced hulls cover 18% of it. Port structures carry no street name in that dataset, so a search for PIER-numbered street names finds nothing. Outline: two hand-traced hull outlines -- Dry Dock No. 2 and the Eureka Dry Dock -- on Esri World Imagery (zoom 20, imagery captured 2025-08-29). The earlier placeholder box lay in open water north of the shipyard. Hulls were told apart by length. The Port Commission memo (Calendar Item 9A, 2026-01-09, PDF p. 3) says: 'DD2 is a 900-foot single-section steel floating dry dock constructed by the Bethlehem Steel Corporation in 1970.' Mission Local (2026-02-23) says: 'Dry Dock No. 2, which was built in 1970, ...' and 'The adjacent dry dock, Eureka, which was built in 1945, is 528 feet long'. Potrero View (2026-07-15) gives the Eureka as longer: 'Eureka Drydock is 570 feet.' The sources disagree on the Eureka's length (528 ft is 161 m; 570 ft is 174 m) and agree on its 1945 build. The large eastern hull measures about 283 m (Dry Dock No. 2: 900 ft is 274 m) and the central hull about 169 m including wing walls, so the central hull is the shorter dock whichever Eureka length is right. No source read says which hull sits where, so this match is Crane & Shore's own inference. Still no Port GIS layer or site-plan figure to trace from.",
+    "why_no_real_parcel": "Both hulls lie inside Assessor lot 9900068, the whole shipyard lot (DataSF Parcels, acdm-wktn, checked 2026-10-10 and again 2026-10-11), which this record does not use as an outline because the hulls cover only 18% of it. That row carries a recorded drop date of 2018-10-02 yet reads active; see 'Traced from' above.",
+    "regulatory_context": "Dry Dock No. 2 (a 900-foot floating dry dock built in 1970) developed excessive listing after hull tears and uncontrolled ballast-tank flooding in November 2025; the Port Commission President and Executive Director declared an emergency on 2025-12-08 (Port Commission memo, Calendar Item 9A, 2026-01-09). Port staff anticipate advertising a demolition-services contract in summer 2026 for Dry Dock No. 2 and the neighboring Eureka Dry Dock (a second floating dry dock at Piers 68/70, formerly USS Steadfast/AFDM-14, per Marine Log, 2025-07-24, reporting the Port's request-for-proposals notice, which calls it formerly known as Steadfast (AFDM 14) -- not the 1890 ferryboat Eureka at Hyde Street Pier/SF Maritime NHP). Total estimated cost of stabilization and disposal is $61.2M (Capital Planning Committee memo, 2026-02-09); see the record file for the funding breakdown and what remains unfunded."
+   }
+  },
+  "centroid": {
+   "lon": -122.38221,
+   "lat": 37.763985
+  },
+  "facts": [
+   {
+    "key": "structures",
+    "value": "Two floating dry docks: Dry Dock No. 2 and the Eureka Dry Dock",
+    "sources": [
+     "src-port-memo-2026-01",
+     "src-missionlocal-2026-02",
+     "src-sfist-2026-03"
+    ]
+   },
+   {
+    "key": "dry_dock_no_2",
+    "value": "A 900-foot steel floating dry dock built in 1970 (by Bethlehem Steel Corporation, per the Port memo)",
+    "sources": [
+     "src-port-memo-2026-01",
+     "src-missionlocal-2026-02",
+     "src-pv-2026-07"
+    ]
+   },
+   {
+    "key": "eureka_dry_dock",
+    "value": "Built in 1945; length: sources differ (528 or 570 ft)",
+    "sources": [
+     "src-missionlocal-2026-02",
+     "src-pv-2026-07",
+     "src-cpc-pres-2026-02"
+    ]
+   }
+  ],
+  "costs": [
+   {
+    "amount_usd": 10000000,
+    "what": "Not-to-exceed cost of the emergency repairs (welding and patching to reduce water intake, and stabilizing or removing the cranes on the Dry Dock No. 2 wing walls) under the Port's December 2025 emergency declaration, as stated in the memo dated 2026-01-09; the Port's Feb 9, 2026 memo to the Capital Planning Committee budgets the emergency work at $10,477,828 including a 20% contingency and a $200,000 reserve (Table 1), which is above this ceiling",
+    "date": "2025-12",
+    "kind": "public_investment",
+    "scope": "record",
+    "sources": [
+     "src-port-memo-2026-01",
+     "src-cpc-memo-2026-02"
+    ]
+   },
+   {
+    "amount_usd": 61200000,
+    "what": "Total estimated cost to stabilize and dispose of Dry Dock No. 2 and the Eureka Dry Dock (Phase 1A stabilization $8.6M + Dry Dock No. 2 disposal $27.4M + Eureka disposal $15.7M + $9.5M contingency, per the Port's Feb 9, 2026 cost table to the Capital Planning Committee; the Port's Jan 9, 2026 memo splits the same $61.2M differently, with Phase 1A at $7.2M and a $10.0M contingency); about $20.0M was identified as of Feb 2026 ($18.5M requested supplemental appropriation plus $1.5M of BAE settlement funds) and roughly $41.2M was anticipated in the FY2026-27 budget; no source read reports that either was adopted",
+    "date": "2026-02",
+    "kind": "infrastructure",
+    "scope": "record",
+    "approximate": true,
+    "sources": [
+     "src-cpc-memo-2026-02",
+     "src-port-memo-2026-01"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2024-10",
+    "date_label": "Oct 2024",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission authorizes Resolution 24-51 funding toward Pier 70 shipyard dry dock work; the formal supplemental appropriation ordinance was introduced later (see 2025-12 and 2026-02 entries).",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-cpc-memo-2026-02",
+      "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
+      "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+      "date": "2026-02-09",
+      "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org), 2026-02-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2025-11",
+    "date_label": "Nov 2025",
+    "status": null,
+    "status_label": null,
+    "text": "Existing tears in Dry Dock No. 2's hull enlarge and new tears appear, causing uncontrolled flooding of ballast tanks; the dry dock is then found to have excessive listing on its northeast side following a rainstorm.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-memo-2026-01",
+      "title": "Informational memo: dry dock emergency declaration, stabilization and future demolition (Calendar Item 9A)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "date": "2026-01-09",
+      "url": "https://www.sfport.com/sites/default/files/2026-01/011326_9a_info_on_dry_dock_and_emergency_declaration_for_stabilization_and_future_demolition.docx.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco / Port Commission, 2026-01-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2025-12-08",
+    "date_label": "Dec 8, 2025",
+    "status": null,
+    "status_label": null,
+    "text": "The Port Commission President and Executive Director declare the existence of an emergency over Dry Dock No. 2's condition.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-memo-2026-01",
+      "title": "Informational memo: dry dock emergency declaration, stabilization and future demolition (Calendar Item 9A)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "date": "2026-01-09",
+      "url": "https://www.sfport.com/sites/default/files/2026-01/011326_9a_info_on_dry_dock_and_emergency_declaration_for_stabilization_and_future_demolition.docx.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco / Port Commission, 2026-01-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2025-12-16",
+    "date_label": "Dec 16, 2025",
+    "status": null,
+    "status_label": null,
+    "text": "Mayor introduces a supplemental appropriation ordinance for dry dock emergency stabilization and future demolition funding.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-cpc-memo-2026-02",
+      "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
+      "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+      "date": "2026-02-09",
+      "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     }
+    ],
+    "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org), 2026-02-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-01-13",
+    "date_label": "Jan 13, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission takes up Calendar Item 9A, an informational item with no action required, on the dry dock emergency. The staff memo for it is dated 2026-01-09 and says: auxiliary industrial pumps installed by Port Maintenance staff to pump out the ballast tanks, with staff moving portable pumps from tank to tank; emergency repairs (welding and patching to reduce water intake, and stabilizing or removing the cranes on the wing walls) at a total not-to-exceed cost of $10,000,000; proposals received from three marine contractors on 2026-01-05, with the contract award anticipated the week of 2026-01-20 (so not yet awarded when the memo was written); and staff's anticipation of advertising a demolition-services contract in summer 2026. The 2026-01-13 meeting date is from the Capital Planning Committee's timeline; the memo itself carries only its own date.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-memo-2026-01",
+      "title": "Informational memo: dry dock emergency declaration, stabilization and future demolition (Calendar Item 9A)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "date": "2026-01-09",
+      "url": "https://www.sfport.com/sites/default/files/2026-01/011326_9a_info_on_dry_dock_and_emergency_declaration_for_stabilization_and_future_demolition.docx.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     },
+     {
+      "id": "src-cpc-pres-2026-02",
+      "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
+      "publisher": "City and County of San Francisco Capital Planning Committee",
+      "date": "2026-02-09",
+      "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "Port of San Francisco / Port Commission, 2026-01-09; City and County of San Francisco Capital Planning Committee, 2026-02-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-02-09",
+    "date_label": "Feb 9, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Capital Planning Committee item: the Port asks the committee to consider and approve a $18.5M supplemental appropriation, in a memo dated 2026-02-09 whose cost table shows $61.2M total estimated cost to stabilize and dispose of Dry Dock No. 2 and the Eureka Dry Dock. About $20.0M of that is the $18.5M requested appropriation plus $1.5M of existing BAE settlement funds; the other $41.2M is an anticipated FY2026-27 appropriation (\"anticipated additional appropriation of funds in the FY 2026-27 capital budget\"). No source read reports the committee's decision or whether either appropriation was adopted.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-cpc-memo-2026-02",
+      "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
+      "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+      "date": "2026-02-09",
+      "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     },
+     {
+      "id": "src-cpc-pres-2026-02",
+      "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
+      "publisher": "City and County of San Francisco Capital Planning Committee",
+      "date": "2026-02-09",
+      "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org), 2026-02-09; City and County of San Francisco Capital Planning Committee, 2026-02-09",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-07",
+    "date_label": "~Jul 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Potrero View reports the Port has directed an outside engineering firm to prepare preliminary engineering plans for demolition of both dry docks and help secure permits; a Port spokesperson is quoted saying the package will be used \"to advertise for a future design-build contract\". Separately, in its own words rather than as a quotation, Potrero View says the Port expects initial plans to be completed by March 2027 and a demolition contract tendered in the second half of 2027 (the Port, as reported by Potrero View). This is later than the summer 2026 advertising the January 2026 Port memo anticipated.",
+    "expected": false,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-pv-2026-07",
+      "title": "Large Ship Repair Fades into San Francisco History",
+      "publisher": "Potrero View",
+      "date": "2026-07-15",
+      "url": "https://www.potreroview.net/large-ship-repair-fades-into-san-francisco-history/",
+      "accessed": "2026-10-10"
+     }
+    ],
+    "source": "Potrero View, 2026-07-15",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2026-09",
+    "date_label": "~Sep 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Expected, as announced by the Port in January 2026, and since superseded: Port staff anticipate advertising a contract for demolition services in the summer of 2026 (memo dated 2026-01-09: \"Port staff anticipates advertising a contract for demolition services in the summer of 2026\"). The Port's Feb 9, 2026 presentation to the Capital Planning Committee instead lists \"Spring 2026: Award of final demolition and construction contract\". An expected date; no source read reports that either happened, and the later reports (see the 2026-07 entry) put the tender in the second half of 2027. Dated to the end of summer 2026.",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-port-memo-2026-01",
+      "title": "Informational memo: dry dock emergency declaration, stabilization and future demolition (Calendar Item 9A)",
+      "publisher": "Port of San Francisco / Port Commission",
+      "date": "2026-01-09",
+      "url": "https://www.sfport.com/sites/default/files/2026-01/011326_9a_info_on_dry_dock_and_emergency_declaration_for_stabilization_and_future_demolition.docx.pdf",
+      "accessed": "2026-09-28",
+      "overview": true
+     },
+     {
+      "id": "src-cpc-pres-2026-02",
+      "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
+      "publisher": "City and County of San Francisco Capital Planning Committee",
+      "date": "2026-02-09",
+      "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+      "accessed": "2026-10-12"
+     }
+    ],
+    "source": "Port of San Francisco / Port Commission, 2026-01-09; City and County of San Francisco Capital Planning Committee, 2026-02-09",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   },
+   {
+    "date": "2027",
+    "date_label": "~2027",
+    "status": null,
+    "status_label": null,
+    "text": "Expected: demolition contract to be tendered in the second half of 2027, and initial plans completed by March 2027 (the Port, as reported by Potrero View on 2026-07-15, in the article's own wording rather than a quotation). SFist (2026-03-05) similarly reports, citing KPIX, that \"the Port is now saying it will be 2027 before they can get a contractor to come in and start the demolition\". These are expected dates reported by the press, not Port-published dates; demolition has not begun.",
+    "expected": true,
+    "approximate": true,
+    "sources": [
+     {
+      "id": "src-pv-2026-07",
+      "title": "Large Ship Repair Fades into San Francisco History",
+      "publisher": "Potrero View",
+      "date": "2026-07-15",
+      "url": "https://www.potreroview.net/large-ship-repair-fades-into-san-francisco-history/",
+      "accessed": "2026-10-10"
+     },
+     {
+      "id": "src-sfist-2026-03",
+      "title": "It Will Likely Be a Year Before The Port Of SF's Sinking Dry Dock...",
+      "publisher": "SFist",
+      "date": "2026-03-05",
+      "url": "https://sfist.com/2026/03/05/it-will-likely-be-a-year-before-the-port-of-sfs-sinking-dry-dock/",
+      "accessed": "2026-09-28"
+     }
+    ],
+    "source": "Potrero View, 2026-07-15; SFist, 2026-03-05",
+    "origin": "record",
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "pier70_dry_docks",
+     "slug": "piers-68-and-70-dry-docks",
+     "name": "Piers 68 & 70 Dry Docks",
+     "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+     "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "adjacent"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/pier70/wikimedia_pier70_drydock_2020.jpg",
+    "kind": "now",
+    "taken": "2020-10-04",
+    "credit": "Pi.1415926535, \"Pier 70 drydock, October 2020\", via Wikimedia Commons; CC BY-SA 4.0; downscaled to 1600 px",
+    "license": "cc-by-sa",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pier_70_drydock%2C_October_2020.JPG",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Pier_70_drydock%2C_October_2020.JPG",
+    "license_note": "The file page's own license box reads CC BY-SA 4.0 and its Author field reads Pi.1415926535 (the file's description is \"Pier 70 drydock in October 2020\"). File page read 2026-10-25. The file page also offers it under the GNU Free Documentation License 1.2 or later; this entry relies on the CC BY-SA 4.0 option.",
+    "caption": "Pier 70 drydock in October 2020 (the file does not say which of the Port's two docks)",
+    "appeal": 3,
+    "appeal_note": "A floating dry dock with a ship and the yard cranes behind, seen across open water -- reads as ship repair at once, though which dock it is stays unstated.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_pier70_drydock_2020.jpg"
+   }
+  ],
+  "open_questions": [
+   "The Eureka Dry Dock's length is given as 528 feet by Mission Local (2026-02-23) and as 570 feet by Potrero View (2026-07-15) and by a slide in the Port's Feb 9, 2026 presentation to the Capital Planning Committee (\"Eureka (570' x 125')\"); the Port's January 2026 memo gives no length for it, and the sources conflict, so no length is shown as settled here. Both sources give 1945 as its build year and 900 feet and 1970 for Dry Dock No. 2.",
+   "Whether the Board of Supervisors adopted the $18.5M supplemental appropriation (ordinance File 251248, introduced Dec 16, 2025) and whether the remaining $41.2M was appropriated in the FY2026-27 budget is not reported in any source read; the Port's Feb 9, 2026 memo shows the $18.5M and $1.5M of BAE settlement funds as the first $20.0M of the $61.2M total.",
+   "Whether demolition will be completed \"before winter storms\" (a claim in an unsourced summary, not repeated in this record) is not supported by any primary source found; SFist (2026-03-05) reports it will likely be a year before the dry dock situation is resolved, and roughly $41.2M of the $61.2M total remained unfunded as of Feb 2026.",
+   "Has demolition of the dry docks begun, or has the Port advertised or awarded a demolition contract? As of 2026-10-12 no source read reports that demolition began, and no Port Commission item or Port contract notice was found reporting an advertisement or award; the July 2026 Potrero View report describes the design-build contract as still to come. The dry docks are therefore shown as existing, with demolition planned.",
+   "What becomes of BAE Systems' ship-repair operations at the adjacent Pier 70 shipyard once these dry docks are removed is not addressed in the sources reviewed here."
+  ],
+  "sources": [
+   {
+    "id": "src-port-memo-2026-01",
+    "title": "Informational memo: dry dock emergency declaration, stabilization and future demolition (Calendar Item 9A)",
+    "publisher": "Port of San Francisco / Port Commission",
+    "date": "2026-01-09",
+    "url": "https://www.sfport.com/sites/default/files/2026-01/011326_9a_info_on_dry_dock_and_emergency_declaration_for_stabilization_and_future_demolition.docx.pdf",
+    "accessed": "2026-09-28",
+    "overview": true
+   },
+   {
+    "id": "src-cpc-pres-2026-02",
+    "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
+    "publisher": "City and County of San Francisco Capital Planning Committee",
+    "date": "2026-02-09",
+    "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+    "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-cpc-memo-2026-02",
+    "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
+    "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+    "date": "2026-02-09",
+    "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+    "accessed": "2026-09-28",
+    "overview": true
+   },
+   {
+    "id": "src-missionlocal-2026-02",
+    "title": "Port of S.F. is budgeting $61M to demolish its massive dry docks",
+    "publisher": "Mission Local",
+    "date": "2026-02-23",
+    "url": "https://missionlocal.org/2026/02/port-of-san-francisco-dry-dock-pier-68-70/",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": "src-sfist-2026-03",
+    "title": "It Will Likely Be a Year Before The Port Of SF's Sinking Dry Dock...",
+    "publisher": "SFist",
+    "date": "2026-03-05",
+    "url": "https://sfist.com/2026/03/05/it-will-likely-be-a-year-before-the-port-of-sfs-sinking-dry-dock/",
+    "accessed": "2026-09-28"
+   },
+   {
+    "id": "src-pv-2026-07",
+    "title": "Large Ship Repair Fades into San Francisco History",
+    "publisher": "Potrero View",
+    "date": "2026-07-15",
+    "url": "https://www.potreroview.net/large-ship-repair-fades-into-san-francisco-history/",
+    "accessed": "2026-10-10"
+   },
+   {
+    "id": null,
+    "title": "marinelog.com/news/port-of-san-francisco-to-issue-rfp-for-disposal-of-its-two-floating-dry-docks",
+    "url": "https://www.marinelog.com/news/port-of-san-francisco-to-issue-rfp-for-disposal-of-its-two-floating-dry-docks/"
+   },
+   {
+    "id": null,
+    "title": "sfport.com/sites/default/files/PRESS%26MEDIA/7.11.17%20Shipyard%20at%20Pier%2070.pdf",
+    "url": "https://sfport.com/sites/default/files/PRESS%26MEDIA/7.11.17%20Shipyard%20at%20Pier%2070.pdf"
+   }
+  ],
+  "notes": "Distinct from and outside the boundary of Brookfield's tracked 28-acre Pier 70 D4D redevelopment parcel and the separately-delivered Crane Cove Park, per the Port's own description of the Pier 70 shipyard/dry docks as a separate shipyard facility (closed 2017; the Port's July 11, 2017 release gives 'nearly 15 acres of land' and 'over 17 acres of submerged land') at the complex's northeast corner.",
+  "has_record_file": true,
+  "last_verified": "2026-10-12",
+  "tenants": [],
+  "geometry": {
+   "type": "MultiPolygon",
+   "coordinates": [
+    [
+     [
+      [
+       -122.381699,
+       37.764787
+      ],
+      [
+       -122.381513,
+       37.764787
+      ],
+      [
+       -122.381513,
+       37.764958
+      ],
+      [
+       -122.381186,
+       37.764958
+      ],
+      [
+       -122.381186,
+       37.764787
+      ],
+      [
+       -122.381015,
+       37.764787
+      ],
+      [
+       -122.381015,
+       37.762415
+      ],
+      [
+       -122.381699,
+       37.762415
+      ],
+      [
+       -122.381699,
+       37.764787
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       -122.383885,
+       37.76402
+      ],
+      [
+       -122.383499,
+       37.764039
+      ],
+      [
+       -122.383382,
+       37.762524
+      ],
+      [
+       -122.383768,
+       37.762504
+      ],
+      [
+       -122.383885,
+       37.76402
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

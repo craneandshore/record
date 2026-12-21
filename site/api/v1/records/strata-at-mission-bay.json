@@ -1,0 +1,409 @@
+{
+ "api_version": "0",
+ "generated": "2026-12-21",
+ "base_url": "https://craneandshore.org",
+ "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
+ "docs": "https://craneandshore.org/method/",
+ "terms": "https://craneandshore.org/terms/",
+ "record": {
+  "id": "mission_bay_strata",
+  "slug": "strata-at-mission-bay",
+  "name": "Strata at Mission Bay",
+  "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+  "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json",
+  "names": [
+   "Strata at Mission Bay"
+  ],
+  "search_aliases": [],
+  "site": {
+   "slug": "mission-bay",
+   "name": "Mission Bay",
+   "short": "Mission Bay",
+   "url": "https://craneandshore.org/sites/mission-bay/"
+  },
+  "status": "complete",
+  "status_label": "Complete",
+  "use": "residential",
+  "relation": "tracked",
+  "adjacent_to": null,
+  "distance_note": null,
+  "how_to_comment": [],
+  "positions": [],
+  "address": null,
+  "address_sources": [],
+  "summary": "Strata at Mission Bay is a roughly 192-193 unit apartment building at 555 Mission Rock St; DBI records its construction permit complete on 2009-07-15 and DataSF Assessor records give 2009 as the building's year built; SocketSite's January 29, 2009 post said its units would come online in March 2009 (an expected date), and its August 31, 2009 post, citing the San Francisco Business Times, said the 192-unit building was fully leased after renting 90 apartments over the previous two months.",
+  "summary_sources": [
+   "src-socketsite-strata-2009",
+   "src-datasf-assessor-strata",
+   "src-datasf-permit-strata",
+   "src-socketsite-strata-2009-02",
+   "src-socketsite-strata-2009-08"
+  ],
+  "shape": {
+   "kind": "approximate",
+   "parcel": null,
+   "display": "fill",
+   "display_reason": null,
+   "notes": {
+    "accuracy_caveat": "REAL lot geometry -- the outline is Assessor lot 8711033 (6,097 m2, active), so its edges are recorded lot lines, not a surveyed building footprint: it includes any yard, setback or plaza inside the lot and can sit a little off the walls. The lot is condominium-mapped: 194 Assessor lots share this outline (the map lots 8711028 and 8711033 and 192 per-unit lots), so the outline is the building's shared lot, not any one unit. Until 2026-10-12 this record showed the surveyed building footprint (DataSF Building Footprints (mblr SF8711028)); 97% of that outline lies inside the lot and it covered 98% of the lot.",
+    "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 8711033 (mapped 2010-07-13; active); the earlier outline came from: DataSF Building Footprints (mblr SF8711028); name/address from OpenStreetMap way 135103716 (555 Mission Rock St)"
+   }
+  },
+  "centroid": {
+   "lon": -122.39072,
+   "lat": 37.772473
+  },
+  "facts": [],
+  "costs": [
+   {
+    "amount_usd": 12000000,
+    "what": "SF Department of Building Inspection permit #200607247440's valuation (estimated and revised cost both $12,000,000) for the 8-story, 192-unit building at 555 Mission Rock St; a permit valuation, not a vetted construction cost",
+    "date": "2009-07",
+    "kind": "permit_valuation",
+    "scope": "record",
+    "approximate": true,
+    "sources": [
+     "src-datasf-permit-strata"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2006-07-24",
+    "date_label": "Jul 24, 2006",
+    "status": "planned",
+    "status_label": "Planned",
+    "text": "SF Dept. of Building Inspection permit #200607247440 filed to erect an 8-story, 192-dwelling-unit building with storage/parking/retail at 555 Mission Rock St",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-strata",
+      "title": "Building Permits: permit #200607247440 (555 Mission Rock St, block 8711 lot 028), filed 2006-07-24, \"to erect 192 dwelling units/storage/prking/retail (8 stories)\", completed 2009-07-15",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200607247440",
+      "accessed": "2026-09-21"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
+    "date": "2009-07-15",
+    "date_label": "Jul 15, 2009",
+    "status": "complete",
+    "status_label": "Complete",
+    "text": "DBI recorded the construction permit (8 stories, 192 dwelling units) complete on 2009-07-15, and the Assessor gives 2009 as the year built. SocketSite had forecast in January 2009 that the rental units would come online that March and published a reader's report on February 3, 2009 that first move-ins were scheduled for March 1 but had 'a long way to go'; no source read confirms when tenants moved in.",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-datasf-permit-strata",
+      "title": "Building Permits: permit #200607247440 (555 Mission Rock St, block 8711 lot 028), filed 2006-07-24, \"to erect 192 dwelling units/storage/prking/retail (8 stories)\", completed 2009-07-15",
+      "publisher": "DataSF / SF Department of Building Inspection",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200607247440",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-datasf-assessor-strata",
+      "title": "Assessor Historical Secured Property Tax Rolls -- 555 Mission Rock St (block 8711, lot 028)",
+      "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+      "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8711&lot=028",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-socketsite-strata-2009",
+      "title": "Coming Soon: \"Strata At Mission Bay\" (A.K.A. 555 Mission Rock)",
+      "publisher": "SocketSite",
+      "date": "2009-01-29",
+      "url": "https://socketsite.com/archives/2009/01/coming_soon_strata_at_mission_bay_aka_555_mission_rock.html",
+      "accessed": "2026-09-21"
+     },
+     {
+      "id": "src-socketsite-strata-2009-02",
+      "title": "The Scoop On Strata At Mission Bay, Its Environs And Rents",
+      "publisher": "SocketSite",
+      "date": "2009-02-03",
+      "url": "https://socketsite.com/archives/2009/02/the_pluggedin_scoop_on_strata_at_mission_bay_and_its_en.html",
+      "accessed": "2026-10-06"
+     }
+    ],
+    "source": "DataSF / SF Department of Building Inspection; DataSF / San Francisco Office of the Assessor-Recorder; SocketSite, 2009-01-29; SocketSite, 2009-02-03",
+    "origin": "record",
+    "category": "status",
+    "category_label": "Status",
+    "record": {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   }
+  ],
+  "changes": [],
+  "images": [
+   {
+    "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-05-20",
+    "credit": "U.S. Department of Agriculture, Farm Production and Conservation Business Center (Geospatial Enterprise Operations), NAIP aerial imagery (2024 flight), via USDA's 'latest NAIP' image service",
+    "license": "public-domain",
+    "source_url": "https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/exportImage?bbox=-122.4073,37.7634,-122.3793,37.7794&bboxSR=4326&imageSR=4326&size=1600,1151&format=jpgpng&f=image",
+    "license_evidence": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+    "license_note": "USDA's data.gov catalog record for NAIP imagery sets the license to the U.S. government public-domain label (usa.gov/publicdomain/label/1.0); the USDA FSA policies page says public-domain information may be freely distributed with credit requested ('U.S. Department of Agriculture, Farm Service Agency'). Read 2026-09-22.",
+    "caption": "USDA NAIP aerial orthophoto (2024 flight), cropped to the Mission Bay project area and its immediate surroundings",
+    "aerial": true,
+    "focus": [
+     0.4,
+     0.05,
+     0.45,
+     0.75
+    ],
+    "appeal": 3,
+    "appeal_note": "A straight-down orthophoto rather than an oblique aerial, but Oracle Park and Chase Center are both clearly recognizable landmarks in the frame, giving anyone who knows the city an immediate fix on the neighborhood.",
+    "url": "https://craneandshore.org/assets/img/naip_2024_site.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/wikimedia_mission_bay_aerial_2024.jpg",
+    "kind": "now",
+    "scope": "site",
+    "taken": "2024-02-10",
+    "credit": "Firstcultural, via Wikimedia Commons; CC0; downscaled to 1600 px",
+    "license": "cc0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+    "license_note": "Wikimedia Commons' license box on the file page confirms CC0 (public domain dedication) by Firstcultural. Read 2026-09-23.",
+    "caption": "Aerial view of Mission Bay, Oracle Park and the Caltrain/King Street area",
+    "aerial": true,
+    "focus": [
+     0.35,
+     0.45,
+     0.3,
+     0.25
+    ],
+    "appeal": 5,
+    "appeal_note": "Oracle Park's diamond and Chase Center's dome (with its own logo) are both clearly identifiable landmarks in one colorful frame -- reads far better at card size than the flatter government orthophoto.",
+    "url": "https://craneandshore.org/assets/img/wikimedia_mission_bay_aerial_2024.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260930_155811.jpg",
+    "kind": "now",
+    "taken": "2026-09-30",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260930_155811.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-30; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Gray and white residential corner building at China Basin Street, with a One Medical sign at street level.",
+    "url": "https://craneandshore.org/assets/img/owner_20260930_155811.jpg"
+   },
+   {
+    "path": "data/manual/images/mission_bay/owner_20260930_155815.jpg",
+    "kind": "now",
+    "taken": "2026-09-30",
+    "credit": "Pierre Rohel / Crane & Shore",
+    "license": "cc-by",
+    "source_url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20260930_155815.jpg",
+    "license_evidence": "https://github.com/craneandshore/record/blob/main/docs/record-schema.md#our-own-photographs",
+    "license_note": "Taken by Pierre Rohel on 2026-09-30; published under CC BY 4.0 per docs/record-schema.md, 'Our own photographs'.",
+    "caption": "Residential building at the China Basin Street corner, looking toward the 4th Street and Freeways signs.",
+    "url": "https://craneandshore.org/assets/img/owner_20260930_155815.jpg"
+   }
+  ],
+  "open_questions": [
+   "DataSF Assessor lists 193 units for this parcel versus the 192 reported by SocketSite and repeated across apartment-listing sites; the one-unit gap (possibly a manager's unit or a later modification) is not resolved.",
+   "Exact first move-in date is not confirmed from a primary source: the 'March 1st' date comes from a reader's report that SocketSite published on February 3, 2009, not from the developer.",
+   "Developer/architect not confirmed from any source checked as of 2026-09-21.",
+   "No opening date found for Insomnia Cookies (1215 4th St): checked its own Yelp listing and site for a firm date; Crane & Shore's retail table also lists no opening date.",
+   "No opening date found for One Medical (1285 4th St): checked its own location page for a firm date; Crane & Shore's retail table also lists no opening date.",
+   "No opening date found for The UPS Store #6609 (1225 4th St): checked its own location page for a firm date; Crane & Shore's retail table also lists no opening date.",
+   "Teappo was removed from the retail table: shopteappo.com is an online Shopify store with no address or storefront. 1225 4th St is The UPS Store #6609's address, and DataSF business registrations there use unit/PMB numbers, so 'Unit 616' is not evidence of a storefront.",
+   "Insomnia Cookies (1215 4th St) has not been re-confirmed as open. Its Yelp listing could not be read (access refused on 2026-10-12), and its own store page loads only a script-driven app with no store details. DataSF shows two registrations by the same owner (Baked San Francisco Ca Operators LLC): 1215 4th St from 2022-02-16 with no end date, and 1201 4th St from 2021-12-16 to 2025-09-17. A registration is not evidence of an operating storefront, and the 2025 end date at 1201 4th St could mean a closure or a change of address; no source read says which."
+  ],
+  "sources": [
+   {
+    "id": "src-socketsite-strata-2009",
+    "title": "Coming Soon: \"Strata At Mission Bay\" (A.K.A. 555 Mission Rock)",
+    "publisher": "SocketSite",
+    "date": "2009-01-29",
+    "url": "https://socketsite.com/archives/2009/01/coming_soon_strata_at_mission_bay_aka_555_mission_rock.html",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-assessor-strata",
+    "title": "Assessor Historical Secured Property Tax Rolls -- 555 Mission Rock St (block 8711, lot 028)",
+    "publisher": "DataSF / San Francisco Office of the Assessor-Recorder",
+    "url": "https://data.sf.gov/resource/wv5m-vpq2.json?block=8711&lot=028",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-datasf-permit-strata",
+    "title": "Building Permits: permit #200607247440 (555 Mission Rock St, block 8711 lot 028), filed 2006-07-24, \"to erect 192 dwelling units/storage/prking/retail (8 stories)\", completed 2009-07-15",
+    "publisher": "DataSF / SF Department of Building Inspection",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=200607247440",
+    "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-ocii-landusemap-2019",
+    "title": "Mission Bay Land Use Map",
+    "publisher": "Office of Community Investment and Infrastructure (OCII)",
+    "date": "2019-12",
+    "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
+    "accessed": "2026-09-24",
+    "overview": true
+   },
+   {
+    "id": "src-socketsite-strata-2009-02",
+    "title": "The Scoop On Strata At Mission Bay, Its Environs And Rents",
+    "publisher": "SocketSite",
+    "date": "2009-02-03",
+    "url": "https://socketsite.com/archives/2009/02/the_pluggedin_scoop_on_strata_at_mission_bay_and_its_en.html",
+    "accessed": "2026-10-06"
+   },
+   {
+    "id": "src-socketsite-strata-2009-08",
+    "title": "Strata At Mission Bay All Leased Up At $3.02 Per Square Foot",
+    "publisher": "SocketSite (citing the San Francisco Business Times)",
+    "date": "2009-08-31",
+    "url": "https://socketsite.com/archives/2009/08/strata_at_mission_bay_all_leased_up_at_302_per_square_f.html",
+    "accessed": "2026-10-13"
+   },
+   {
+    "id": null,
+    "title": "stratasf.com",
+    "url": "https://www.stratasf.com/"
+   },
+   {
+    "id": null,
+    "title": "openstreetmap.org/way/135103716",
+    "url": "https://www.openstreetmap.org/way/135103716"
+   }
+  ],
+  "notes": null,
+  "has_record_file": true,
+  "last_verified": "2026-09-21",
+  "tenants": [
+   {
+    "slug": "insomnia-cookies-strata",
+    "name": "Insomnia Cookies",
+    "category": "food and drink",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.yelp.com/biz/insomnia-cookies-san-francisco-3",
+    "unit_or_address": "1215 4th St (Strata at Mission Bay)",
+    "record": {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
+    "slug": "one-medical-strata",
+    "name": "One Medical",
+    "category": "health",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.onemedical.com/locations/sf/mission-bay/",
+    "unit_or_address": "1285 4th St (Strata at Mission Bay)",
+    "record": {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   },
+   {
+    "slug": "ups-store-strata",
+    "name": "The UPS Store",
+    "category": "services",
+    "status": "open",
+    "opened": null,
+    "closed": null,
+    "source": "https://locations.theupsstore.com/ca/san-francisco/1225-4th-street",
+    "unit_or_address": "1225 4th St (Strata at Mission Bay)",
+    "record": {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    }
+   }
+  ],
+  "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.390419661,
+      37.772793816
+     ],
+     [
+      -122.390347659,
+      37.772040655
+     ],
+     [
+      -122.391171321,
+      37.771991038
+     ],
+     [
+      -122.391243331,
+      37.772744199
+     ],
+     [
+      -122.390419661,
+      37.772793816
+     ]
+    ]
+   ]
+  }
+ }
+}
