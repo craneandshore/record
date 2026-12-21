@@ -11,7 +11,7 @@
     "Prequel Park (Power Station sub-area)",
     "Prequel Park (Port sub-area)"
   ],
-  "summary": "The interim Prequel Park: about 2 acres per the Port memo (2.5 acres per the Power Station website, 2.75 per press), designed with Heatherwick Studio around Unit 3 and the 300-foot Stack, on the Power Station sub-area (which the 2018 Draft EIR describes as owned by the project sponsor) and on Port-owned shoreline land (portions of Seawall Lot 349 and Pier 72, leased to California Barrel Company for 66 years under Port Lease L-16662), of which about 0.4 acre is on Port property. The Port Commission amended the lease's permitted uses on Nov 18, 2025 (Resolution 25-70); the Port memo of Nov 2025 targets construction in 2026 and opening in 2027, and the project's BCDC amendment was issued June 26, 2026. No source found confirms construction has started.",
+  "summary": "The interim Prequel Park: about 2 acres per the Port memo (2.5 acres per the Power Station website, 2.75 per press), designed with Heatherwick Studio around Unit 3 and the 300-foot Stack, on the Power Station sub-area (which the 2018 Draft EIR describes as owned by the project sponsor) and on Port-owned shoreline land (portions of Seawall Lot 349 and Pier 72, leased to California Barrel Company for 66 years under Port Lease L-16662), of which about 0.4 acre is on Port property. The Port Commission amended the lease's permitted uses on Nov 18, 2025 (Resolution 25-70); the Port memo of Nov 2025 targets construction in 2026 and opening in 2027, and the project's BCDC amendment was issued September 4, 2026 (BCDC's tracker as updated December 16, 2026). No source found confirms construction has started.",
   "summary_sources": [
     "src-port-memo-10a",
     "src-chron-2025-05-22",
@@ -175,8 +175,8 @@
       "status": "planned"
     },
     {
-      "date": "2026-06-26",
-      "text": "BCDC issues Non-Material Amendment 2019.006.02 (permit tracker status 'Issued')",
+      "date": "2026-09-04",
+      "text": "BCDC issues Non-Material Amendment 2019.006.02 (permit tracker status 'Issued'; date issued per the tracker as updated December 16, 2026)",
       "sources": [
         "src-bcdc-tracker"
       ],
@@ -373,7 +373,7 @@
     },
     {
       "key": "bcdc_permit",
-      "value": "Project permit issued July 2021 (Port memo); Non-Material Amendment 2019.006.02 for interim improvements received June 19, 2025 and issued June 26, 2026 (BCDC tracker)",
+      "value": "Project permit issued July 2021 (Port memo); Non-Material Amendment 2019.006.02 for interim improvements received June 19, 2025 and issued September 4, 2026 (BCDC tracker, last updated December 16, 2026); Non-Material Amendment 2019.006.03, updating the permit's Special Conditions and Findings for the October 2026 development agreement, received October 9, 2026 and issued November 17, 2026",
       "sources": [
         "src-port-memo-10a",
         "src-bcdc-tracker"
@@ -432,11 +432,11 @@
     },
     {
       "id": "src-bcdc-tracker",
-      "title": "Permit application tracker (applications received since January 1, 2022): row for Non-Material Amendment 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+      "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
       "publisher": "San Francisco Bay Conservation and Development Commission",
-      "date": "2026-09-24",
+      "date": "2026-12-16",
       "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-      "accessed": "2026-09-17"
+      "accessed": "2026-12-21"
     },
     {
       "id": "src-chron-2025-05-22",
@@ -570,7 +570,7 @@
   ],
   "details": [
     {"text": "Use of the interim park: the Port's Calendar Item 10A memo (November 14, 2025) lists multi-purpose lawn and sport courts, amphitheater seating, a quarter-mile walking and running track, water access, restrooms, interactivity with historic structures, art, food and beverage sales and kids' play; the San Francisco Chronicle (May 22, 2025) describes a 100-person amphitheater and a temporary art gallery in the Stack.", "sources": ["src-port-memo-10a", "src-chron-2025-05-22"]},
-    {"text": "Scope of BCDC amendment 2019.006.02: the BCDC permit tracker's row for Non-Material Amendment 2019.006.02 (applicant California Barrel Company, LLC and Port of San Francisco; received 2025-06-19, issued 2026-06-26) describes 'in-kind interim park improvements and outdoor food and beverage area totaling approximately 57,000- 62,000 square feet until the underlying parcels may be developed for their final authorized uses'.", "sources": ["src-bcdc-tracker"]},
+    {"text": "Scope of BCDC amendment 2019.006.02: the BCDC permit tracker's row for Non-Material Amendment 2019.006.02 (applicant California Barrel Company, LLC and Port of San Francisco; received 2025-06-19, issued 2026-09-04) describes 'in-kind interim park improvements and outdoor food and beverage area totaling approximately 57,000- 62,000 square feet until the underlying parcels may be developed for their final authorized uses'.", "sources": ["src-bcdc-tracker"]},
     {"text": "Address of the interim park: ICA SF's exhibition page for The Stack (undated) gives the address as '23rd & Maryland Streets'.", "sources": ["src-pv-2025-10", "src-chron-2025-05-22", "src-ica-stack"]},
     {"text": "Hotel planned on the interim park site: SF Planning's project page (program elements, undated) gives 240,000 sq ft and 250 rooms; the San Francisco Chronicle (May 22, 2025) says 'The area around the stack ... is approved for the boutique hotel' and that its construction 'could be a decade away'.", "sources": ["src-sfplanning-pps", "src-chron-2025-05-22"]},
     {"text": "Port lease uses: the Port's Calendar Item 10A memo (November 14, 2025) says the lease's permitted uses were amended by Resolution 25-70 (Nov 18, 2025) under lease Section 3.1 without a formal lease amendment.", "sources": ["src-port-memo-10a"]},
@@ -582,8 +582,8 @@
     "Application filing: Chronicle (May 22, 2025) says the application was expected to be filed 'on Thursday'; SF YIMBY (Oct 2025) says 'In May, the developer submitted plans'. No Planning case number found.",
     "Cost: the developer's own $15-20 million estimate (Chronicle, Potrero View) is the only figure for the whole park. DataSF building-permit applications for Prequel Park, all with status 'filed' and no issued date in the data read on 2026-10-12, list estimated costs of $4,000,000 (202512051053, block 9 landscape and exterior work, filed 2026-07-01), $1,500,000 (202512051066, Unit 3, filed 2026-07-01) and $1,500,000 (202512081182, admin building level 1, filed 2026-01-15): about $7.0 million for those three scopes. These are applicants' estimates for permit scopes, not contract values or the cost of the park; no construction contract was found.",
     "BOS File 260724 (Amended and Restated DA; Board of Supervisors final passage Oct 6, 2026, enacted Oct 13, 2026 per Legistar's 'Enactment date') amends the Phasing Plan; whether it changes hotel or interim-park obligations is not stated in the legislative digest, and the draft DA text was not read.",
-    "Has Prequel Park construction started, and has the 2026 start been rescheduled? No dated source confirms that construction has started as of 2026-09-17 (searched sfport.com, sfplanning.org, Chronicle, SF YIMBY, Potrero View, SF Standard, developer site, ICA SF); as of 2026-10-10 no source read reports a groundbreaking or a new start date, and the developer's site still describes the park without reporting construction. DataSF's building-permit data read on 2026-10-12 shows the three Prequel Park applications (202512051053, 202512051066, 202512081182) as 'filed', with no issued date, and the BCDC permit tracker shows only the June 26, 2026 issuance of Non-Material Amendment 2019.006.02. The map status of this record is 'planned'.",
-    "BCDC amendment 2019.006.02: this record's mapping notes and timeline said it was 'issued June 19, 2025' (corrected 2026-09-29). The BCDC permit tracker gives June 19, 2025 as the date the application was RECEIVED and June 26, 2026 as the date ISSUED. The amendment document itself was not found on bcdc.ca.gov (2018-2019 DRB/Commission URLs now return 404; the tracker is an embedded table that could not be saved as text). Treat 2025-06-19 as application date, 2026-06-26 as issuance.",
+    "Has Prequel Park construction started, and has the 2026 start been rescheduled? No dated source confirms that construction has started as of 2026-09-17 (searched sfport.com, sfplanning.org, Chronicle, SF YIMBY, Potrero View, SF Standard, developer site, ICA SF); as of 2026-10-10 no source read reports a groundbreaking or a new start date, and the developer's site still describes the park without reporting construction. DataSF's building-permit data read on 2026-10-12 shows the three Prequel Park applications (202512051053, 202512051066, 202512081182) as 'filed', with no issued date, and the BCDC permit tracker shows only the issuance of Non-Material Amendments 2019.006.02 (September 4, 2026) and 2019.006.03 (November 17, 2026), neither of which is a construction start. The map status of this record is 'planned'.",
+    "BCDC amendment 2019.006.02: this record's mapping notes and timeline said it was 'issued June 19, 2025' (corrected 2026-09-29). BCDC's permit tracker gives June 19, 2025 as the date the application was received. The issue date it gives has changed: the tracker as last updated September 24, 2026 gave June 26, 2026, and the tracker as last updated December 16, 2026 gives 'Sep. 4, 2026'. This record follows the newer tracker. The amendment document itself was not found on bcdc.ca.gov, so neither date could be checked against it.",
     "Port memo 10A is internally inconsistent: p.2 says construction start Q1 2026 / opening Q1 2027; p.4 says Q3 2026 / Q3 2027. Both are recorded; the p.4 dates follow the DBI-submittal sentence and are the more detailed statement.",
     "The 'Spring 2026 SF development pipeline' listing ('Potrero Power Station - Prequel Park', developer FIFTH SPACE, scope demolition/grading/utilities/stormwater/landscaping) cited in this record's mapping notes could not be located online; no URL is on file.",
     "Lease commencement date and the recorded lease are not in the corpus; 'March 2087' implies a ~March 2021 start but no source states it.",

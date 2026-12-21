@@ -5443,7 +5443,7 @@
      "status": "open",
      "opened": null,
      "closed": null,
-     "source": "https://sfyimby.com/2024/09/yimby-visits-mission-rock-san-francisco.html; https://properfood.com/location/",
+     "source": "https://sfyimby.com/2024/09/yimby-visits-mission-rock-san-francisco.html; https://properfood.com/toni-stone-crossing-mission-rock-san-francisco-ca-94158/",
      "unit_or_address": "300 Toni Stone Xing (Visa building, Block G, facing Dr. Maya Angelou Paseo)",
      "record": {
       "id": "8719A008",
@@ -8303,9 +8303,10 @@
        "id": "src-perkinswill-2020",
        "title": "What it took to preserve San Francisco's historic Building 12 (Ariane Fehrenkamp and Meaghan Dufford)",
        "publisher": "Perkins&Will (architect's claim)",
-       "url": "https://perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/",
+       "url": "https://web.archive.org/web/20241129134650/https://perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/",
        "accessed": "2026-09-17",
-       "date": "2020-12-10"
+       "date": "2020-12-10",
+       "note": "The original page (perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/) returns 404 as of December 21, 2026; this link is the Internet Archive's copy of November 29, 2024. Perkins&Will's later project spotlight (January 2024, perkinswill.com/insights/pier-70-building-12-san-francisco/) is a different article."
       },
       {
        "id": "src-enr-2022",
@@ -8348,9 +8349,10 @@
        "id": "src-perkinswill-2020",
        "title": "What it took to preserve San Francisco's historic Building 12 (Ariane Fehrenkamp and Meaghan Dufford)",
        "publisher": "Perkins&Will (architect's claim)",
-       "url": "https://perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/",
+       "url": "https://web.archive.org/web/20241129134650/https://perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/",
        "accessed": "2026-09-17",
-       "date": "2020-12-10"
+       "date": "2020-12-10",
+       "note": "The original page (perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/) returns 404 as of December 21, 2026; this link is the Internet Archive's copy of November 29, 2024. Perkins&Will's later project spotlight (January 2024, perkinswill.com/insights/pier-70-building-12-san-francisco/) is a different article."
       }
      ],
      "source": "Perkins&Will (architect's claim), 2020-12-10",
@@ -8954,9 +8956,10 @@
      "id": "src-perkinswill-2020",
      "title": "What it took to preserve San Francisco's historic Building 12 (Ariane Fehrenkamp and Meaghan Dufford)",
      "publisher": "Perkins&Will (architect's claim)",
-     "url": "https://perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/",
+     "url": "https://web.archive.org/web/20241129134650/https://perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/",
      "accessed": "2026-09-17",
-     "date": "2020-12-10"
+     "date": "2020-12-10",
+     "note": "The original page (perkinswill.com/news/designing-to-build-backwards-lifting-and-preserving-the-historic-building-12/) returns 404 as of December 21, 2026; this link is the Internet Archive's copy of November 29, 2024. Perkins&Will's later project spotlight (January 2024, perkinswill.com/insights/pier-70-building-12-san-francisco/) is a different article."
     },
     {
      "id": "src-perkinswill-b12",
@@ -27309,7 +27312,7 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "The interim Prequel Park: about 2 acres per the Port memo (2.5 acres per the Power Station website, 2.75 per press), designed with Heatherwick Studio around Unit 3 and the 300-foot Stack, on the Power Station sub-area (which the 2018 Draft EIR describes as owned by the project sponsor) and on Port-owned shoreline land (portions of Seawall Lot 349 and Pier 72, leased to California Barrel Company for 66 years under Port Lease L-16662), of which about 0.4 acre is on Port property. The Port Commission amended the lease's permitted uses on Nov 18, 2025 (Resolution 25-70); the Port memo of Nov 2025 targets construction in 2026 and opening in 2027, and the project's BCDC amendment was issued June 26, 2026. No source found confirms construction has started.",
+   "summary": "The interim Prequel Park: about 2 acres per the Port memo (2.5 acres per the Power Station website, 2.75 per press), designed with Heatherwick Studio around Unit 3 and the 300-foot Stack, on the Power Station sub-area (which the 2018 Draft EIR describes as owned by the project sponsor) and on Port-owned shoreline land (portions of Seawall Lot 349 and Pier 72, leased to California Barrel Company for 66 years under Port Lease L-16662), of which about 0.4 acre is on Port property. The Port Commission amended the lease's permitted uses on Nov 18, 2025 (Resolution 25-70); the Port memo of Nov 2025 targets construction in 2026 and opening in 2027, and the project's BCDC amendment was issued September 4, 2026 (BCDC's tracker as updated December 16, 2026). No source found confirms construction has started.",
    "summary_sources": [
     "src-port-memo-10a",
     "src-chron-2025-05-22",
@@ -27504,7 +27507,7 @@
     },
     {
      "key": "bcdc_permit",
-     "value": "Project permit issued July 2021 (Port memo); Non-Material Amendment 2019.006.02 for interim improvements received June 19, 2025 and issued June 26, 2026 (BCDC tracker)",
+     "value": "Project permit issued July 2021 (Port memo); Non-Material Amendment 2019.006.02 for interim improvements received June 19, 2025 and issued September 4, 2026 (BCDC tracker, last updated December 16, 2026); Non-Material Amendment 2019.006.03, updating the permit's Special Conditions and Findings for the October 2026 development agreement, received October 9, 2026 and issued November 17, 2026",
      "sources": [
       "src-port-memo-10a",
       "src-bcdc-tracker"
@@ -27976,14 +27979,14 @@
      "sources": [
       {
        "id": "src-bcdc-tracker",
-       "title": "Permit application tracker (applications received since January 1, 2022): row for Non-Material Amendment 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+       "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
        "publisher": "San Francisco Bay Conservation and Development Commission",
-       "date": "2026-09-24",
+       "date": "2026-12-16",
        "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-       "accessed": "2026-09-17"
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "San Francisco Bay Conservation and Development Commission, 2026-09-24",
+     "source": "San Francisco Bay Conservation and Development Commission, 2026-12-16",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -28170,24 +28173,24 @@
      "relation": "tracked"
     },
     {
-     "date": "2026-06-26",
-     "date_label": "Jun 26, 2026",
+     "date": "2026-09-04",
+     "date_label": "Sep 4, 2026",
      "status": null,
      "status_label": null,
-     "text": "BCDC issues Non-Material Amendment 2019.006.02 (permit tracker status 'Issued')",
+     "text": "BCDC issues Non-Material Amendment 2019.006.02 (permit tracker status 'Issued'; date issued per the tracker as updated December 16, 2026)",
      "expected": false,
      "approximate": false,
      "sources": [
       {
        "id": "src-bcdc-tracker",
-       "title": "Permit application tracker (applications received since January 1, 2022): row for Non-Material Amendment 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+       "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
        "publisher": "San Francisco Bay Conservation and Development Commission",
-       "date": "2026-09-24",
+       "date": "2026-12-16",
        "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-       "accessed": "2026-09-17"
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "San Francisco Bay Conservation and Development Commission, 2026-09-24",
+     "source": "San Francisco Bay Conservation and Development Commission, 2026-12-16",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -28342,6 +28345,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "BCDC's permit tracker now gives September 4, 2026 as the date it issued the amendment for Prequel Park's interim improvements; the record had said June 26, 2026, the date an earlier version of the tracker gave. The amendment document itself has not been found, so neither date could be checked against it.",
+     "source": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)",
+     "sources": [
+      {
+       "title": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "prequel_park_power_station_subarea",
+      "slug": "prequel-park",
+      "name": "Prequel Park",
+      "permalink": "https://craneandshore.org/parcels/prequel-park/",
+      "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -28378,8 +28411,8 @@
     "Application filing: Chronicle (May 22, 2025) says the application was expected to be filed 'on Thursday'; SF YIMBY (Oct 2025) says 'In May, the developer submitted plans'. No Planning case number found.",
     "Cost: the developer's own $15-20 million estimate (Chronicle, Potrero View) is the only figure for the whole park. DataSF building-permit applications for Prequel Park, all with status 'filed' and no issued date in the data read on 2026-10-12, list estimated costs of $4,000,000 (202512051053, block 9 landscape and exterior work, filed 2026-07-01), $1,500,000 (202512051066, Unit 3, filed 2026-07-01) and $1,500,000 (202512081182, admin building level 1, filed 2026-01-15): about $7.0 million for those three scopes. These are applicants' estimates for permit scopes, not contract values or the cost of the park; no construction contract was found.",
     "BOS File 260724 (Amended and Restated DA; Board of Supervisors final passage Oct 6, 2026, enacted Oct 13, 2026 per Legistar's 'Enactment date') amends the Phasing Plan; whether it changes hotel or interim-park obligations is not stated in the legislative digest, and the draft DA text was not read.",
-    "Has Prequel Park construction started, and has the 2026 start been rescheduled? No dated source confirms that construction has started as of 2026-09-17 (searched sfport.com, sfplanning.org, Chronicle, SF YIMBY, Potrero View, SF Standard, developer site, ICA SF); as of 2026-10-10 no source read reports a groundbreaking or a new start date, and the developer's site still describes the park without reporting construction. DataSF's building-permit data read on 2026-10-12 shows the three Prequel Park applications (202512051053, 202512051066, 202512081182) as 'filed', with no issued date, and the BCDC permit tracker shows only the June 26, 2026 issuance of Non-Material Amendment 2019.006.02. The map status of this record is 'planned'.",
-    "BCDC amendment 2019.006.02: this record's mapping notes and timeline said it was 'issued June 19, 2025' (corrected 2026-09-29). The BCDC permit tracker gives June 19, 2025 as the date the application was RECEIVED and June 26, 2026 as the date ISSUED. The amendment document itself was not found on bcdc.ca.gov (2018-2019 DRB/Commission URLs now return 404; the tracker is an embedded table that could not be saved as text). Treat 2025-06-19 as application date, 2026-06-26 as issuance.",
+    "Has Prequel Park construction started, and has the 2026 start been rescheduled? No dated source confirms that construction has started as of 2026-09-17 (searched sfport.com, sfplanning.org, Chronicle, SF YIMBY, Potrero View, SF Standard, developer site, ICA SF); as of 2026-10-10 no source read reports a groundbreaking or a new start date, and the developer's site still describes the park without reporting construction. DataSF's building-permit data read on 2026-10-12 shows the three Prequel Park applications (202512051053, 202512051066, 202512081182) as 'filed', with no issued date, and the BCDC permit tracker shows only the issuance of Non-Material Amendments 2019.006.02 (September 4, 2026) and 2019.006.03 (November 17, 2026), neither of which is a construction start. The map status of this record is 'planned'.",
+    "BCDC amendment 2019.006.02: this record's mapping notes and timeline said it was 'issued June 19, 2025' (corrected 2026-09-29). BCDC's permit tracker gives June 19, 2025 as the date the application was received. The issue date it gives has changed: the tracker as last updated September 24, 2026 gave June 26, 2026, and the tracker as last updated December 16, 2026 gives 'Sep. 4, 2026'. This record follows the newer tracker. The amendment document itself was not found on bcdc.ca.gov, so neither date could be checked against it.",
     "Port memo 10A is internally inconsistent: p.2 says construction start Q1 2026 / opening Q1 2027; p.4 says Q3 2026 / Q3 2027. Both are recorded; the p.4 dates follow the DBI-submittal sentence and are the more detailed statement.",
     "The 'Spring 2026 SF development pipeline' listing ('Potrero Power Station - Prequel Park', developer FIFTH SPACE, scope demolition/grading/utilities/stormwater/landscaping) cited in this record's mapping notes could not be located online; no URL is on file.",
     "Lease commencement date and the recorded lease are not in the corpus; 'March 2087' implies a ~March 2021 start but no source states it.",
@@ -28407,11 +28440,11 @@
     },
     {
      "id": "src-bcdc-tracker",
-     "title": "Permit application tracker (applications received since January 1, 2022): row for Non-Material Amendment 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+     "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
      "publisher": "San Francisco Bay Conservation and Development Commission",
-     "date": "2026-09-24",
+     "date": "2026-12-16",
      "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-     "accessed": "2026-09-17"
+     "accessed": "2026-12-21"
     },
     {
      "id": "src-chron-2025-05-22",
@@ -37454,7 +37487,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
@@ -37500,7 +37533,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-07",
@@ -37538,7 +37571,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -37662,7 +37695,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2020-02-07",
@@ -37685,13 +37718,13 @@
      "relation": "tracked"
     },
     {
-     "date": "2020-02",
-     "date_label": "~Feb 2020",
+     "date": "2020-02-25",
+     "date_label": "Feb 25, 2020",
      "status": null,
      "status_label": null,
-     "text": "Port Commission Resolution 20-07: Parcel A appraised at $66,000,000 for a 99-year prepaid lease (Down Market Threshold $12,867,392); Brookfield agrees to shorten the Parcel A closing period from 410 to 180 days and to tie its Parcel A and E2 options together. Port documents give two adoption dates for the resolution, February 11, 2020 (the certificate printed at its end in the Item 12B packet) and February 25, 2020 (the Commission's minutes of that meeting), so only the month is shown; see open questions",
+     "text": "Port Commission Resolution 20-07: Parcel A appraised at $66,000,000 for a 99-year prepaid lease (Down Market Threshold $12,867,392); Brookfield agrees to shorten the Parcel A closing period from 410 to 180 days and to tie its Parcel A and E2 options together. The Commission adopted it on February 25, 2020, after a first presentation on February 11 (Item 13A certificate and minutes)",
      "expected": false,
-     "approximate": true,
+     "approximate": false,
      "sources": [
       {
        "id": "src-port-12b-2020",
@@ -37700,7 +37733,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-minutes-2020-02-25",
@@ -37709,9 +37742,18 @@
        "url": "https://www.sfport.com/media/5772/download?inline",
        "accessed": "2026-12-21",
        "date": "2020-02-25"
+      },
+      {
+       "id": "src-port-13a-2020",
+       "title": "Port Commission staff report, Item 13A, and Resolution 20-07 as adopted (Parcels E2 and A), February 25, 2020 meeting",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+       "accessed": "2026-12-21",
+       "date": "2020-02-21",
+       "note": "Memo dated Feb 21, 2020. The certificate at the end of the resolution reads 'I hereby certify that the foregoing resolution was adopted by the Port Commission at its meeting of February 25, 2020.'"
       }
      ],
-     "source": "Port of San Francisco, 2020-02-07; Port of San Francisco / Port Commission, 2020-02-25",
+     "source": "Port of San Francisco, 2020-02-07; Port of San Francisco / Port Commission, 2020-02-25; Port of San Francisco, 2020-02-21",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -38568,6 +38610,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Port Commission adopted Resolution 20-07, on the Parcel A appraisal and the Parcel E2 lease option, on February 25, 2020. The record had shown only February 2020, because the copy of the resolution in the packet for the February 11 meeting, where staff first presented it, carries a certificate dated February 11; the copy adopted on February 25 is certified for that day, and the minutes of February 25 record the vote.",
+     "source": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "pier70_a",
+      "slug": "pier-70-parcel-a",
+      "name": "Pier 70 Parcel A",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -38644,8 +38716,7 @@
     "No source read supports an earlier (2019) mass-timber office design by Hacker Architects with Quezada Architecture that this parcel's map notes used to mention; it was removed on 2026-09-29.",
     "No Port or press source gives a construction cost estimate for the office building. DataSF's record of the unissued permit application (201908300403) lists an estimated cost of $75,600,000 and a revised cost of $0; that is a permit-application figure, not a construction cost.",
     "The Real Deal (July 16, 2026, citing the SF Chronicle) reports Brookfield is 'looking to start construction on a 300,000-square-foot office building if San Francisco's office recovery gains traction'; the report does not name a parcel, so it is not recorded as a Parcel A milestone.",
-    "A 2023 DataSF permit record (M1232027, issued 2023-10-17) reads 'per port of sf request, create address 950 maryland st at apn 41111/009' and carries this parcel's block and lot (4111/009); whether 950 Maryland Street is in use as a second address is not known.",
-    "On what date the Port Commission adopted Resolution 20-07 (the Parcel A appraisal and the E2 lease option tied to it) is given two ways by Port documents: the certificate printed at the end of the resolution in the Item 12B packet says 'adopted by the Port Commission at its meeting of February 11, 2020' (its signature line is blank), while the minutes of the February 25, 2020 meeting (item 13A) say 'Four of the Commissioners were in favor. Commissioner Makras cast the dissenting vote. Resolution No. 20-07 was adopted.' and describe that item as the follow-up to 'the February 11th presentation we had two weeks ago'. Neither date is shown as settled; the timeline gives February 2020."
+    "A 2023 DataSF permit record (M1232027, issued 2023-10-17) reads 'per port of sf request, create address 950 maryland st at apn 41111/009' and carries this parcel's block and lot (4111/009); whether 950 Maryland Street is in use as a second address is not known."
    ],
    "sources": [
     {
@@ -38706,7 +38777,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-07",
-     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -38804,6 +38875,15 @@
      "url": "https://www.sfport.com/media/5772/download?inline",
      "accessed": "2026-12-21",
      "date": "2020-02-25"
+    },
+    {
+     "id": "src-port-13a-2020",
+     "title": "Port Commission staff report, Item 13A, and Resolution 20-07 as adopted (Parcels E2 and A), February 25, 2020 meeting",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+     "accessed": "2026-12-21",
+     "date": "2020-02-21",
+     "note": "Memo dated Feb 21, 2020. The certificate at the end of the resolution reads 'I hereby certify that the foregoing resolution was adopted by the Port Commission at its meeting of February 25, 2020.'"
     }
    ],
    "notes": "Parcel A of the Pier 70 Design for Development, shown as Assessor lot 4111009 (see the accuracy note).",
@@ -39043,7 +39123,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
@@ -39089,7 +39169,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
@@ -39127,7 +39207,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -39920,7 +40000,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -41419,7 +41499,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2026-08-07; Port of San Francisco, 2020-02-11",
@@ -41868,7 +41948,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -43802,7 +43882,7 @@
      "id": "src-cpc-ifd-2017",
      "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
      "publisher": "Port of San Francisco",
-     "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+     "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
      "accessed": "2026-09-17",
      "date": "2017-09-11"
     },
@@ -45779,7 +45859,7 @@
        "id": "src-cpc-ifd-2017",
        "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
        "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
-       "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
        "accessed": "2026-09-17",
        "date": "2017-09-11"
       }
@@ -46139,7 +46219,7 @@
      "id": "src-cpc-ifd-2017",
      "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
      "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
-     "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+     "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
      "accessed": "2026-09-17",
      "date": "2017-09-11"
     },
@@ -46436,7 +46516,7 @@
        "id": "src-cpc-ifd-2017",
        "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
        "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
-       "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
        "accessed": "2026-09-17",
        "date": "2017-09-11"
       }
@@ -46796,7 +46876,7 @@
      "id": "src-cpc-ifd-2017",
      "title": "Pier 70 Special Use District Resolutions of Intent (IFD Sub-Project Areas G-2/G-3/G-4 and IRFD No. 2, Hoedown Yard), presentation to the Capital Planning Committee",
      "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
-     "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+     "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
      "accessed": "2026-09-17",
      "date": "2017-09-11"
     },
@@ -47107,7 +47187,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
@@ -47153,7 +47233,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
@@ -47191,7 +47271,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -48047,7 +48127,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -48359,7 +48439,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
@@ -48405,7 +48485,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
@@ -48443,7 +48523,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -49310,7 +49390,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -49607,7 +49687,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
@@ -49653,7 +49733,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
@@ -49691,7 +49771,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -50532,7 +50612,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -50827,7 +50907,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco / Port Commission, 2017-09-26; Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
@@ -50874,7 +50954,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-14; Port of San Francisco, 2020-02-07",
@@ -50912,7 +50992,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -51722,7 +51802,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-07",
-     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -52094,7 +52174,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco / Port Commission, 2017-09-26; Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
@@ -52141,7 +52221,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-14; Port of San Francisco, 2020-02-07",
@@ -52179,7 +52259,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -52303,7 +52383,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2020-02-07",
@@ -52326,13 +52406,13 @@
      "relation": "tracked"
     },
     {
-     "date": "2020-02",
-     "date_label": "~Feb 2020",
+     "date": "2020-02-25",
+     "date_label": "Feb 25, 2020",
      "status": null,
      "status_label": null,
-     "text": "Port Commission Resolution 20-07 authorizes offering Brookfield a 99-year lease option on E2 at the appraised value of $5,000,000, below the $11,280,135 Down Market Threshold, in exchange for tying it to the Parcel A option and a faster Parcel A closing. Port documents give two adoption dates, February 11, 2020 (the certificate printed on the resolution) and February 25, 2020 (the Commission's minutes of that meeting), so only the month is shown; see open questions",
+     "text": "Port Commission Resolution 20-07 authorizes offering Brookfield a 99-year lease option on E2 at the appraised value of $5,000,000, below the $11,280,135 Down Market Threshold, in exchange for tying it to the Parcel A option and a faster Parcel A closing. The Commission adopted it on February 25, 2020, after a first presentation on February 11 (Item 13A certificate and minutes)",
      "expected": false,
-     "approximate": true,
+     "approximate": false,
      "sources": [
       {
        "id": "src-port-12b-2020",
@@ -52341,7 +52421,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-minutes-2020-02-25",
@@ -52350,9 +52430,18 @@
        "url": "https://www.sfport.com/media/5772/download?inline",
        "accessed": "2026-10-12",
        "date": "2020-02-25"
+      },
+      {
+       "id": "src-port-13a-2020",
+       "title": "Port Commission staff report, Item 13A, and Resolution 20-07 as adopted (Parcels E2 and A), February 25, 2020 meeting",
+       "publisher": "Port of San Francisco",
+       "url": "https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+       "accessed": "2026-12-21",
+       "date": "2020-02-21",
+       "note": "Memo dated Feb 21, 2020. The certificate at the end of the resolution reads 'I hereby certify that the foregoing resolution was adopted by the Port Commission at its meeting of February 25, 2020.'"
       }
      ],
-     "source": "Port of San Francisco, 2020-02-07; Port of San Francisco / Port Commission, 2020-02-25",
+     "source": "Port of San Francisco, 2020-02-07; Port of San Francisco / Port Commission, 2020-02-25; Port of San Francisco, 2020-02-21",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -53258,6 +53347,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Port Commission adopted Resolution 20-07, which offered the Parcel E2 lease option at its appraised value, on February 25, 2020. The record had shown only February 2020, because the copy of the resolution presented at the February 11 meeting carries a certificate dated February 11; the copy adopted on February 25 is certified for that day, and the minutes record the vote.",
+     "source": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "pier70_e2",
+      "slug": "pier-70-parcel-e2-block",
+      "name": "Pier 70 Parcel E2 (block)",
+      "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e2-block/",
+      "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e2-block.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -53327,7 +53446,6 @@
     }
    ],
    "open_questions": [
-    "On what date the Port Commission adopted Resolution 20-07 (the E2 lease option at $5,000,000) is given two ways by Port documents: the certificate printed at the end of the resolution in the Item 12B packet says 'adopted by the Port Commission at its meeting of February 11, 2020', while the minutes of the February 25, 2020 meeting (item 13A) say 'Four of the Commissioners were in favor. Commissioner Makras cast the dissenting vote. Resolution No. 20-07 was adopted.' and describe that item as the follow-up to 'the February 11th presentation we had two weeks ago'. Neither date is shown as settled; the timeline gives February 2020.",
     "Whether the '350-unit' first market-rate apartment building Brookfield described in July 2026 is E2: SF Planning's Pier 70 page lists a Vertical Design Approval for Parcel E2 (with Parcel K North and Parcel A), and Port documents report appraisals of E2, but no report names E2 as that building, and Port Item 11A also lists historic Building 2 as a Phase 1 option parcel.",
     "Kennerly's own project page (kennerlyarchitecture.com/portfolio/pier-70-e2/) could not be checked; search-engine excerpts of it cite 282 homes and 10,000 sq ft of retail, not restated here until read directly.",
     "The date of the Planning Department's vertical design approval for E2 and the June 2021 appraised value are not published in the retrieved documents.",
@@ -53386,7 +53504,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-07",
-     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -53468,6 +53586,15 @@
      "url": "https://www.sfport.com/media/5772/download?inline",
      "accessed": "2026-10-12",
      "date": "2020-02-25"
+    },
+    {
+     "id": "src-port-13a-2020",
+     "title": "Port Commission staff report, Item 13A, and Resolution 20-07 as adopted (Parcels E2 and A), February 25, 2020 meeting",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+     "accessed": "2026-12-21",
+     "date": "2020-02-21",
+     "note": "Memo dated Feb 21, 2020. The certificate at the end of the resolution reads 'I hereby certify that the foregoing resolution was adopted by the Port Commission at its meeting of February 25, 2020.'"
     },
     {
      "id": "src-port-minutes-2017-09-26",
@@ -53744,7 +53871,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco / Port Commission, 2017-09-26; Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
@@ -53791,7 +53918,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-14; Port of San Francisco, 2020-02-07",
@@ -53829,7 +53956,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -54835,7 +54962,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-07",
-     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -55273,7 +55400,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco / Port Commission, 2017-09-26; Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
@@ -55320,7 +55447,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-14; Port of San Francisco, 2020-02-07",
@@ -55358,7 +55485,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -56114,7 +56241,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-07",
-     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-28acre",
@@ -56433,7 +56560,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco / Port Commission, 2017-09-26; Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
@@ -56480,7 +56607,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-14; Port of San Francisco, 2020-02-07",
@@ -56518,7 +56645,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-07",
-       "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -57180,7 +57307,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-07",
-     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -57807,7 +57934,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
@@ -57853,7 +57980,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
@@ -57891,7 +58018,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -58632,7 +58759,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -58946,7 +59073,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
@@ -58992,7 +59119,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       }
      ],
      "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
@@ -59030,7 +59157,7 @@
        "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
        "accessed": "2026-09-17",
        "date": "2020-02-11",
-       "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+       "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
       },
       {
        "id": "src-port-11a-2026",
@@ -59771,7 +59898,7 @@
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
      "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
      "id": "src-port-9b-2017",
@@ -65846,7 +65973,7 @@
        "id": "src-cpc-ifd-2017",
        "title": "Pier 70 Special Use District Resolutions of Intent, presentation to the Capital Planning Committee (Historic Core status slide)",
        "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
-       "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
        "accessed": "2026-09-17",
        "date": "2017-09-11"
       }
@@ -66169,7 +66296,7 @@
      "id": "src-cpc-ifd-2017",
      "title": "Pier 70 Special Use District Resolutions of Intent, presentation to the Capital Planning Committee (Historic Core status slide)",
      "publisher": "Port of San Francisco (presentation to the Capital Planning Committee)",
-     "url": "https://onesanfrancisco.org/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
+     "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2019-05/Agenda%20Item%206-%20Pier%2070%20IFD%20Presentation.pdf",
      "accessed": "2026-09-17",
      "date": "2017-09-11"
     },
@@ -76019,7 +76146,7 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "Planned shoreline park along the site's Bay frontage: the D4D's ~3.6-acre 'Waterfront Open Spaces' (Waterfront Park with the Blue Greenway, The Point, Stack Plaza, Block 9 plazas and Humboldt Street Plaza), which SF Planning summarizes as a ~3-acre waterfront park opening over 1,000 linear feet of shoreline. The Port's November 2025 memo says about 2 acres of the project's open space will be on Port-owned shoreline property leased under L-16662 (66 years, $1/year); its February 2020 memo counted 2.9 Port-owned acres in three pieces (1.6 acres between the Power Station sub-area and the Bay, 1.3 acres along 23rd Street and a sliver under a tenth of an acre), and the two figures are not reconciled. A BCDC permit was issued in July 2021 (no source read shows its number; BCDC's tracker lists amendments numbered 2019.006.01 and 2019.006.02). Delivery is phased (Waterfront Park South before the certificate of occupancy for 3 million sq ft; The Point before 500,000 sq ft; North/West with Block 4); The Point's design review application, submitted Dec 3, 2021, was still under way in the latest annual report (March 2025) and SF Planning's project page lists no approval, and the interim Prequel Park precedes the permanent park: the Port Commission allowed interim improvements on the leased shoreline on Nov 18, 2025 (Resolution 25-70), and BCDC issued Non-Material Amendment 2019.006.02 for them on June 26, 2026 (issue date per its application tracker).",
+   "summary": "Planned shoreline park along the site's Bay frontage: the D4D's ~3.6-acre 'Waterfront Open Spaces' (Waterfront Park with the Blue Greenway, The Point, Stack Plaza, Block 9 plazas and Humboldt Street Plaza), which SF Planning summarizes as a ~3-acre waterfront park opening over 1,000 linear feet of shoreline. The Port's November 2025 memo says about 2 acres of the project's open space will be on Port-owned shoreline property leased under L-16662 (66 years, $1/year); its February 2020 memo counted 2.9 Port-owned acres in three pieces (1.6 acres between the Power Station sub-area and the Bay, 1.3 acres along 23rd Street and a sliver under a tenth of an acre), and the two figures are not reconciled. A BCDC permit was issued in July 2021 (no source read shows its number; BCDC's tracker lists amendments numbered 2019.006.01, 2019.006.02 and 2019.006.03). Delivery is phased (Waterfront Park South before the certificate of occupancy for 3 million sq ft; The Point before 500,000 sq ft; North/West with Block 4); The Point's design review application, submitted Dec 3, 2021, was still under way in the latest annual report (March 2025) and SF Planning's project page lists no approval, and the interim Prequel Park precedes the permanent park: the Port Commission allowed interim improvements on the leased shoreline on Nov 18, 2025 (Resolution 25-70), and BCDC issued Non-Material Amendment 2019.006.02 for them on September 4, 2026 (issue date per its application tracker as updated December 16, 2026).",
    "summary_sources": [
     "src-d4d",
     "src-sfplanning-pps",
@@ -76116,7 +76243,7 @@
     },
     {
      "key": "bcdc_permit",
-     "value": "Permit issued July 2021; amendments 2019.006.01 issued 2022-06-21 and 2019.006.02 (interim park) issued 2026-06-26",
+     "value": "Permit issued July 2021; amendments 2019.006.01 issued 2022-06-21, 2019.006.02 (interim park) issued 2026-09-04 and 2019.006.03 (updated development agreement) issued 2026-11-17",
      "sources": [
       "src-port-memo-10a",
       "src-bcdc-tracker",
@@ -76470,10 +76597,10 @@
      "sources": [
       {
        "id": "src-bcdc-tracker",
-       "title": "Permit application tracker (applications received since January 1, 2022; last updated September 24, 2026): rows for Non-Material Amendments 2019.006.01 and 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+       "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.01, 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
        "publisher": "San Francisco Bay Conservation and Development Commission",
        "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-       "accessed": "2026-10-12"
+       "accessed": "2026-12-21"
       }
      ],
      "source": "San Francisco Bay Conservation and Development Commission",
@@ -76680,8 +76807,8 @@
      "relation": "tracked"
     },
     {
-     "date": "2026-06-26",
-     "date_label": "Jun 26, 2026",
+     "date": "2026-09-04",
+     "date_label": "Sep 4, 2026",
      "status": null,
      "status_label": null,
      "text": "BCDC issues Non-Material Amendment 2019.006.02 for the interim park improvements within the shoreline band",
@@ -76690,10 +76817,46 @@
      "sources": [
       {
        "id": "src-bcdc-tracker",
-       "title": "Permit application tracker (applications received since January 1, 2022; last updated September 24, 2026): rows for Non-Material Amendments 2019.006.01 and 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+       "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.01, 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
        "publisher": "San Francisco Bay Conservation and Development Commission",
        "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-       "accessed": "2026-10-12"
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "San Francisco Bay Conservation and Development Commission",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "potrero_waterfront_park",
+      "slug": "waterfront-park",
+      "name": "Waterfront Park",
+      "permalink": "https://craneandshore.org/parcels/waterfront-park/",
+      "api": "https://craneandshore.org/api/v1/records/waterfront-park.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked"
+    },
+    {
+     "date": "2026-11-17",
+     "date_label": "Nov 17, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "BCDC issues Non-Material Amendment 2019.006.03 (received October 9, 2026): 'Updates to Special Conditions and Findings to reflect an updated development agreement approved in October 2026'",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-bcdc-tracker",
+       "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.01, 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
+       "publisher": "San Francisco Bay Conservation and Development Commission",
+       "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
+       "accessed": "2026-12-21"
       }
      ],
      "source": "San Francisco Bay Conservation and Development Commission",
@@ -76754,7 +76917,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "BCDC's permit tracker now gives September 4, 2026 as the date it issued the amendment for the interim park on the shoreline; the record had said June 26, 2026, the date an earlier version of the tracker gave. The tracker also lists a third amendment, issued November 17, 2026, which updates the permit's conditions for the development agreement approved in October 2026.",
+     "source": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)",
+     "sources": [
+      {
+       "title": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_waterfront_park",
+      "slug": "waterfront-park",
+      "name": "Waterfront Park",
+      "permalink": "https://craneandshore.org/parcels/waterfront-park/",
+      "api": "https://craneandshore.org/api/v1/records/waterfront-park.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/potrero/deir_p154_waterfront_park.jpg",
@@ -76807,7 +77001,7 @@
     }
    ],
    "open_questions": [
-    "An earlier note that the BCDC permit application 2019.006.00 was 'filed complete June 2, 2020 per ceqanet' could not be verified: the CEQAnet entries (2017112005/2 and /3) show only the DEIR receipt (10/3/2018) and Final EIR receipt (12/11/2019) with BCDC as a reviewing agency. The original BCDC permit document (issued July 2021 per the Port memo) was not found on bcdc.ca.gov; the 2018-2019 DRB and Commission pages now return 404. BCDC's tracker (read 2026-10-12, last updated 2026-09-24) lists two amendments to the project permit: 2019.006.01 (received Apr. 6, 2022, issued Jun. 21, 2022) and 2019.006.02 (the interim park). No source read shows the base permit's number or issue date; the number 2019.006 is inferred from the amendment numbers.",
+    "An earlier note that the BCDC permit application 2019.006.00 was 'filed complete June 2, 2020 per ceqanet' could not be verified: the CEQAnet entries (2017112005/2 and /3) show only the DEIR receipt (10/3/2018) and Final EIR receipt (12/11/2019) with BCDC as a reviewing agency. The original BCDC permit document (issued July 2021 per the Port memo) was not found on bcdc.ca.gov; the 2018-2019 DRB and Commission pages now return 404. BCDC's tracker (read 2026-12-21, last updated 2026-12-16) lists three amendments to the project permit: 2019.006.01 (received Apr. 6, 2022, issued Jun. 21, 2022), 2019.006.02 (the interim park) and 2019.006.03 (received Oct. 9, 2026, issued Nov. 17, 2026). No source read shows the base permit's number or issue date; the number 2019.006 is inferred from the amendment numbers.",
     "No design review approval for The Point was found after the Dec 3, 2021 submittal; the 2021, 2022 and 2023 annual reports list it as 'Under Review' and the 2024 annual report (March 28, 2025) says 'Design review underway'. SF Planning's project page (read 2026-10-12) lists no Director's memo for The Point and no annual report later than the 2024 report. The earlier expected-completion milestone (2031, from SocketSite's Oct 2020 Phase 2 window) was replaced on 2026-09-29 because that 2020 forecast has not held and the Port's Nov 2025 memo puts open-space delivery behind vertical development expected over the next 10-15 years; no park-specific or Point-specific date exists.",
     "Seawall/shoreline construction: the 2023 annual report (letter of Nov 22, 2024) says that in May 2023 the first phase of shoreline improvements was wrapped up, including deep soil mixing, about 800 linear feet of seawall, steel pipe piles for the future dock, riprap slope protection and the storm drain outfall. It does not say which of that work lies along Waterfront Park, The Point or the Prequel Park band, or when the seawall began. The 2024 annual report says only that the horizontal work was 'substantially complete in May 2023', and Landa (Potrero View, Oct 2025) says 'building the seawall a few years ago'. BCDC's Non-Material Amendment 2019.006.01 (issued Jun. 21, 2022) also covers 'extend seawall' and a 'retrofit of intake structure at Bay Overlook at 23rd Street'.",
     "Area: 3.6 acres (D4D, DA, DEIR) vs ~3 acres and '1,000 linear feet' (SF Planning page only) vs 4.0 acres (IMP); this record's map shape traces only the visible strip. Not reconciled.",
@@ -76840,10 +77034,10 @@
     },
     {
      "id": "src-bcdc-tracker",
-     "title": "Permit application tracker (applications received since January 1, 2022; last updated September 24, 2026): rows for Non-Material Amendments 2019.006.01 and 2019.006.02, California Barrel Company, LLC and Port of San Francisco",
+     "title": "Permit application tracker (applications received since January 1, 2022; last updated December 16, 2026): rows for Non-Material Amendments 2019.006.01, 2019.006.02 and 2019.006.03, California Barrel Company, LLC and Port of San Francisco",
      "publisher": "San Francisco Bay Conservation and Development Commission",
      "url": "https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/",
-     "accessed": "2026-10-12"
+     "accessed": "2026-12-21"
     },
     {
      "id": "src-cmg",
@@ -77150,8 +77344,8 @@
     },
     {
      "id": null,
-     "title": "dogpatchpowerstation.com/open-space-2",
-     "url": "https://dogpatchpowerstation.com/open-space-2/"
+     "title": "dogpatchpowerstation.com/open-space",
+     "url": "https://dogpatchpowerstation.com/open-space/"
     }
    ],
    "notes": "Added 2026-10-11 as its own record. It was previously drawn as part of Waterfront Park and Prequel Park (Port sub-area). Status 'planned': no source read gives a construction date.",
@@ -125861,14 +126055,14 @@
       {
        "id": "src-cpc-memo-2026-02",
        "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
-       "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+       "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov)",
        "date": "2026-02-09",
-       "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
        "accessed": "2026-09-28",
        "overview": true
       }
      ],
-     "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org), 2026-02-09",
+     "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov), 2026-02-09",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -125975,14 +126169,14 @@
       {
        "id": "src-cpc-memo-2026-02",
        "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
-       "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+       "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov)",
        "date": "2026-02-09",
-       "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
        "accessed": "2026-09-28",
        "overview": true
       }
      ],
-     "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org), 2026-02-09",
+     "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov), 2026-02-09",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -126024,7 +126218,7 @@
        "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
        "publisher": "City and County of San Francisco Capital Planning Committee",
        "date": "2026-02-09",
-       "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
        "accessed": "2026-10-12"
       }
      ],
@@ -126059,9 +126253,9 @@
       {
        "id": "src-cpc-memo-2026-02",
        "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
-       "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+       "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov)",
        "date": "2026-02-09",
-       "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
        "accessed": "2026-09-28",
        "overview": true
       },
@@ -126070,11 +126264,11 @@
        "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
        "publisher": "City and County of San Francisco Capital Planning Committee",
        "date": "2026-02-09",
-       "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
        "accessed": "2026-10-12"
       }
      ],
-     "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org), 2026-02-09; City and County of San Francisco Capital Planning Committee, 2026-02-09",
+     "source": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov), 2026-02-09; City and County of San Francisco Capital Planning Committee, 2026-02-09",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -126153,7 +126347,7 @@
        "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
        "publisher": "City and County of San Francisco Capital Planning Committee",
        "date": "2026-02-09",
-       "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+       "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
        "accessed": "2026-10-12"
       }
      ],
@@ -126261,15 +126455,15 @@
      "title": "Capital Planning Committee presentation: Port Dry Dock 2 supplemental (Project Milestones slide, PDF page 5)",
      "publisher": "City and County of San Francisco Capital Planning Committee",
      "date": "2026-02-09",
-     "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
+     "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20PRT%20Supplemental%20Dry%20Dock%202%20Presentation.pdf",
      "accessed": "2026-10-12"
     },
     {
      "id": "src-cpc-memo-2026-02",
      "title": "Port memo to the Capital Planning Committee: Supplemental Appropriation Request for Dry Dock No. 2 (cost table and funding status)",
-     "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.org)",
+     "publisher": "Port of San Francisco (memo from the Acting Executive Director to the Capital Planning Committee, hosted on the City's onesanfrancisco.archive.sf.gov)",
      "date": "2026-02-09",
-     "url": "https://onesanfrancisco.org/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
+     "url": "https://onesanfrancisco.archive.sf.gov/sites/default/files/2026-02/Agenda%20Item%204%20-%20CPC%20Memo%20-%20Port%20-%20Dry%20Docks%20Supplemental_Signed.pdf",
      "accessed": "2026-09-28",
      "overview": true
     },

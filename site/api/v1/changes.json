@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 54,
+ "count": 58,
  "changes": [
   {
    "date": "2026-12-21",
@@ -1531,6 +1531,126 @@
    "record": null,
    "site": null,
    "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "BCDC's permit tracker now gives September 4, 2026 as the date it issued the amendment for Prequel Park's interim improvements; the record had said June 26, 2026, the date an earlier version of the tracker gave. The amendment document itself has not been found, so neither date could be checked against it.",
+   "source": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)",
+   "sources": [
+    {
+     "title": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "prequel_park_power_station_subarea",
+    "slug": "prequel-park",
+    "name": "Prequel Park",
+    "permalink": "https://craneandshore.org/parcels/prequel-park/",
+    "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "BCDC's permit tracker now gives September 4, 2026 as the date it issued the amendment for the interim park on the shoreline; the record had said June 26, 2026, the date an earlier version of the tracker gave. The tracker also lists a third amendment, issued November 17, 2026, which updates the permit's conditions for the development agreement approved in October 2026.",
+   "source": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)",
+   "sources": [
+    {
+     "title": "San Francisco Bay Conservation and Development Commission, permit application tracker, last updated December 16, 2026 (https://www.bcdc.ca.gov/programs/permits/permit-application-tracker/)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_waterfront_park",
+    "slug": "waterfront-park",
+    "name": "Waterfront Park",
+    "permalink": "https://craneandshore.org/parcels/waterfront-park/",
+    "api": "https://craneandshore.org/api/v1/records/waterfront-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The Port Commission adopted Resolution 20-07, on the Parcel A appraisal and the Parcel E2 lease option, on February 25, 2020. The record had shown only February 2020, because the copy of the resolution in the packet for the February 11 meeting, where staff first presented it, carries a certificate dated February 11; the copy adopted on February 25 is certified for that day, and the minutes of February 25 record the vote.",
+   "source": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "pier70_a",
+    "slug": "pier-70-parcel-a",
+    "name": "Pier 70 Parcel A",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The Port Commission adopted Resolution 20-07, which offered the Parcel E2 lease option at its appraised value, on February 25, 2020. The record had shown only February 2020, because the copy of the resolution presented at the February 11 meeting carries a certificate dated February 11; the copy adopted on February 25 is certified for that day, and the minutes record the vote.",
+   "source": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Item 13A staff report and Resolution 20-07, February 2020 (https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, February 25, 2020 (https://www.sfport.com/media/5772/download?inline)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "pier70_e2",
+    "slug": "pier-70-parcel-e2-block",
+    "name": "Pier 70 Parcel E2 (block)",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e2-block/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e2-block.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
    "permalink": "https://craneandshore.org/changes/#record",
    "batch": null
   },

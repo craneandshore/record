@@ -187,14 +187,15 @@
       "approximate": true
     },
     {
-      "date": "2020-02",
-      "text": "Port Commission Resolution 20-07: Parcel A appraised at $66,000,000 for a 99-year prepaid lease (Down Market Threshold $12,867,392); Brookfield agrees to shorten the Parcel A closing period from 410 to 180 days and to tie its Parcel A and E2 options together. Port documents give two adoption dates for the resolution, February 11, 2020 (the certificate printed at its end in the Item 12B packet) and February 25, 2020 (the Commission's minutes of that meeting), so only the month is shown; see open questions",
+      "date": "2020-02-25",
+      "text": "Port Commission Resolution 20-07: Parcel A appraised at $66,000,000 for a 99-year prepaid lease (Down Market Threshold $12,867,392); Brookfield agrees to shorten the Parcel A closing period from 410 to 180 days and to tie its Parcel A and E2 options together. The Commission adopted it on February 25, 2020, after a first presentation on February 11 (Item 13A certificate and minutes)",
       "sources": [
         "src-port-12b-2020",
-        "src-port-minutes-2020-02-25"
+        "src-port-minutes-2020-02-25",
+        "src-port-13a-2020"
       ],
       "expected": false,
-      "approximate": true
+      "approximate": false
     },
     {
       "date": "2020-06",
@@ -538,7 +539,7 @@
       "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
       "accessed": "2026-09-17",
       "date": "2020-02-07",
-      "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+      "note": "Memo dated Feb 7, 2020, for the Commission's February 11, 2020 meeting, where staff presented the appraisals. The copy of Resolution 20-07 in this packet carries a pre-printed certificate for February 11, 2020; the Commission adopted it on February 25, 2020 (Item 13A packet, certificate: 'adopted by the Port Commission at its meeting of February 25, 2020'; minutes of that meeting: 'Resolution No. 20-07 was adopted')."
     },
     {
       "id": "src-port-9b-2017",
@@ -636,6 +637,15 @@
       "url": "https://www.sfport.com/media/5772/download?inline",
       "accessed": "2026-12-21",
       "date": "2020-02-25"
+    },
+    {
+      "id": "src-port-13a-2020",
+      "title": "Port Commission staff report, Item 13A, and Resolution 20-07 as adopted (Parcels E2 and A), February 25, 2020 meeting",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2021-08/Item%2013A%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+      "accessed": "2026-12-21",
+      "date": "2020-02-21",
+      "note": "Memo dated Feb 21, 2020. The certificate at the end of the resolution reads 'I hereby certify that the foregoing resolution was adopted by the Port Commission at its meeting of February 25, 2020.'"
     }
   ],
   "details": [
@@ -649,8 +659,7 @@
     "No source read supports an earlier (2019) mass-timber office design by Hacker Architects with Quezada Architecture that this parcel's map notes used to mention; it was removed on 2026-09-29.",
     "No Port or press source gives a construction cost estimate for the office building. DataSF's record of the unissued permit application (201908300403) lists an estimated cost of $75,600,000 and a revised cost of $0; that is a permit-application figure, not a construction cost.",
     "The Real Deal (July 16, 2026, citing the SF Chronicle) reports Brookfield is 'looking to start construction on a 300,000-square-foot office building if San Francisco's office recovery gains traction'; the report does not name a parcel, so it is not recorded as a Parcel A milestone.",
-    "A 2023 DataSF permit record (M1232027, issued 2023-10-17) reads 'per port of sf request, create address 950 maryland st at apn 41111/009' and carries this parcel's block and lot (4111/009); whether 950 Maryland Street is in use as a second address is not known.",
-    "On what date the Port Commission adopted Resolution 20-07 (the Parcel A appraisal and the E2 lease option tied to it) is given two ways by Port documents: the certificate printed at the end of the resolution in the Item 12B packet says 'adopted by the Port Commission at its meeting of February 11, 2020' (its signature line is blank), while the minutes of the February 25, 2020 meeting (item 13A) say 'Four of the Commissioners were in favor. Commissioner Makras cast the dissenting vote. Resolution No. 20-07 was adopted.' and describe that item as the follow-up to 'the February 11th presentation we had two weeks ago'. Neither date is shown as settled; the timeline gives February 2020."
+    "A 2023 DataSF permit record (M1232027, issued 2023-10-17) reads 'per port of sf request, create address 950 maryland st at apn 41111/009' and carries this parcel's block and lot (4111/009); whether 950 Maryland Street is in use as a second address is not known."
   ],
   "last_verified": "2026-09-29"
 }
