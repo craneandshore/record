@@ -26,7 +26,7 @@ Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
 - [Mission Rock](https://craneandshore.org/sites/mission-rock/): Port-owned land · Giants and Tishman Speyer, developers; 21 tracked records, plus 1 nearby project outside the site
 - [Mission Bay](https://craneandshore.org/sites/mission-bay/): OCII redevelopment area; 106 tracked records, plus 3 nearby projects outside the site
 - [Pier 70](https://craneandshore.org/sites/pier-70/): 28-acre site · Port-owned · Brookfield Properties, developer; 29 tracked records, plus 3 nearby projects outside the site
-- [Potrero Power Station](https://craneandshore.org/sites/potrero/): Former power plant · Fifth Space (formerly Associate Capital), developer; 23 tracked records, plus 1 nearby project outside the site
+- [Potrero Power Station](https://craneandshore.org/sites/potrero/): Former power plant, also known as Dogpatch Power Station · Fifth Space (formerly Associate Capital), developer; 23 tracked records, plus 1 nearby project outside the site
 
 ## Records
 
@@ -193,30 +193,30 @@ Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
 - [Pier 70 Parcels F/G](https://craneandshore.org/parcels/pier-70-parcels-f-g/): Planned; mixed; Pier 70; approximate shape
 - [Pier 70 Waterfront Open Space](https://craneandshore.org/parcels/pier-70-waterfront-open-space/): Planned; park; Pier 70; approximate shape
 - [Piers 68 & 70 Dry Docks](https://craneandshore.org/parcels/piers-68-and-70-dry-docks/): Existing; maritime_industrial; Pier 70; approximate shape; nearby project, outside Pier 70
-- [1215 Michigan St](https://craneandshore.org/parcels/1215-michigan-st/): Existing; industrial; Potrero Station; approximate shape; nearby project, outside Potrero Station
-- [Block 2](https://craneandshore.org/parcels/block-2/): Under construction; commercial; Potrero Station; DataSF parcel
-- [Humboldt Street Plaza](https://craneandshore.org/parcels/humboldt-street-plaza/): Planned; park; Potrero Station; approximate shape
-- [Louisiana Paseo](https://craneandshore.org/parcels/louisiana-paseo/): Planned; park; Potrero Station; approximate shape
-- [PG&E Southern Switchyard](https://craneandshore.org/parcels/pg-and-e-southern-switchyard/): Existing; commercial; Potrero Station; approximate shape
-- [Potrero Power Station Block 1](https://craneandshore.org/parcels/potrero-power-station-block-1/): Planned; mixed; Potrero Station; approximate shape
-- [Potrero Power Station Block 11](https://craneandshore.org/parcels/potrero-power-station-block-11/): Planned; commercial; Potrero Station; approximate shape
-- [Potrero Power Station Block 12](https://craneandshore.org/parcels/potrero-power-station-block-12/): Planned; commercial; Potrero Station; approximate shape
-- [Potrero Power Station Block 13](https://craneandshore.org/parcels/potrero-power-station-block-13/): Planned; mixed; Potrero Station; approximate shape
-- [Potrero Power Station Block 14](https://craneandshore.org/parcels/potrero-power-station-block-14/): Planned; mixed; Potrero Station; approximate shape
-- [Potrero Power Station Block 15 / Station A](https://craneandshore.org/parcels/potrero-power-station-block-15-station-a/): Existing; commercial; Potrero Station; approximate shape
-- [Potrero Power Station Block 3](https://craneandshore.org/parcels/potrero-power-station-block-3/): Planned; commercial; Potrero Station; approximate shape
-- [Potrero Power Station Block 4](https://craneandshore.org/parcels/potrero-power-station-block-4/): Planned; residential; Potrero Station; approximate shape
-- [Potrero Power Station Block 5](https://craneandshore.org/parcels/potrero-power-station-block-5/): Planned; mixed; Potrero Station; approximate shape
-- [Potrero Power Station Block 7A](https://craneandshore.org/parcels/potrero-power-station-block-7a/): Planned; mixed; Potrero Station; approximate shape
-- [Potrero Power Station Block 8](https://craneandshore.org/parcels/potrero-power-station-block-8/): Planned; residential; Potrero Station; approximate shape
-- [Potrero Power Station Block 9](https://craneandshore.org/parcels/potrero-power-station-block-9/): Planned; mixed; Potrero Station; approximate shape
-- [Power Station Park](https://craneandshore.org/parcels/power-station-park/): Planned; park; Potrero Station; approximate shape
-- [Prequel Park](https://craneandshore.org/parcels/prequel-park/): Planned; park; Potrero Station; approximate shape
-- [Sophie Maxwell Building](https://craneandshore.org/parcels/sophie-maxwell-building/): Complete; residential; Potrero Station; DataSF parcel
-- [Stack Plaza](https://craneandshore.org/parcels/stack-plaza/): Planned; park; Potrero Station; approximate shape
-- [The Point](https://craneandshore.org/parcels/the-point/): Planned; park; Potrero Station; approximate shape
-- [The Stack (Unit 3 smokestack)](https://craneandshore.org/parcels/the-stack-unit-3-smokestack/): Existing; entertainment; Potrero Station; approximate shape
-- [Waterfront Park](https://craneandshore.org/parcels/waterfront-park/): Planned; park; Potrero Station; approximate shape
+- [1215 Michigan St](https://craneandshore.org/parcels/1215-michigan-st/): Existing; industrial; Potrero Power Station; approximate shape; nearby project, outside Potrero Power Station
+- [Block 2](https://craneandshore.org/parcels/block-2/): Under construction; commercial; Potrero Power Station; DataSF parcel
+- [Humboldt Street Plaza](https://craneandshore.org/parcels/humboldt-street-plaza/): Planned; park; Potrero Power Station; approximate shape
+- [Louisiana Paseo](https://craneandshore.org/parcels/louisiana-paseo/): Planned; park; Potrero Power Station; approximate shape
+- [PG&E Southern Switchyard](https://craneandshore.org/parcels/pg-and-e-southern-switchyard/): Existing; commercial; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 1](https://craneandshore.org/parcels/potrero-power-station-block-1/): Planned; mixed; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 11](https://craneandshore.org/parcels/potrero-power-station-block-11/): Planned; commercial; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 12](https://craneandshore.org/parcels/potrero-power-station-block-12/): Planned; commercial; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 13](https://craneandshore.org/parcels/potrero-power-station-block-13/): Planned; mixed; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 14](https://craneandshore.org/parcels/potrero-power-station-block-14/): Planned; mixed; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 15 / Station A](https://craneandshore.org/parcels/potrero-power-station-block-15-station-a/): Existing; commercial; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 3](https://craneandshore.org/parcels/potrero-power-station-block-3/): Planned; commercial; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 4](https://craneandshore.org/parcels/potrero-power-station-block-4/): Planned; residential; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 5](https://craneandshore.org/parcels/potrero-power-station-block-5/): Planned; mixed; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 7A](https://craneandshore.org/parcels/potrero-power-station-block-7a/): Planned; mixed; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 8](https://craneandshore.org/parcels/potrero-power-station-block-8/): Planned; residential; Potrero Power Station; approximate shape
+- [Potrero Power Station Block 9](https://craneandshore.org/parcels/potrero-power-station-block-9/): Planned; mixed; Potrero Power Station; approximate shape
+- [Power Station Park](https://craneandshore.org/parcels/power-station-park/): Planned; park; Potrero Power Station; approximate shape
+- [Prequel Park](https://craneandshore.org/parcels/prequel-park/): Planned; park; Potrero Power Station; approximate shape
+- [Sophie Maxwell Building](https://craneandshore.org/parcels/sophie-maxwell-building/): Complete; residential; Potrero Power Station; DataSF parcel
+- [Stack Plaza](https://craneandshore.org/parcels/stack-plaza/): Planned; park; Potrero Power Station; approximate shape
+- [The Point](https://craneandshore.org/parcels/the-point/): Planned; park; Potrero Power Station; approximate shape
+- [The Stack (Unit 3 smokestack)](https://craneandshore.org/parcels/the-stack-unit-3-smokestack/): Existing; entertainment; Potrero Power Station; approximate shape
+- [Waterfront Park](https://craneandshore.org/parcels/waterfront-park/): Planned; park; Potrero Power Station; approximate shape
 
 ## Glossary (105 terms)
 
