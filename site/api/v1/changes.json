@@ -5,8 +5,638 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 2,
+ "count": 23,
  "changes": [
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_a",
+    "slug": "pier-70-parcel-a",
+    "name": "Pier 70 Parcel A",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_b",
+    "slug": "pier-70-parcel-b",
+    "name": "Pier 70 Parcel B",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-b/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-b.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_c1",
+    "slug": "pier-70-parcel-c1",
+    "name": "Pier 70 Parcel C1",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-c1/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-c1.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_c2",
+    "slug": "pier-70-parcel-c2",
+    "name": "Pier 70 Parcel C2",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-c2/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-c2.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_d",
+    "slug": "pier-70-parcel-d",
+    "name": "Pier 70 Parcel D",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-d/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-d.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_e1",
+    "slug": "pier-70-parcel-e1",
+    "name": "Pier 70 Parcel E1",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e1/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e1.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions. This parcel's end date for the delay moved from December 26, 2026 to June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_e2",
+    "slug": "pier-70-parcel-e2-block",
+    "name": "Pier 70 Parcel E2 (block)",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e2-block/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e2-block.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_e3",
+    "slug": "pier-70-parcel-e3",
+    "name": "Pier 70 Parcel E3",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e3/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e3.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_e4",
+    "slug": "pier-70-parcel-e4",
+    "name": "Pier 70 Parcel E4",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e4/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e4.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_fg",
+    "slug": "pier-70-parcels-f-g",
+    "name": "Pier 70 Parcels F/G",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcels-f-g/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcels-f-g.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_h1",
+    "slug": "pier-70-parcel-h1",
+    "name": "Pier 70 Parcel H1",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-h1/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-h1.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_h2",
+    "slug": "pier-70-parcel-h2",
+    "name": "Pier 70 Parcel H2",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-h2/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-h2.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "The Phase 1 parks' deadlines are paused while the down market delay lasts. On November 10, 2026 the Port Commission extended that delay from December 26, 2026 to the earlier of the date the development agreement's amendments take effect or June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_building12_plaza",
+    "slug": "building-12-plaza-and-market-square",
+    "name": "Building 12 Plaza and Market Square",
+    "permalink": "https://craneandshore.org/parcels/building-12-plaza-and-market-square/",
+    "api": "https://craneandshore.org/api/v1/records/building-12-plaza-and-market-square.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "The Phase 1 parks' deadlines are paused while the down market delay lasts. On November 10, 2026 the Port Commission extended that delay from December 26, 2026 to the earlier of the date the development agreement's amendments take effect or June 26, 2027.",
+   "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_waterfront_open_space",
+    "slug": "pier-70-waterfront-open-space",
+    "name": "Pier 70 Waterfront Open Space",
+    "permalink": "https://craneandshore.org/parcels/pier-70-waterfront-open-space/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-waterfront-open-space.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "status",
+   "kind_label": "Status",
+   "text": "Block 16A now shows as under construction. SF YIMBY reported on December 18, 2026 that \"Work has officially started\" on UCSF's Bakar Ear and Hearing Institute there, with Truebeck as general contractor. The article gives no start date, so the date shown is the article's. It expects work to finish in late 2029 and full occupancy by 2030; its line that construction will last \"around three months\" does not fit that finish date.",
+   "source": "San Francisco YIMBY, Dec 18, 2026 (https://sfyimby.com/2026/12/construction-starts-on-ucsf-medical-facility-mission-bay-san-francisco.html)",
+   "sources": [
+    {
+     "title": "San Francisco YIMBY, Dec 18, 2026 (https://sfyimby.com/2026/12/construction-starts-on-ucsf-medical-facility-mission-bay-san-francisco.html)"
+    }
+   ],
+   "category": "construction",
+   "category_label": "Construction",
+   "record": {
+    "id": "mission_bay_block_16a",
+    "slug": "mission-bay-south-block-16a",
+    "name": "Mission Bay South Block 16A",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16a/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16a.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "The SF Chronicle reported on November 10, 2026 that Wrecking Ball Coffee Roasters has leased 4,200 square feet in Building 12 for its roasting hub, coffee lab and café, which its co-owner expects to open in summer 2027, and that Building 12 is now 90% leased.",
+   "source": "San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)"
+    }
+   ],
+   "category": "retail",
+   "category_label": "Retail",
+   "record": {
+    "id": "4114010",
+    "slug": "historic-building-12",
+    "name": "Historic Building 12",
+    "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+    "api": "https://craneandshore.org/api/v1/records/historic-building-12.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "The SF Chronicle reported on November 10, 2026 that Elevation XR's Skypark, a geodesic dome park planned here, \"plans to open next spring\", that is in 2027. No opening date from Elevation XR or the Port has been found.",
+   "source": "San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)"
+    }
+   ],
+   "category": "coming_up",
+   "category_label": "Coming up",
+   "record": {
+    "id": "pier70_e3",
+    "slug": "pier-70-parcel-e3",
+    "name": "Pier 70 Parcel E3",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e3/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e3.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "An SF Chronicle article of November 6, 2026 calls the building \"the $550 million UCSF Life Sciences Building\" and says it is \"slated for completion in January of 2030\". Sources still give different timing (opening in phases from 2028, completion by 2029, completion by 2030), and the article does not say what the $550 million covers.",
+   "source": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)"
+    }
+   ],
+   "category": "coming_up",
+   "category_label": "Coming up",
+   "record": {
+    "id": "4175027",
+    "slug": "block-2",
+    "name": "Block 2",
+    "permalink": "https://craneandshore.org/parcels/block-2/",
+    "api": "https://craneandshore.org/api/v1/records/block-2.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "On November 17, 2026 the Board of Supervisors voted unanimously to extend San Francisco's 45-day freeze on new data centers into a nearly yearlong pause, keeping new approvals on hold. The SF Chronicle's report mentions a data center explored in the Dogpatch near the waterfront, linking to its earlier article on this site, and says the Planning Department's report found no pending applications.",
+   "source": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "potrero_1215_michigan_data_center",
+    "slug": "1215-michigan-st",
+    "name": "1215 Michigan St",
+    "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+    "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "adjacent",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "OCII issued a request for proposals on November 19, 2026 for a developer to build, own and run affordable rental housing on Block 12 West, targeting about 220 to 265 homes with no local public funding. Proposals are due January 14, 2027, and the RFP's schedule has the OCII Commission considering a recommended developer in April 2027, dates it says are subject to change.",
+   "source": "Office of Community Investment and Infrastructure, Mission Bay South Block 12 West Request for Proposals, issued Nov 19, 2026 (https://sfocii.org/files/2026-11/MBS%2012W%20RFP_FINAL_111926.pdf)",
+   "sources": [
+    {
+     "title": "Office of Community Investment and Infrastructure, Mission Bay South Block 12 West Request for Proposals, issued Nov 19, 2026 (https://sfocii.org/files/2026-11/MBS%2012W%20RFP_FINAL_111926.pdf)"
+    }
+   ],
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "8710006",
+    "slug": "mission-bay-south-block-12-west",
+    "name": "Mission Bay South Block 12 West",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-12-west/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-12-west.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "A November 2026 invitation to bid for Phase I says the project has been awarded to the Swinerton|Rubecon Joint Venture and that the trades are bid on a schedule with an April 2027 notice to proceed, an expected date. Phase I is one 16-story tower of 165 homes, all affordable.",
+   "source": "Swinerton|Rubecon Joint Venture, Invitation to Bid, MB4E Phase I Bid Package IV, Nov 17, 2026, posted by OCII (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)",
+   "sources": [
+    {
+     "title": "Swinerton|Rubecon Joint Venture, Invitation to Bid, MB4E Phase I Bid Package IV, Nov 17, 2026, posted by OCII (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)"
+    }
+   ],
+   "category": "construction",
+   "category_label": "Construction",
+   "record": {
+    "id": "8711029B",
+    "slug": "mission-bay-south-block-4-east",
+    "name": "Mission Bay South Block 4 East",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
   {
    "date": "2026-12-19",
    "kind": "correction",

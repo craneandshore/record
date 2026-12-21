@@ -610,7 +610,7 @@
     "date_label": "~2028",
     "status": null,
     "status_label": null,
-    "text": "Facility expected to open in phases beginning 2028 (per Chronicle); Bisnow (May 2025) separately reported construction completion by 2029, and SF YIMBY (Feb 2026) reported overall completion expected 2030",
+    "text": "Facility expected to open in phases beginning 2028 (per Chronicle); Bisnow (May 2025) separately reported construction completion by 2029, and SF YIMBY (Feb 2026) reported overall completion expected 2030; a later SF Chronicle article (Nov 6, 2026) calls it \"the $550 million UCSF Life Sciences Building under construction nearby and slated for completion in January of 2030\" (the article does not say what the $550 million covers)",
     "expected": true,
     "approximate": true,
     "sources": [
@@ -637,9 +637,17 @@
       "date": "2026-02-09",
       "url": "https://sfyimby.com/2026/02/excavation-work-underway-for-potrero-power-station-block-2-san-francisco.html",
       "accessed": "2026-09-17"
+     },
+     {
+      "id": "src-chron-mockup-2026-11",
+      "title": "A mysterious tiny building on S.F.'s waterfront sparked a frenzy. So its developer held a party",
+      "publisher": "San Francisco Chronicle (J.K. Dineen)",
+      "url": "https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php",
+      "accessed": "2026-12-21",
+      "date": "2026-11-06"
      }
     ],
-    "source": "San Francisco Chronicle (Laura Waxmann), 2026-07-29; Bisnow San Francisco, 2025-05-13; San Francisco YIMBY, 2026-02-09",
+    "source": "San Francisco Chronicle (Laura Waxmann), 2026-07-29; Bisnow San Francisco, 2025-05-13; San Francisco YIMBY, 2026-02-09; San Francisco Chronicle (J.K. Dineen), 2026-11-06",
     "origin": "record",
     "category": "coming_up",
     "category_label": "Coming up",
@@ -659,7 +667,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "An SF Chronicle article of November 6, 2026 calls the building \"the $550 million UCSF Life Sciences Building\" and says it is \"slated for completion in January of 2030\". Sources still give different timing (opening in phases from 2028, completion by 2029, completion by 2030), and the article does not say what the $550 million covers.",
+    "source": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)"
+     }
+    ],
+    "category": "coming_up",
+    "category_label": "Coming up",
+    "record": {
+     "id": "4175027",
+     "slug": "block-2",
+     "name": "Block 2",
+     "permalink": "https://craneandshore.org/parcels/block-2/",
+     "api": "https://craneandshore.org/api/v1/records/block-2.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -688,7 +727,7 @@
   "open_questions": [
    "The UC Regents' Finance and Capital Strategies Committee had the project before it as Action Item F5 for its September 18, 2024 meeting (asked to adopt the CEQA findings, approve Amendment No. 12 to the 2014 Long Range Development Plan and approve the design); no minutes or action record was read, so the outcome of that item is not confirmed.",
    "Reported square footage varies across four dated sources (Aug 2025 SF YIMBY, Feb 2026 SF YIMBY, the Feb 2026 Planning Director memo, and Bisnow) by up to about 22,000 sq ft (about 278,000 sq ft is Crane & Shore's own sum of the Planning Director memo's three figures, 685 + 89,476 + 187,819 = 277,980 sq ft; SF YIMBY's August 2025 figures sum to 278,915; 285,500 in February 2026; about 300,000 in Bisnow), and the figures do not all measure the same thing; no single figure is treated as final here.",
-   "Overall completion date is reported inconsistently: Chronicle (Jul 2026) says opening in phases from 2028; Bisnow (May 2025) said completion by 2029; SF YIMBY (Feb 2026) says overall completion expected 2030. Not reconciled.",
+   "Overall completion date is reported inconsistently: Chronicle (Jul 2026) says opening in phases from 2028; Bisnow (May 2025) said completion by 2029; SF YIMBY (Feb 2026) says overall completion expected 2030; Chronicle (Nov 2026) says \"slated for completion in January of 2030\". Not reconciled.",
    "The Real Deal's May 9, 2025 article on the $575M bond issuance is paywalled and could not be checked; Bisnow's coverage of the same financing was used instead.",
    "No source found giving a signed lease date between UCSF and the developer. The UC Regents' September 18, 2024 item F5 says \"All lease terms are expected to be 30 years in duration\", an expected term for the proposed structure, not a signed lease.",
    "As of 2026-09-29, the Regents' September 2024 CEQA-findings attachment says the project 'is now being considered for final approval'; no Regents minutes or action record recording adoption (or its date) was found, so the timeline says the findings were put before the Regents.",
@@ -843,6 +882,14 @@
     "date": "2025-04-23",
     "url": "https://ibank.ca.gov/wp-content/uploads/2025/04/4a-Campus-Facilities-Staff-Report.pdf",
     "accessed": "2026-10-12"
+   },
+   {
+    "id": "src-chron-mockup-2026-11",
+    "title": "A mysterious tiny building on S.F.'s waterfront sparked a frenzy. So its developer held a party",
+    "publisher": "San Francisco Chronicle (J.K. Dineen)",
+    "url": "https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php",
+    "accessed": "2026-12-21",
+    "date": "2026-11-06"
    },
    {
     "id": null,

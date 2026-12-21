@@ -127,6 +127,16 @@
       "approximate": true
     },
     {
+      "date": "2026-11-10",
+      "text": "Port Commission approves, on its consent calendar and unanimously, a further extension of the Phase 1 down market delay (Resolution No. 26-55): from December 26, 2026 \"through the earlier of the effective date of the DDA amendments or June 26, 2027\", and authority for the Executive Director to approve two more extensions of up to six months each (to December 26, 2027 and June 26, 2028 at the latest). The staff report says the time is needed while the DDA amendments \"and the environmental review thereof are finalized for consideration\"",
+      "sources": [
+        "src-port-10b-2026-11",
+        "src-port-minutes-2026-11-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
       "date": "2026-08-11",
       "text": "Port Commission hears an informational report (staff report dated Aug 7; no action taken) on proposed DDA amendments: parcel-specific outside dates, a Project-wide affordable rate of no less than 20% (327 stand-alone affordable units kept), 65-to-90 ft height increases on certain residential parcels, developer return cut from 18% to 14%, and a new phasing plan",
       "sources": [
@@ -209,6 +219,15 @@
       ],
       "expected": false,
       "approximate": false
+    },
+    {
+      "date": "2027",
+      "text": "Expected: the SF Chronicle (Nov 10, 2026) reports that \"Elevation XR's Skypark, a 360-degree geodesic dome park, plans to open next spring\", that is spring 2027; no opening date from Elevation XR or the Port has been found",
+      "sources": [
+        "src-chron-wreckingball-2026-11"
+      ],
+      "expected": true,
+      "approximate": true
     }
   ],
   "costs": [],
@@ -529,6 +548,30 @@
       "url": "https://therealdeal.com/san-francisco/2022/04/27/brookfield-pauses-3-5b-mixed-use-project-on-pier-70/",
       "accessed": "2026-10-12",
       "date": "2022-04-27"
+    },
+    {
+      "id": "src-port-10b-2026-11",
+      "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "src-port-minutes-2026-11-10",
+      "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/11686/download?inline",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
+    },
+    {
+      "id": "src-chron-wreckingball-2026-11",
+      "title": "Wrecking Ball is bringing its coffee roasting to this buzzy San Francisco pier",
+      "publisher": "San Francisco Chronicle",
+      "url": "https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
     }
   ],
   "details": [

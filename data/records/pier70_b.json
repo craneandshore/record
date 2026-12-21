@@ -117,6 +117,16 @@
       "approximate": true
     },
     {
+      "date": "2026-11-10",
+      "text": "Port Commission approves, on its consent calendar and unanimously, a further extension of the Phase 1 down market delay (Resolution No. 26-55): from December 26, 2026 \"through the earlier of the effective date of the DDA amendments or June 26, 2027\", and authority for the Executive Director to approve two more extensions of up to six months each (to December 26, 2027 and June 26, 2028 at the latest). The staff report says the time is needed while the DDA amendments \"and the environmental review thereof are finalized for consideration\"",
+      "sources": [
+        "src-port-10b-2026-11",
+        "src-port-minutes-2026-11-10"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
       "date": "2026-08-07",
       "text": "Port staff report (memo dated Aug 7, 2026) for the Aug 11, 2026 Port Commission meeting (informational item 11A) describes proposed DDA amendments: parcel-specific outside dates, a Project-wide affordable rate of no less than 20% (327 stand-alone affordable units kept), 65-to-90 ft height increases on certain residential parcels, developer return cut from 18% to 14%, and a new phasing plan",
       "sources": [
@@ -149,15 +159,17 @@
       "approximate": true
     },
     {
-      "date": "2026-12-26",
-      "text": "The Phase 1 down market delay, which tolls the developer's time-sensitive DDA obligations including close of escrow on option parcels, is extended to December 26, 2026: it reached its 60-month maximum in June 2026 and the parties agreed to extend it six months to allow time to complete the DDA amendments (Item 11A, memo of Aug 7, 2026, p.4: \"the parties mutually agreed to extend the down market delay for an additional six months to December 26, 2026\"). This is the end date of an extension the parties agreed under the DDA; the report does not call it a deadline, and it is not a forecast.",
+      "date": "2027-06-26",
+      "text": "The Phase 1 down market delay, which tolls the developer's time-sensitive DDA obligations including close of escrow on option parcels, now runs to June 26, 2027 at the latest: the parties first extended it to December 26, 2026 (Item 11A, memo of Aug 7, 2026, p.4), and on November 10, 2026 the Port Commission extended it \"from December 26, 2026 through the earlier of the effective date of the DDA amendments or June 26, 2027\" (Item 10B, memo of Nov 6, 2026, p.1; Resolution No. 26-55). The Executive Director may approve two more extensions of up to six months each. This is the end date of an extension, not a forecast; it ends earlier if the DDA amendments take effect first.",
       "sources": [
-        "src-port-11a-2026"
+        "src-port-11a-2026",
+        "src-port-10b-2026-11",
+        "src-port-minutes-2026-11-10"
       ],
       "expected": true,
       "approximate": false,
       "basis": "agreement",
-      "basis_note": "Date set by agreement, not a forecast and not a deadline the report names. Port Item 11A (Aug 7, 2026), p.4: \"the parties mutually agreed to extend the down market delay for an additional six months to December 26, 2026.\""
+      "basis_note": "Date set by agreement, not a forecast and not a deadline the report names. Port Item 10B (Nov 6, 2026), p.1, approved as Resolution No. 26-55 on Nov 10, 2026: \"a six-month extension of the Phase 1 Down Market Delay, from December 26, 2026 through the earlier of the effective date of the DDA amendments or June 26, 2027\". The earlier end date (December 26, 2026) came from Port Item 11A (Aug 7, 2026), p.4."
     },
     {
       "date": "2042",
@@ -390,6 +402,22 @@
       "url": "https://therealdeal.com/san-francisco/2023/04/17/brookfield-leases-first-seven-tenants-at-pier-70/",
       "accessed": "2026-09-17",
       "date": "2023-04-17"
+    },
+    {
+      "id": "src-port-10b-2026-11",
+      "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "src-port-minutes-2026-11-10",
+      "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/11686/download?inline",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
     }
   ],
   "details": [

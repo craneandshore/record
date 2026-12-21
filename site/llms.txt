@@ -114,7 +114,7 @@ Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
 - [Mission Bay South Block 12 West](https://craneandshore.org/parcels/mission-bay-south-block-12-west/): Planned; residential; Mission Bay; DataSF parcel
 - [Mission Bay South Block 15A](https://craneandshore.org/parcels/mission-bay-south-block-15a/): Planned; residential; Mission Bay; approximate shape
 - [Mission Bay South Block 15B](https://craneandshore.org/parcels/mission-bay-south-block-15b/): Planned; residential; Mission Bay; approximate shape
-- [Mission Bay South Block 16A](https://craneandshore.org/parcels/mission-bay-south-block-16a/): Planned; institutional; Mission Bay; approximate shape
+- [Mission Bay South Block 16A](https://craneandshore.org/parcels/mission-bay-south-block-16a/): Under construction; institutional; Mission Bay; approximate shape
 - [Mission Bay South Block 16B](https://craneandshore.org/parcels/mission-bay-south-block-16b/): Planned; institutional; Mission Bay; approximate shape
 - [Mission Bay South Block 18A](https://craneandshore.org/parcels/mission-bay-south-block-18a/): Planned; institutional; Mission Bay; approximate shape
 - [Mission Bay South Block 18B](https://craneandshore.org/parcels/mission-bay-south-block-18b/): Planned; parking; Mission Bay; approximate shape
@@ -218,7 +218,7 @@ Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
 - [The Stack (Unit 3 smokestack)](https://craneandshore.org/parcels/the-stack-unit-3-smokestack/): Existing; entertainment; Potrero Station; approximate shape
 - [Waterfront Park](https://craneandshore.org/parcels/waterfront-park/): Planned; park; Potrero Station; approximate shape
 
-## Glossary (103 terms)
+## Glossary (104 terms)
 
 Every acronym and term of art the site uses, expanded on first use and listed in full at [/glossary/](https://craneandshore.org/glossary/); also published as [data/glossary.csv](https://github.com/craneandshore/record/blob/main/data/glossary.csv) in the public data repository.
 
@@ -286,6 +286,7 @@ Every acronym and term of art the site uses, expanded on first use and listed in
 - **NOE** (Notice of Exemption): A filing an agency makes when it determines a project is exempt from full environmental review under CEQA.
 - **NRHP** (National Register of Historic Places): The federal government's official list of buildings, sites and districts worth preserving for their history.
 - **NRIS** (National Register Information System): The National Park Service's internal workflow system for tracking National Register of Historic Places documentation; its reports carry a reference number for each property.
+- **NTP** (Notice to Proceed): The written go-ahead that lets a contractor start construction work; its date usually marks the start of construction.
 - **OCII** (Office of Community Investment and Infrastructure): San Francisco's successor to the Redevelopment Agency, which still oversees Mission Bay and other large approved project areas.
 - **OEWD** (Office of Economic and Workforce Development): San Francisco's department for business support, job training and local economic development.
 - **OPA** (Owner Participation Agreement): A redevelopment-era agreement between the former redevelopment agency and a master developer that authorized a development and set what the developer must build, as at Mission Bay in 1998.

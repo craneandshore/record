@@ -8,12 +8,13 @@
   "search_aliases": [
     "Mission Bay South Block 16A (UCSF planned)"
   ],
-  "summary": "Block 16A is at UCSF's Mission Bay North Campus. UCSF's June 2025 presentation listed Blocks 16A and B as undeveloped research parcels with no building plans at Mission Bay; on May 6, 2026 the University of California approved a 153,600-gross-square-foot, five-level 'Mission Bay Block 16A Building' for ear and hearing care and research on Block 16A and part of 16B. UCSF's release (the Bakar Ear & Hearing Institute, Fifth Street at Nelson Rising Lane) says construction will start in late 2026, complete in 2029 and open in 2030 (expected dates), and Truebeck Construction announced on June 29, 2026 that it was selected as general contractor.",
+  "summary": "Block 16A is at UCSF's Mission Bay North Campus. UCSF's June 2025 presentation listed Blocks 16A and B as undeveloped research parcels with no building plans at Mission Bay; on May 6, 2026 the University of California approved a 153,600-gross-square-foot, five-level 'Mission Bay Block 16A Building' for ear and hearing care and research on Block 16A and part of 16B. UCSF's release (the Bakar Ear & Hearing Institute, Fifth Street at Nelson Rising Lane) says construction will start in late 2026, complete in 2029 and open in 2030 (expected dates), and Truebeck Construction announced on June 29, 2026 that it was selected as general contractor. SF YIMBY reported on December 18, 2026 that work had officially started on the building.",
   "summary_sources": [
     "src-ucsf-cac-2025",
     "src-nod-16a-2026",
     "src-bakar-release-2026",
-    "src-truebeck-2026"
+    "src-truebeck-2026",
+    "src-sfyimby-16a-2026-12"
   ],
   "milestones": [
     {
@@ -50,12 +51,23 @@
     {
       "date": "2026",
       "stage": "start_announced",
-      "text": "Construction expected to begin in 'late 2026' (UCSF release); The Registry says 'late-2026 groundbreaking'. No groundbreaking is recorded in any source read",
+      "text": "Construction expected to begin in 'late 2026' (UCSF release); The Registry says 'late-2026 groundbreaking'. SF YIMBY reported on December 18, 2026 that work had started (next entry)",
       "sources": [
         "src-bakar-release-2026",
         "src-registry-bakar-2026"
       ],
       "expected": true,
+      "approximate": true
+    },
+    {
+      "date": "2026-12-18",
+      "date_kind": "published",
+      "status": "under_construction",
+      "text": "SF YIMBY reports that \"Work has officially started\" on the UCSF Bakar Ear and Hearing Institute at Mission Bay Block 16A, with Truebeck as general contractor; the article gives no start date (the date shown is the article's). It describes a five-story, about 153,600 sq ft building and says work is \"expected to finish in late 2029 and full occupancy by 2030\"",
+      "sources": [
+        "src-sfyimby-16a-2026-12"
+      ],
+      "expected": false,
       "approximate": true
     },
     {
@@ -179,13 +191,21 @@
       "publisher": "UCSF News",
       "date": "2026-05",
       "url": "https://www.ucsf.edu/news/2026/05/431886"
+    },
+    {
+      "id": "src-sfyimby-16a-2026-12",
+      "title": "Construction Starts On UCSF Medical Facility, Mission Bay, San Francisco",
+      "publisher": "San Francisco YIMBY (Andrew Nelson)",
+      "url": "https://sfyimby.com/2026/12/construction-starts-on-ucsf-medical-facility-mission-bay-san-francisco.html",
+      "accessed": "2026-12-21",
+      "date": "2026-12-18"
     }
   ],
   "open_questions": [
     "UCSF's own news page for the Regents approval (ucsf.edu) could not be read when this was checked (access blocked); the release is cited through Mirage News' republication, which labels itself a public release from the originating organization.",
     "No document read says in so many words that the 'Mission Bay Block 16A Building' in the Notice of Determination is the Bakar Ear & Hearing Institute; the match rests on ear-and-hearing use, five levels and donor funding, and on timing: the Notice of Determination gives the approval date as May 6, 2026, while the release (as republished) gives no approval date and appeared on May 7, 2026 (Australian time).",
     "Addendum #6 to the 2014 Long Range Development Plan EIR (named in the Notice of Determination, which gives no date for it) and the Regents item are on UCSF Real Estate's reports page, which could not be read when this was checked; no cost was read.",
-    "Construction start is a forecast ('late 2026'); no groundbreaking or building permit was found as of 2026-10-10. The 2029 completion and 2030 occupancy are UCSF's own forecasts.",
+    "Construction start: the only source found is SF YIMBY (December 18, 2026: \"Work has officially started\"), which gives no start date; no UCSF announcement or groundbreaking date has been found. The 2029 completion and 2030 occupancy are forecasts (UCSF's, repeated by SF YIMBY). SF YIMBY's same article also says \"Construction is expected to last around three months\", which does not fit its own late-2029 finish.",
     "The map's 16A/16B split is a bisection, while the project takes all of 16A plus 'a portion of Block 16B' (Notice of Determination); the footprint's exact extent on 16B is not stated.",
     "Whether any other use is planned for the rest of Block 16A: none stated. The OCII land use map shows 16A as a UCSF parcel (colour fill is graphic, not read as text).",
     "UCSF News (May 2026, ucsf.edu/news/2026/05/431886) is listed as a source for the approval but could not be read (access refused). An SF Chronicle article on the approval has also been cited, but its title and address were not recorded, so it is not listed as a source."

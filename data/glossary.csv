@@ -39,6 +39,7 @@ MOU,Memorandum of Understanding,"A written agreement laying out what two or more
 NAIP,National Agriculture Imagery Program,"A USDA program that photographs the continental United States from the air during growing seasons, on a multi-year cycle -- a common public-domain source for aerial images on this site.",https://en.wikipedia.org/wiki/National_Agriculture_Imagery_Program,
 NRHP,National Register of Historic Places,"The federal government's official list of buildings, sites and districts worth preserving for their history.",https://www.nps.gov/subjects/nationalregister/database-research.htm,
 NRIS,National Register Information System,The National Park Service's internal workflow system for tracking National Register of Historic Places documentation; its reports carry a reference number for each property.,https://www.nps.gov/subjects/nationalregister/upload/NR-NHL-NRIS-terms_20210805.pdf,
+NTP,Notice to Proceed,"The written go-ahead that lets a contractor start construction work; its date usually marks the start of construction.",,
 OCII,Office of Community Investment and Infrastructure,"San Francisco's successor to the Redevelopment Agency, which still oversees Mission Bay and other large approved project areas.",https://sfocii.org/what-we-do,
 OEWD,Office of Economic and Workforce Development,"San Francisco's department for business support, job training and local economic development.",https://oewd.org/,
 OSM,OpenStreetMap,"A free, editable map of the world built by volunteers; the background tiles of this site's interactive map come from it.",https://www.openstreetmap.org/about,
@@ -78,6 +79,7 @@ ARUP,,,,yes
 ATG,,,,yes
 BAE,,,,yes
 BAY,,,,yes
+BGRE,,,,yes
 BKF,,,,yes
 BLOND,,,,yes
 BLVD,,,,yes

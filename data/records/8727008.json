@@ -159,10 +159,22 @@
       "date": "2026-03-16",
       "url": "https://therealdeal.com/san-francisco/2026/03/16/openai-inks-another-mission-bay-lease/",
       "accessed": "2026-10-13"
+    },
+    {
+      "id": "src-watch-dbi-building-permits",
+      "title": "Permit 202610169556 (issued) -- 1800 Owens St",
+      "publisher": "DBI (Building Permits)",
+      "url": "https://dbiweb02.sfgov.org/dbipts/?page=Permit&PermitNumber=202610169556",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
-    {"text": "Addresses of The Exchange on 16th: the Department of Building Inspection assigned 701, 703, 705, 707 16th St and 1802 Owens St as commercial addresses, with 1800 Owens St as the building address, block 8727 lot 008.", "sources": ["src-dbi-exchange-address"]}
+    {
+      "text": "Addresses of The Exchange on 16th: the Department of Building Inspection assigned 701, 703, 705, 707 16th St and 1802 Owens St as commercial addresses, with 1800 Owens St as the building address, block 8727 lot 008.",
+      "sources": [
+        "src-dbi-exchange-address"
+      ]
+    }
   ],
   "open_questions": [
     "Month of the Dropbox lease: Allen Matkins (item dated 11.16.17) says \"Dropbox signed a 15-year lease for the entire 736,000 square foot office campus at The Exchange on 16th\" without a month; the October 2017 month comes from Kilroy's Q3 2017 supplemental report filed with the SEC, which refused access on 2026-10-12 and was not read. No source read says the retail space (about 14,000 sq ft) is Dropbox's.",
@@ -175,5 +187,19 @@
     "Sources differ on whether 2019-09-19 marks completion. DataSF records new-construction permit 201409045458 as completed that day, which is a permit closeout, not an opening date. The Real Deal (May 18, 2022; https://therealdeal.com/san-francisco/2022/05/18/former-dropbox-hq-in-mission-bay-turned-into-750k-sf-of-life-sciences-labs/) is reported to say the development was 'completed by Kilroy in 2018'; that page could not be read (access refused), so the quote is unverified. Kilroy's Q3 2019 report is the other source. Sources give different completion years, and no source read dates the opening."
   ],
   "images": [],
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-21",
+  "permits": [
+    {
+      "permit_number": "202610169556",
+      "permit_type": "otc alterations permit",
+      "description": "sector d4 level 6 phone booths",
+      "filed_date": "2026-10-16",
+      "approved_date": "2026-10-28",
+      "issued_date": "2026-10-28",
+      "valuation": 150000.0,
+      "sources": [
+        "src-watch-dbi-building-permits"
+      ]
+    }
+  ]
 }

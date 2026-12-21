@@ -123,6 +123,13 @@
     "sources": [
      "src-datasf-address-2026-10-17"
     ]
+   },
+   {
+    "key": "general_contractor",
+    "value": "Swinerton|Rubecon Joint Venture (Phase I, per a November 2026 invitation to bid)",
+    "sources": [
+     "src-mb4e-itb-ph1-2026-11"
+    ]
    }
   ],
   "costs": [
@@ -557,6 +564,44 @@
     "relation": "tracked"
    },
    {
+    "date": "2026-11-17",
+    "date_label": "Nov 17, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "An invitation to bid for Phase I trades (Bid Package IV, bids due December 21, 2026) says the project \"has been awarded to Swinerton|Rubecon Joint Venture\" and that the trades are bid \"based on the schedule included in this RFP with an April 2027 NTP\" (Notice to Proceed, an expected date); Phase I is \"one residential 16-story building tower\" of 165 units, 100% affordable",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-mb4e-itb-ph1-2026-11",
+      "title": "Invitation to Bid, MB4E Phase I - Bid Package IV (Owner/Developer: Mission Bay 4 East Associates, L.P.), posted on OCII's RFPs, RFQs and Bids page",
+      "publisher": "Swinerton|Rubecon Joint Venture, via the Office of Community Investment and Infrastructure (OCII)",
+      "url": "https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-17",
+      "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
+     }
+    ],
+    "source": "Swinerton|Rubecon Joint Venture, via the Office of Community Investment and Infrastructure (OCII), 2026-11-17",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8711029B",
+     "slug": "mission-bay-south-block-4-east",
+     "name": "Mission Bay South Block 4 East",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
     "date": "2027",
     "date_label": "~2027",
     "status": "under_construction",
@@ -714,7 +759,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "A November 2026 invitation to bid for Phase I says the project has been awarded to the Swinerton|Rubecon Joint Venture and that the trades are bid on a schedule with an April 2027 notice to proceed, an expected date. Phase I is one 16-story tower of 165 homes, all affordable.",
+    "source": "Swinerton|Rubecon Joint Venture, Invitation to Bid, MB4E Phase I Bid Package IV, Nov 17, 2026, posted by OCII (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)",
+    "sources": [
+     {
+      "title": "Swinerton|Rubecon Joint Venture, Invitation to Bid, MB4E Phase I Bid Package IV, Nov 17, 2026, posted by OCII (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)"
+     }
+    ],
+    "category": "construction",
+    "category_label": "Construction",
+    "record": {
+     "id": "8711029B",
+     "slug": "mission-bay-south-block-4-east",
+     "name": "Mission Bay South Block 4 East",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [],
   "open_questions": [
    "Whether the final parcel map has been recorded: the CEQA Notice of Exemption covers only the tentative map, and DataSF's parcels layer showed lots 8711029A and 8711029B (active) and no new lots for Block 4-East on 2026-10-12, so the Phase I and Phase II lots do not yet exist as separate Assessor parcels.",
@@ -788,6 +864,15 @@
     "publisher": "DataSF / SF Office of the Assessor-Recorder",
     "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8711029B",
     "accessed": "2026-10-17"
+   },
+   {
+    "id": "src-mb4e-itb-ph1-2026-11",
+    "title": "Invitation to Bid, MB4E Phase I - Bid Package IV (Owner/Developer: Mission Bay 4 East Associates, L.P.), posted on OCII's RFPs, RFQs and Bids page",
+    "publisher": "Swinerton|Rubecon Joint Venture, via the Office of Community Investment and Infrastructure (OCII)",
+    "url": "https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf",
+    "accessed": "2026-12-21",
+    "date": "2026-11-17",
+    "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
    },
    {
     "id": null,

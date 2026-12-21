@@ -87,6 +87,25 @@
         "src-datasf-permits-385channel"
       ],
       "expected": false
+    },
+    {
+      "date": "2026-11-19",
+      "text": "OCII issues a Request for Proposals \"to develop, own and operate affordable rental housing units\" on Block 12 West, with \"a total target of approximately 220 to 265\" units for moderate- to very-low-income households and no local public funding; proposals are due January 14, 2027 (RFP, Section I and Section II.A, issue date Thurs., Nov. 19, 2026)",
+      "sources": [
+        "src-ocii-12w-rfp-2026-11"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2027-04",
+      "event": "ocii-mbs-block12w-developer-2027",
+      "text": "OCII Commission consideration of the Executive Director's recommendation of an applicant and an exclusive negotiations agreement for the affordable housing on Block 12 West, listed in the RFP's schedule for Tues., April 6, 2027; the RFP says \"All dates and times subject to change\"",
+      "sources": [
+        "src-ocii-12w-rfp-2026-11"
+      ],
+      "expected": true,
+      "approximate": true
     }
   ],
   "costs": [
@@ -314,6 +333,14 @@
       "date": "2026-10-06",
       "url": "https://sfocii.org/files/minutes/2026-10/20261006_OCII%20Minutes.pdf",
       "accessed": "2026-10-18"
+    },
+    {
+      "id": "src-ocii-12w-rfp-2026-11",
+      "title": "Housing Development Request for Proposals: To develop, own and operate affordable rental housing units at Mission Bay South Block 12 West",
+      "publisher": "Office of Community Investment and Infrastructure (OCII)",
+      "url": "https://sfocii.org/files/2026-11/MBS%2012W%20RFP_FINAL_111926.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-19"
     }
   ],
   "details": [
@@ -321,7 +348,7 @@
     {"text": "Landowner of Block 12 West: FOCIL-MB's obligation to contribute parcels to OCII for affordable housing is under Owner Participation Agreements.", "sources": ["src-ocii-focil-memo", "src-mb-lrpmp-2015"]}
   ],
   "open_questions": [
-    "No named developer was found for either half of the split parcel; OCII's presentation references a forthcoming RFP for the affordable-housing half only.",
+    "No developer has been named for either half of the split parcel. OCII issued its Request for Proposals for the affordable-housing half on November 19, 2026 (proposals due January 14, 2027); no RFP for the market-rate half has been found.",
     "No firm entitlement timeline beyond 'environmental review, late 2026' was found; subsequent steps (Owner Participation Agreement amendment, Redevelopment Plan amendment, Design for Development, Blocks 11-12 Major Phase application, subdivision map) are listed only as an ordered sequence with no dates. The only dated term is the MOU's own: it expires on the earlier of two years after its effective date and the completion of those steps (MOU attached to Resolution No. 23-2026, section 2).",
     "No press coverage (SF Chronicle, SF Standard, Mission Local, Potrero View, YIMBY) of the 2026 MOU proposal was found; all substantive detail traces back to OCII's own documents, so this remains a thin, single-source record pending independent coverage.",
     "No cost, budget or subsidy figures for developing Block 12 West were found in any source reviewed. The only dollar figure read is a not-to-exceed amount of $440,817 in an OCII staff memo (Agenda Item 5(d), Meeting of November 7, 2023) for a consultant's environmental review of Blocks 4 East and 12 West together, which is a contract ceiling, not a project cost.",

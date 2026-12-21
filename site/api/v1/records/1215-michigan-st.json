@@ -113,9 +113,77 @@
      "url": "https://craneandshore.org/sites/potrero/"
     },
     "relation": "adjacent"
+   },
+   {
+    "date": "2026-11-17",
+    "date_label": "Nov 17, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "The Board of Supervisors votes unanimously \"to turn the city's 45-day freeze on new data centers into a nearly yearlong pause\" (its committee had recommended 10 months and 15 days), keeping new approvals on hold citywide. The SF Chronicle's report says developers explored a data center \"in the Dogpatch near the city's waterfront\", linking to its September 2026 article on this site, and that the Planning Department's report found no pending applications",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-chron-dc-moratorium-2026-11",
+      "title": "S.F. extends data center ban days before Anthropic's stock market debut",
+      "publisher": "San Francisco Chronicle (Laura Waxmann)",
+      "url": "https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php",
+      "accessed": "2026-12-21",
+      "date": "2026-11-17"
+     }
+    ],
+    "source": "San Francisco Chronicle (Laura Waxmann), 2026-11-17",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_1215_michigan_data_center",
+     "slug": "1215-michigan-st",
+     "name": "1215 Michigan St",
+     "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+     "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "adjacent"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "On November 17, 2026 the Board of Supervisors voted unanimously to extend San Francisco's 45-day freeze on new data centers into a nearly yearlong pause, keeping new approvals on hold. The SF Chronicle's report mentions a data center explored in the Dogpatch near the waterfront, linking to its earlier article on this site, and says the Planning Department's report found no pending applications.",
+    "source": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)"
+     }
+    ],
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "potrero_1215_michigan_data_center",
+     "slug": "1215-michigan-st",
+     "name": "1215 Michigan St",
+     "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+     "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "adjacent",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [],
   "open_questions": [
    "No SF Planning case number exists yet (none had been filed as of the Chronicle's Sept 2026 report) -- recorded as an open question rather than a guessed PRJ number.",
@@ -145,6 +213,14 @@
     "publisher": "DataSF / SF Office of the Assessor-Recorder",
     "url": "https://data.sf.gov/Housing-and-Buildings/Assessor-Historical-Secured-Property-Tax-Rolls/wv5m-vpq2",
     "accessed": "2026-09-21"
+   },
+   {
+    "id": "src-chron-dc-moratorium-2026-11",
+    "title": "S.F. extends data center ban days before Anthropic's stock market debut",
+    "publisher": "San Francisco Chronicle (Laura Waxmann)",
+    "url": "https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php",
+    "accessed": "2026-12-21",
+    "date": "2026-11-17"
    },
    {
     "id": null,

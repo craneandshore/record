@@ -117,6 +117,16 @@
       ],
       "expected": true,
       "approximate": true
+    },
+    {
+      "date": "2026-11-17",
+      "date_kind": "published",
+      "text": "An invitation to bid for Phase I trades (Bid Package IV, bids due December 21, 2026) says the project \"has been awarded to Swinerton|Rubecon Joint Venture\" and that the trades are bid \"based on the schedule included in this RFP with an April 2027 NTP\" (Notice to Proceed, an expected date); Phase I is \"one residential 16-story building tower\" of 165 units, 100% affordable",
+      "sources": [
+        "src-mb4e-itb-ph1-2026-11"
+      ],
+      "expected": false,
+      "approximate": false
     }
   ],
   "costs": [
@@ -215,6 +225,13 @@
       "sources": [
         "src-datasf-address-2026-10-17"
       ]
+    },
+    {
+      "key": "general_contractor",
+      "value": "Swinerton|Rubecon Joint Venture (Phase I, per a November 2026 invitation to bid)",
+      "sources": [
+        "src-mb4e-itb-ph1-2026-11"
+      ]
     }
   ],
   "how_to_comment": [],
@@ -281,6 +298,15 @@
       "publisher": "DataSF / SF Office of the Assessor-Recorder",
       "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8711029B",
       "accessed": "2026-10-17"
+    },
+    {
+      "id": "src-mb4e-itb-ph1-2026-11",
+      "title": "Invitation to Bid, MB4E Phase I - Bid Package IV (Owner/Developer: Mission Bay 4 East Associates, L.P.), posted on OCII's RFPs, RFQs and Bids page",
+      "publisher": "Swinerton|Rubecon Joint Venture, via the Office of Community Investment and Infrastructure (OCII)",
+      "url": "https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-17",
+      "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
     }
   ],
   "details": [

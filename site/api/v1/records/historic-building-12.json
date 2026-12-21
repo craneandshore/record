@@ -158,9 +158,10 @@
    },
    {
     "key": "occupancy",
-    "value": "nearly 90% leased (August 2026)",
+    "value": "About 90% leased: \"nearly 90%\" (Port staff report, August 2026); \"now 90% leased\" (SF Chronicle, November 2026)",
     "sources": [
-     "src-port-11a-2026"
+     "src-port-11a-2026",
+     "src-chron-wreckingball-2026-11"
     ]
    },
    {
@@ -942,9 +943,77 @@
      "url": "https://craneandshore.org/sites/pier-70/"
     },
     "relation": "tracked"
+   },
+   {
+    "date": "2026-11-10",
+    "date_label": "Nov 10, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "The SF Chronicle reports that Wrecking Ball Coffee Roasters has leased a 4,200 sq ft space in Building 12 from BGRE (formerly Brookfield Properties) for its roasting hub, coffee lab and café, which its co-owner says \"will open in the summer of 2027\" (an expected date); the paper says \"The 230,000-square-foot Building 12 is now 90% leased\"",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-chron-wreckingball-2026-11",
+      "title": "Wrecking Ball is bringing its coffee roasting to this buzzy San Francisco pier",
+      "publisher": "San Francisco Chronicle",
+      "url": "https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
+     }
+    ],
+    "source": "San Francisco Chronicle, 2026-11-10",
+    "origin": "record",
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "4114010",
+     "slug": "historic-building-12",
+     "name": "Historic Building 12",
+     "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+     "api": "https://craneandshore.org/api/v1/records/historic-building-12.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "The SF Chronicle reported on November 10, 2026 that Wrecking Ball Coffee Roasters has leased 4,200 square feet in Building 12 for its roasting hub, coffee lab and café, which its co-owner expects to open in summer 2027, and that Building 12 is now 90% leased.",
+    "source": "San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)"
+     }
+    ],
+    "category": "retail",
+    "category_label": "Retail",
+    "record": {
+     "id": "4114010",
+     "slug": "historic-building-12",
+     "name": "Historic Building 12",
+     "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+     "api": "https://craneandshore.org/api/v1/records/historic-building-12.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [],
   "open_questions": [
    "Construction cost of the Building 12 rehabilitation itself: not stated anywhere; only the $237.4M Phase 1 total (Oct 2022) and the $150M infrastructure Notice of Completion figure exist.",
@@ -1135,6 +1204,14 @@
     "date": "2026-08-11"
    },
    {
+    "id": "src-chron-wreckingball-2026-11",
+    "title": "Wrecking Ball is bringing its coffee roasting to this buzzy San Francisco pier",
+    "publisher": "San Francisco Chronicle",
+    "url": "https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php",
+    "accessed": "2026-12-21",
+    "date": "2026-11-10"
+   },
+   {
     "id": null,
     "title": "sfport.com/media/8123/download?inline=",
     "url": "https://www.sfport.com/media/8123/download?inline="
@@ -1153,6 +1230,29 @@
     "closed": null,
     "source": "https://therealdeal.com/san-francisco/2026/01/27/vc-firm-joins-pier-70-in-significant-office-lease",
     "unit_or_address": "1070 Maryland St Ste 295 per DataSF business registration (The Real Deal reports a 2024 lease)",
+    "record": {
+     "id": "4114010",
+     "slug": "historic-building-12",
+     "name": "Historic Building 12",
+     "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+     "api": "https://craneandshore.org/api/v1/records/historic-building-12.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    }
+   },
+   {
+    "slug": "wrecking-ball-coffee-roasters",
+    "name": "Wrecking Ball Coffee Roasters",
+    "category": "food and drink",
+    "status": "announced",
+    "opened": null,
+    "closed": null,
+    "source": "https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php",
+    "unit_or_address": "Building 12, 4,200 sq ft (roasting hub, coffee lab and café; expected to open summer 2027)",
     "record": {
      "id": "4114010",
      "slug": "historic-building-12",

@@ -667,6 +667,51 @@
     "relation": "tracked"
    },
    {
+    "date": "2026-11-10",
+    "date_label": "Nov 10, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Port Commission approves, on its consent calendar and unanimously, a further extension of the Phase 1 down market delay (Resolution No. 26-55): from December 26, 2026 \"through the earlier of the effective date of the DDA amendments or June 26, 2027\", and authority for the Executive Director to approve two more extensions of up to six months each (to December 26, 2027 and June 26, 2028 at the latest). The staff report says the time is needed while the DDA amendments \"and the environmental review thereof are finalized for consideration\"",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-port-10b-2026-11",
+      "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-06"
+     },
+     {
+      "id": "src-port-minutes-2026-11-10",
+      "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/11686/download?inline",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
+     }
+    ],
+    "source": "Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_h2",
+     "slug": "pier-70-parcel-h2",
+     "name": "Pier 70 Parcel H2",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-h2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-h2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked"
+   },
+   {
     "date": "2026-12",
     "date_label": "~Dec 2026",
     "status": null,
@@ -780,9 +825,25 @@
       "date": "2026-08-07",
       "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
       "overview": true
+     },
+     {
+      "id": "src-port-10b-2026-11",
+      "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-06"
+     },
+     {
+      "id": "src-port-minutes-2026-11-10",
+      "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/11686/download?inline",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
      }
     ],
-    "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+    "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
     "origin": "record",
     "category": "coming_up",
     "category_label": "Coming up",
@@ -802,7 +863,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "On November 10, 2026 the Port Commission approved, unanimously and on its consent calendar, a further extension of Pier 70 Phase 1's down market delay, which pauses the developer's deadlines under the development agreement: it now runs from December 26, 2026 to the earlier of the date the agreement's amendments take effect or June 26, 2027. The Port's Executive Director may approve two more six-month extensions.",
+    "source": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+    "sources": [
+     {
+      "title": "Port of San Francisco, Port Commission staff report Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port of San Francisco, Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+     }
+    ],
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "pier70_h2",
+     "slug": "pier-70-parcel-h2",
+     "name": "Pier 70 Parcel H2",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-h2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-h2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/pier70_d4d_fig_6_4_2_building_height.jpg",
@@ -994,6 +1086,22 @@
     "url": "https://sfport.com/media/10661/download?inline=",
     "accessed": "2026-10-12",
     "date": "2025-07-08"
+   },
+   {
+    "id": "src-port-10b-2026-11",
+    "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+    "accessed": "2026-12-21",
+    "date": "2026-11-06"
+   },
+   {
+    "id": "src-port-minutes-2026-11-10",
+    "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+    "publisher": "Port of San Francisco",
+    "url": "https://www.sfport.com/media/11686/download?inline",
+    "accessed": "2026-12-21",
+    "date": "2026-11-10"
    }
   ],
   "notes": "Parcel H2 of the Pier 70 Design for Development, shown as Assessor lot 4117003 (see the accuracy note). Status planned: Port Item 11A (Aug 2026) says construction of Phase 1 vertical projects and parks has not moved forward.",
