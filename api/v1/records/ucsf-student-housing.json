@@ -29,15 +29,30 @@
   "distance_note": null,
   "how_to_comment": [],
   "positions": [],
-  "address": null,
-  "address_sources": [],
-  "summary": "A student and postdoctoral-scholar housing building, very likely the South Building of UCSF's four-building Mission Bay Block 20 housing complex (with Hearst Tower and the North and West buildings, per UCSF's housing page, which could not be checked in September 2026). The November 2002 UC Regents item anticipated full occupancy of the complex by October 2005; SFGate reported on May 31, 2009 (a publication date, not an opening date) that the Mission Bay campus \"now has four research buildings, a community center and four residential buildings\", without naming them; no source read states when it opened. OpenStreetMap tags this feature at 6 levels, fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings, so which of the four buildings it is remains uncertain.",
+  "address": "550 Gene Friend Way",
+  "address_sources": [
+   {
+    "id": "src-ucsf-mb-housing-handbook",
+    "title": "Mission Bay Handbook",
+    "publisher": "UCSF Campus Life Services, Housing",
+    "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook"
+   },
+   {
+    "id": "src-datasf-eas-550-gene-friend",
+    "title": "DataSF Addresses (EAS): address 486333, 550 GENE FRIEND WAY (point -122.39030, 37.76909, parcel 8711007), inside this record's outline at its south edge",
+    "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+    "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY"
+   }
+  ],
+  "summary": "A student and postdoctoral-scholar housing building at 550 Gene Friend Way: the South Building of UCSF's Mission Bay Block 20 housing complex (UCSF's housing handbook names 550 Gene Friend Way the \"South Bldg. Lobby\", and the City's address point for it lies inside this outline). The November 2002 UC Regents item anticipated full occupancy of the complex by October 2005; SFGate reported on May 31, 2009 (a publication date, not an opening date) that the Mission Bay campus \"now has four research buildings, a community center and four residential buildings\", without naming them; no source read states when it opened. OpenStreetMap tags this feature at 6 levels, fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings, so which of the four buildings it is remains uncertain.",
   "summary_sources": [
    "src-langan-housing",
    "src-ucsf-housing",
    "src-ucregents-2002-11-block20",
    "src-osm-student-housing",
-   "src-sfgate-diller-2009"
+   "src-sfgate-diller-2009",
+   "src-datasf-eas-550-gene-friend",
+   "src-ucsf-mb-housing-handbook"
   ],
   "shape": {
    "kind": "approximate",
@@ -56,10 +71,10 @@
   "facts": [
    {
     "key": "address",
-    "value": "Very likely 550 Gene Friend Way (the South Building), per UCSF's housing description; not certain",
+    "value": "550 Gene Friend Way",
     "sources": [
-     "src-ucsf-housing",
-     "src-osm-student-housing"
+     "src-ucsf-mb-housing-handbook",
+     "src-datasf-eas-550-gene-friend"
     ]
    },
    {
@@ -172,7 +187,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The record now identifies this building as the South Building of UCSF's Mission Bay housing, at 550 Gene Friend Way. UCSF's housing handbook names that address the South Building lobby, and the City's address point for it lies inside the building's outline.",
+    "source": "UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY)",
+    "sources": [
+     {
+      "title": "UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "ucsf_student_housing",
+     "slug": "ucsf-student-housing",
+     "name": "UCSF Student Housing",
+     "permalink": "https://craneandshore.org/parcels/ucsf-student-housing/",
+     "api": "https://craneandshore.org/api/v1/records/ucsf-student-housing.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -230,7 +276,7 @@
    }
   ],
   "open_questions": [
-   "Which specific one of the complex's four buildings this record's geometry represents is not fully confirmed -- OpenStreetMap tags it only generically as 'UCSF Student Housing', and 'South Building at 550 Gene Friend Way' is an inference from UCSF's own housing description, not a direct address match. OpenStreetMap's tag of 6 levels (height 21 m) for this feature is also lower than Langan's 7 to 10 stories for the three mid-rise buildings, a difference no source read explains.",
+   "OpenStreetMap tags this building at 6 levels (height 21 m), fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings; no source read explains the difference.",
    "Could not confirm whether all four housing buildings opened in exactly the same month, or whether some phased in slightly later than others.",
    "No openly licensed image was found; none is hosted here.",
    "Images: no plan drawing, elevation or openly-licensed photograph was found for this building specifically. Searched: UCSF Real Estate's Mission Bay campus-site and LRDP pages (realestate.ucsf.edu, which could not be checked); the UCSF 2014 LRDP EIR's CEQAnet filing (SCH 2013092047, whose pre-2016 attachments aren't hosted on CEQAnet itself); a May 2000 Regents Committee on Grounds and Buildings design-approval item for an early Mission Bay building (text-only, no figures); the 2008 \"UCSF Mission Bay Planning Principles\" appendix (a citywide-scale community map, no individual buildings labeled); and a UCSF wayfinding campus map (not an adopted plan, EIR or permit filing, so not eligible as public-record even though found). Not pursued further; the record's own project sources above remain the citation for the building's history. The same September 2008 Regents presentation (used for Byers Hall, Genentech Hall, Rock Hall and Rutter Center) includes one more photo on its \"Architectural Context\" slide labeled only \"Housing,\" showing what looks like more than one building together; it wasn't used here because it can't be confidently attributed to this specific one.",
@@ -294,11 +340,25 @@
     "date": "2009-05-31",
     "url": "https://www.sfgate.com/health/article/135-million-UCSF-cancer-research-site-to-open-3229463.php",
     "accessed": "2026-10-06"
+   },
+   {
+    "id": "src-datasf-eas-550-gene-friend",
+    "title": "DataSF Addresses (EAS): address 486333, 550 GENE FRIEND WAY (point -122.39030, 37.76909, parcel 8711007), inside this record's outline at its south edge",
+    "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+    "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY",
+    "accessed": "2026-12-21"
+   },
+   {
+    "id": "src-ucsf-mb-housing-handbook",
+    "title": "Mission Bay Handbook",
+    "publisher": "UCSF Campus Life Services, Housing",
+    "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook",
+    "accessed": "2026-12-21"
    }
   ],
-  "notes": "Part of a single UCSF Mission Bay student housing complex (Hearst Tower plus North, West and South/Student Housing buildings; the building names come from UCSF's housing-office page, which could not be checked in September 2026) -- UC's Block 20 Housing and Retail Project: four buildings totaling 298,800 sq ft (Langan) around a courtyard. Sources give different occupant counts and none is treated as settled: Langan says the buildings house 'more than 750 UCSF students, postdoctoral scholars, and their families'; the November 2002 UC Regents item planned to 'house 717 students and postdoctoral scholars and the family of one manager'; arcCA Digest describes 'a 760-bed student apartment complex'. The November 2002 UC Regents item anticipated full occupancy by October 2005; no source read states the actual opening. Architect Skidmore, Owings & Merrill (SOM) with Fisher Friedman Associates (arcCA Digest: 'student apartment complex by SOM with Fisher-Friedman'). This building is very likely the South Building (550 Gene Friend Way per UCSF's housing description, which could not be checked in September 2026), though OSM's own generic 'UCSF Student Housing' name tag doesn't confirm that specifically -- not asserted as certain.",
+  "notes": "Part of a single UCSF Mission Bay student housing complex (Hearst Tower plus North, West and South/Student Housing buildings; the building names come from UCSF's housing-office page, which could not be checked in September 2026) -- UC's Block 20 Housing and Retail Project: four buildings totaling 298,800 sq ft (Langan) around a courtyard. Sources give different occupant counts and none is treated as settled: Langan says the buildings house 'more than 750 UCSF students, postdoctoral scholars, and their families'; the November 2002 UC Regents item planned to 'house 717 students and postdoctoral scholars and the family of one manager'; arcCA Digest describes 'a 760-bed student apartment complex'. The November 2002 UC Regents item anticipated full occupancy by October 2005; no source read states the actual opening. Architect Skidmore, Owings & Merrill (SOM) with Fisher Friedman Associates (arcCA Digest: 'student apartment complex by SOM with Fisher-Friedman'). This building is the South Building at 550 Gene Friend Way (UCSF's Mission Bay Housing handbook: '550 Gene Friend Way (South Bldg. Lobby)'; the City's address point for 550 Gene Friend Way lies inside this outline), though OSM's own generic 'UCSF Student Housing' name tag doesn't confirm that specifically -- not asserted as certain.",
   "has_record_file": true,
-  "last_verified": "2026-09-21",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

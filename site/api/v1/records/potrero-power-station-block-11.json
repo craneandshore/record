@@ -47,7 +47,7 @@
    "display": "fill",
    "display_reason": null,
    "notes": {
-    "accuracy_caveat": "The outline is Assessor lot 4232021, so its edges are recorded lot lines, not a trace. That this is the lot of Block 11 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 2,908 m2 against the lot's 2,776 m2; 77% of the trace lies inside the lot and the trace covers 81% of it). No document read ties the lot number to it. A building may sit back from the lot lines. Block 11 is not yet built (design under review as of the March 2025 annual compliance report).",
+    "accuracy_caveat": "The outline is Assessor lot 4232021, so its edges are recorded lot lines, not a trace. The Power Station financing district's plan (February 2024) names Block 11 as lots 4232-021 and 4232-012; this outline is lot 4232021 only, because 4232012 is the narrow strip shown on this map as part of Louisiana Paseo. A building may sit back from the lot lines. Block 11 is not yet built (design under review as of the March 2025 annual compliance report).",
     "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4232021 (recorded 2022-08-30; mapped 2023-12-01; active); cross-checked against Potrero Power Station Design for Development Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
     "why_no_real_parcel": "No single Assessor lot is documented as Block 11. Lot 4232021 (active) matches its location, shape and size, so its outline is Assessor lot 4232021; the identification is Crane & Shore's inference, as the accuracy note says.",
     "regulatory_context": "145 ft max height under Planning Code Figure 249.87-2 as amended by Ordinance No. 209-26 (BOS File 260770), in effect since November 13, 2026 by our count (the ordinance takes effect on the 31st day after its October 13, 2026 enactment); the final D4D's Figure 6.2.3 gave 130 ft before that. The enacted use table (Planning Code Table 249.87-1) permits Non-Retail Sales and Service (including office), Laboratory and Life Science uses and does not permit Residential here, as the D4D's Permitted Uses table (Table 3.1.1) did. Blocks 11 and 12 together are described as approximately 430,000 sq ft of office by the project's MEP engineer (Meyers+ Engineers project page, a consultant's own material, not a Planning document). The Meyers+ page and the June 7, 2020 pre-application community meeting slides list Herzog & de Meuron + Adamson Associates as architect for Blocks 11, 12 and 15. No construction-start source found."
@@ -646,6 +646,36 @@
     "relation": "tracked",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The Power Station financing district's plan names two Assessor lots as Block 11: 4232-021, which this record's outline uses, and 4232-012, a narrow strip this map shows as part of Louisiana Paseo. Which of the two will hold the paseo is now an open question. The developer markets the building as 300 23rd Street; the City has not yet given the block an address.",
+    "source": "EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)",
+    "sources": [
+     {
+      "title": "EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_block_11",
+     "slug": "potrero-power-station-block-11",
+     "name": "Potrero Power Station Block 11",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [
@@ -691,7 +721,7 @@
    "No design review approval or construction-start date found for Block 11; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
    "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 219,000 sq ft of commercial space for Block 11 and 177,000 for Block 12 (about 396,000 together, plus retail, PDR, childcare and other uses); no source reconciles the two figures.",
    "The Chronicle's July 2026 report of a proposed +15 ft height increase is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 11 \"145'\" (File 260770 'Leg Final' attachment, p. 29), the 15 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). No construction or design review date for the taller building has been found.",
-   "This record's map outline is DataSF Assessor lot 4232021 (active, unaddressed, recorded 2022-08-30), chosen because 77% of our earlier trace of the D4D figure lies inside it; that this lot is Block 11's own parcel is an inference from location, shape and size, and no document read names the lot."
+   "The Power Station financing district's plan (February 2024) lists Block 11 as two lots, APN 4232-021 and 4232-012 (\"all of Lot 11, and Lot Y\" of Final Map No. 10714, 0.92 acres together). This record's outline is lot 4232021 alone. Lot 4232012 is the narrow strip that this site's map shows as part of Louisiana Paseo, following the plan diagrams; no source read says whether the Block 11 building or the paseo will occupy it."
   ],
   "sources": [
    {
@@ -833,6 +863,21 @@
     "accessed": "2026-10-12"
    },
    {
+    "id": "src-eifd-ifp-2024",
+    "title": "San Francisco Enhanced Infrastructure Financing District No. 1 (Power Station), Infrastructure Financing Plan (draft dated February 9, 2024, technical update as of February 14, 2024): Table 1, 'Project Areas at Formation', and Exhibit A legal descriptions",
+    "publisher": "City and County of San Francisco, EIFD Public Financing Authority No. 1",
+    "date": "2024-02-14",
+    "url": "https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf",
+    "accessed": "2026-12-21"
+   },
+   {
+    "id": "src-dogpatchpowerstation",
+    "title": "Power Station (leasing site; building headings '200 23rd St (BLOCK 12)' and '300 23rd St (BLOCK 11)')",
+    "publisher": "Power Station / California Barrel Company (developer, own material)",
+    "url": "https://dogpatchpowerstation.com/",
+    "accessed": "2026-12-21"
+   },
+   {
     "id": null,
     "title": "regents.universityofcalifornia.edu/regmeet/sept24/f5attach6.pdf",
     "url": "https://regents.universityofcalifornia.edu/regmeet/sept24/f5attach6.pdf"
@@ -840,7 +885,7 @@
   ],
   "notes": "Block 11 of the Potrero Power Station Design for Development, shown as Assessor lot 4232021 (see the accuracy note). Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see its accuracy caveat. Status 'planned': design under review per the 2024 annual compliance report (March 28, 2025). Use 'commercial': office, laboratory and life science uses are permitted and residential is not (D4D Table 3.1.1).",
   "has_record_file": true,
-  "last_verified": "2026-09-20",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

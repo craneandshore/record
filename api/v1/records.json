@@ -70049,7 +70049,7 @@
     "display": "fill",
     "display_reason": null,
     "notes": {
-     "accuracy_caveat": "The outline is Assessor lot 4232021, so its edges are recorded lot lines, not a trace. That this is the lot of Block 11 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 2,908 m2 against the lot's 2,776 m2; 77% of the trace lies inside the lot and the trace covers 81% of it). No document read ties the lot number to it. A building may sit back from the lot lines. Block 11 is not yet built (design under review as of the March 2025 annual compliance report).",
+     "accuracy_caveat": "The outline is Assessor lot 4232021, so its edges are recorded lot lines, not a trace. The Power Station financing district's plan (February 2024) names Block 11 as lots 4232-021 and 4232-012; this outline is lot 4232021 only, because 4232012 is the narrow strip shown on this map as part of Louisiana Paseo. A building may sit back from the lot lines. Block 11 is not yet built (design under review as of the March 2025 annual compliance report).",
      "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4232021 (recorded 2022-08-30; mapped 2023-12-01; active); cross-checked against Potrero Power Station Design for Development Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
      "why_no_real_parcel": "No single Assessor lot is documented as Block 11. Lot 4232021 (active) matches its location, shape and size, so its outline is Assessor lot 4232021; the identification is Crane & Shore's inference, as the accuracy note says.",
      "regulatory_context": "145 ft max height under Planning Code Figure 249.87-2 as amended by Ordinance No. 209-26 (BOS File 260770), in effect since November 13, 2026 by our count (the ordinance takes effect on the 31st day after its October 13, 2026 enactment); the final D4D's Figure 6.2.3 gave 130 ft before that. The enacted use table (Planning Code Table 249.87-1) permits Non-Retail Sales and Service (including office), Laboratory and Life Science uses and does not permit Residential here, as the D4D's Permitted Uses table (Table 3.1.1) did. Blocks 11 and 12 together are described as approximately 430,000 sq ft of office by the project's MEP engineer (Meyers+ Engineers project page, a consultant's own material, not a Planning document). The Meyers+ page and the June 7, 2020 pre-application community meeting slides list Herzog & de Meuron + Adamson Associates as architect for Blocks 11, 12 and 15. No construction-start source found."
@@ -70648,6 +70648,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Power Station financing district's plan names two Assessor lots as Block 11: 4232-021, which this record's outline uses, and 4232-012, a narrow strip this map shows as part of Louisiana Paseo. Which of the two will hold the paseo is now an open question. The developer markets the building as 300 23rd Street; the City has not yet given the block an address.",
+     "source": "EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)",
+     "sources": [
+      {
+       "title": "EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_11",
+      "slug": "potrero-power-station-block-11",
+      "name": "Potrero Power Station Block 11",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -70693,7 +70723,7 @@
     "No design review approval or construction-start date found for Block 11; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
     "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 219,000 sq ft of commercial space for Block 11 and 177,000 for Block 12 (about 396,000 together, plus retail, PDR, childcare and other uses); no source reconciles the two figures.",
     "The Chronicle's July 2026 report of a proposed +15 ft height increase is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 11 \"145'\" (File 260770 'Leg Final' attachment, p. 29), the 15 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). No construction or design review date for the taller building has been found.",
-    "This record's map outline is DataSF Assessor lot 4232021 (active, unaddressed, recorded 2022-08-30), chosen because 77% of our earlier trace of the D4D figure lies inside it; that this lot is Block 11's own parcel is an inference from location, shape and size, and no document read names the lot."
+    "The Power Station financing district's plan (February 2024) lists Block 11 as two lots, APN 4232-021 and 4232-012 (\"all of Lot 11, and Lot Y\" of Final Map No. 10714, 0.92 acres together). This record's outline is lot 4232021 alone. Lot 4232012 is the narrow strip that this site's map shows as part of Louisiana Paseo, following the plan diagrams; no source read says whether the Block 11 building or the paseo will occupy it."
    ],
    "sources": [
     {
@@ -70835,6 +70865,21 @@
      "accessed": "2026-10-12"
     },
     {
+     "id": "src-eifd-ifp-2024",
+     "title": "San Francisco Enhanced Infrastructure Financing District No. 1 (Power Station), Infrastructure Financing Plan (draft dated February 9, 2024, technical update as of February 14, 2024): Table 1, 'Project Areas at Formation', and Exhibit A legal descriptions",
+     "publisher": "City and County of San Francisco, EIFD Public Financing Authority No. 1",
+     "date": "2024-02-14",
+     "url": "https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dogpatchpowerstation",
+     "title": "Power Station (leasing site; building headings '200 23rd St (BLOCK 12)' and '300 23rd St (BLOCK 11)')",
+     "publisher": "Power Station / California Barrel Company (developer, own material)",
+     "url": "https://dogpatchpowerstation.com/",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "regents.universityofcalifornia.edu/regmeet/sept24/f5attach6.pdf",
      "url": "https://regents.universityofcalifornia.edu/regmeet/sept24/f5attach6.pdf"
@@ -70842,7 +70887,7 @@
    ],
    "notes": "Block 11 of the Potrero Power Station Design for Development, shown as Assessor lot 4232021 (see the accuracy note). Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see its accuracy caveat. Status 'planned': design under review per the 2024 annual compliance report (March 28, 2025). Use 'commercial': office, laboratory and life science uses are permitted and residential is not (D4D Table 3.1.1).",
    "has_record_file": true,
-   "last_verified": "2026-09-20",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -70900,8 +70945,15 @@
    "distance_note": null,
    "how_to_comment": [],
    "positions": [],
-   "address": null,
-   "address_sources": [],
+   "address": "240 23rd St",
+   "address_sources": [
+    {
+     "id": "src-datasf-eas-240-23rd",
+     "title": "DataSF Addresses (EAS): address 506710, 240 23RD ST (point -122.38283, 37.75594, parcel 4232023, inside this record's outline); dataset as of 2026-12-18",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?parcel_number=4232023"
+    }
+   ],
    "summary": "Planned commercial block on the Potrero Power Station masterplan (the design guidelines permit office and laboratory/life-science uses), paired with Block 11 in the project engineer's description of about 430,000 sq ft of office with below-grade parking (the Planning Department's October 2020 Phase 1 approval lists about 177,000 sq ft of commercial space for Block 12 and 219,000 for Block 11, about 396,000 together; the sources differ and are not reconciled). Design was under review as of the March 2025 annual compliance report. In a request reported July 29, 2026, the developer asked to raise Block 12's height by 23 feet and let it become residential or commercial; the Planning Commission approved the amendment unanimously (reported Aug 3, 2026) and the Board of Supervisors passed the amended development agreement on first reading on Sept 29, 2026, and Legistar lists it enacted on Oct 13, 2026 (Mayor 'APPROVED'); the enacted height map gives Block 12 123 ft, or 115 ft if majority non-residential (100 ft in the adopted rules), taking effect Nov 13, 2026 by our count. No construction start found.",
    "summary_sources": [
     "src-meyersplus",
@@ -70918,7 +70970,7 @@
     "display": "fill",
     "display_reason": null,
     "notes": {
-     "accuracy_caveat": "The outline is Assessor lot 4232023, so its edges are recorded lot lines, not a trace. That this is the lot of Block 12 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 2,940 m2 against the lot's 2,645 m2; 77% of the trace lies inside the lot and the trace covers 85% of it). No document read ties the lot number to it. A building may sit back from the lot lines. Block 12 is not yet built, which is consistent with the 2024 annual compliance report (March 2025), which says vertical applications are under review for Blocks 11 and 12.",
+     "accuracy_caveat": "The outline is Assessor lot 4232023, so its edges are recorded lot lines, not a trace. The Power Station financing district's plan (February 2024) names APN 4232-023 as Block 12 (Table 1, Project Area 5). A building may sit back from the lot lines. Block 12 is not yet built, which is consistent with the 2024 annual compliance report (March 2025), which says vertical applications are under review for Blocks 11 and 12.",
      "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4232023 (recorded 2022-08-30; mapped 2023-12-01; active); cross-checked against Potrero Power Station Design for Development Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
      "why_no_real_parcel": "No single Assessor lot is documented as Block 12. Lot 4232023 (active) matches its location, shape and size, so its outline is Assessor lot 4232023; the identification is Crane & Shore's inference, as the accuracy note says.",
      "regulatory_context": "123 ft max height (115 ft if the building is majority non-residential, the figure's Note 2) under Planning Code Figure 249.87-2 as amended by Ordinance No. 209-26 (BOS File 260770), in effect since November 13, 2026 by our count (the ordinance takes effect on the 31st day after its October 13, 2026 enactment); the final D4D's Figure 6.2.3 gave 100 ft before that. The enacted use table (Planning Code Table 249.87-1) now permits residential use here (P(15)), which the D4D did not. Paired with Block 11 on the project's MEP engineer's page (Meyers+), which describes the two blocks together as about 430,000 sq ft of office with below-grade parking (see that entry for the combined GSF estimate); the final D4D's Table 3.1.1 permits laboratory and life-science uses on Block 12, but no cited source calls the pair a life-science campus. No construction-start source found; the 2024 annual compliance report (March 2025) says vertical applications for Blocks 11 and 12 were under review."
@@ -70929,6 +70981,13 @@
     "lat": 37.755925
    },
    "facts": [
+    {
+     "key": "address",
+     "value": "240 23rd St",
+     "sources": [
+      "src-datasf-eas-240-23rd"
+     ]
+    },
     {
      "key": "use",
      "value": "Office, laboratory and life science; residential permitted since November 13, 2026, by our count (Ordinance No. 209-26, Table 249.87-1: 'P(15)'), not under the 2020 rules",
@@ -71502,6 +71561,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 12's address is 240 23rd Street in the City's address register; the developer markets the building as 200 23rd Street. The Power Station financing district's plan names Assessor lot 4232-023 as Block 12, the lot this record's outline already used.",
+     "source": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?parcel_number=4232023); EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)",
+     "sources": [
+      {
+       "title": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?parcel_number=4232023); EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_12",
+      "slug": "potrero-power-station-block-12",
+      "name": "Potrero Power Station Block 12",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-12/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-12.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -71702,11 +71791,33 @@
      "date": "2026-09-28",
      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B",
      "accessed": "2026-10-12"
+    },
+    {
+     "id": "src-eifd-ifp-2024",
+     "title": "San Francisco Enhanced Infrastructure Financing District No. 1 (Power Station), Infrastructure Financing Plan (draft dated February 9, 2024, technical update as of February 14, 2024): Table 1, 'Project Areas at Formation', and Exhibit A legal descriptions",
+     "publisher": "City and County of San Francisco, EIFD Public Financing Authority No. 1",
+     "date": "2024-02-14",
+     "url": "https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-datasf-eas-240-23rd",
+     "title": "DataSF Addresses (EAS): address 506710, 240 23RD ST (point -122.38283, 37.75594, parcel 4232023, inside this record's outline); dataset as of 2026-12-18",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?parcel_number=4232023",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dogpatchpowerstation",
+     "title": "Power Station (leasing site; building headings '200 23rd St (BLOCK 12)' and '300 23rd St (BLOCK 11)')",
+     "publisher": "Power Station / California Barrel Company (developer, own material)",
+     "url": "https://dogpatchpowerstation.com/",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "Block 12 of the Potrero Power Station Design for Development, shown as Assessor lot 4232023 (see the accuracy note).",
    "has_record_file": true,
-   "last_verified": "2026-09-20",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -93308,8 +93419,21 @@
    "distance_note": null,
    "how_to_comment": [],
    "positions": [],
-   "address": null,
-   "address_sources": [],
+   "address": "550 16th St",
+   "address_sources": [
+    {
+     "id": "src-datasf-eas-550-16th",
+     "title": "DataSF Addresses (EAS): address 483637, 550 16TH ST (point -122.39008, 37.76711, parcel 8711007), on Mission Hall's 16th Street side; the register has no 500 16th St",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST"
+    },
+    {
+     "id": "src-ucsf-ighs-contact",
+     "title": "Contact Us (Mission Hall address and parking directions)",
+     "publisher": "UCSF Institute for Global Health Sciences",
+     "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/"
+    }
+   ],
    "summary": "A 266,000 sq ft building (its design-builder gives 264,000) built to consolidate UCSF's global health programs and house approximately 1,500 faculty, staff, fellows and residents, completed in 2014 per its architect and design-builder.",
    "summary_sources": [
     "src-ucsf-2014-10",
@@ -93334,10 +93458,10 @@
    "facts": [
     {
      "key": "address",
-     "value": "Sources differ (500 or 550 16th St)",
+     "value": "550 16th St",
      "sources": [
-      "src-osm-mission-hall",
-      "src-ucsf-2014-10"
+      "src-datasf-eas-550-16th",
+      "src-ucsf-ighs-contact"
      ]
     },
     {
@@ -93513,7 +93637,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Mission Hall's address is 550 16th Street, as UCSF and the City's address register both give it. The record had shown 500 or 550, because OpenStreetMap tags the building 500 16th Street.",
+     "source": "UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST)",
+     "sources": [
+      {
+       "title": "UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "ucsf_mission_hall",
+      "slug": "mission-hall-global-health-and-clinical-sciences-building",
+      "name": "Mission Hall (Global Health & Clinical Sciences Building)",
+      "permalink": "https://craneandshore.org/parcels/mission-hall-global-health-and-clinical-sciences-building/",
+      "api": "https://craneandshore.org/api/v1/records/mission-hall-global-health-and-clinical-sciences-building.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -93571,7 +93726,6 @@
     }
    ],
    "open_questions": [
-    "Street address is inconsistent: this record's map shape carries OpenStreetMap's own 500 16th St tag, but an earlier version of this record gave 550 16th St from UCSF's press release, which could not be re-checked; the architect's page gives no street address. Not resolved; both this record and its map notes flag it rather than silently picking one.",
     "No openly licensed image was found; none is hosted here.",
     "Images: no plan drawing, elevation or openly-licensed photograph was found for this building specifically. Searched: UCSF Real Estate's Mission Bay campus-site and LRDP pages (realestate.ucsf.edu, which could not be checked); the UCSF 2014 LRDP EIR's CEQAnet filing (SCH 2013092047, whose pre-2016 attachments aren't hosted on CEQAnet itself); a May 2000 Regents Committee on Grounds and Buildings design-approval item for an early Mission Bay building (text-only, no figures); the 2008 \"UCSF Mission Bay Planning Principles\" appendix (a citywide-scale community map, no individual buildings labeled); and a UCSF wayfinding campus map (not an adopted plan, EIR or permit filing, so not eligible as public-record even though found). Not pursued further; the record's own project sources above remain the citation for the building's history.",
     "As of 2026-09-29, UCSF's 2014 news page (source of the September 2014 occupancy and October 2014 ribbon-cutting) could not be re-checked; WRNS and Rudolph and Sletten confirm a 2014 completion only. No readable source gives a story count (OpenStreetMap: 6 levels) or names the Office of the Chancellor as an occupant, so 'seven-story' and the Chancellor were removed.",
@@ -93630,11 +93784,25 @@
      "publisher": "Andrea Cochran Landscape Architecture (landscape architect, own material)",
      "url": "https://acochran.com/work/mission-hall-global-health-clinical-sciences-building-landscape-architecture/",
      "accessed": "2026-09-29"
+    },
+    {
+     "id": "src-datasf-eas-550-16th",
+     "title": "DataSF Addresses (EAS): address 483637, 550 16TH ST (point -122.39008, 37.76711, parcel 8711007), on Mission Hall's 16th Street side; the register has no 500 16th St",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-ucsf-ighs-contact",
+     "title": "Contact Us (Mission Hall address and parking directions)",
+     "publisher": "UCSF Institute for Global Health Sciences",
+     "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/",
+     "accessed": "2026-12-21"
     }
    ],
-   "notes": "Built to consolidate UCSF's global health programs and house approximately 1,500 faculty, staff, fellows and residents (Rudolph and Sletten). Sources disagree on the building's size and none is treated as settled: WRNS gives 266,000 sq ft, Rudolph and Sletten gives 264,000 sq ft, and Andrea Cochran Landscape Architecture describes 'a 300,000-square-foot, L-shaped building'. OpenStreetMap tags it six levels. Architect WRNS Studio (design-builder Rudolph and Sletten per its own project page; landscape Andrea Cochran Landscape Architecture per its own project page). Completed 2014 (WRNS; Rudolph and Sletten); the September 2014 occupancy and October 2014 ribbon-cutting rest on a UCSF news story that could not be re-read in October 2026. Address note: this record's map shape is tagged 500 16th St from OpenStreetMap's own house-number tag, but an earlier version of this record gave 550 16th St from UCSF's press release (which could not be re-checked; the architect's project page gives no street address) -- flagging the discrepancy rather than silently picking one.",
+   "notes": "Built to consolidate UCSF's global health programs and house approximately 1,500 faculty, staff, fellows and residents (Rudolph and Sletten). Sources disagree on the building's size and none is treated as settled: WRNS gives 266,000 sq ft, Rudolph and Sletten gives 264,000 sq ft, and Andrea Cochran Landscape Architecture describes 'a 300,000-square-foot, L-shaped building'. OpenStreetMap tags it six levels. Architect WRNS Studio (design-builder Rudolph and Sletten per its own project page; landscape Andrea Cochran Landscape Architecture per its own project page). Completed 2014 (WRNS; Rudolph and Sletten); the September 2014 occupancy and October 2014 ribbon-cutting rest on a UCSF news story that could not be re-read in October 2026. Address: 550 16th St, per UCSF's Institute for Global Health Sciences and the City's address register; OpenStreetMap tags the building 500 16th St, an address the City's register does not have.",
    "has_record_file": true,
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -95494,15 +95662,30 @@
    "distance_note": null,
    "how_to_comment": [],
    "positions": [],
-   "address": null,
-   "address_sources": [],
-   "summary": "A student and postdoctoral-scholar housing building, very likely the South Building of UCSF's four-building Mission Bay Block 20 housing complex (with Hearst Tower and the North and West buildings, per UCSF's housing page, which could not be checked in September 2026). The November 2002 UC Regents item anticipated full occupancy of the complex by October 2005; SFGate reported on May 31, 2009 (a publication date, not an opening date) that the Mission Bay campus \"now has four research buildings, a community center and four residential buildings\", without naming them; no source read states when it opened. OpenStreetMap tags this feature at 6 levels, fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings, so which of the four buildings it is remains uncertain.",
+   "address": "550 Gene Friend Way",
+   "address_sources": [
+    {
+     "id": "src-ucsf-mb-housing-handbook",
+     "title": "Mission Bay Handbook",
+     "publisher": "UCSF Campus Life Services, Housing",
+     "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook"
+    },
+    {
+     "id": "src-datasf-eas-550-gene-friend",
+     "title": "DataSF Addresses (EAS): address 486333, 550 GENE FRIEND WAY (point -122.39030, 37.76909, parcel 8711007), inside this record's outline at its south edge",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY"
+    }
+   ],
+   "summary": "A student and postdoctoral-scholar housing building at 550 Gene Friend Way: the South Building of UCSF's Mission Bay Block 20 housing complex (UCSF's housing handbook names 550 Gene Friend Way the \"South Bldg. Lobby\", and the City's address point for it lies inside this outline). The November 2002 UC Regents item anticipated full occupancy of the complex by October 2005; SFGate reported on May 31, 2009 (a publication date, not an opening date) that the Mission Bay campus \"now has four research buildings, a community center and four residential buildings\", without naming them; no source read states when it opened. OpenStreetMap tags this feature at 6 levels, fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings, so which of the four buildings it is remains uncertain.",
    "summary_sources": [
     "src-langan-housing",
     "src-ucsf-housing",
     "src-ucregents-2002-11-block20",
     "src-osm-student-housing",
-    "src-sfgate-diller-2009"
+    "src-sfgate-diller-2009",
+    "src-datasf-eas-550-gene-friend",
+    "src-ucsf-mb-housing-handbook"
    ],
    "shape": {
     "kind": "approximate",
@@ -95521,10 +95704,10 @@
    "facts": [
     {
      "key": "address",
-     "value": "Very likely 550 Gene Friend Way (the South Building), per UCSF's housing description; not certain",
+     "value": "550 Gene Friend Way",
      "sources": [
-      "src-ucsf-housing",
-      "src-osm-student-housing"
+      "src-ucsf-mb-housing-handbook",
+      "src-datasf-eas-550-gene-friend"
      ]
     },
     {
@@ -95637,7 +95820,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The record now identifies this building as the South Building of UCSF's Mission Bay housing, at 550 Gene Friend Way. UCSF's housing handbook names that address the South Building lobby, and the City's address point for it lies inside the building's outline.",
+     "source": "UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY)",
+     "sources": [
+      {
+       "title": "UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "ucsf_student_housing",
+      "slug": "ucsf-student-housing",
+      "name": "UCSF Student Housing",
+      "permalink": "https://craneandshore.org/parcels/ucsf-student-housing/",
+      "api": "https://craneandshore.org/api/v1/records/ucsf-student-housing.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -95695,7 +95909,7 @@
     }
    ],
    "open_questions": [
-    "Which specific one of the complex's four buildings this record's geometry represents is not fully confirmed -- OpenStreetMap tags it only generically as 'UCSF Student Housing', and 'South Building at 550 Gene Friend Way' is an inference from UCSF's own housing description, not a direct address match. OpenStreetMap's tag of 6 levels (height 21 m) for this feature is also lower than Langan's 7 to 10 stories for the three mid-rise buildings, a difference no source read explains.",
+    "OpenStreetMap tags this building at 6 levels (height 21 m), fewer than the 7 to 10 stories Langan gives for the complex's three mid-rise buildings; no source read explains the difference.",
     "Could not confirm whether all four housing buildings opened in exactly the same month, or whether some phased in slightly later than others.",
     "No openly licensed image was found; none is hosted here.",
     "Images: no plan drawing, elevation or openly-licensed photograph was found for this building specifically. Searched: UCSF Real Estate's Mission Bay campus-site and LRDP pages (realestate.ucsf.edu, which could not be checked); the UCSF 2014 LRDP EIR's CEQAnet filing (SCH 2013092047, whose pre-2016 attachments aren't hosted on CEQAnet itself); a May 2000 Regents Committee on Grounds and Buildings design-approval item for an early Mission Bay building (text-only, no figures); the 2008 \"UCSF Mission Bay Planning Principles\" appendix (a citywide-scale community map, no individual buildings labeled); and a UCSF wayfinding campus map (not an adopted plan, EIR or permit filing, so not eligible as public-record even though found). Not pursued further; the record's own project sources above remain the citation for the building's history. The same September 2008 Regents presentation (used for Byers Hall, Genentech Hall, Rock Hall and Rutter Center) includes one more photo on its \"Architectural Context\" slide labeled only \"Housing,\" showing what looks like more than one building together; it wasn't used here because it can't be confidently attributed to this specific one.",
@@ -95759,11 +95973,25 @@
      "date": "2009-05-31",
      "url": "https://www.sfgate.com/health/article/135-million-UCSF-cancer-research-site-to-open-3229463.php",
      "accessed": "2026-10-06"
+    },
+    {
+     "id": "src-datasf-eas-550-gene-friend",
+     "title": "DataSF Addresses (EAS): address 486333, 550 GENE FRIEND WAY (point -122.39030, 37.76909, parcel 8711007), inside this record's outline at its south edge",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-ucsf-mb-housing-handbook",
+     "title": "Mission Bay Handbook",
+     "publisher": "UCSF Campus Life Services, Housing",
+     "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook",
+     "accessed": "2026-12-21"
     }
    ],
-   "notes": "Part of a single UCSF Mission Bay student housing complex (Hearst Tower plus North, West and South/Student Housing buildings; the building names come from UCSF's housing-office page, which could not be checked in September 2026) -- UC's Block 20 Housing and Retail Project: four buildings totaling 298,800 sq ft (Langan) around a courtyard. Sources give different occupant counts and none is treated as settled: Langan says the buildings house 'more than 750 UCSF students, postdoctoral scholars, and their families'; the November 2002 UC Regents item planned to 'house 717 students and postdoctoral scholars and the family of one manager'; arcCA Digest describes 'a 760-bed student apartment complex'. The November 2002 UC Regents item anticipated full occupancy by October 2005; no source read states the actual opening. Architect Skidmore, Owings & Merrill (SOM) with Fisher Friedman Associates (arcCA Digest: 'student apartment complex by SOM with Fisher-Friedman'). This building is very likely the South Building (550 Gene Friend Way per UCSF's housing description, which could not be checked in September 2026), though OSM's own generic 'UCSF Student Housing' name tag doesn't confirm that specifically -- not asserted as certain.",
+   "notes": "Part of a single UCSF Mission Bay student housing complex (Hearst Tower plus North, West and South/Student Housing buildings; the building names come from UCSF's housing-office page, which could not be checked in September 2026) -- UC's Block 20 Housing and Retail Project: four buildings totaling 298,800 sq ft (Langan) around a courtyard. Sources give different occupant counts and none is treated as settled: Langan says the buildings house 'more than 750 UCSF students, postdoctoral scholars, and their families'; the November 2002 UC Regents item planned to 'house 717 students and postdoctoral scholars and the family of one manager'; arcCA Digest describes 'a 760-bed student apartment complex'. The November 2002 UC Regents item anticipated full occupancy by October 2005; no source read states the actual opening. Architect Skidmore, Owings & Merrill (SOM) with Fisher Friedman Associates (arcCA Digest: 'student apartment complex by SOM with Fisher-Friedman'). This building is the South Building at 550 Gene Friend Way (UCSF's Mission Bay Housing handbook: '550 Gene Friend Way (South Bldg. Lobby)'; the City's address point for 550 Gene Friend Way lies inside this outline), though OSM's own generic 'UCSF Student Housing' name tag doesn't confirm that specifically -- not asserted as certain.",
    "has_record_file": true,
-   "last_verified": "2026-09-21",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -95847,15 +96075,29 @@
    "distance_note": null,
    "how_to_comment": [],
    "positions": [],
-   "address": null,
-   "address_sources": [],
-   "summary": "UCSF's nine-level Building 23B Parking Structure at 1650 3rd Street (the address tag on its OpenStreetMap building) in Mission Bay, on Block 23 between 3rd and 4th Streets: a $23.3M budget was submitted to the Regents in November 2003 for approval, with construction slated to run March 2004 to July 2005 (no source read reports the actual dates). Designed by Stanley Saitowitz/Natoma Architects; IwamotoScott's \"Cellular Origami\" facade of more than 1,500 aluminum panels was added later (structural engineer Hohbach-Lewin, June 2020). The contractor's page gives 882 parking stalls; the 2003 budget item gave 822 spaces.",
+   "address": "1650 3rd St",
+   "address_sources": [
+    {
+     "id": "src-datasf-eas-1650-3rd",
+     "title": "DataSF Addresses (EAS): address 470624, 1650 03RD ST (point -122.38957, 37.76830, parcel 8711007), inside this record's outline; the register has no 1630 3rd St",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST"
+    },
+    {
+     "id": "src-ucsf-ighs-contact",
+     "title": "Contact Us (Mission Hall address and parking directions)",
+     "publisher": "UCSF Institute for Global Health Sciences",
+     "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/"
+    }
+   ],
+   "summary": "UCSF's nine-level Building 23B Parking Structure at 1650 3rd Street (the City's address register and UCSF's directions) in Mission Bay, on Block 23 between 3rd and 4th Streets: a $23.3M budget was submitted to the Regents in November 2003 for approval, with construction slated to run March 2004 to July 2005 (no source read reports the actual dates). Designed by Stanley Saitowitz/Natoma Architects; IwamotoScott's \"Cellular Origami\" facade of more than 1,500 aluminum panels was added later (structural engineer Hohbach-Lewin, June 2020). The contractor's page gives 882 parking stalls; the 2003 budget item gave 822 spaces.",
    "summary_sources": [
     "src-regents-2003-11",
     "src-saitowitz-23b",
     "src-hohbach-lewin-3rd",
     "src-overaa-23b",
-    "src-osm-third-street-garage"
+    "src-datasf-eas-1650-3rd",
+    "src-ucsf-ighs-contact"
    ],
    "shape": {
     "kind": "approximate",
@@ -95874,9 +96116,10 @@
    "facts": [
     {
      "key": "address",
-     "value": "1650 3rd Street (OpenStreetMap address tags on this building: addr:housenumber 1650, addr:street 3rd Street); none of the other sources listed here gives a street address",
+     "value": "1650 3rd St",
      "sources": [
-      "src-osm-third-street-garage"
+      "src-datasf-eas-1650-3rd",
+      "src-ucsf-ighs-contact"
      ]
     },
     {
@@ -95998,7 +96241,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Third Street Garage's address, 1650 3rd Street, now cites the City's address register and UCSF's own directions. UCSF's housing handbook gives 1630 3rd Street for a locker in the garage lobby; the record notes the difference.",
+     "source": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST); UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook)",
+     "sources": [
+      {
+       "title": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST); UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "ucsf_third_street_garage",
+      "slug": "third-street-garage",
+      "name": "Third Street Garage",
+      "permalink": "https://craneandshore.org/parcels/third-street-garage/",
+      "api": "https://craneandshore.org/api/v1/records/third-street-garage.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -96130,6 +96404,27 @@
      "accessed": "2026-10-12"
     },
     {
+     "id": "src-datasf-eas-1650-3rd",
+     "title": "DataSF Addresses (EAS): address 470624, 1650 03RD ST (point -122.38957, 37.76830, parcel 8711007), inside this record's outline; the register has no 1630 3rd St",
+     "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+     "url": "https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-ucsf-ighs-contact",
+     "title": "Contact Us (Mission Hall address and parking directions)",
+     "publisher": "UCSF Institute for Global Health Sciences",
+     "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-ucsf-mb-housing-handbook",
+     "title": "Mission Bay Handbook",
+     "publisher": "UCSF Campus Life Services, Housing",
+     "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "sfocii.org/sites/default/files/2025-06/Item%202%20-%20UCSF%20Mission%20Bay%20Development%20Overview.pdf",
      "url": "https://sfocii.org/sites/default/files/2025-06/Item%202%20-%20UCSF%20Mission%20Bay%20Development%20Overview.pdf"
@@ -96137,7 +96432,7 @@
    ],
    "notes": "OCII plan block 23B on UCSF's own campus map. Capacity: Overaa Construction's portfolio page (the general contractor) states 882 parking stalls on nine levels (256,276 sq ft) with no completion year, while the 2003 Regents budget item described 822 spaces plus 52 surface spaces; OSM tags 8 levels. The completion year is not confirmed by any source found; left out rather than guessed.",
    "has_record_file": true,
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -112750,7 +113045,8 @@
    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-22-park/",
    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-22-park.json",
    "names": [
-    "Mission Bay South Block 22 (park)"
+    "Mission Bay South Block 22 (park)",
+    "Koret Quad"
    ],
    "search_aliases": [],
    "site": {
@@ -112769,8 +113065,9 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "A landscaped lawn with trees on Mission Bay South's plan Block 22; not a formally named park in any source checked. Crane & Shore's own satellite review found no building footprint on the site, and a September 2026 on-site visit by Crane & Shore confirmed it is already a completed small park rather than still-planned open space, correcting an earlier satellite-only assessment. No source read confirms a name or date for it; UCSF's June 2025 presentation map labels a park 'KORET QUAD (22)' on its North Campus, but whether that is this block is unconfirmed (see open questions).",
+   "summary": "Koret Quad, a landscaped lawn with trees on Mission Bay South's plan Block 22, on UCSF's campus between the Rutter Center and 4th Street. UCSF Health's Mission Bay campus map labels the lawn in this position \"Koret Quad\". A September 2026 visit by Crane & Shore found it already built as a park. No source read dates it.",
    "summary_sources": [
+    "src-ucsfhealth-mb-site-map",
     "src-geom-block22"
    ],
    "shape": {
@@ -112790,7 +113087,38 @@
    "facts": [],
    "costs": [],
    "milestones": [],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The park on Mission Bay South Block 22 is Koret Quad, as UCSF Health's campus map labels it. The record had said no source named it.",
+     "source": "UCSF Health, Mission Bay Site map (https://www.currytbcenter.ucsf.edu/sites/default/files/2025-10/Map-Mission-Bay-UCSF.pdf)",
+     "sources": [
+      {
+       "title": "UCSF Health, Mission Bay Site map (https://www.currytbcenter.ucsf.edu/sites/default/files/2025-10/Map-Mission-Bay-UCSF.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_block_22",
+      "slug": "mission-bay-south-block-22-park",
+      "name": "Mission Bay South Block 22 (park)",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-22-park/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-22-park.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -112858,10 +113186,8 @@
     }
    ],
    "open_questions": [
-    "No source read confirms a name or completion date for this park (UCSF's June 2025 presentation map labels a park 'KORET QUAD (22)'; see below); the only evidence of its being built is Crane & Shore's own satellite-imagery review and its September 2026 on-site confirmation that it is already built -- not a substitute for a dated public-record source, so no completion milestone is asserted here.",
-    "Not clear whether this block corresponds to any of OCII's lettered/numbered open-space plan parcels (P1-P27) tracked elsewhere in this project; no such label was found for it in any source checked.",
-    "Possible identity, not confirmed: UCSF's June 12, 2025 CAC presentation (p.3 map, 'MAP UPDATED: DECEMBER 2024', read directly 2026-09-29) labels a park 'KORET QUAD (22)' in the North Campus, and OCII's Nov 14, 2024 'Mission Bay Future Parks' CAC update (p.2 map) is reported to label a completed park 'Koret Quad' in this block's position, and Wikipedia's Mission Bay article lists Koret Quad among parks complete by fall 2010. Whether this block is Koret Quad still needs to be confirmed before the record is renamed or its 'complete' status is sourced to that map; until then the status rests only on Crane & Shore's September 2026 site visit.",
-    "No source gives a completion date; no source read dates the park."
+    "No source read gives a completion date for Koret Quad, so no completion milestone is shown; the only evidence that it is built is Crane & Shore's satellite review and its September 2026 site visit.",
+    "Not clear whether this block corresponds to any of OCII's lettered/numbered open-space plan parcels (P1-P27) tracked elsewhere in this project; no such label was found for it in any source checked."
    ],
    "sources": [
     {
@@ -112878,11 +113204,19 @@
      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
      "accessed": "2026-09-24",
      "overview": true
+    },
+    {
+     "id": "src-ucsfhealth-mb-site-map",
+     "title": "Mission Bay Site (campus map, dated August 2024 on the sheet)",
+     "publisher": "UCSF Health",
+     "date": "2024-08",
+     "url": "https://www.currytbcenter.ucsf.edu/sites/default/files/2025-10/Map-Mission-Bay-UCSF.pdf",
+     "accessed": "2026-12-21"
     }
    ],
-   "notes": "A Crane & Shore site visit (2026-09-19) confirmed that this park is complete. No building footprint here (satellite- and building-footprint-confirmed); the OCII plan's own Dec 2019 Land Use Map designates this block's future land use as park (shown in park-green). No specific project name, developer, or completion date was found.",
+   "notes": "A Crane & Shore site visit (2026-09-19) confirmed that this park is complete. No building footprint here (satellite- and building-footprint-confirmed); the OCII plan's own Dec 2019 Land Use Map designates this block's future land use as park (shown in park-green). UCSF Health's Mission Bay campus map names it Koret Quad. No developer or completion date was found.",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",

@@ -380,17 +380,52 @@
       "date": "2026-09-28",
       "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B",
       "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-eifd-ifp-2024",
+      "title": "San Francisco Enhanced Infrastructure Financing District No. 1 (Power Station), Infrastructure Financing Plan (draft dated February 9, 2024, technical update as of February 14, 2024): Table 1, 'Project Areas at Formation', and Exhibit A legal descriptions",
+      "publisher": "City and County of San Francisco, EIFD Public Financing Authority No. 1",
+      "date": "2024-02-14",
+      "url": "https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dogpatchpowerstation",
+      "title": "Power Station (leasing site; building headings '200 23rd St (BLOCK 12)' and '300 23rd St (BLOCK 11)')",
+      "publisher": "Power Station / California Barrel Company (developer, own material)",
+      "url": "https://dogpatchpowerstation.com/",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
-    {"text": "2026 height amendment for Block 11: the enacted height map (BOS File 260770 'Leg Final' attachment, p. 29, Figure 249.87-2) labels Block 11 \"145'\"; the Sept 28, 2026 draft Design for Development labelled it \"145' Maximum\" (Appendix A.10) and the adopted D4D's Appendix A.10 labels it \"130' Maximum\". The map is read from the rendered page (Leg Final, p. 29, Figure 249.87-2 'Building Heights Maximum'; its legend reads 'Maximum Height/ Maximum Base Height'); the PDF's text layer for the map is unreliable, so the labels were read by eye. The Board finally passed the ordinance on Oct 6, 2026 and Legistar lists it enacted on Oct 13, 2026. The ordinance takes effect on the 31st day after enactment ('This ordinance shall become effective on the 31st day after enactment', File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from the Oct 13, 2026 enactment that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text. Before that date the adopted 130 ft limit applied.", "sources": ["src-legistar-260724-final", "src-legistar-260770-final", "src-bos-da-draft-092826", "src-d4d-final-fig623"]},
-    {"text": "Floor area of Block 11, further detail: Meyers+ describes the Blocks 11 and 12 office space as having below-grade parking, and the October 7, 2020 Phase 1 approval lists Block 11 with 5,000 sq ft retail, 6,000 PDR, 6,000 childcare and about 48,500 accessory parking besides its commercial space.", "sources": ["src-meyersplus", "src-phase1-2020"]}
+    {
+      "text": "2026 height amendment for Block 11: the enacted height map (BOS File 260770 'Leg Final' attachment, p. 29, Figure 249.87-2) labels Block 11 \"145'\"; the Sept 28, 2026 draft Design for Development labelled it \"145' Maximum\" (Appendix A.10) and the adopted D4D's Appendix A.10 labels it \"130' Maximum\". The map is read from the rendered page (Leg Final, p. 29, Figure 249.87-2 'Building Heights Maximum'; its legend reads 'Maximum Height/ Maximum Base Height'); the PDF's text layer for the map is unreliable, so the labels were read by eye. The Board finally passed the ordinance on Oct 6, 2026 and Legistar lists it enacted on Oct 13, 2026. The ordinance takes effect on the 31st day after enactment ('This ordinance shall become effective on the 31st day after enactment', File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from the Oct 13, 2026 enactment that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text. Before that date the adopted 130 ft limit applied.",
+      "sources": [
+        "src-legistar-260724-final",
+        "src-legistar-260770-final",
+        "src-bos-da-draft-092826",
+        "src-d4d-final-fig623"
+      ]
+    },
+    {
+      "text": "Floor area of Block 11, further detail: Meyers+ describes the Blocks 11 and 12 office space as having below-grade parking, and the October 7, 2020 Phase 1 approval lists Block 11 with 5,000 sq ft retail, 6,000 PDR, 6,000 childcare and about 48,500 accessory parking besides its commercial space.",
+      "sources": [
+        "src-meyersplus",
+        "src-phase1-2020"
+      ]
+    },
+    {
+      "text": "Block 11's address: the developer's leasing site markets the building as \"300 23rd St (BLOCK 11)\". The City's address register lists no address on either of the block's lots (4232-021, 4232-012) as of December 18, 2026, so no address is shown.",
+      "sources": [
+        "src-dogpatchpowerstation"
+      ]
+    }
   ],
   "open_questions": [
     "No design review approval or construction-start date found for Block 11; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
     "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 219,000 sq ft of commercial space for Block 11 and 177,000 for Block 12 (about 396,000 together, plus retail, PDR, childcare and other uses); no source reconciles the two figures.",
     "The Chronicle's July 2026 report of a proposed +15 ft height increase is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 11 \"145'\" (File 260770 'Leg Final' attachment, p. 29), the 15 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). No construction or design review date for the taller building has been found.",
-    "This record's map outline is DataSF Assessor lot 4232021 (active, unaddressed, recorded 2022-08-30), chosen because 77% of our earlier trace of the D4D figure lies inside it; that this lot is Block 11's own parcel is an inference from location, shape and size, and no document read names the lot."
+    "The Power Station financing district's plan (February 2024) lists Block 11 as two lots, APN 4232-021 and 4232-012 (\"all of Lot 11, and Lot Y\" of Final Map No. 10714, 0.92 acres together). This record's outline is lot 4232021 alone. Lot 4232012 is the narrow strip that this site's map shows as part of Louisiana Paseo, following the plan diagrams; no source read says whether the Block 11 building or the paseo will occupy it."
   ],
-  "last_verified": "2026-09-20"
+  "last_verified": "2026-12-21"
 }

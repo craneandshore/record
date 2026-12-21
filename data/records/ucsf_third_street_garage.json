@@ -5,13 +5,14 @@
     "UCSF Mission Bay Building 23B Parking Structure",
     "UCSF Gateway Building 23B"
   ],
-  "summary": "UCSF's nine-level Building 23B Parking Structure at 1650 3rd Street (the address tag on its OpenStreetMap building) in Mission Bay, on Block 23 between 3rd and 4th Streets: a $23.3M budget was submitted to the Regents in November 2003 for approval, with construction slated to run March 2004 to July 2005 (no source read reports the actual dates). Designed by Stanley Saitowitz/Natoma Architects; IwamotoScott's \"Cellular Origami\" facade of more than 1,500 aluminum panels was added later (structural engineer Hohbach-Lewin, June 2020). The contractor's page gives 882 parking stalls; the 2003 budget item gave 822 spaces.",
+  "summary": "UCSF's nine-level Building 23B Parking Structure at 1650 3rd Street (the City's address register and UCSF's directions) in Mission Bay, on Block 23 between 3rd and 4th Streets: a $23.3M budget was submitted to the Regents in November 2003 for approval, with construction slated to run March 2004 to July 2005 (no source read reports the actual dates). Designed by Stanley Saitowitz/Natoma Architects; IwamotoScott's \"Cellular Origami\" facade of more than 1,500 aluminum panels was added later (structural engineer Hohbach-Lewin, June 2020). The contractor's page gives 882 parking stalls; the 2003 budget item gave 822 spaces.",
   "summary_sources": [
     "src-regents-2003-11",
     "src-saitowitz-23b",
     "src-hohbach-lewin-3rd",
     "src-overaa-23b",
-    "src-osm-third-street-garage"
+    "src-datasf-eas-1650-3rd",
+    "src-ucsf-ighs-contact"
   ],
   "milestones": [
     {
@@ -49,9 +50,10 @@
   "facts": [
     {
       "key": "address",
-      "value": "1650 3rd Street (OpenStreetMap address tags on this building: addr:housenumber 1650, addr:street 3rd Street); none of the other sources listed here gives a street address",
+      "value": "1650 3rd St",
       "sources": [
-        "src-osm-third-street-garage"
+        "src-datasf-eas-1650-3rd",
+        "src-ucsf-ighs-contact"
       ]
     },
     {
@@ -200,10 +202,44 @@
       "publisher": "OpenStreetMap",
       "url": "https://www.openstreetmap.org/way/27369503",
       "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-datasf-eas-1650-3rd",
+      "title": "DataSF Addresses (EAS): address 470624, 1650 03RD ST (point -122.38957, 37.76830, parcel 8711007), inside this record's outline; the register has no 1630 3rd St",
+      "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+      "url": "https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-ucsf-ighs-contact",
+      "title": "Contact Us (Mission Hall address and parking directions)",
+      "publisher": "UCSF Institute for Global Health Sciences",
+      "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-ucsf-mb-housing-handbook",
+      "title": "Mission Bay Handbook",
+      "publisher": "UCSF Campus Life Services, Housing",
+      "url": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
-    {"text": "General contractor of the garage: Overaa Construction's portfolio page for \"UCSF Mission Bay Building 23B Parking Structure\" matches this building by name and states 882 parking stalls on nine levels (256,276 sq ft), DNA-bar-code-style custom glass cladding, and an AIA San Francisco Excellence in Architecture award; it gives no completion year.", "sources": ["src-overaa-23b"]}
+    {
+      "text": "General contractor of the garage: Overaa Construction's portfolio page for \"UCSF Mission Bay Building 23B Parking Structure\" matches this building by name and states 882 parking stalls on nine levels (256,276 sq ft), DNA-bar-code-style custom glass cladding, and an AIA San Francisco Excellence in Architecture award; it gives no completion year.",
+      "sources": [
+        "src-overaa-23b"
+      ]
+    },
+    {
+      "text": "The garage's address: the City's address register lists 1650 3rd St at the garage, and UCSF's Institute for Global Health Sciences directs visitors to the \"Third Street Parking Garage 1650 3rd Street (intersection of 3rd Street and Campus Way)\". UCSF's Mission Bay Housing handbook gives the address of an Amazon locker in the garage lobby as \"1630 3rd Street (3rd St. Garage Lobby)\"; the City's register has no 1630 3rd St.",
+      "sources": [
+        "src-datasf-eas-1650-3rd",
+        "src-ucsf-ighs-contact",
+        "src-ucsf-mb-housing-handbook"
+      ]
+    }
   ],
   "open_questions": [
     "No source confirms the garage's actual completion date; the March 2004 start and July 2005 completion are the November 2003 Regents item's projected schedule, stated in the 2003-11 milestone above, not a completion announcement. A UC construction schedule commonly slips, so no completion date is shown.",
@@ -215,5 +251,5 @@
     "Update 2026-10-12: no source that could be read dates the garage's completion or its facade work. Facades+ (March 15, 2021), cited earlier for the original channel-glass facade being removed in 2015 and the new facade being completed in \"January 2020\", refused access (Cloudflare) on every attempt, as did The Architect's Newspaper and Architizer coverage of the facade, so those two dates were taken off the timeline and are not confirmed. The readable sources are Hohbach-Lewin (June 9, 2020, calls the facade \"new\", no date), Overaa Construction (describes the finished garage, no year) and the November 2003 Regents item (a projection only). The garage is shown with no completion date.",
     "Floor area of the garage: the November 2003 Regents item planned 253,993 gsf (249,140 gsf parking plus 4,853 gsf shelled retail space); Overaa Construction's project page gives 256,276 SF; the two figures are not reconciled."
   ],
-  "last_verified": "2026-10-12"
+  "last_verified": "2026-12-21"
 }

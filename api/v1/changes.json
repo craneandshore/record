@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 61,
+ "count": 67,
  "changes": [
   {
    "date": "2026-12-21",
@@ -1739,6 +1739,186 @@
     "name": "Mission Bay",
     "short": "Mission Bay",
     "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The Third Street Garage's address, 1650 3rd Street, now cites the City's address register and UCSF's own directions. UCSF's housing handbook gives 1630 3rd Street for a locker in the garage lobby; the record notes the difference.",
+   "source": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST); UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook)",
+   "sources": [
+    {
+     "title": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=1650%2003RD%20ST); UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "ucsf_third_street_garage",
+    "slug": "third-street-garage",
+    "name": "Third Street Garage",
+    "permalink": "https://craneandshore.org/parcels/third-street-garage/",
+    "api": "https://craneandshore.org/api/v1/records/third-street-garage.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Mission Hall's address is 550 16th Street, as UCSF and the City's address register both give it. The record had shown 500 or 550, because OpenStreetMap tags the building 500 16th Street.",
+   "source": "UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST)",
+   "sources": [
+    {
+     "title": "UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "ucsf_mission_hall",
+    "slug": "mission-hall-global-health-and-clinical-sciences-building",
+    "name": "Mission Hall (Global Health & Clinical Sciences Building)",
+    "permalink": "https://craneandshore.org/parcels/mission-hall-global-health-and-clinical-sciences-building/",
+    "api": "https://craneandshore.org/api/v1/records/mission-hall-global-health-and-clinical-sciences-building.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The record now identifies this building as the South Building of UCSF's Mission Bay housing, at 550 Gene Friend Way. UCSF's housing handbook names that address the South Building lobby, and the City's address point for it lies inside the building's outline.",
+   "source": "UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY)",
+   "sources": [
+    {
+     "title": "UCSF Campus Life Services, Mission Bay Handbook (https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-handbook); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%20GENE%20FRIEND%20WAY)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "ucsf_student_housing",
+    "slug": "ucsf-student-housing",
+    "name": "UCSF Student Housing",
+    "permalink": "https://craneandshore.org/parcels/ucsf-student-housing/",
+    "api": "https://craneandshore.org/api/v1/records/ucsf-student-housing.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The park on Mission Bay South Block 22 is Koret Quad, as UCSF Health's campus map labels it. The record had said no source named it.",
+   "source": "UCSF Health, Mission Bay Site map (https://www.currytbcenter.ucsf.edu/sites/default/files/2025-10/Map-Mission-Bay-UCSF.pdf)",
+   "sources": [
+    {
+     "title": "UCSF Health, Mission Bay Site map (https://www.currytbcenter.ucsf.edu/sites/default/files/2025-10/Map-Mission-Bay-UCSF.pdf)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_block_22",
+    "slug": "mission-bay-south-block-22-park",
+    "name": "Mission Bay South Block 22 (park)",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-22-park/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-22-park.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 12's address is 240 23rd Street in the City's address register; the developer markets the building as 200 23rd Street. The Power Station financing district's plan names Assessor lot 4232-023 as Block 12, the lot this record's outline already used.",
+   "source": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?parcel_number=4232023); EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)",
+   "sources": [
+    {
+     "title": "DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?parcel_number=4232023); EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_12",
+    "slug": "potrero-power-station-block-12",
+    "name": "Potrero Power Station Block 12",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-12/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-12.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The Power Station financing district's plan names two Assessor lots as Block 11: 4232-021, which this record's outline uses, and 4232-012, a narrow strip this map shows as part of Louisiana Paseo. Which of the two will hold the paseo is now an open question. The developer markets the building as 300 23rd Street; the City has not yet given the block an address.",
+   "source": "EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)",
+   "sources": [
+    {
+     "title": "EIFD No. 1 (Power Station) Infrastructure Financing Plan (https://www.sf.gov/sites/default/files/2024-02/IFP%20for%20Power%20Station%20EIFD-JH%202-14-24%20Update.pdf); Power Station (https://dogpatchpowerstation.com/)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_11",
+    "slug": "potrero-power-station-block-11",
+    "name": "Potrero Power Station Block 11",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
    },
    "relation": "tracked",
    "permalink": "https://craneandshore.org/changes/#record",

@@ -60,10 +60,10 @@
   "facts": [
     {
       "key": "address",
-      "value": "Sources differ (500 or 550 16th St)",
+      "value": "550 16th St",
       "sources": [
-        "src-osm-mission-hall",
-        "src-ucsf-2014-10"
+        "src-datasf-eas-550-16th",
+        "src-ucsf-ighs-contact"
       ]
     },
     {
@@ -205,18 +205,46 @@
       "publisher": "Andrea Cochran Landscape Architecture (landscape architect, own material)",
       "url": "https://acochran.com/work/mission-hall-global-health-clinical-sciences-building-landscape-architecture/",
       "accessed": "2026-09-29"
+    },
+    {
+      "id": "src-datasf-eas-550-16th",
+      "title": "DataSF Addresses (EAS): address 483637, 550 16TH ST (point -122.39008, 37.76711, parcel 8711007), on Mission Hall's 16th Street side; the register has no 500 16th St",
+      "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+      "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-ucsf-ighs-contact",
+      "title": "Contact Us (Mission Hall address and parking directions)",
+      "publisher": "UCSF Institute for Global Health Sciences",
+      "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
-    {"text": "Occupants of Mission Hall: UCSF's history names global health programs' faculty, staff and students; Rudolph and Sletten names faculty providing clinical care, about 1,500 people.", "sources": ["src-ucsf-2014-10", "src-ucsf-history-2010s", "src-rs-mission-hall"]}
+    {
+      "text": "Occupants of Mission Hall: UCSF's history names global health programs' faculty, staff and students; Rudolph and Sletten names faculty providing clinical care, about 1,500 people.",
+      "sources": [
+        "src-ucsf-2014-10",
+        "src-ucsf-history-2010s",
+        "src-rs-mission-hall"
+      ]
+    },
+    {
+      "text": "Mission Hall's address is 550 16th St: UCSF's Institute for Global Health Sciences gives \"Mission Hall \u2013 Global Health and Clinical Sciences Building 550 16th Street, 3rd Floor\", and the City's address register lists 550 16th St on the building's 16th Street side. OpenStreetMap tags the building 500 16th St; the City's register has no such address.",
+      "sources": [
+        "src-ucsf-ighs-contact",
+        "src-datasf-eas-550-16th",
+        "src-osm-mission-hall"
+      ]
+    }
   ],
   "open_questions": [
-    "Street address is inconsistent: this record's map shape carries OpenStreetMap's own 500 16th St tag, but an earlier version of this record gave 550 16th St from UCSF's press release, which could not be re-checked; the architect's page gives no street address. Not resolved; both this record and its map notes flag it rather than silently picking one.",
     "No openly licensed image was found; none is hosted here.",
     "Images: no plan drawing, elevation or openly-licensed photograph was found for this building specifically. Searched: UCSF Real Estate's Mission Bay campus-site and LRDP pages (realestate.ucsf.edu, which could not be checked); the UCSF 2014 LRDP EIR's CEQAnet filing (SCH 2013092047, whose pre-2016 attachments aren't hosted on CEQAnet itself); a May 2000 Regents Committee on Grounds and Buildings design-approval item for an early Mission Bay building (text-only, no figures); the 2008 \"UCSF Mission Bay Planning Principles\" appendix (a citywide-scale community map, no individual buildings labeled); and a UCSF wayfinding campus map (not an adopted plan, EIR or permit filing, so not eligible as public-record even though found). Not pursued further; the record's own project sources above remain the citation for the building's history.",
     "As of 2026-09-29, UCSF's 2014 news page (source of the September 2014 occupancy and October 2014 ribbon-cutting) could not be re-checked; WRNS and Rudolph and Sletten confirm a 2014 completion only. No readable source gives a story count (OpenStreetMap: 6 levels) or names the Office of the Chancellor as an occupant, so 'seven-story' and the Chancellor were removed.",
     "Corrected 2026-10-06 (accuracy audit, October 2026): the September 2014 occupancy month and the October 2014 ribbon-cutting rest only on UCSF's news story (ucsf.edu/news/2014/10/118666), which could not be read when this was checked (a Wayback snapshot exists: http://web.archive.org/web/20260418234136/https://www.ucsf.edu/news/2014/10/118666/ribbon-cutting-celebrates-opening-mission-hall). The completion milestone and summary now give 2014, which WRNS Studio and Rudolph and Sletten both state; the month can be restored once the story is re-read.",
     "Update 2026-10-12: the ribbon-cutting milestone is now dated 2014, like the completion milestone, because its only source, UCSF's news story (ucsf.edu/news/2014/10/118666), refused access again and its archived copy could not be loaded. The October 2014 month comes from that web address alone. WRNS Studio (\"Completion 2014\") and Rudolph and Sletten (\"Completion 2014\") give the year only, and A History of UCSF's 2010s page has a 2013 groundbreaking entry and none for a 2014 opening."
   ],
-  "last_verified": "2026-10-12"
+  "last_verified": "2026-12-21"
 }

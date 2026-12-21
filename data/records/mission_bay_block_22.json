@@ -1,10 +1,12 @@
 {
   "record_id": "mission_bay_block_22",
   "names": [
-    "Mission Bay South Block 22 (park)"
+    "Mission Bay South Block 22 (park)",
+    "Koret Quad"
   ],
-  "summary": "A landscaped lawn with trees on Mission Bay South's plan Block 22; not a formally named park in any source checked. Crane & Shore's own satellite review found no building footprint on the site, and a September 2026 on-site visit by Crane & Shore confirmed it is already a completed small park rather than still-planned open space, correcting an earlier satellite-only assessment. No source read confirms a name or date for it; UCSF's June 2025 presentation map labels a park 'KORET QUAD (22)' on its North Campus, but whether that is this block is unconfirmed (see open questions).",
+  "summary": "Koret Quad, a landscaped lawn with trees on Mission Bay South's plan Block 22, on UCSF's campus between the Rutter Center and 4th Street. UCSF Health's Mission Bay campus map labels the lawn in this position \"Koret Quad\". A September 2026 visit by Crane & Shore found it already built as a park. No source read dates it.",
   "summary_sources": [
+    "src-ucsfhealth-mb-site-map",
     "src-geom-block22"
   ],
   "milestones": [],
@@ -87,13 +89,27 @@
       "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
       "accessed": "2026-09-24",
       "overview": true
+    },
+    {
+      "id": "src-ucsfhealth-mb-site-map",
+      "title": "Mission Bay Site (campus map, dated August 2024 on the sheet)",
+      "publisher": "UCSF Health",
+      "date": "2024-08",
+      "url": "https://www.currytbcenter.ucsf.edu/sites/default/files/2025-10/Map-Mission-Bay-UCSF.pdf",
+      "accessed": "2026-12-21"
     }
   ],
   "open_questions": [
-    "No source read confirms a name or completion date for this park (UCSF's June 2025 presentation map labels a park 'KORET QUAD (22)'; see below); the only evidence of its being built is Crane & Shore's own satellite-imagery review and its September 2026 on-site confirmation that it is already built -- not a substitute for a dated public-record source, so no completion milestone is asserted here.",
-    "Not clear whether this block corresponds to any of OCII's lettered/numbered open-space plan parcels (P1-P27) tracked elsewhere in this project; no such label was found for it in any source checked.",
-    "Possible identity, not confirmed: UCSF's June 12, 2025 CAC presentation (p.3 map, 'MAP UPDATED: DECEMBER 2024', read directly 2026-09-29) labels a park 'KORET QUAD (22)' in the North Campus, and OCII's Nov 14, 2024 'Mission Bay Future Parks' CAC update (p.2 map) is reported to label a completed park 'Koret Quad' in this block's position, and Wikipedia's Mission Bay article lists Koret Quad among parks complete by fall 2010. Whether this block is Koret Quad still needs to be confirmed before the record is renamed or its 'complete' status is sourced to that map; until then the status rests only on Crane & Shore's September 2026 site visit.",
-    "No source gives a completion date; no source read dates the park."
+    "No source read gives a completion date for Koret Quad, so no completion milestone is shown; the only evidence that it is built is Crane & Shore's satellite review and its September 2026 site visit.",
+    "Not clear whether this block corresponds to any of OCII's lettered/numbered open-space plan parcels (P1-P27) tracked elsewhere in this project; no such label was found for it in any source checked."
   ],
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-21",
+  "details": [
+    {
+      "text": "The name: UCSF Health's Mission Bay Site map (sheet dated August 2024) labels the lawn between the Rutter Center, Gene Friend Way, Genentech Hall and 4th Street \"Koret Quad\", which is this block.",
+      "sources": [
+        "src-ucsfhealth-mb-site-map"
+      ]
+    }
+  ]
 }

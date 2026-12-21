@@ -30,8 +30,21 @@
   "distance_note": null,
   "how_to_comment": [],
   "positions": [],
-  "address": null,
-  "address_sources": [],
+  "address": "550 16th St",
+  "address_sources": [
+   {
+    "id": "src-datasf-eas-550-16th",
+    "title": "DataSF Addresses (EAS): address 483637, 550 16TH ST (point -122.39008, 37.76711, parcel 8711007), on Mission Hall's 16th Street side; the register has no 500 16th St",
+    "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+    "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST"
+   },
+   {
+    "id": "src-ucsf-ighs-contact",
+    "title": "Contact Us (Mission Hall address and parking directions)",
+    "publisher": "UCSF Institute for Global Health Sciences",
+    "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/"
+   }
+  ],
   "summary": "A 266,000 sq ft building (its design-builder gives 264,000) built to consolidate UCSF's global health programs and house approximately 1,500 faculty, staff, fellows and residents, completed in 2014 per its architect and design-builder.",
   "summary_sources": [
    "src-ucsf-2014-10",
@@ -56,10 +69,10 @@
   "facts": [
    {
     "key": "address",
-    "value": "Sources differ (500 or 550 16th St)",
+    "value": "550 16th St",
     "sources": [
-     "src-osm-mission-hall",
-     "src-ucsf-2014-10"
+     "src-datasf-eas-550-16th",
+     "src-ucsf-ighs-contact"
     ]
    },
    {
@@ -235,7 +248,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Mission Hall's address is 550 16th Street, as UCSF and the City's address register both give it. The record had shown 500 or 550, because OpenStreetMap tags the building 500 16th Street.",
+    "source": "UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST)",
+    "sources": [
+     {
+      "title": "UCSF Institute for Global Health Sciences, Contact Us (https://globalhealthsciences.ucsf.edu/about-us/contact-us/); DataSF, Addresses (https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "ucsf_mission_hall",
+     "slug": "mission-hall-global-health-and-clinical-sciences-building",
+     "name": "Mission Hall (Global Health & Clinical Sciences Building)",
+     "permalink": "https://craneandshore.org/parcels/mission-hall-global-health-and-clinical-sciences-building/",
+     "api": "https://craneandshore.org/api/v1/records/mission-hall-global-health-and-clinical-sciences-building.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -293,7 +337,6 @@
    }
   ],
   "open_questions": [
-   "Street address is inconsistent: this record's map shape carries OpenStreetMap's own 500 16th St tag, but an earlier version of this record gave 550 16th St from UCSF's press release, which could not be re-checked; the architect's page gives no street address. Not resolved; both this record and its map notes flag it rather than silently picking one.",
    "No openly licensed image was found; none is hosted here.",
    "Images: no plan drawing, elevation or openly-licensed photograph was found for this building specifically. Searched: UCSF Real Estate's Mission Bay campus-site and LRDP pages (realestate.ucsf.edu, which could not be checked); the UCSF 2014 LRDP EIR's CEQAnet filing (SCH 2013092047, whose pre-2016 attachments aren't hosted on CEQAnet itself); a May 2000 Regents Committee on Grounds and Buildings design-approval item for an early Mission Bay building (text-only, no figures); the 2008 \"UCSF Mission Bay Planning Principles\" appendix (a citywide-scale community map, no individual buildings labeled); and a UCSF wayfinding campus map (not an adopted plan, EIR or permit filing, so not eligible as public-record even though found). Not pursued further; the record's own project sources above remain the citation for the building's history.",
    "As of 2026-09-29, UCSF's 2014 news page (source of the September 2014 occupancy and October 2014 ribbon-cutting) could not be re-checked; WRNS and Rudolph and Sletten confirm a 2014 completion only. No readable source gives a story count (OpenStreetMap: 6 levels) or names the Office of the Chancellor as an occupant, so 'seven-story' and the Chancellor were removed.",
@@ -352,11 +395,25 @@
     "publisher": "Andrea Cochran Landscape Architecture (landscape architect, own material)",
     "url": "https://acochran.com/work/mission-hall-global-health-clinical-sciences-building-landscape-architecture/",
     "accessed": "2026-09-29"
+   },
+   {
+    "id": "src-datasf-eas-550-16th",
+    "title": "DataSF Addresses (EAS): address 483637, 550 16TH ST (point -122.39008, 37.76711, parcel 8711007), on Mission Hall's 16th Street side; the register has no 500 16th St",
+    "publisher": "DataSF / City and County of San Francisco, Enterprise Addressing System",
+    "url": "https://data.sf.gov/resource/3mea-di5p.json?address=550%2016TH%20ST",
+    "accessed": "2026-12-21"
+   },
+   {
+    "id": "src-ucsf-ighs-contact",
+    "title": "Contact Us (Mission Hall address and parking directions)",
+    "publisher": "UCSF Institute for Global Health Sciences",
+    "url": "https://globalhealthsciences.ucsf.edu/about-us/contact-us/",
+    "accessed": "2026-12-21"
    }
   ],
-  "notes": "Built to consolidate UCSF's global health programs and house approximately 1,500 faculty, staff, fellows and residents (Rudolph and Sletten). Sources disagree on the building's size and none is treated as settled: WRNS gives 266,000 sq ft, Rudolph and Sletten gives 264,000 sq ft, and Andrea Cochran Landscape Architecture describes 'a 300,000-square-foot, L-shaped building'. OpenStreetMap tags it six levels. Architect WRNS Studio (design-builder Rudolph and Sletten per its own project page; landscape Andrea Cochran Landscape Architecture per its own project page). Completed 2014 (WRNS; Rudolph and Sletten); the September 2014 occupancy and October 2014 ribbon-cutting rest on a UCSF news story that could not be re-read in October 2026. Address note: this record's map shape is tagged 500 16th St from OpenStreetMap's own house-number tag, but an earlier version of this record gave 550 16th St from UCSF's press release (which could not be re-checked; the architect's project page gives no street address) -- flagging the discrepancy rather than silently picking one.",
+  "notes": "Built to consolidate UCSF's global health programs and house approximately 1,500 faculty, staff, fellows and residents (Rudolph and Sletten). Sources disagree on the building's size and none is treated as settled: WRNS gives 266,000 sq ft, Rudolph and Sletten gives 264,000 sq ft, and Andrea Cochran Landscape Architecture describes 'a 300,000-square-foot, L-shaped building'. OpenStreetMap tags it six levels. Architect WRNS Studio (design-builder Rudolph and Sletten per its own project page; landscape Andrea Cochran Landscape Architecture per its own project page). Completed 2014 (WRNS; Rudolph and Sletten); the September 2014 occupancy and October 2014 ribbon-cutting rest on a UCSF news story that could not be re-read in October 2026. Address: 550 16th St, per UCSF's Institute for Global Health Sciences and the City's address register; OpenStreetMap tags the building 500 16th St, an address the City's register does not have.",
   "has_record_file": true,
-  "last_verified": "2026-10-12",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",
