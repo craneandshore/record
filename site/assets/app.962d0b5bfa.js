@@ -831,6 +831,18 @@ var ppSearch = (function () {
     else { var h = v[2] / want; v[1] -= (h - v[3]) / 2; v[3] = h; }
     return v.map(function (n) { return Math.round(n * 10) / 10; }).join(' ');
   }
+  // Moves a fill-frame map's corner items (pages.py's overview_map, <g class="ov-corner"
+  // data-corner="bl|br|tl">) from the drawn view's corners to the same corners of the fitted view.
+  function placeCorners(svg, drawn, fitted) {
+    var a = drawn.split(' ').map(Number), b = fitted.split(' ').map(Number);
+    if (a.length !== 4 || b.length !== 4 || a.concat(b).some(isNaN)) return;
+    Array.prototype.forEach.call(svg.querySelectorAll('.ov-corner'), function (g) {
+      var c = g.getAttribute('data-corner') || '';
+      var dx = c.indexOf('l') >= 0 ? b[0] - a[0] : (b[0] + b[2]) - (a[0] + a[2]);
+      var dy = c.indexOf('t') >= 0 ? b[1] - a[1] : (b[1] + b[3]) - (a[1] + a[3]);
+      g.setAttribute('transform', 'translate(' + Math.round(dx * 10) / 10 + ' ' + Math.round(dy * 10) / 10 + ')');
+    });
+  }
   function initZoom() {
     document.querySelectorAll('.pp-zoomable').forEach(function (svg) {
       var frame = svg.closest('.map-frame');
@@ -839,6 +851,16 @@ var ppSearch = (function () {
       // frame was 356x153 px at 390 (UX audit 2026-10-05, F1). Swapped in once, before the
       // fitted view below is read, so zoom, reset and the satellite layer all start from it.
       var narrowView = svg.getAttribute('data-narrow-view');
+      // The home and /near/ overview (pages.py's overview_map, data-fill-frame): its view is the
+      // map's own shape, about 1.7:1, but the frame is as wide as the page and capped in height,
+      // 2.5:1 or more on a laptop, so the browser centred the map between two blank bands. Grow the
+      // view to the frame's own shape (fitToFrame: centred, nothing the view holds is lost) and move
+      // its corner items (scale bar, north arrow, bay name) out to the frame's real corners.
+      var fillView = svg.hasAttribute('data-fill-frame') ? svg.getAttribute('viewBox') : null;
+      if (fillView) {
+        svg.setAttribute('viewBox', fitToFrame(fillView, svg));
+        placeCorners(svg, fillView, svg.getAttribute('viewBox'));
+      }
       if (narrowView && window.matchMedia && window.matchMedia('(max-width: 719px)').matches) {
         svg.setAttribute('viewBox', fitToFrame(narrowView, svg));
         // The water label's phone position (pages.py's site_map), clamped into this view.
@@ -975,12 +997,17 @@ var ppSearch = (function () {
       // the saved fitted view (base, which Reset returns to, and the zoom limits taken from it) is always fitted to
       // the new shape again; the view on screen moves with it only when it was unzoomed, so a zoomed map stays
       // where the visitor put it and a later Reset lands on the current fit, not the one from before the turn.
+      // A fill-frame overview (fillView above) is refitted the same way at every width, so a resized
+      // window or a turned phone keeps the map filling its frame.
       function refitPhoneView() {
-        if (!narrowView || !window.matchMedia || !window.matchMedia('(max-width: 719px)').matches) return false;
-        var p = fitToFrame(narrowView, svg).split(' ').map(Number);
+        var phone = narrowView && window.matchMedia && window.matchMedia('(max-width: 719px)').matches;
+        var source = phone ? narrowView : fillView;
+        if (!source) return false;
+        var p = fitToFrame(source, svg).split(' ').map(Number);
         if (p.length !== 4 || p.some(isNaN) || (p[0] === base.x && p[1] === base.y && p[2] === base.w && p[3] === base.h)) return false;
         var unzoomed = view.x === base.x && view.y === base.y && view.w === base.w && view.h === base.h;
         base.x = p[0]; base.y = p[1]; base.w = p[2]; base.h = p[3];
+        if (fillView) placeCorners(svg, fillView, p.join(' '));
         MIN_W = base.w / (parseFloat(svg.getAttribute('data-max-zoom')) || 8); LABEL_AT = base.w * 0.45;
         MAX_W = outer.w; // outer is base itself on a map with no data-outer
         if (unzoomed) { view = { x: base.x, y: base.y, w: base.w, h: base.h }; apply(); }
