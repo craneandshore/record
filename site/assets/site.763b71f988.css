@@ -26,6 +26,9 @@ a:hover { color: var(--brass-hi); text-decoration: underline; text-underline-off
    contrast with the surrounding text is 1.84:1 on dark and 2.2:1 on paper). Navigation, buttons,
    chips, tabs and citation numbers are recognisable by their shape and place, so they stay plain. */
 p a, li a, dd a, td a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* A photo caption's "source" link differed from the caption text only by colour (1.07:1, axe
+   link-in-text-block; site audit SA-08), so it is underlined like a link in running text. */
+figcaption a, .figure-caption a, .figure-scope a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .site-nav a, .jump a, .tabs a, .section-jump a, .crumbs a, .btn, .chip, sup.cites a, .tenant-card-links a, .tenant-legend-link { text-decoration: none; }
 .site-nav a:hover, .jump a:hover, .tabs a:hover, .section-jump a:hover, .crumbs a:hover { text-decoration: none; }
 img { max-width: 100%; display: block; }
@@ -633,7 +636,7 @@ abbr[title] { text-decoration: underline dotted; text-decoration-color: currentC
    touching the desktop layout at all -- those wrappers stay real flex columns (with their own
    gap) above 1000px, where source order already matches the two visual columns. */
 @media (max-width: 999px) {
-  .grid-main > .stack, .grid-main > aside { display: contents; }
+  .grid-main > .stack, .grid-main > .page-aside { display: contents; }
   .page-glance { order: 2; }
   .page-main { order: 3; }
   .page-aside-rest { order: 4; }
@@ -1091,7 +1094,7 @@ sup.cites a { text-decoration: none; }
   .box-list ul[hidden]:not([data-box-preview]), .box-list div[hidden] { display: block !important; }
   .box-list tr[hidden] { display: table-row !important; }
   .grid-main { display: block !important; }
-  .grid-main > aside { margin-top: 24px; }
+  .grid-main > .page-aside { margin-top: 24px; }
   li, tr, .card, .whats-next { break-inside: avoid; }
   .print-foot { display: block; margin: 24px 0 0; padding-top: 6px; border-top: 1px solid #000; font: 9pt var(--mono); color: #000; }
 }

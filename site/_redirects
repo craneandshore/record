@@ -82,6 +82,10 @@
 /parcels/mission-bay-commons-parcels-p12-p13-and-p15/ /parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/ 301
 /parcels/bridgeview-street-paseo-bridgeview-way-north-segment /parcels/bridgeview-paseo-mission-rock/ 301
 /parcels/bridgeview-street-paseo-bridgeview-way-north-segment/ /parcels/bridgeview-paseo-mission-rock/ 301
+/api /llms.txt 301
+/api/ /llms.txt 301
+/api/v1 /llms.txt 301
+/api/v1/ /llms.txt 301
 /api/v1/records/mission-bay-south-block-18c-ucsf-at-mission-bay-child-development-center-owner-identified.json /api/v1/records/mission-bay-south-block-18c-ucsf-child-development-center.json 301
 /api/v1/records/mission-bay-south-block-18c-ucsf-at-mission-bay-child-development-center-owner-identified.xml /api/v1/records/mission-bay-south-block-18c-ucsf-child-development-center.xml 301
 /api/v1/records/3e.json /api/v1/records/edwin-m-lee-apartments-block-3-east.json 301

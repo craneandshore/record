@@ -19,7 +19,7 @@
 /llms.txt
   Access-Control-Allow-Origin: *
 
-/assets/site.f2991d5bf6.css
+/assets/site.763b71f988.css
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
