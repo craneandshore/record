@@ -191,7 +191,7 @@
     },
     {
       "key": "financing",
-      "value": "Developer equity up to $14 million plus loans; 2018 sources included a $23.6M Seismic Safety Loan and $20.4M historic tax credit equity",
+      "value": "Whole six-building Historic Core project, not this building: developer equity up to $14 million plus loans; 2018 sources included a $23.6M Seismic Safety Loan and $20.4M historic tax credit equity",
       "sources": [
         "src-port-hc-2019"
       ]
@@ -411,7 +411,12 @@
     }
   ],
   "details": [
-    {"text": "Financing, full detail from the Port's staff report (January 4, 2019): developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return; sources in 2018: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M.", "sources": ["src-port-hc-2019"]}
+    {
+      "text": "Financing, full detail from the Port's staff report (January 4, 2019): for the whole six-building 20th Street Historic Core project (not this building alone), developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return; sources in 2018: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M.",
+      "sources": [
+        "src-port-hc-2019"
+      ]
+    }
   ],
   "open_questions": [
     "Obscura Digital's seven-year sublease from September 2017 would have ended around 2024; no source names the current occupant.",
@@ -421,7 +426,7 @@
     "Architects of Building 14: STRUCTURE magazine (undated) names Marcy Wong Donn Logan Architects and Mark Hulbert, Preservation Architecture as the design team for the Building 113/114 renovation, and says that project also seismically retrofitted Building 14.",
     "Courtyard at Building 14: the 2013 HPC packet (November 26, 2013) says Buildings 113/114/115/116 and 14 frame an approximately 45,000 sq ft courtyard, and the Port's 2019 update (January 4, 2019) lists a publicly accessible 45,000 sq ft Historic Core plaza; the National Register nomination (listed April 17, 2014) separately says Building 14, together with Building 2, forms a courtyard. No source says these are the same space."
   ],
-  "last_verified": "2026-09-18",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "pier70-historic-core-rehab-2019"
   ]

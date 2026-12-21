@@ -940,9 +940,25 @@
       "date": "2026-08-07",
       "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
       "overview": true
+     },
+     {
+      "id": "src-port-10b-2026-11",
+      "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+      "accessed": "2026-12-21",
+      "date": "2026-11-06"
+     },
+     {
+      "id": "src-port-minutes-2026-11-10",
+      "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+      "publisher": "Port of San Francisco",
+      "url": "https://www.sfport.com/media/11686/download?inline",
+      "accessed": "2026-12-21",
+      "date": "2026-11-10"
      }
     ],
-    "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+    "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
     "origin": "record",
     "category": "coming_up",
     "category_label": "Coming up",
@@ -976,6 +992,36 @@
     ],
     "category": "milestone",
     "category_label": "Milestone",
+    "record": {
+     "id": "pier70_d",
+     "slug": "pier-70-parcel-d",
+     "name": "Pier 70 Parcel D",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-d/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-d.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Parcel D's 2042 date is the whole project's legal outer bound, not a completion date for this parcel. The note now also says the Port extended the Phase 1 delay on Nov 10, 2026.",
+    "source": "Port of San Francisco, Port Commission Item 10B, Nov 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)",
+    "sources": [
+     {
+      "title": "Port of San Francisco, Port Commission Item 10B, Nov 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); Port Commission minutes, Nov 10, 2026 (https://www.sfport.com/media/11686/download?inline)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
     "record": {
      "id": "pier70_d",
      "slug": "pier-70-parcel-d",
@@ -1188,7 +1234,7 @@
   ],
   "notes": "Parcel D of the Pier 70 Design for Development, shown as Assessor lot 4114007 (see the accuracy note). Status 'planned' as of Port Item 11A (memo dated Aug 7, 2026), which says construction of Phase 1 vertical projects has not moved forward.",
   "has_record_file": true,
-  "last_verified": "2026-09-20",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

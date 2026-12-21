@@ -96,7 +96,7 @@
    },
    {
     "key": "financing",
-    "value": "Developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return",
+    "value": "Whole six-building Historic Core project, not this building: developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return",
     "sources": [
      "src-port-hc-2019"
     ]
@@ -837,7 +837,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The financing figures on Building 101's page (developer equity, loans, tax credits, Port participation) are for the whole six-building 20th Street Historic Core project, not for this building alone.",
+    "source": "Port of San Francisco, Port Commission staff report Item 12A, Pier 70 Historic Core project update (https://www.sfport.com/media/4465/download), pp. 13-15",
+    "sources": [
+     {
+      "title": "Port of San Francisco, Port Commission staff report Item 12A, Pier 70 Historic Core project update (https://www.sfport.com/media/4465/download), pp. 13-15"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_building_101",
+     "slug": "pier-70-building-101-bethlehem-steel-hq",
+     "name": "Pier 70 Building 101 (Bethlehem Steel HQ)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-101-bethlehem-steel-hq/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-101-bethlehem-steel-hq.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/pier70/wikimedia_palm_court_dining_room_2023.jpg",
@@ -1017,7 +1048,7 @@
   ],
   "notes": "Split 2026-09-16 from the combined 'Historic Core, north side' entry. How this shape was traced, including earlier versions, is logged in its mapping log.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [
    {
     "slug": "rh-palm-court",

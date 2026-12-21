@@ -171,10 +171,12 @@
     },
     {
       "key": "sea_level_rise",
-      "value": "Whole-site grade to be raised and Building 12 elevated nearly nine feet (2018 release); the Port's 2026 report mentions sea level rise mitigations",
+      "value": "Site grade to be raised; Building 12 lifted about 12 feet as built (contractor, ENR; architect: about 10), against 'nearly nine feet' planned in 2018",
       "sources": [
         "src-port-11a-2026",
-        "src-port-news-2018-05"
+        "src-port-news-2018-05",
+        "src-plant-b12",
+        "src-enr-2022"
       ]
     }
   ],
@@ -361,11 +363,34 @@
       "url": "https://www.sfport.com/media/11686/download?inline",
       "accessed": "2026-12-21",
       "date": "2026-11-10"
+    },
+    {
+      "id": "src-plant-b12",
+      "title": "Pier 70 - Buildings 12 + 15 (contractor's project page)",
+      "publisher": "Plant Construction Company (contractor's claim)",
+      "url": "https://plantconstruction.com/projects/pier-70-building-12/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-enr-2022",
+      "title": "Award of Merit, Renovation/Restoration: Pier 70 Building 12 (2022 California Best Projects)",
+      "publisher": "Engineering News-Record",
+      "url": "https://www.enr.com/articles/54979-award-of-merit-renovation-restoration-pier-70-building-12",
+      "accessed": "2026-12-21",
+      "date": "2022-10-17"
     }
   ],
   "details": [
     {"text": "Phase 1 parks: the Port's 2026 Exhibit A draws the Phase 1 boundary around the waterfront open space east of Building 12 and Parcel E2 (the Slipways Commons area).", "sources": ["src-port-11a-2026"]},
-    {"text": "Sea level rise: the Port's 2026 report mentions 'mitigations to protect against future sea level rise' in its description of the Special Use District; the 2018 groundbreaking release said the grade of the entire 28-acre site 'will be raised' and that Building 12 would be elevated 'nearly nine feet' (future tense).", "sources": ["src-port-11a-2026", "src-port-news-2018-05"]}
+    {
+      "text": "Sea level rise: the Port's 2026 report mentions 'mitigations to protect against future sea level rise' in its description of the Special Use District; the 2018 groundbreaking release said the grade of the entire 28-acre site 'will be raised' and that Building 12 would be elevated 'nearly nine feet' (future tense). As built, the contractor says it 'lifted the entire structure approximately 12 feet' and ENR's 2022 award write-up says 12 feet (the architect gave about 10 feet; see the Building 12 record).",
+      "sources": [
+        "src-port-11a-2026",
+        "src-port-news-2018-05",
+        "src-plant-b12",
+        "src-enr-2022"
+      ]
+    }
   ],
   "open_questions": [
     "No Port Commission schematic-design approval for any of the four waterfront open spaces was found on 2018-2026 agendas, so none appears to have reached that stage.",
@@ -374,5 +399,5 @@
     "Interim use: the Elevation Sky Park venue is planned as a five-year interim use ('DURATION: Period of 5 years', community engagement deck, June 25, 2025) on 'Phase 2/3 sites within Pier 70 development zone, away from waterfront buffer zone', and the Port's Executive Director described its location as 'where that street [22nd Street] meets the Bay' (Port Commission minutes, July 8, 2025); whether any of it sits on future park land or only on parcels E3/H2 is unresolved (see the E3 record).",
     "Whether the hosted photograph qualifies as a 'before' view (taken within two years of construction starting) cannot be checked because no construction start is dated for this record; Wikimedia Commons titles it only 'Old shipyard building at Pier 70', and that its foreground is the future open space is our reading of the camera position."
   ],
-  "last_verified": "2026-09-29"
+  "last_verified": "2026-12-21"
 }

@@ -4,11 +4,12 @@
     "Pier 70 Parcel E2",
     "185 Maryland Street"
   ],
-  "summary": "Phase 1 rental-apartment parcel at 185 Maryland Street (Block 4116 Lot 008), 50,875 sq ft, entitled for about 280 units with 20% below-market-rate, with a 2021 SF YIMBY post crediting its design to Kennerly Architecture and Planning. Its 2020 appraisal ($5 million against an $11.3 million DDA threshold) and a second below-threshold appraisal in 2021 triggered the down-market delay, which has tolled the developer's Phase 1 deadlines since June 2021 and which the Port Commission extended on November 10, 2026 to the earlier of the DDA amendments' effective date or June 26, 2027. The Port's August 2026 report says construction of Phase 1 vertical projects and parks \"has not moved forward\"; the Port's proposed 2026 amendments would have the developer elect whether to exercise its E2 option immediately after the amendments are approved, the first of the Phase 1 deadlines the Port's report lists.",
+  "summary": "Phase 1 rental-apartment parcel at 185 Maryland Street (Block 4116 Lot 008), 50,875 sq ft, entitled for about 280 units with 20% below-market-rate, with a 2021 SF YIMBY post crediting its design to Kennerly Architecture and Planning. Its 2020 appraisal ($5 million against an $11.3 million DDA threshold) and a second below-threshold appraisal in 2021 triggered the down-market delay, which has tolled the developer's Phase 1 deadlines since June 2021 and which the Port Commission extended on November 10, 2026 to the earlier of the DDA amendments' effective date or June 26, 2027. The Port's August 2026 report says construction of Phase 1 vertical projects and parks \"has not moved forward\"; the Port's proposed 2026 amendments would have the developer elect whether to exercise its E2 option immediately after the amendments are approved, the first of the Phase 1 deadlines the Port's report lists. The SF Chronicle reported on Nov 10, 2026 that BGRE (formerly Brookfield Properties) hopes to start construction in 2027 on a 350-unit apartment building on Parcel E2.",
   "summary_sources": [
     "src-port-12b-2020",
     "src-port-11a-2026",
-    "src-sfyimby-e2-2021"
+    "src-sfyimby-e2-2021",
+    "src-chron-wreckingball-2026-11"
   ],
   "milestones": [
     {
@@ -264,16 +265,17 @@
     },
     {
       "date": "2042",
-      "status": "complete",
       "text": "No completion date is sourced for this parcel: its Phase 1 schedule is tolled and vertical construction has not moved forward. The 2017 DDA's Schedule of Performance sets outside dates for each phase's horizontal improvements and related public benefits, not for completing buildings; the nearer bounds that apply to this Phase 1 parcel (Phase 1 within 7.5 years after Project approval, and close of escrow on option parcels no later than three years after the Phase 1 horizontal improvements, excluding parks) are tolled by down market delay. 2042, the DDA's whole-project Phase 3 outside date (about 2042), is shown here only as the farthest outer bound, a soft placeholder",
       "sources": [
         "src-port-9b-2017",
-        "src-port-11a-2026"
+        "src-port-11a-2026",
+        "src-port-10b-2026-11",
+        "src-port-minutes-2026-11-10"
       ],
       "expected": true,
       "approximate": true,
       "basis": "legal_deadline",
-      "basis_note": "Legal outside date, not a schedule. Port Item 9B (Sept 22, 2017), p.7: \"The DDA includes a Schedule of Performance with outside dates for\" ... \"Phase 3 within approximately 25 years\" (text above Table A). 2017 DDA Schedule of Performance outside date for Phase 3, the Project's final phase, approximately 25 years after the 2017 approval (about 2042) (Port Item 9B, Table A, p.7); soft: the DDA's outside dates are extended for down market delay, which Port Item 11A (Aug 2026) reports has tolled the developer's time-sensitive deadlines since June 2021 (60-month maximum reached June 2026, extended to Dec 26, 2026), and 11A proposes parcel-specific outside dates, shorter phase timelines and a five-year DDA term extension; no revised date for this parcel is sourced yet. It is not a forecast for this parcel. The Schedule of Performance applies to 'horizontal improvements for each phase' and related public benefits (Port Item 9B, p.7), not to completion of a vertical building on this parcel. Nearer bounds for this Phase 1 parcel: Item 9B p.7, \"Phase 1 within 7.5 years after Project approval\"; Port Item 11A (Aug 2026) p.4, close of escrow on all Phase 1 option parcels \"no later than three years after the completion of Phase 1 horizontal improvements (excluding parks)\", both tolled by down market delay."
+      "basis_note": "Legal outside date, not a schedule. Port Item 9B (Sept 22, 2017), p.7: \"The DDA includes a Schedule of Performance with outside dates for\" ... \"Phase 3 within approximately 25 years\" (text above Table A). 2017 DDA Schedule of Performance outside date for Phase 3, the Project's final phase, approximately 25 years after the 2017 approval (about 2042) (Port Item 9B, p.7, text above Table A); soft: the DDA's outside dates are extended for down market delay, which Port Item 11A (Aug 2026) reports has tolled the developer's time-sensitive deadlines since June 2021 (60-month maximum reached June 2026, extended to Dec 26, 2026, and by Port Resolution No. 26-55 of Nov 10, 2026 to the earlier of the DDA amendments' effective date or June 26, 2027), and 11A proposes parcel-specific outside dates, shorter phase timelines and a five-year DDA term extension; no revised date for this parcel is sourced yet. It is not a forecast for this parcel. The Schedule of Performance applies to 'horizontal improvements for each phase' and related public benefits (Port Item 9B, p.7), not to completion of a vertical building on this parcel. Nearer bounds for this Phase 1 parcel: Item 9B p.7, \"Phase 1 within 7.5 years after Project approval\"; Port Item 11A (Aug 2026) p.4, close of escrow on all Phase 1 option parcels \"no later than three years after the completion of Phase 1 horizontal improvements (excluding parks)\", both tolled by down market delay."
     },
     {
       "date": "2020-02-25",
@@ -647,14 +649,21 @@
       "url": "https://www.sfport.com/media/11686/download?inline",
       "accessed": "2026-12-21",
       "date": "2026-11-10"
+    },
+    {
+      "id": "src-chron-wreckingball-2026-11",
+      "title": "Wrecking Ball Coffee Roasters leases space in Pier 70's Building 12",
+      "publisher": "San Francisco Chronicle",
+      "date": "2026-11-10",
+      "url": "https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php",
+      "accessed": "2026-12-21"
     }
   ],
   "open_questions": [
-    "Whether the '350-unit' first market-rate apartment building Brookfield described in July 2026 is E2: SF Planning's Pier 70 page lists a Vertical Design Approval for Parcel E2 (with Parcel K North and Parcel A), and Port documents report appraisals of E2, but no report names E2 as that building, and Port Item 11A also lists historic Building 2 as a Phase 1 option parcel.",
     "Kennerly's own project page (kennerlyarchitecture.com/portfolio/pier-70-e2/) could not be checked; search-engine excerpts of it cite 282 homes and 10,000 sq ft of retail, not restated here until read directly.",
     "The date of the Planning Department's vertical design approval for E2 and the June 2021 appraised value are not published in the retrieved documents.",
     "The 'E2' label: Port documents give the address 185 Maryland Street and Block 4116 Lot 008; the D4D height figure (Figure 6.4.2, p.155) shows E2 on the east side of Maryland Street, north of 22nd Street, across Maryland Street from Building 12 and south of the open space beside Building 21 and E1. An earlier note on this record's map shape about a possible labeling inconsistency has been withdrawn (no source describes a second E2).",
     "Height of Parcel E2: Port Item 11A proposes raising 'certain residential parcels from 65 to 90 feet' but does not say which parcels, so it states no change for E2."
   ],
-  "last_verified": "2026-10-12"
+  "last_verified": "2026-12-21"
 }

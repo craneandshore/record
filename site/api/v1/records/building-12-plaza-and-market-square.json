@@ -93,7 +93,7 @@
    },
    {
     "key": "phase",
-    "value": "Phase 1 park (Port Item 9B, 2017); its place in the proposed 2026 phasing is not stated",
+    "value": "Phase 1 park (Port Item 9B, 2017); still inside Phase 1 on the Port's proposed 2026 phasing plan (Item 11A, Exhibit A)",
     "sources": [
      "src-port-11a-2026",
      "src-port-9b-2017"
@@ -340,6 +340,36 @@
   "changes": [
    {
     "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Building 12 Plaza is in Phase 1 on the Port's proposed 2026 phasing plan, as it was in 2017. The plan is a proposal and has not been adopted.",
+    "source": "Port of San Francisco, Port Commission Item 11A, Aug 2026, Exhibit A (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf)",
+    "sources": [
+     {
+      "title": "Port of San Francisco, Port Commission Item 11A, Aug 2026, Exhibit A (https://www.sfport.com/sites/default/files/2026-08/item_11a_p70_project_update_-_term_sheet_overview_-_information.pdf)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_building12_plaza",
+     "slug": "building-12-plaza-and-market-square",
+     "name": "Building 12 Plaza and Market Square",
+     "permalink": "https://craneandshore.org/parcels/building-12-plaza-and-market-square/",
+     "api": "https://craneandshore.org/api/v1/records/building-12-plaza-and-market-square.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
     "kind": "added",
     "kind_label": "Added",
     "text": "The Phase 1 parks' deadlines are paused while the down market delay lasts. On November 10, 2026 the Port Commission extended that delay from December 26, 2026 to the earlier of the date the development agreement's amendments take effect or June 26, 2027.",
@@ -426,7 +456,7 @@
    "No Port Commission schematic design approval or construction record for Market Square or the entry plaza was found; the interim events documented by the Port took place inside Building 12 and under Building 15, not on a finished plaza.",
    "Whether the Building 15 structural frame is being retained (the D4D marks it 'pending structural feasibility study'): the Port's June 2025 deck shows Building 15 relocated over 22nd Street but does not say what will remain of it.",
    "No openly licensed or public-record post-rehabilitation photo of Building 12 was found (checked Wikimedia Commons -- geosearch, category and title search all came up empty for anything dated 2022 or later). Perkins&Will's Building 12 wayfinding photography (by Bruce Damonte, via DNCO's case study) and Pier 70's own project photography are copyrighted, but their press/media contacts may grant editorial, non-commercial clearance on request -- worth revisiting if someone follows up with them.",
-   "Phase of Building 12 Plaza and Market Square: Port Item 9B (2017, Table A) lists Building 12 Plaza (OS-1) and Market Square (OS-2) among the Phase 1 parks, and Port Item 11A cites three acres of Phase 1 parks overall. Item 11A's 2026 phasing plan (Exhibit A) is an image whose text is not legible, so this record does not state the plaza's place in the proposed 2026 phasing."
+   "Phase of Building 12 Plaza and Market Square: Port Item 9B (2017, Table A) lists Building 12 Plaza (OS-1) and Market Square (OS-2) among the Phase 1 parks. The Port's proposed 2026 phasing plan (Item 11A, Exhibit A, p. 8) draws the area around Building 12 inside its Phase 1 boundary; that plan is a proposal and has not been adopted."
   ],
   "sources": [
    {
@@ -502,7 +532,7 @@
   ],
   "notes": "The Building 12 Plaza of the Pier 70 Design for Development, shown as the union of Assessor lots 4114008 and 4114004 (see the accuracy note). Added 2026-09-16 together with this site's other previously untracked open space; geometry REDONE TWICE 2026-09-17 after problems with the shape were found. How this shape was traced, including earlier versions, is logged in its mapping log. Status 'planned' as of Port Item 11A (memo dated Aug 7, 2026): the balance of Phase 1, largely the Phase 1 parks and open space, will be built on a schedule that coincides with adjacent vertical development.",
   "has_record_file": true,
-  "last_verified": "2026-09-20",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

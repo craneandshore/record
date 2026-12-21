@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 1151,
+ "count": 1152,
  "milestones": [
   {
    "date": "1885",
@@ -38692,7 +38692,7 @@
    "date_label": "Feb 9, 2026",
    "status": null,
    "status_label": null,
-   "text": "Capital Planning Committee item: the Port asks the committee to consider and approve a $18.5M supplemental appropriation, in a memo dated 2026-02-09 whose cost table shows $61.2M total estimated cost to stabilize and dispose of Dry Dock No. 2 and the Eureka Dry Dock. About $20.0M of that is the $18.5M requested appropriation plus $1.5M of existing BAE settlement funds; the other $41.2M is an anticipated FY2026-27 appropriation (\"anticipated additional appropriation of funds in the FY 2026-27 capital budget\"). No source read reports the committee's decision or whether either appropriation was adopted.",
+   "text": "Capital Planning Committee item: the Port asks the committee to consider and approve a $18.5M supplemental appropriation, in a memo dated 2026-02-09 whose cost table shows $61.2M total estimated cost to stabilize and dispose of Dry Dock No. 2 and the Eureka Dry Dock. About $20.0M of that is the $18.5M requested appropriation plus $1.5M of existing BAE settlement funds; the other $41.2M is an anticipated FY2026-27 appropriation (\"anticipated additional appropriation of funds in the FY 2026-27 capital budget\"). No source read reports the committee's decision; the Board of Supervisors finally passed the $18.5M appropriation on March 3, 2026 (see that entry).",
    "expected": false,
    "approximate": false,
    "sources": [
@@ -38767,6 +38767,51 @@
     "name": "Mission Bay",
     "short": "Mission Bay",
     "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "adjacent"
+  },
+  {
+   "date": "2026-03-03",
+   "date_label": "Mar 3, 2026",
+   "status": null,
+   "status_label": null,
+   "text": "The Board of Supervisors finally passes the $18.5M supplemental appropriation (File 251248, Ordinance No. 33-26), appropriating $18,500,000 of Port Harbor Fund balance \"for stabilization and disposal of dry docks and other shipyard improvements and safety measures\" in FY2025-26; it had passed on first reading on Feb 24, 2026 (11 ayes).",
+   "expected": false,
+   "approximate": false,
+   "sources": [
+    {
+     "id": "src-bos-o33-26",
+     "title": "Ordinance No. 33-26 (File 251248): Appropriation, Port Harbor Fund, $18,500,000 for stabilization and removal of dry dock, FY2025-2026",
+     "publisher": "SF Board of Supervisors",
+     "date": "2026-03-03",
+     "url": "https://sfbos.org/sites/default/files/o0033-26.pdf",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-bos-minutes-2026-03-03",
+     "title": "Board of Supervisors meeting minutes, March 3, 2026 (File 251248: 'Ordinance No. 033-26', 'FINALLY PASSED'; first reading in the Feb 24, 2026 minutes)",
+     "publisher": "SF Board of Supervisors",
+     "date": "2026-03-03",
+     "url": "https://sfbos.org/sites/default/files/bag030326_minutes.pdf",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "source": "SF Board of Supervisors, 2026-03-03; SF Board of Supervisors, 2026-03-03",
+   "origin": "record",
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_dry_docks",
+    "slug": "piers-68-and-70-dry-docks",
+    "name": "Piers 68 & 70 Dry Docks",
+    "permalink": "https://craneandshore.org/parcels/piers-68-and-70-dry-docks/",
+    "api": "https://craneandshore.org/api/v1/records/piers-68-and-70-dry-docks.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
    },
    "relation": "adjacent"
   },
@@ -47961,9 +48006,25 @@
      "date": "2026-08-07",
      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
      "overview": true
+    },
+    {
+     "id": "src-port-10b-2026-11",
+     "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+     "accessed": "2026-12-21",
+     "date": "2026-11-06"
+    },
+    {
+     "id": "src-port-minutes-2026-11-10",
+     "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/media/11686/download?inline",
+     "accessed": "2026-12-21",
+     "date": "2026-11-10"
     }
    ],
-   "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+   "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
    "origin": "record",
    "category": "coming_up",
    "category_label": "Coming up",
@@ -48009,9 +48070,25 @@
      "date": "2026-08-07",
      "note": "Informational only; amendments to the DDA to go to the Port Commission and Board of Supervisors 'by the end of this year or early next year'. Exhibit A is the proposed phasing plan.",
      "overview": true
+    },
+    {
+     "id": "src-port-10b-2026-11",
+     "title": "Port Commission staff report, Item 10B: Request approval of (1) a six-month extension to the Down Market Delay for Phase 1 of the Pier 70 28-Acre Site Project and (2) delegated authority to the Executive Director to authorize two additional six-month extension periods (Resolution No. 26-55; meeting of November 10, 2026)",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf",
+     "accessed": "2026-12-21",
+     "date": "2026-11-06"
+    },
+    {
+     "id": "src-port-minutes-2026-11-10",
+     "title": "Port Commission minutes, November 10, 2026 (Consent items 10A-10D, including Item 10B, Resolution 26-55: passed unanimously)",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/media/11686/download?inline",
+     "accessed": "2026-12-21",
+     "date": "2026-11-10"
     }
    ],
-   "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07",
+   "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2026-08-07; Port of San Francisco, 2026-11-06; Port of San Francisco, 2026-11-10",
    "origin": "record",
    "category": "coming_up",
    "category_label": "Coming up",

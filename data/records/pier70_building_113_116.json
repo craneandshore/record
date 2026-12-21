@@ -278,7 +278,7 @@
     },
     {
       "key": "financing",
-      "value": "Developer equity up to $14 million plus loans; 2018 funding: Port $1.8M, Seismic Safety Loan $23.6M, historic tax credits $20.4M, private $81.2M",
+      "value": "Whole six-building Historic Core project, not this building: developer equity up to $14 million plus loans; 2018 funding: Port $1.8M, Seismic Safety Loan $23.6M, historic tax credits $20.4M, private $81.2M",
       "sources": [
         "src-port-hc-2019"
       ]
@@ -521,7 +521,12 @@
     }
   ],
   "details": [
-    {"text": "Financing of Buildings 113-116, in full: developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return; sources in 2018: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M.", "sources": ["src-port-hc-2019"]},
+    {
+      "text": "Financing of Buildings 113-116, in full: for the whole six-building 20th Street Historic Core project (not this building alone), developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return; sources in 2018: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M.",
+      "sources": [
+        "src-port-hc-2019"
+      ]
+    },
     {"text": "Seismic scheme of Buildings 113-116, in full: new perimeter steel framing at two levels stabilizes the unreinforced brick walls (up to 18 inches out of plumb); buckling-restrained braced frames provide lateral resistance; new interior steel frame and mezzanines.", "sources": ["src-structuremag", "src-hpc-2013"]},
     {"text": "Tenants by building: the Port's January 2019 sublease list places Uber Advanced Technologies Group in 113 West, 114, 115 and 116 and Gusto in 113 East; STRUCTURE later describes 'two technology tenants'.", "sources": ["src-port-hc-2019", "src-structuremag"]},
     {"text": "Buildings 23 and 24, source wording: the 2013 Historic Preservation Commission packet says Buildings 23 and 24, minor appendages on the east end of Building 113 totaling about 1,500 gsf, 'would be demolished' to facilitate rehabilitation; the NRHP dates Building 23 to 1941 and Building 24 to 1914, upgraded in 1936 and 1941.", "sources": ["src-nrhp-2014", "src-hpc-2013"]},
@@ -534,7 +539,7 @@
     "Construction start: the Port's January 2019 memo says construction followed the July 2015 execution of the master lease, the National Trust (Winter 2016 issue) says the rehabilitation 'began this past September' (the year is not printed), and Bisnow (April 2017) says Orton began the redevelopment 'in 2014'. No source read settles the start year.",
     "Buildings 23 and 24 on the east end of Building 113: the 2013 plan said they would be demolished; no source read confirms whether they were removed."
   ],
-  "last_verified": "2026-09-18",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "pier70-historic-core-rehab-2019"
   ]

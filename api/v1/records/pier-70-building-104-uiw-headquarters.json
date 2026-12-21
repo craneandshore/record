@@ -89,7 +89,7 @@
    },
    {
     "key": "financing",
-    "value": "2018 sources: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M",
+    "value": "Whole six-building Historic Core project, not this building: 2018 sources: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M",
     "sources": [
      "src-port-hc-2019"
     ]
@@ -768,7 +768,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The financing figures on Building 104's page (developer equity, loans, tax credits, Port participation) are for the whole six-building 20th Street Historic Core project, not for this building alone.",
+    "source": "Port of San Francisco, Port Commission staff report Item 12A, Pier 70 Historic Core project update (https://www.sfport.com/media/4465/download), pp. 13-15",
+    "sources": [
+     {
+      "title": "Port of San Francisco, Port Commission staff report Item 12A, Pier 70 Historic Core project update (https://www.sfport.com/media/4465/download), pp. 13-15"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_building_104",
+     "slug": "pier-70-building-104-uiw-headquarters",
+     "name": "Pier 70 Building 104 (UIW Headquarters)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-building-104-uiw-headquarters/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-building-104-uiw-headquarters.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/pier70/wikimedia_building104_2018.jpg",
@@ -915,7 +946,7 @@
   ],
   "notes": "Split 2026-09-16 from the combined 'Historic Core, north side' entry -- see the accuracy caveat on Buildings 122/123.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

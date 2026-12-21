@@ -213,7 +213,7 @@
     },
     {
       "key": "financing",
-      "value": "Developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return",
+      "value": "Whole six-building Historic Core project, not this building: developer equity up to $14 million plus loans; Port participation rent of 50% of revenues above debt and a 14% equity return",
       "sources": [
         "src-port-hc-2019"
       ]
@@ -474,7 +474,12 @@
     }
   ],
   "details": [
-    {"text": "Financing of Building 101: the sources of funds given in 2018 were Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, and private debt and equity $81.2M.", "sources": ["src-port-hc-2019"]}
+    {
+      "text": "Financing of Building 101: for the whole six-building 20th Street Historic Core project (not this building alone), the sources of funds given in 2018 were Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, and private debt and equity $81.2M.",
+      "sources": [
+        "src-port-hc-2019"
+      ]
+    }
   ],
   "open_questions": [
     "Sources disagree on the year Building 101 was built. The Port's 2019 memo gives 1917 in its Table 1 (Year Built) and the 2013 Historic Preservation Commission packet says the building \"was built in 1917\", as does the National Register nomination this record cites; the same Port memo's narrative says the building \"was built in 1915\". Crane & Shore shows 1917, the figure in the other sources and in the memo's own table; the 1915 figure is unexplained.",
@@ -487,7 +492,7 @@
     "Floor area of Building 101, by source: 56,268 sq ft (NRHP); 61,311 before and 60,525 after rehabilitation, plus a 9,000 sq ft new restaurant building behind it (Port 2019 Table 1); RH describes ~80,000 sq ft over five floors.",
     "Seismic scheme of Building 101: as proposed in the 2013 Historic Preservation Commission packet, interior partitions 'would be removed' for an open floor plan and 'reinforced concrete shear walls will improve seismic safety'; no source read confirms this as built."
   ],
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "pier70-historic-core-rehab-2019"
   ]

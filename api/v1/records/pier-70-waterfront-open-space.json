@@ -127,10 +127,12 @@
    },
    {
     "key": "sea_level_rise",
-    "value": "Whole-site grade to be raised and Building 12 elevated nearly nine feet (2018 release); the Port's 2026 report mentions sea level rise mitigations",
+    "value": "Site grade to be raised; Building 12 lifted about 12 feet as built (contractor, ENR; architect: about 10), against 'nearly nine feet' planned in 2018",
     "sources": [
      "src-port-11a-2026",
-     "src-port-news-2018-05"
+     "src-port-news-2018-05",
+     "src-plant-b12",
+     "src-enr-2022"
     ]
    }
   ],
@@ -518,6 +520,36 @@
   "changes": [
    {
     "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Building 12 was lifted about 12 feet as built, by the contractor's account (about 10 by the architect's), against the nearly nine feet the Port's 2018 release planned.",
+    "source": "Plant Construction, Pier 70 Buildings 12 + 15 (https://plantconstruction.com/projects/pier-70-building-12/); ENR, Oct 17, 2022 (https://www.enr.com/articles/54979-award-of-merit-renovation-restoration-pier-70-building-12)",
+    "sources": [
+     {
+      "title": "Plant Construction, Pier 70 Buildings 12 + 15 (https://plantconstruction.com/projects/pier-70-building-12/); ENR, Oct 17, 2022 (https://www.enr.com/articles/54979-award-of-merit-renovation-restoration-pier-70-building-12)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_waterfront_open_space",
+     "slug": "pier-70-waterfront-open-space",
+     "name": "Pier 70 Waterfront Open Space",
+     "permalink": "https://craneandshore.org/parcels/pier-70-waterfront-open-space/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-waterfront-open-space.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
     "kind": "added",
     "kind_label": "Added",
     "text": "The Phase 1 parks' deadlines are paused while the down market delay lasts. On November 10, 2026 the Port Commission extended that delay from December 26, 2026 to the earlier of the date the development agreement's amendments take effect or June 26, 2027.",
@@ -744,6 +776,21 @@
     "date": "2026-11-10"
    },
    {
+    "id": "src-plant-b12",
+    "title": "Pier 70 - Buildings 12 + 15 (contractor's project page)",
+    "publisher": "Plant Construction Company (contractor's claim)",
+    "url": "https://plantconstruction.com/projects/pier-70-building-12/",
+    "accessed": "2026-12-21"
+   },
+   {
+    "id": "src-enr-2022",
+    "title": "Award of Merit, Renovation/Restoration: Pier 70 Building 12 (2022 California Best Projects)",
+    "publisher": "Engineering News-Record",
+    "url": "https://www.enr.com/articles/54979-award-of-merit-renovation-restoration-pier-70-building-12",
+    "accessed": "2026-12-21",
+    "date": "2022-10-17"
+   },
+   {
     "id": null,
     "title": "sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf",
     "url": "https://sfport.com/files/2021-11/pier_70_sud_land_use_plan.pdf"
@@ -751,7 +798,7 @@
   ],
   "notes": "The outline is the union of Assessor lots 4052003, 4116001, 4116003 and 4116007 (see the accuracy note). Newly added 2026-09-16, together with this site's other previously untracked open space -- see the Accuracy note for why this combines four named D4D spaces into one polygon.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

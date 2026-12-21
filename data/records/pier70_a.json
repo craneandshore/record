@@ -263,7 +263,6 @@
     },
     {
       "date": "2042",
-      "status": "complete",
       "text": "Parcel A is a Phase 1 parcel (Port Item 11A, Aug 2026, p.5), and its own DDA outside dates are Phase 1 dates, tolled by the down market delay (extended to December 26, 2026, then on November 10, 2026 to the earlier of the DDA amendments' effective date or June 26, 2027); vertical construction on it remains paused. 2042 is not a deadline for this parcel: it is Crane & Shore's arithmetic for the DDA's Phase 3 outside date (approximately 25 years after Project approval; the Port's report states no calendar year), shown only as the project's outermost bound",
       "sources": [
         "src-port-9b-2017",
@@ -661,5 +660,5 @@
     "The Real Deal (July 16, 2026, citing the SF Chronicle) reports Brookfield is 'looking to start construction on a 300,000-square-foot office building if San Francisco's office recovery gains traction'; the report does not name a parcel, so it is not recorded as a Parcel A milestone.",
     "A 2023 DataSF permit record (M1232027, issued 2023-10-17) reads 'per port of sf request, create address 950 maryland st at apn 41111/009' and carries this parcel's block and lot (4111/009); whether 950 Maryland Street is in use as a second address is not known."
   ],
-  "last_verified": "2026-09-29"
+  "last_verified": "2026-12-21"
 }

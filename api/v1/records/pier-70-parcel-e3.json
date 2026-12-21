@@ -33,14 +33,16 @@
   "positions": [],
   "address": null,
   "address_sources": [],
-  "summary": "Waterfront residential parcel at 22nd Street and the Bay, 70 ft under the D4D and assigned to Phase 3A in the Port's proposed 2026 phasing plan. Its D4D building has no construction record; instead Elevation XR, with Brookfield, is developing the interim Elevation Sky Park entertainment venue, announced in 2025 as three projection domes and a pyramid on about 165,000 sq ft for up to five years (2026 coverage mentions three domes and no pyramid). The Port places it where 22nd Street meets the Bay; Crane & Shore reads that as including this parcel, but no source names the parcel. A one-day festival, Pier Play San Francisco, was held on the site on September 19, 2026, and the venue's own page calls it 'the future home of Elevation Sky Park', with no opening date yet.",
+  "summary": "Waterfront residential parcel at 22nd Street and the Bay, 70 ft under the D4D and assigned to Phase 3A in the Port's proposed 2026 phasing plan. Its D4D building has no construction record; instead Elevation XR, with BGRE (formerly Brookfield Properties), is developing the interim Elevation Sky Park entertainment venue, announced in 2025 as three projection domes and a pyramid on about 165,000 sq ft for up to five years (2026 coverage mentions three domes and no pyramid). The Port places it where 22nd Street meets the Bay; Crane & Shore reads that as including this parcel, but no source names the parcel; the SF Chronicle (June 10, 2025) describes 'the three-acre site' on three parcels scheduled for later phases, so the venue may cover more than this parcel. A one-day festival, Pier Play San Francisco, was held on the site on September 19, 2026, and the venue's own page calls it 'the future home of Elevation Sky Park' and gives no opening date; the SF Chronicle reported on Nov 10, 2026 that the venue plans to open next spring.",
   "summary_sources": [
    "src-d4d",
    "src-port-11a-2026",
    "src-esp-deck-2025",
    "src-port-minutes-2025-07-08",
    "src-beatportal-2026-07",
-   "src-esp-site-2026-09"
+   "src-esp-site-2026-09",
+   "src-chron-2025-06",
+   "src-chron-wreckingball-2026-11"
   ],
   "shape": {
    "kind": "approximate",
@@ -48,7 +50,7 @@
    "display": "fill",
    "display_reason": null,
    "notes": {
-    "accuracy_caveat": "The outline is Assessor lot 4116009, so its edges are recorded lot lines, not a trace. That this is the lot of Parcel E3 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 6,413 m2 against the lot's 5,158 m2; 61% of the trace lies inside the lot and the trace covers 76% of it). No Port document read ties the lot number to it. A building may sit back from the lot lines.  CURRENT USE, POST-LEASE FUTURE UNCLEAR (added 2026-09-17): this parcel is being treated as the site of Elevation Sky Park, an interim entertainment venue that the SF Chronicle (June 10, 2025) reports has 'signed a five-year lease' and that the operator's Port-hosted community engagement deck (June 25, 2025) proposes for a 'Period of 5 years' (see the regulatory context). Both are a press report and a proposal; no lease or Port approval document was read, and the deck's target opening of Q1 2026 has passed without an opening. What is NOT known, and should not be assumed, is what happens here after that lease ends: the D4D's original masterplan designates this parcel 70ft-max residential, but that plan was adopted years before ESP's interim lease existed, and no source found ties ESP's lease expiration to an actual scheduled residential construction start, or confirms the D4D's original boundary/use for this specific parcel will still be pursued unchanged by then. Do not read the 'entertainment' use here as a permanent reclassification, or assume 'residential' will automatically resume -- both are open questions. The parcel-level match to ESP itself is also still an approximation: no scaled site plan for the venue was found (an earlier note cited a rendering in an SFGATE article, but no article link was recorded, so that corroboration is not relied on), and ESP's real footprint may still extend slightly into neighboring E2/E4, as the pre-merge overlap analysis found.",
+    "accuracy_caveat": "The outline is Assessor lot 4116009, so its edges are recorded lot lines, not a trace. That this is the lot of Parcel E3 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 6,413 m2 against the lot's 5,158 m2; 61% of the trace lies inside the lot and the trace covers 76% of it). No Port document read ties the lot number to it. A building may sit back from the lot lines. Elevation Sky Park, an interim entertainment venue, is planned here. The SF Chronicle (June 10, 2025) reports a signed five-year lease for 'the three-acre site' on three parcels scheduled for later phases, so the venue may extend beyond this parcel into its neighbours; the operator's Port-hosted deck (June 25, 2025) proposes a 'Period of 5 years'. No lease, Port approval or scaled site plan was read. The adopted design rules (D4D) designate this parcel for residential use up to 70 ft; no source says whether that plan resumes when the interim use ends, so the venue is not shown as a permanent change of use.",
     "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4116009 (recorded 2019-02-07; mapped 2019-03-14; active); cross-checked against Pier 70 Design for Development Figure 6.4.2 - Building Height Maximum (p.155).",
     "why_no_real_parcel": "No single Assessor lot is documented as Parcel E3. Lot 4116009 (active) matches its location, shape and size, so its outline is Assessor lot 4116009; the identification is Crane & Shore's inference, as the accuracy note says.",
     "regulatory_context": "D4D-designated use: residential, 70 ft max per Figure 6.4.2 (no construction-start source ever found for that plan). CURRENT REAL USE: Elevation Sky Park (Elevation XR, in partnership with Brookfield Properties), a 165,000 sq ft interim entertainment venue (3 geodesic domes + a pyramid) proposed for a 'Period of 5 years' and 'fully permitted through the Port of San Francisco' (community engagement deck, June 25, 2025, future tense; the SF Chronicle, June 10, 2025, reports that Elevation XR 'has signed a five-year lease', and no lease document was read). A one-day festival, RASA World's 'Pier Play San Francisco', was held on the site on September 19, 2026; the venue's own page (Sept 2026) calls the site 'the future home of Elevation Sky Park' and invites sign-ups for opening announcements, and the July 2026 release had said the campus would open in phases beginning September 2026. No source shows the venue open. Port materials describe it as an 'interim activation on Phase 2/3 sites within Pier 70 development zone' -- confirming it is temporary by design, though not tied to a specific successor project or date."
@@ -128,8 +130,9 @@
    },
    {
     "key": "interim_term",
-    "value": "Planned for up to five years (no lease or license term found)",
+    "value": "Up to five years: a signed five-year lease (SF Chronicle, June 2025) and 'Period of 5 years' (operator's deck); no lease document was read",
     "sources": [
+     "src-chron-2025-06",
      "src-esp-deck-2025",
      "src-sfist-2025-06"
     ]
@@ -1129,6 +1132,36 @@
    },
    {
     "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Elevation Sky Park: the SF Chronicle reported a signed five-year lease (2025) for a three-acre site on three parcels, so the venue may extend beyond this parcel, and in Nov 2026 that it plans to open next spring.",
+    "source": "San Francisco Chronicle, June 10, 2025 (https://www.sfchronicle.com/bayarea/article/entertainment-complex-pier-70-20368547.php); San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, June 10, 2025 (https://www.sfchronicle.com/bayarea/article/entertainment-complex-pier-70-20368547.php); San Francisco Chronicle, Nov 10, 2026 (https://www.sfchronicle.com/sf/article/wrecking-ball-coffee-pier-70-san-francisco-22513062.php)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_e3",
+     "slug": "pier-70-parcel-e3",
+     "name": "Pier 70 Parcel E3",
+     "permalink": "https://craneandshore.org/parcels/pier-70-parcel-e3/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-e3.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
     "kind": "added",
     "kind_label": "Added",
     "text": "The SF Chronicle reported on November 10, 2026 that Elevation XR's Skypark, a geodesic dome park planned here, \"plans to open next spring\", that is in 2027. No opening date from Elevation XR or the Port has been found.",
@@ -1229,11 +1262,10 @@
    "Per-parcel gross square footage and unit counts are not published in the D4D (which sets height, stories and land-use scenarios, not parcel programs); the SUD's per-parcel programs would be in the SUD ordinance (Planning Code Sec. 249.79) or the Phase Submittal, neither of which was retrieved.",
    "Placement of Elevation Sky Park on Parcel E3 is Crane & Shore's own reading (Crane & Shore merged it into E3): the primary sources say only 'Phase 2/3 sites' and 'where 22nd Street meets the Bay', which is consistent with E3/H2 but not parcel-specific. A Port license or permit for the venue, which would settle it, was not found on any 2025-2026 Port Commission agenda.",
    "Pier Play San Francisco, the venue's first public event, was held on Sept 19, 2026 per the venue's own page (published Sept 25, 2026), which calls the site 'the future home of Elevation Sky Park'; whether the venue is open on a continuing basis is not stated by any source read. The Business Wire release itself could not be checked; a syndicated copy on Yahoo Finance was read.",
-   "Lease or license terms (rent to Brookfield or the Port) for the interim venue: not found.",
+   "Lease terms for the interim venue: the SF Chronicle (June 10, 2025) reports that Elevation XR 'has signed a five-year lease', but names no lessor (the developer or the Port) and gives no rent; no lease document was read.",
    "Elevation Sky Park's dome capacities differ between two sources: the Port-hosted community engagement deck of June 25, 2025 lists 200-350 (small dome and pyramid), 300-500 (medium dome) and 600-800 (large dome), while Beatportal (July 24, 2026) says 'the domes ranging in capacity from 150 to 750 guests'. Neither is shown as settled; both are planning-stage figures, not measured capacities.",
-   "When Elevation Sky Park itself opens (as a venue, not the Sept 19, 2026 one-day festival): its own page (checked 2026-09-29) still calls the site its future home and offers opening-announcement sign-ups.",
-   "The number of domes at Elevation Sky Park differs between sources: the June 25, 2025 deck and SFist's June 10, 2025 report describe three domes and a pyramid, Beatportal (July 24, 2026) describes 'three geodesic projection domes' and does not mention a pyramid, and the venue's own page headlines 'One Dome Park. Many worlds.' Neither count is shown as settled.",
-   "Term of Elevation Sky Park's interim use: this is a plan, not a lease term: the June 25, 2025 deck says 'Period of 5 years' and SFist quotes the press release, 'planned as an interim use for up to five years'; no lease or license term was found."
+   "When Elevation Sky Park opens as a venue (not the Sept 19, 2026 one-day festival): the SF Chronicle (Nov 10, 2026) reports it 'plans to open next spring'; the venue's own page (read Dec 21, 2026) gives no date and offers sign-ups for opening announcements.",
+   "The number of domes at Elevation Sky Park differs between sources: the June 25, 2025 deck and SFist's June 10, 2025 report describe three domes and a pyramid, Beatportal (July 24, 2026) describes 'three geodesic projection domes' and does not mention a pyramid, and the venue's own page headlines 'One Dome Park. Many worlds.' Neither count is shown as settled."
   ],
   "sources": [
    {
@@ -1432,14 +1464,17 @@
     "date": "2026-11-10"
    },
    {
-    "id": null,
-    "title": "sfchronicle.com/bayarea/article/entertainment-complex-pier-70-20368547.php",
-    "url": "https://www.sfchronicle.com/bayarea/article/entertainment-complex-pier-70-20368547.php"
+    "id": "src-chron-2025-06",
+    "title": "Entertainment complex of geodesic domes coming to Pier 70",
+    "publisher": "San Francisco Chronicle",
+    "date": "2025-06-10",
+    "url": "https://www.sfchronicle.com/bayarea/article/entertainment-complex-pier-70-20368547.php",
+    "accessed": "2026-12-21"
    }
   ],
   "notes": "Parcel E3 of the Pier 70 Design for Development, shown as Assessor lot 4116009 (see the accuracy note). Status planned (corrected 2026-09-29 from existing): the venue's own page (Sept 2026) reports that RASA World's one-day festival Pier Play San Francisco was held on Sept 19, 2026 on 'the future home of Elevation Sky Park', offers sign-ups for 'opening announcements', and gives no opening date; no source shows the venue open.",
   "has_record_file": true,
-  "last_verified": "2026-10-12",
+  "last_verified": "2026-12-21",
   "tenants": [
    {
     "slug": "elevation-sky-park",

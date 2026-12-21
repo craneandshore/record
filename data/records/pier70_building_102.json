@@ -205,7 +205,7 @@
     },
     {
       "key": "financing",
-      "value": "2018 sources: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M",
+      "value": "Whole six-building Historic Core project, not this building: 2018 sources: Port capital $1.8M, Seismic Safety Loan $23.6M, historic tax credit equity $20.4M, private debt and equity $81.2M",
       "sources": [
         "src-port-hc-2019"
       ]
@@ -425,7 +425,12 @@
     }
   ],
   "details": [
-    {"text": "Financing of Building 102: the terms also provide developer equity up to $14 million plus loans, and Port participation rent of 50% of revenues above debt and a 14% equity return.", "sources": ["src-port-hc-2019"]}
+    {
+      "text": "Financing of Building 102: for the whole six-building 20th Street Historic Core project (not this building alone), the terms also provide developer equity up to $14 million plus loans, and Port participation rent of 50% of revenues above debt and a 14% equity return.",
+      "sources": [
+        "src-port-hc-2019"
+      ]
+    }
   ],
   "open_questions": [
     "Current tenant: the Port's January 2019 memo gives the start of JUUL's ten-year sublease as 'TBD (upon completion of rehabilitation work)'; none of the sources listed here, the latest dated November 2020, confirms JUUL is still in Building 102 or names a successor.",
@@ -435,7 +440,7 @@
     "Size of Building 102 after rehabilitation: the Port's 2019 Table 1 gives 11,266 sq ft before and 15,331 after rehabilitation; Retrofit magazine gives 15,500 original and just over 18,000 after.",
     "Public access to Building 102: the Port's January 2019 memo lists 'Building 102 key historic features' among 'spaces now open to the public (and to be open when construction is complete)'; the building was still under construction then, the memo does not say which listed spaces were already open, and no later source confirms public access."
   ],
-  "last_verified": "2026-09-18",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "pier70-historic-core-rehab-2019"
   ]
