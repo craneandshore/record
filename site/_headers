@@ -5,8 +5,10 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
 
 /near/
+  ! Permissions-Policy
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), interest-cohort=()
 /near/*
+  ! Permissions-Policy
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), interest-cohort=()
 
 /assets/*

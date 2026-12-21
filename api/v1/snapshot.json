@@ -2,7 +2,7 @@
  "snapshot_version": "0",
  "api_version": "0",
  "date": "2026-12-21",
- "commit": "f3fb4bdb03b71f5b9623f8a8f3d9777a5a18f992",
+ "commit": "fb9c704fffa04ad4b5f6e3c24c28df1fead86a30",
  "tree": "clean",
  "records_sha256": "c31a55edd972cab720b5d332774d1d6387ec62c4d6ad67929060b867267940ea",
  "llms_sha256": "7a374324519920a66125906d7971482a31552e30161fccbbab210e0953040e21",
@@ -47,6 +47,15 @@
  "recent_publishes": [
   {
    "date": "2026-12-21",
+   "commit": "deaf6e17862a56c874fd7f21dab6680fe9182292",
+   "tree": "ace101e7ca4d3950a330fc4e5b7f626067126d75",
+   "records_sha256": "c31a55edd972cab720b5d332774d1d6387ec62c4d6ad67929060b867267940ea",
+   "llms_sha256": "7a374324519920a66125906d7971482a31552e30161fccbbab210e0953040e21",
+   "records": "187",
+   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-deaf6e1.sigstore.json"
+  },
+  {
+   "date": "2026-12-21",
    "commit": "87434e9aac7f8738191a4e72bc4a7ce29c60734a",
    "tree": "8aab01fa8a2071687a4ba5e1aa2331b6ebbcafa1",
    "records_sha256": "c31a55edd972cab720b5d332774d1d6387ec62c4d6ad67929060b867267940ea",
@@ -80,15 +89,6 @@
    "llms_sha256": "e6a1737bd999182c3e3ef134cc19755b70ad4846744c763fed494577f6f62ca1",
    "records": "187",
    "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-3ac2904.sigstore.json"
-  },
-  {
-   "date": "2026-12-21",
-   "commit": "d5d3586644961087ff2a80f53321cae72485ec97",
-   "tree": "ad08464251b61d381607620c639ce2d5bccd0167",
-   "records_sha256": "fc299292031866c449bca01ec028997b7679fcce459697dd4a6823413b0adee6",
-   "llms_sha256": "e6a1737bd999182c3e3ef134cc19755b70ad4846744c763fed494577f6f62ca1",
-   "records": "187",
-   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-d5d3586.sigstore.json"
   }
  ],
  "recent_publishes_status": "ok"
