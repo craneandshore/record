@@ -111,11 +111,11 @@
     ]
    },
    {
-    "key": "entitled_rehabilitation",
-    "value": "Light industrial, restaurant, retail and exhibition rehabilitation with Anchor Brewing as primary tenant; size: sources differ (261,000 or 242,500 gsf)",
+    "key": "rehabilitation_analyzed_in_eir",
+    "value": "The 2017 Draft EIR analyzed a rehabilitation of Pier 48 for industrial use, 'specifically analyzed as a proposed brewery use' (its plans show Anchor Brewing signage), with restaurant, retail, tour and exhibition uses in about 242,500 gsf of the roughly 261,000 gsf pier; a project analyzed in environmental review, not a lease or an approved plan naming a tenant",
     "sources": [
-     "src-hre-2016",
-     "src-eir-ch2"
+     "src-eir-ch2",
+     "src-hre-2016"
     ]
    },
    {
@@ -127,7 +127,7 @@
    },
    {
     "key": "current_use",
-    "value": "Interim parking and special events under a 2018 ten-year lease to China Basin Ballpark Company, LLC (Giants affiliate)",
+    "value": "Marketed by Giants Enterprises as an event venue of over 200,000 sq ft (page read Dec 21, 2026). In 2018 the Board of Supervisors approved a ten-year interim lease to the Giants affiliate China Basin Ballpark Company, LLC 'to allow the current uses in Pier 48, including parking and special events, to continue' (Resolution 43-18); no later document read confirms that lease is still in force",
     "sources": [
      "src-bos-r43-18",
      "src-giants-ent-pier48",
@@ -771,7 +771,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Pier 48's brewery rehabilitation was a plan analyzed in the 2017 environmental review, not an approved lease. The pier is used for parking and events, and a 2013 photo from the 2016 evaluation is no longer copied here; it remains in that linked document.",
+    "source": "SF Planning, Seawall Lot 337 and Pier 48 Draft EIR, ch. 2 (https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Ch_2_ProjectDescription.pdf); SF Board of Supervisors, Resolution 43-18 (https://sfbos.org/sites/default/files/r0043-18.pdf); Giants Enterprises, Pier 48 (https://giantsenterprises.com/oracle-park-edge/pier-48/)",
+    "sources": [
+     {
+      "title": "SF Planning, Seawall Lot 337 and Pier 48 Draft EIR, ch. 2 (https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Ch_2_ProjectDescription.pdf); SF Board of Supervisors, Resolution 43-18 (https://sfbos.org/sites/default/files/r0043-18.pdf); Giants Enterprises, Pier 48 (https://giantsenterprises.com/oracle-park-edge/pier-48/)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "8719A001",
+     "slug": "pier-48",
+     "name": "Pier 48",
+     "permalink": "https://craneandshore.org/parcels/pier-48/",
+     "api": "https://craneandshore.org/api/v1/records/pier-48.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/pier48_1930.jpg",
@@ -785,19 +816,6 @@
     "appeal": 4,
     "appeal_note": "Sharp, well-composed 1930 exterior view of the Pier 48 bulkhead building, showing its Tudor/Gothic Revival gables, flagpole and two period automobiles parked out front.",
     "url": "https://craneandshore.org/assets/img/pier48_1930.jpg"
-   },
-   {
-    "path": "data/manual/images/pier48_valley_2013.jpg",
-    "kind": "document",
-    "taken": "2013",
-    "credit": "Pier 48 'valley' looking east, 2013, Christopher VerPlanck; Figure 13 of the Historic Resource Evaluation (EIR Appendix 3-1, public record)",
-    "license": "public-record",
-    "source_url": "https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Appendix%203-1_HistoricResourcesEvaluation.pdf",
-    "license_evidence": "https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Appendix%203-1_HistoricResourcesEvaluation.pdf",
-    "license_note": "Figure reproduced in the Historic Resource Evaluation, an appendix to the Mission Rock EIR, a CEQA-mandated public environmental review document published by SF Planning. Read 2026-09-18.",
-    "appeal": 3,
-    "appeal_note": "Clear, well-lit view straight down the open-air 'valley' between Sheds A and B, but the frame is mostly empty pavement and sky with only a parked truck at the edge, so it reads as a plain documentary shot rather than a striking one.",
-    "url": "https://craneandshore.org/assets/img/pier48_valley_2013.jpg"
    },
    {
     "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -856,7 +874,6 @@
    "Whether the Port Commission Resolution 18-10 rent-credit terms for capital repairs were ever exercised.",
    "Images: no rendering of the entitled rehabilitation is hosted; none appears in the public-record documents read (the 2013 Anchor Brewing scheme was never published as a Port or Planning figure).",
    "No source read gives a planned start date for the current Pier 48 rehabilitation. It was announced for the Anchor Brewing scheme in February 2013 (ENR, February 28, 2013: \"Construction, beginning late 2014\"), and the Port's January 26, 2018 staff report makes a rehabilitation conditional on \"the parties' development of a feasible pier use plan\".",
-   "Images: the 2013 photo of the 'valley' is HRE Figure 13, credited to Christopher VerPlanck, the HRE's author; the HRE states no reuse licence for it, so its 'public-record' licence label is Crane & Shore's own judgment and is unconfirmed.",
    "Whether Pier 48's current condition would need substructure pile repair or seismic work before a rehabilitation: no Port document read states the pier's present condition. The 2016 historic resource evaluation says the north apron and the east end of the south apron \"are severely deteriorated and therefore closed to public access\" and records a partial seismic retrofit of the substructure in 2002, and the EIR says \"Seismic upgrades ... are necessary in order to support the proposed uses at Pier 48\" (replacing 675 apron piles); both describe the Anchor Brewing scheme, not a current plan.",
    "Pier 48 dimensions: the 2016 historic resource evaluation (HRE) says the pier was originally to have been a much longer pier (the HRE gives no length), drastically shortened to 623 ft because of a mud-filled 'valley' 800 ft offshore; the 1924-26 Biennial Report quoted in the HRE announced Pier 48 as 610 ft long and 376 ft wide (the 1,200-ft figure in that passage is Pier 45's).",
    "Current use of Pier 48: the 10-year lease approved in 2018 to China Basin Ballpark Company, LLC covers up to about 212,000 sq ft; no later document confirming the lease is still in force was found. Giants Enterprises (whose office is 24 Willie Mays Plaza) markets Pier 48 as a 200,000+ sq ft venue for up to 10,000 people.",
@@ -992,7 +1009,7 @@
   ],
   "notes": "Pier 48 -- historic pier (two parallel steel-truss transit sheds, Shed A and Shed B, plus a connecting Shed C added 1937-38 at the bayward end; 261,000 gsf per the Historic Resource Evaluation, which also describes an open-air 'valley' between Sheds A and B, paved in asphalt with remnants of the Belt Line Railway spur tracks). Built 1928-30 (substructure begun 1928; bulkhead wharf completed July 17, 1929); a contributing resource to the Port's National Register-listed Embarcadero Historic District. IDENTIFICATION: this blklot has no street address in DataSF's Assessor roll, but its real, surveyed shape (including the visible gap between sheds matching 'the Valley') matches Pier 48's footprint and location when overlaid on satellite imagery (Crane & Shore's own overlay check, not a cited source). Marketed by Giants Enterprises as an event venue (corporate events, trade shows, concerts, conferences, galas, per its venue page) and approved in 2018 for a ten-year lease to China Basin Ballpark Company for parking and special events (Board of Supervisors Resolution 43-18; no later document confirming the lease is still in force was found); the historic rehabilitation (to follow the Secretary of the Interior's Standards) had not happened as of the Port's Mission Rock project page (read 2026-09-24), which still lists 'Historic rehabilitation of Pier 48' as part of what Mission Rock 'will be'. Anchor Brewing was slated as primary tenant for about 209,000 gsf of useable space (182,000 gsf brewery/distillery) spanning Sheds A, B and the valley (HRE); Anchor announced in July 2023 that it was ceasing operations (KQED), and in May 2024 its Potrero Hill brewery was bought by Hamdi Ulukaya's Shepherd Futures, which is working 'to help restart the brewery operations' (SF Standard); no source read states that the Pier 48 plan was formally cancelled. Recorded as 'existing' (a real, actively-used historic structure, not yet redeveloped per the masterplan) rather than 'complete' or 'planned'. LOT CORRECTED 2026-09-17: this row joined blklot 9900048, which DataSF's Assessor roll retired on 2020-06-12 (the date DataSF records for dropping it from the roll); the live lot for the pier is 8719A001 (recorded the same day, active; DataSF Parcels acdm-wktn). Its shape also takes in the pier aprons -- the Design Controls' 'Pier 48 Apron' open space (Section 3.6) is therefore inside this record rather than drawn separately (Crane & Shore's own reading of the lot shape).",
   "has_record_file": true,
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

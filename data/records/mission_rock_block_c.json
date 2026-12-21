@@ -151,9 +151,11 @@
     },
     {
       "key": "phase_status",
-      "value": "Phase 2 submittal delivered December 2022, decelerated in 2023 as infeasible; the Port's October 2023 repayment model used a hypothetical March 2026 start",
+      "value": "Phase 2 submittal delivered December 2022, decelerated in 2023 as infeasible; the Port's October 2023 repayment model used a hypothetical March 2026 start; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
       "sources": [
-        "src-port-2023-10"
+        "src-port-2023-10",
+        "src-port-2026-06-11a",
+        "src-port-min-2026-06-09"
       ]
     }
   ],
@@ -320,10 +322,10 @@
     "The DDA 'Outside Dates' for commencing later phases are in the DDA itself, which was not read.",
     "No cost, developer capital or land-value figure exists for this block; the Port says Phase 2 appraisals are deferred until the market supports the minimum land values.",
     "Images: no rendering specific to this block exists in the public-record documents read (the Design Controls give only diagrammatic envelopes), and the 2026 aerial serves as the 'before'/'now' view of the parking lot it sits in.",
-    "No expected-completion date could be sourced for Block C. The Mission Rock Design Controls (208 pages, checked in full) contain no phasing schedule at all. The DDA itself (Board of Supervisors File No. 180092, adopted as Resolution 42-18 on 2/13/2018; the Port's fact sheet gives 8/15/2018 as the Development Agreement's effective date, and no source read states the DDA's own effective date) places Parcel C in Phase 2 in its Land Use Table (DDA Section 1.5) and its Exhibit B2 Schedule of Performance gives a 2018 'Target Date' of May 2023 for completing Phase 2's horizontal Phase Improvements -- already elapsed with Phase 2 not begun, and the Outside Date for actual completion is left to a future Phase Schedule that was never approved (Phase 2 was found 'not currently financially feasible' in October 2023, per this record's own milestones). No later Port memo, Design Controls revision or news source gives a revised target year for Phase 2 or for the Project's full buildout, so no basis (record, phase or project) supports a non-elapsed date for this block.",
+    "No expected-completion date could be sourced for Block C. The Mission Rock Design Controls (208 pages) contain no phasing schedule. Phase 2 was found 'not currently financially feasible' in October 2023 (this record's milestones); the Port staff's June 2026 schedule gives a potential Phase 2 construction start in summer or fall 2027, but no completion year for this block.",
     "As of 2026-09-21: the June 9, 2026 Port Commission item (Resolution 26-34, $10M pre-development investment) updates the earlier finding above that no Port memo gives a revised target year -- Port staff now have a schedule for Phase 2 pre-development work (contractor procurement 'Winter - Summer 2027') and a 'Potential Construction Start' of Summer/Fall 2027; the memo says construction could begin 'as early as 2027' once anchor tenants are secured and gives 2027/2028/2029 vertical-start scenarios only as illustrative repayment estimates, not a single committed date -- still no basis (record, phase or project) for an expected-completion milestone for this block specifically."
   ],
-  "last_verified": "2026-09-21",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "mission-rock-phase2-predevelopment-2026"
   ]

@@ -164,7 +164,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Insomnia Cookies at 1215 4th Street is now sourced to the chain's own store finder, which lists it as its Mission Bay store, in place of a Yelp page.",
+    "source": "Insomnia Cookies, store finder (https://insomniacookies.com/findaninsomnia)",
+    "sources": [
+     {
+      "title": "Insomnia Cookies, store finder (https://insomniacookies.com/findaninsomnia)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_strata",
+     "slug": "strata-at-mission-bay",
+     "name": "Strata at Mission Bay",
+     "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+     "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -315,8 +346,8 @@
     "status": "open",
     "opened": null,
     "closed": null,
-    "source": "https://www.yelp.com/biz/insomnia-cookies-san-francisco-3",
-    "unit_or_address": "1215 4th St (Strata at Mission Bay)",
+    "source": "https://insomniacookies.com/findaninsomnia",
+    "unit_or_address": "1215 4th St (Strata at Mission Bay; \"Mission Bay SF\" in the chain's store finder)",
     "record": {
      "id": "mission_bay_strata",
      "slug": "strata-at-mission-bay",

@@ -158,9 +158,11 @@
     },
     {
       "key": "phase_status",
-      "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; Port's October 2023 repayment model assumed a hypothetical March 2026 Phase 2 start",
+      "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; Port's October 2023 repayment model assumed a hypothetical March 2026 Phase 2 start; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
       "sources": [
-        "src-port-2023-10"
+        "src-port-2023-10",
+        "src-port-2026-06-11a",
+        "src-port-min-2026-06-09"
       ]
     }
   ],
@@ -333,7 +335,7 @@
     "Area of Block D1: the 97,498 sq ft (2.24 acres) figure is for Block D as a whole in the developer's March 2012 proposal, which predates the 2018 Design Controls that divide the block into D1 and D2; the table gives no D1/D2 split and the block outline may have changed.",
     "Driveways for Block D1: the Design Controls provide driveways at the shared Block D parking facility ('Driveways shall be provided at Block D to accommodate parking facility ingress and egress'); no separate D1 driveway is stated in the passages found."
   ],
-  "last_verified": "2026-09-21",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "mission-rock-phase2-predevelopment-2026"
   ]

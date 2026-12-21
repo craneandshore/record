@@ -612,43 +612,6 @@
      "relation": "tracked"
     },
     {
-     "date": "2022",
-     "date_label": "~2022",
-     "status": null,
-     "status_label": null,
-     "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $116.2M construction loan from Wells Fargo originated in 2022; the article could not be read when this record was checked, so the amount, lender and year are unconfirmed",
-     "expected": false,
-     "approximate": true,
-     "sources": [
-      {
-       "id": "src-cpe-2026-07",
-       "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
-       "publisher": "Commercial Property Executive",
-       "date": "2026-07-14",
-       "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
-       "accessed": "2026-09-17"
-      }
-     ],
-     "source": "Commercial Property Executive, 2026-07-14",
-     "origin": "record",
-     "category": "milestone",
-     "category_label": "Milestone",
-     "record": {
-      "id": "8719C001",
-      "slug": "verde",
-      "name": "Verde",
-      "permalink": "https://craneandshore.org/parcels/verde/",
-      "api": "https://craneandshore.org/api/v1/records/verde.json"
-     },
-     "site": {
-      "slug": "mission-rock",
-      "name": "Mission Rock",
-      "short": "Mission Rock",
-      "url": "https://craneandshore.org/sites/mission-rock/"
-     },
-     "relation": "tracked"
-    },
-    {
      "date": "2022-03",
      "date_label": "Mar 2022",
      "status": "under_construction",
@@ -938,29 +901,22 @@
       "url": "https://craneandshore.org/sites/mission-rock/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2026-07",
-     "date_label": "~Jul 2026",
-     "status": null,
-     "status_label": null,
-     "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $117.8M loan from Ares Management, described there as refinancing the earlier construction loan; the article could not be read when this record was checked, so the amount, lender and what it replaced are unconfirmed, and the month shown is the article's publication month, not a closing date",
-     "expected": false,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Two loans reported by a trade publication that we could not read are no longer shown as dated events; they remain listed as an open question.",
+     "source": "Crane & Shore editorial review",
      "sources": [
       {
-       "id": "src-cpe-2026-07",
-       "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
-       "publisher": "Commercial Property Executive",
-       "date": "2026-07-14",
-       "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
-       "accessed": "2026-09-17"
+       "title": "Crane & Shore editorial review"
       }
      ],
-     "source": "Commercial Property Executive, 2026-07-14",
-     "origin": "record",
-     "category": "milestone",
-     "category_label": "Milestone",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "8719C001",
       "slug": "verde",
@@ -974,10 +930,11 @@
       "short": "Mission Rock",
       "url": "https://craneandshore.org/sites/mission-rock/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -1018,7 +975,7 @@
     }
    ],
    "open_questions": [
-    "Commercial Property Executive's July 14, 2026 article (the only source for the $116.2 million Wells Fargo construction loan and the $117.8 million Ares Management loan) refused access on 2026-10-12, and a second page listed in a web search for the same loan (traded.co) did too, so neither amount, lender nor what the Ares loan replaced is confirmed by a page read here.",
+    "Financing: a Commercial Property Executive article of July 14, 2026 reports a $116.2 million Wells Fargo construction loan from 2022 and a $117.8 million Ares Management loan refinancing it. Neither that article nor any other source confirming the amounts, lenders or dates could be read, so the loans are not shown on the timeline.",
     "Jobs Housing Equivalency Fee subsidy received by Parcel F: the Port's September 2019 budget report lists a minimum of 75.6 ($ millions) for Parcel F when it was planned with 106 below-market units (it has 59), and says the residential projects \"will request a proportionate share of the JHEF when the residential building foundations have been completed\"; no source read gives the amount actually paid to Parcel F.",
     "Construction cost: no source read states one. DBI permit 201910073784 carries a $99,907,840 estimated and revised cost, which is a filed permit valuation rather than a cost, and the only financing figure is the reported $116.2 million Wells Fargo loan, which is unconfirmed (see the first question).",
     "Exact TCO date: the Port's October 2023 memo projected a June 2024 TCO, and its April 2024 memo said Parcel F \"is expected to receive a Temporary Certificate of Occupancy (TCO) in May\" with move-ins in June 2024 (both are projections); no document read gives the date the TCO was issued.",
@@ -1212,7 +1169,7 @@
    ],
    "notes": "Verde, 1070 Bridgeview Way -- Mission Rock Parcel F (per the Port's April 2024 and March 2025 memos, the developer's 2019 Phase 1 submittal, and SF YIMBY's 'Mission Rock Parcel F' tag), 254-unit Studio Gang-designed residential tower at 1070 Bridgeview Way; leasing announced April 2024 (SF YIMBY 2024-04-26), open to new residents since June 2024 (SF YIMBY 2024-09-04)",
    "has_record_file": true,
-   "last_verified": "2026-09-24",
+   "last_verified": "2026-12-21",
    "tenants": [
     {
      "slug": "arsicault-bakery-mission-rock",
@@ -2905,11 +2862,11 @@
      ]
     },
     {
-     "key": "entitled_rehabilitation",
-     "value": "Light industrial, restaurant, retail and exhibition rehabilitation with Anchor Brewing as primary tenant; size: sources differ (261,000 or 242,500 gsf)",
+     "key": "rehabilitation_analyzed_in_eir",
+     "value": "The 2017 Draft EIR analyzed a rehabilitation of Pier 48 for industrial use, 'specifically analyzed as a proposed brewery use' (its plans show Anchor Brewing signage), with restaurant, retail, tour and exhibition uses in about 242,500 gsf of the roughly 261,000 gsf pier; a project analyzed in environmental review, not a lease or an approved plan naming a tenant",
      "sources": [
-      "src-hre-2016",
-      "src-eir-ch2"
+      "src-eir-ch2",
+      "src-hre-2016"
      ]
     },
     {
@@ -2921,7 +2878,7 @@
     },
     {
      "key": "current_use",
-     "value": "Interim parking and special events under a 2018 ten-year lease to China Basin Ballpark Company, LLC (Giants affiliate)",
+     "value": "Marketed by Giants Enterprises as an event venue of over 200,000 sq ft (page read Dec 21, 2026). In 2018 the Board of Supervisors approved a ten-year interim lease to the Giants affiliate China Basin Ballpark Company, LLC 'to allow the current uses in Pier 48, including parking and special events, to continue' (Resolution 43-18); no later document read confirms that lease is still in force",
      "sources": [
       "src-bos-r43-18",
       "src-giants-ent-pier48",
@@ -3565,7 +3522,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Pier 48's brewery rehabilitation was a plan analyzed in the 2017 environmental review, not an approved lease. The pier is used for parking and events, and a 2013 photo from the 2016 evaluation is no longer copied here; it remains in that linked document.",
+     "source": "SF Planning, Seawall Lot 337 and Pier 48 Draft EIR, ch. 2 (https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Ch_2_ProjectDescription.pdf); SF Board of Supervisors, Resolution 43-18 (https://sfbos.org/sites/default/files/r0043-18.pdf); Giants Enterprises, Pier 48 (https://giantsenterprises.com/oracle-park-edge/pier-48/)",
+     "sources": [
+      {
+       "title": "SF Planning, Seawall Lot 337 and Pier 48 Draft EIR, ch. 2 (https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Ch_2_ProjectDescription.pdf); SF Board of Supervisors, Resolution 43-18 (https://sfbos.org/sites/default/files/r0043-18.pdf); Giants Enterprises, Pier 48 (https://giantsenterprises.com/oracle-park-edge/pier-48/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8719A001",
+      "slug": "pier-48",
+      "name": "Pier 48",
+      "permalink": "https://craneandshore.org/parcels/pier-48/",
+      "api": "https://craneandshore.org/api/v1/records/pier-48.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/pier48_1930.jpg",
@@ -3579,19 +3567,6 @@
      "appeal": 4,
      "appeal_note": "Sharp, well-composed 1930 exterior view of the Pier 48 bulkhead building, showing its Tudor/Gothic Revival gables, flagpole and two period automobiles parked out front.",
      "url": "https://craneandshore.org/assets/img/pier48_1930.jpg"
-    },
-    {
-     "path": "data/manual/images/pier48_valley_2013.jpg",
-     "kind": "document",
-     "taken": "2013",
-     "credit": "Pier 48 'valley' looking east, 2013, Christopher VerPlanck; Figure 13 of the Historic Resource Evaluation (EIR Appendix 3-1, public record)",
-     "license": "public-record",
-     "source_url": "https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Appendix%203-1_HistoricResourcesEvaluation.pdf",
-     "license_evidence": "https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Appendix%203-1_HistoricResourcesEvaluation.pdf",
-     "license_note": "Figure reproduced in the Historic Resource Evaluation, an appendix to the Mission Rock EIR, a CEQA-mandated public environmental review document published by SF Planning. Read 2026-09-18.",
-     "appeal": 3,
-     "appeal_note": "Clear, well-lit view straight down the open-air 'valley' between Sheds A and B, but the frame is mostly empty pavement and sky with only a parked truck at the edge, so it reads as a plain documentary shot rather than a striking one.",
-     "url": "https://craneandshore.org/assets/img/pier48_valley_2013.jpg"
     },
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -3650,7 +3625,6 @@
     "Whether the Port Commission Resolution 18-10 rent-credit terms for capital repairs were ever exercised.",
     "Images: no rendering of the entitled rehabilitation is hosted; none appears in the public-record documents read (the 2013 Anchor Brewing scheme was never published as a Port or Planning figure).",
     "No source read gives a planned start date for the current Pier 48 rehabilitation. It was announced for the Anchor Brewing scheme in February 2013 (ENR, February 28, 2013: \"Construction, beginning late 2014\"), and the Port's January 26, 2018 staff report makes a rehabilitation conditional on \"the parties' development of a feasible pier use plan\".",
-    "Images: the 2013 photo of the 'valley' is HRE Figure 13, credited to Christopher VerPlanck, the HRE's author; the HRE states no reuse licence for it, so its 'public-record' licence label is Crane & Shore's own judgment and is unconfirmed.",
     "Whether Pier 48's current condition would need substructure pile repair or seismic work before a rehabilitation: no Port document read states the pier's present condition. The 2016 historic resource evaluation says the north apron and the east end of the south apron \"are severely deteriorated and therefore closed to public access\" and records a partial seismic retrofit of the substructure in 2002, and the EIR says \"Seismic upgrades ... are necessary in order to support the proposed uses at Pier 48\" (replacing 675 apron piles); both describe the Anchor Brewing scheme, not a current plan.",
     "Pier 48 dimensions: the 2016 historic resource evaluation (HRE) says the pier was originally to have been a much longer pier (the HRE gives no length), drastically shortened to 623 ft because of a mud-filled 'valley' 800 ft offshore; the 1924-26 Biennial Report quoted in the HRE announced Pier 48 as 610 ft long and 376 ft wide (the 1,200-ft figure in that passage is Pier 45's).",
     "Current use of Pier 48: the 10-year lease approved in 2018 to China Basin Ballpark Company, LLC covers up to about 212,000 sq ft; no later document confirming the lease is still in force was found. Giants Enterprises (whose office is 24 Willie Mays Plaza) markets Pier 48 as a 200,000+ sq ft venue for up to 10,000 people.",
@@ -3786,7 +3760,7 @@
    ],
    "notes": "Pier 48 -- historic pier (two parallel steel-truss transit sheds, Shed A and Shed B, plus a connecting Shed C added 1937-38 at the bayward end; 261,000 gsf per the Historic Resource Evaluation, which also describes an open-air 'valley' between Sheds A and B, paved in asphalt with remnants of the Belt Line Railway spur tracks). Built 1928-30 (substructure begun 1928; bulkhead wharf completed July 17, 1929); a contributing resource to the Port's National Register-listed Embarcadero Historic District. IDENTIFICATION: this blklot has no street address in DataSF's Assessor roll, but its real, surveyed shape (including the visible gap between sheds matching 'the Valley') matches Pier 48's footprint and location when overlaid on satellite imagery (Crane & Shore's own overlay check, not a cited source). Marketed by Giants Enterprises as an event venue (corporate events, trade shows, concerts, conferences, galas, per its venue page) and approved in 2018 for a ten-year lease to China Basin Ballpark Company for parking and special events (Board of Supervisors Resolution 43-18; no later document confirming the lease is still in force was found); the historic rehabilitation (to follow the Secretary of the Interior's Standards) had not happened as of the Port's Mission Rock project page (read 2026-09-24), which still lists 'Historic rehabilitation of Pier 48' as part of what Mission Rock 'will be'. Anchor Brewing was slated as primary tenant for about 209,000 gsf of useable space (182,000 gsf brewery/distillery) spanning Sheds A, B and the valley (HRE); Anchor announced in July 2023 that it was ceasing operations (KQED), and in May 2024 its Potrero Hill brewery was bought by Hamdi Ulukaya's Shepherd Futures, which is working 'to help restart the brewery operations' (SF Standard); no source read states that the Pier 48 plan was formally cancelled. Recorded as 'existing' (a real, actively-used historic structure, not yet redeveloped per the masterplan) rather than 'complete' or 'planned'. LOT CORRECTED 2026-09-17: this row joined blklot 9900048, which DataSF's Assessor roll retired on 2020-06-12 (the date DataSF records for dropping it from the roll); the live lot for the pier is 8719A001 (recorded the same day, active; DataSF Parcels acdm-wktn). Its shape also takes in the pier aprons -- the Design Controls' 'Pier 48 Apron' open space (Section 3.6) is therefore inside this record rather than drawn separately (Crane & Shore's own reading of the lot shape).",
    "has_record_file": true,
-   "last_verified": "2026-09-24",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -4215,7 +4189,8 @@
       "src-sfyimby-2022-03",
       "src-sfexaminer-2024-09",
       "src-hoodline-2025-12",
-      "src-ktvu-2025-10"
+      "src-sfstandard-2026-01",
+      "src-viaaurelia-site"
      ]
     },
     {
@@ -4985,6 +4960,36 @@
      "date": "2026-12-21",
      "kind": "correction",
      "kind_label": "Correction",
+     "text": "Via Aurelia and Proper Food in the Visa building are re-confirmed from 2026 sources and their own pages.",
+     "source": "SF Standard (https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/); Via Aurelia (https://www.viaaureliasf.com/); Proper Food (https://properfood.com/toni-stone-crossing-mission-rock-san-francisco-ca-94158/)",
+     "sources": [
+      {
+       "title": "SF Standard (https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/); Via Aurelia (https://www.viaaureliasf.com/); Proper Food (https://properfood.com/toni-stone-crossing-mission-rock-san-francisco-ca-94158/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8719A008",
+      "slug": "building-g",
+      "name": "Building G",
+      "permalink": "https://craneandshore.org/parcels/building-g/",
+      "api": "https://craneandshore.org/api/v1/records/building-g.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
      "text": "Via Aurelia's listing now also cites a January 9, 2026 San Francisco Standard article that names it among Mission Rock's established restaurants.",
      "source": "San Francisco Standard, Jan 9, 2026 (https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/)",
      "sources": [
@@ -5071,7 +5076,6 @@
     "Fieldwork taproom opening: the company's press release (dateline July 28, 2026) announces the \"grand opening\" for \"Saturday, July 26\" and also says the taproom \"officially opens to the public on Monday, July 26\"; July 26, 2026 was a Sunday, so the day is not settled. A later company release (EIN Presswire, September 9, 2026) says Fieldwork Mission Rock \"has been welcoming guests since its soft opening earlier this summer\" and that it \"will celebrate the official grand opening of its Mission Rock taproom September 25–27\". This record shows only that the taproom was open to the public by late July 2026, per the company. An official grand opening on September 25-27 is not shown as an event: both releases are announcements, and no source written after those dates has been read.",
     "Images: no 'before' photo is hosted (the parcel was part of the Seawall Lot 337 surface parking lot before Mission Rock construction; no source read dates the end of parking use) and no rendering is hosted because the architects' renderings are not openly licensed; they are reachable through the architect sources listed here.",
     "Visa's exact move-in date: the Port's Oct 2023 and April 2024 memos give expected occupancy (1Q24, April 2024); the earliest post-event sources read are Visa's June 2024 announcement (per SF Examiner) and SF YIMBY on Sept 5, 2024.",
-    "Tenants shown open on old sources (Via Aurelia, Proper Food) rest on sources dated Oct 2025 and Sept 2024 respectively; not re-confirmed since.",
     "Date of the Phase 1 submittal: the Port Commission documents (Item 8B, 2023-10-06; Item 12A, 2025-03-07) say \"On April 4, 2019, Developer submitted to the Port its 'Phase Submittal' for 'Phase 1' of the Project\"; the developer's Phase 1 Overview (Port Commission Item 11D, Attachment 1, submitted 2019-07-02) says \"The Phase 1 submittal (submitted on December 4, 2018 and revised on April 24, 2019)\". The sources do not agree, so the milestone is dated to April 2019, the one month both name, and neither day is shown.",
     "A business registration for Cybersource at 300 Toni Stone Xing exists since 2024-06-06 (Cybersource Corporation, no end date, DataSF Registered Business Locations); no source read shows an office open there, so Cybersource is not listed as a tenant. Searches found no page that names Cybersource in this building."
    ],
@@ -5376,6 +5380,28 @@
      "accessed": "2026-10-12"
     },
     {
+     "id": "src-viaaurelia-site",
+     "title": "Via Aurelia (restaurant's own site: reservations, menus)",
+     "publisher": "Via Aurelia (own material)",
+     "url": "https://www.viaaureliasf.com/",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-sfstandard-2026-01",
+     "title": "Quik Dog opens at Mission Rock",
+     "publisher": "The San Francisco Standard",
+     "date": "2026-01-09",
+     "url": "https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-properfood-tsc",
+     "title": "Toni Stone Crossing (Mission Rock) location page, with hours (updated Oct 23, 2026)",
+     "publisher": "Proper Food (own material)",
+     "url": "https://properfood.com/toni-stone-crossing-mission-rock-san-francisco-ca-94158/",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "data.sf.gov/resource/acdm-wktn.json?blklot=8719A008",
      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8719A008"
@@ -5388,7 +5414,7 @@
    ],
    "notes": "Building G, 300 Toni Stone Crossing -- office building leased to Visa (sources call it Visa's global headquarters or its Market Support Center), 13-story ~299,600 sf (283,320 office + 16,280 retail); Henning Larsen design, LEED Gold target; TCO Jan 2023 (Port memo, Oct 2023, Table 2), Visa announced in June 2024 that it had located its headquarters and global market support center there (SF Examiner, Sept 2024), a capacity of 1,500 employees planned (SF YIMBY, March 2022). CORRECTED 2026-09-13: an earlier version of this row joined blklot 8719005, a mistaken shape/position match (DataSF's secured roll lists 8719005 at 400 China Basin St, and DataSF Parcels dropped that lot record on 2024-07-09). Re-identified because Visa's building is at the corner of Toni Stone Crossing and Dr. Maya Angelou Lane (SF Examiner, Sept 2024) and blklot 8719A008 is the one addressed '300 Toni Stone Xing' in DataSF's Assessor roll (DBI permit rows for block 8719A lot 008 also use 300 Toni Stone Cg), at the north end of the site next to Verde/China Basin Park.",
    "has_record_file": true,
-   "last_verified": "2026-09-26",
+   "last_verified": "2026-12-21",
    "tenants": [
     {
      "slug": "blue-bottle-coffee",
@@ -5466,7 +5492,7 @@
      "status": "open",
      "opened": "2025-09",
      "closed": null,
-     "source": "https://hoodline.com/2025/09/che-fico-team-huge-waterfront-spot-via-aurelia-155-tasting-menus-tableside-theatrics-oracle-park-views/; https://www.ktvu.com/news/sfs-via-aurelia-restaurant-latest-open-fast-growing-mission-rock-development; https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/",
+     "source": "https://hoodline.com/2025/09/che-fico-team-huge-waterfront-spot-via-aurelia-155-tasting-menus-tableside-theatrics-oracle-park-views/; https://www.ktvu.com/news/sfs-via-aurelia-restaurant-latest-open-fast-growing-mission-rock-development; https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/; https://www.viaaureliasf.com/",
      "unit_or_address": "300 Toni Stone Xing (Visa Building G ground floor)",
      "record": {
       "id": "8719A008",
@@ -5539,7 +5565,7 @@
    "positions": [],
    "address": "1090 Dr. Maya Angelou Lane and 1089 3rd St",
    "address_sources": [],
-   "summary": "WORKac's 8-story commercial building on Parcel B, with Breakthrough Properties assisting on the life-science real estate (SF YIMBY, 2022) and marketed as Class A office/life science after its June 2023 TCO. It houses the district's blackwater recycling plant and has since leased to the Golden State Warriors (71,000 sq ft, October 2024), Coinbase (150,000 sq ft, 2025) and Nvidia (45,000 sq ft, reported November 2025). Grey's Florals opened a shop inside MNT Studio's space at 1090 Dr. Maya Angelou Lane in August 2026, according to the florist's own About page.",
+   "summary": "WORKac's 8-story commercial building on Parcel B, with Breakthrough Properties assisting on the life-science real estate (SF YIMBY, 2022) and marketed as Class A office/life science after its June 2023 TCO. It houses the district's blackwater recycling plant and has since leased to the Golden State Warriors (70,000 or 71,000 sq ft by different reports, October 2024), Coinbase (150,000 sq ft, 2025) and Nvidia (45,000 sq ft, reported November 2025). Grey's Florals opened a shop inside MNT Studio's space at 1090 Dr. Maya Angelou Lane in August 2026, according to the florist's own About page.",
    "summary_sources": [
     "src-port-2023-10",
     "src-port-2024-04",
@@ -6481,6 +6507,36 @@
    "changes": [
     {
      "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The Golden State Warriors' space at Parcel B is reported as 70,000 or 71,000 square feet; the summary now shows both.",
+     "source": "Crane & Shore editorial review",
+     "sources": [
+      {
+       "title": "Crane & Shore editorial review"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8719C003",
+      "slug": "building-b",
+      "name": "Building B",
+      "permalink": "https://craneandshore.org/parcels/building-b/",
+      "api": "https://craneandshore.org/api/v1/records/building-b.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
      "kind": "status",
      "kind_label": "Status",
      "text": "Grey's Florals opened its first shop inside MNT Studio's Mission Rock space, at 1090 Dr. Maya Angelou Lane, in August 2026, according to the florist's own site. The record had shown it as announced.",
@@ -6869,7 +6925,7 @@
    ],
    "notes": "Building B, 1090 Dr. Maya Angelou Lane and 1089 3rd St -- ~300,000 sf Class A office/life-science (Hathaway Dinwiddie, Nibbi's joint-venture partner, gives a 300,000 sq ft project size; a 258,994 sf office + 13,773 sf retail split came from Nibbi's project page, which could not be re-read in October 2026); TCO June 2023; tenants incl. Coinbase, Nvidia (45,000 sf, 'slated to occupy' per The Real Deal, Nov 2025); also houses the district's blackwater/non-potable water treatment plant (Port memo, Oct 2023; The Real Deal, Nov 2025; nibbi.com/projects/mission-rock-building-b). CORRECTED 2026-09-13: an earlier version of this record was matched to block/lot 8719001, a mistaken shape/position match (DataSF Parcels shows that lot record dropped on 2005-05-31 and lists no address for it). Re-identified from the Mission Rock Design Controls' Figure 1.1 (Land Use Plan) and Figure 6.2 (Height Plan), which place Block B south of Block A along 3rd St, and by address: 8719C003 is addressed 1089 3rd St in DataSF's Assessor roll and DBI permit rows (The Canyon, lot 8719B002, is 1011 3rd St in the same roll). The reading of the plan figures and the footprint size are Crane & Shore's own.",
    "has_record_file": true,
-   "last_verified": "2026-09-24",
+   "last_verified": "2026-12-21",
    "tenants": [
     {
      "slug": "flour-water-pizza-shop",
@@ -8909,6 +8965,36 @@
    "changes": [
     {
      "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Sven Ceramics' studio store is in Suite 275 of Building 12, 1070 Maryland Street, according to the studio's own site; the record had taken the suite from a business registration.",
+     "source": "Sven Ceramics, home page (https://svenceramics.com/)",
+     "sources": [
+      {
+       "title": "Sven Ceramics, home page (https://svenceramics.com/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "4114010",
+      "slug": "historic-building-12",
+      "name": "Historic Building 12",
+      "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+      "api": "https://craneandshore.org/api/v1/records/historic-building-12.json"
+     },
+     "site": {
+      "slug": "pier-70",
+      "name": "Pier 70",
+      "short": "Pier 70",
+      "url": "https://craneandshore.org/sites/pier-70/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
      "kind": "added",
      "kind_label": "Added",
      "text": "The SF Chronicle reported on November 10, 2026 that Wrecking Ball Coffee Roasters has leased 4,200 square feet in Building 12 for its roasting hub, coffee lab and café, which its co-owner expects to open in summer 2027, and that Building 12 is now 90% leased.",
@@ -9342,8 +9428,8 @@
      "status": "open",
      "opened": null,
      "closed": null,
-     "source": "https://pier70sf.com/directory/sven-ceramics/",
-     "unit_or_address": "1070 Maryland St (Building 12); Ste 275 per DataSF business registration",
+     "source": "https://pier70sf.com/directory/sven-ceramics/; https://svenceramics.com/",
+     "unit_or_address": "1070 Maryland St, Suite 275 (Building 12; studio store open weekends per its own site)",
      "record": {
       "id": "4114010",
       "slug": "historic-building-12",
@@ -22159,7 +22245,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Trevino Wine Bar's hours now come from its own site: Monday to Thursday 5 to 9 pm, Friday and Saturday 5 to 10 pm. The record had given the hotel's older listing, Tuesday to Saturday from 5 pm.",
+     "source": "Trevino, home page (https://www.trevinosf.com/)",
+     "sources": [
+      {
+       "title": "Trevino, home page (https://www.trevinosf.com/)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8715008",
+      "slug": "luma-hotel-san-francisco",
+      "name": "LUMA Hotel San Francisco",
+      "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+      "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [],
    "open_questions": [
     "Hospitality Net's opening announcement (cited in the map note) could not be read (access refused); its release is listed with the date July 4, 2022, which could not be checked. The opening month comes from Potrero View alone (article dated September 2022: 'In June, LUMA Hotel opened').",
@@ -22232,7 +22349,7 @@
      "status": "open",
      "opened": "2023-01",
      "closed": null,
-     "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/",
+     "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/; https://www.cavanasf.com/",
      "unit_or_address": "100 Channel St (LUMA Hotel, 17th floor rooftop)",
      "record": {
       "id": "8715008",
@@ -22255,8 +22372,8 @@
      "status": "open",
      "opened": null,
      "closed": null,
-     "source": "https://www.lumahotels.com/san-francisco/dine/",
-     "unit_or_address": "100 Channel St (LUMA Hotel; hotel page lists Tuesday - Saturday from 5:00 pm)",
+     "source": "https://www.trevinosf.com/; https://www.lumahotels.com/san-francisco/dine/",
+     "unit_or_address": "100 Channel St (inside the LUMA Hotel; its own site lists Monday to Thursday 5 to 9 pm, Friday and Saturday 5 to 10 pm)",
      "record": {
       "id": "8715008",
       "slug": "luma-hotel-san-francisco",
@@ -23628,8 +23745,8 @@
    "open_questions": [
     "Precise month of 2019 completion / certificate of occupancy not found; DataSF's Assessor tax roll records no year built for this parcel (block/lot 8711505), per this record's parcel notes.",
     "Total development cost (this record's parcel notes cite ~$76M from unspecified reporting) has not been independently re-sourced.",
-    "As of 2026-09-29, no readable source was found reporting that the 1300 Fourth Street groundbreaking actually happened in September 2016 (SocketSite's Aug 2016 piece is a forecast). Happy Lemon (1320 4th St) and SomiSomi (1350 4th St) appear in DataSF's business registry (start dates 2019-07-01 and 2025-02-18), but no readable page shows either operating, so their opening dates and open status are unconfirmed.",
-    "A business registration for Happy Lemon at 1320 4th St exists since 2019-07-01 (DataSF Registered Business Locations, 'TAKE-OUTS'); no source read shows it open. DataSF also holds two earlier Happy Lemon registrations for the same address under other owners: one from 2019-08-18 to 2023-06-30 marked 'Administratively Closed', and one from 2019-06-18 to 2020-06-26. A Mission Bay listing on Uber Eats could not be read (access refused on 2026-10-12), and Happy Lemon's own locations page returned no content, so Happy Lemon is not listed as a tenant. A business registration for SomiSomi at 1350 4th St exists since 2025-02-18 (Sweet Swirl LLC); an earlier registration there by Sweet California Inc, 2022-02-17 to 2025-03-01, has ended. The only other page read for SomiSomi at this address is an undated travel-directory listing (intravel.net) that gives hours and no opening date; SomiSomi's own locations page loads without a store list. No source read shows SomiSomi open, so it is not listed as a tenant.",
+    "No source written after September 2016 reports that the 1300 Fourth Street groundbreaking happened then; SocketSite's August 2016 report gave it as planned.",
+    "Happy Lemon (1320 4th St) and SomiSomi (1350 4th St) are not listed as tenants. Happy Lemon's own store directory lists \"#1996 SF MISSION BAY, CA 1320 4th St\", but the page is undated, and the City's business registry shows Happy Lemon registrations at that address since 2019 under three owners, one administratively closed. SomiSomi has a City business registration at 1350 4th St since February 18, 2025; registration is not an opening, and no source read shows either storefront's opening date.",
     "Contractor: at the May 17, 2016 OCII Commission meeting, staff said Nibbi Bros. 'would be working on Mission Bay 6 East and 3 East starting within 9-12 months'. The minutes do not say Nibbi had been awarded or put under contract for 6 East, and the 9-12 month start differs from the late summer 2016 construction start staff gave for this project."
    ],
    "sources": [
@@ -23678,6 +23795,13 @@
      "date": "2025-02-18",
      "url": "https://data.sfgov.org/resource/g8m3-pdis.json?dba_name=Somisomi",
      "accessed": "2026-10-13"
+    },
+    {
+     "id": "src-happylemon-locations",
+     "title": "Store Directory (California: '#1996 SF MISSION BAY, CA 1320 4th St, San Francisco, CA 94158')",
+     "publisher": "Happy Lemon (own material)",
+     "url": "https://www.happylemonusa.com/locations/",
+     "accessed": "2026-12-21"
     },
     {
      "id": null,
@@ -30068,9 +30192,11 @@
     },
     {
      "key": "phase_status",
-     "value": "Phase 2 submittal delivered December 2022, decelerated in 2023 as infeasible; the Port's October 2023 repayment model used a hypothetical March 2026 start",
+     "value": "Phase 2 submittal delivered December 2022, decelerated in 2023 as infeasible; the Port's October 2023 repayment model used a hypothetical March 2026 start; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
      "sources": [
-      "src-port-2023-10"
+      "src-port-2023-10",
+      "src-port-2026-06-11a",
+      "src-port-min-2026-06-09"
      ]
     }
    ],
@@ -30447,7 +30573,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Mission Rock Block C: in June 2026 the Port approved up to $10 million for Phase 2 pre-development, with a potential construction start in summer or fall 2027.",
+     "source": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_rock_block_c",
+      "slug": "mission-rock-block-c",
+      "name": "Mission Rock Block C",
+      "permalink": "https://craneandshore.org/parcels/mission-rock-block-c/",
+      "api": "https://craneandshore.org/api/v1/records/mission-rock-block-c.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -30494,7 +30651,7 @@
     "The DDA 'Outside Dates' for commencing later phases are in the DDA itself, which was not read.",
     "No cost, developer capital or land-value figure exists for this block; the Port says Phase 2 appraisals are deferred until the market supports the minimum land values.",
     "Images: no rendering specific to this block exists in the public-record documents read (the Design Controls give only diagrammatic envelopes), and the 2026 aerial serves as the 'before'/'now' view of the parking lot it sits in.",
-    "No expected-completion date could be sourced for Block C. The Mission Rock Design Controls (208 pages, checked in full) contain no phasing schedule at all. The DDA itself (Board of Supervisors File No. 180092, adopted as Resolution 42-18 on 2/13/2018; the Port's fact sheet gives 8/15/2018 as the Development Agreement's effective date, and no source read states the DDA's own effective date) places Parcel C in Phase 2 in its Land Use Table (DDA Section 1.5) and its Exhibit B2 Schedule of Performance gives a 2018 'Target Date' of May 2023 for completing Phase 2's horizontal Phase Improvements -- already elapsed with Phase 2 not begun, and the Outside Date for actual completion is left to a future Phase Schedule that was never approved (Phase 2 was found 'not currently financially feasible' in October 2023, per this record's own milestones). No later Port memo, Design Controls revision or news source gives a revised target year for Phase 2 or for the Project's full buildout, so no basis (record, phase or project) supports a non-elapsed date for this block.",
+    "No expected-completion date could be sourced for Block C. The Mission Rock Design Controls (208 pages) contain no phasing schedule. Phase 2 was found 'not currently financially feasible' in October 2023 (this record's milestones); the Port staff's June 2026 schedule gives a potential Phase 2 construction start in summer or fall 2027, but no completion year for this block.",
     "As of 2026-09-21: the June 9, 2026 Port Commission item (Resolution 26-34, $10M pre-development investment) updates the earlier finding above that no Port memo gives a revised target year -- Port staff now have a schedule for Phase 2 pre-development work (contractor procurement 'Winter - Summer 2027') and a 'Potential Construction Start' of Summer/Fall 2027; the memo says construction could begin 'as early as 2027' once anchor tenants are secured and gives 2027/2028/2029 vertical-start scenarios only as illustrative repayment estimates, not a single committed date -- still no basis (record, phase or project) for an expected-completion milestone for this block specifically."
    ],
    "sources": [
@@ -30615,7 +30772,7 @@
    ],
    "notes": "Approximate polygon for a block of the Mission Rock Design Controls' Land Use Plan (dated April 24, 2018), unbuilt: the Port's June 2026 Phase 2 update says its two tracks 'position Phase 2 to begin construction as early as 2027' (an expected start, not an event), and DataSF has no distinct real parcel for this block yet. See the Accuracy note.",
    "has_record_file": true,
-   "last_verified": "2026-09-21",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -30757,9 +30914,11 @@
     },
     {
      "key": "phase_status",
-     "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; Port's October 2023 repayment model assumed a hypothetical March 2026 Phase 2 start",
+     "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; Port's October 2023 repayment model assumed a hypothetical March 2026 Phase 2 start; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
      "sources": [
-      "src-port-2023-10"
+      "src-port-2023-10",
+      "src-port-2026-06-11a",
+      "src-port-min-2026-06-09"
      ]
     }
    ],
@@ -31128,7 +31287,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Mission Rock Block D1: in June 2026 the Port approved up to $10 million for Phase 2 pre-development, with a potential construction start in summer or fall 2027.",
+     "source": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_rock_block_d1",
+      "slug": "mission-rock-block-d1",
+      "name": "Mission Rock Block D1",
+      "permalink": "https://craneandshore.org/parcels/mission-rock-block-d1/",
+      "api": "https://craneandshore.org/api/v1/records/mission-rock-block-d1.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -31299,7 +31489,7 @@
    ],
    "notes": "Approximate polygon for a block of the Mission Rock Design Controls' Land Use Plan (dated April 24, 2018), unbuilt: the Port's June 2026 Phase 2 update says its two tracks 'position Phase 2 to begin construction as early as 2027' (an expected start, not an event), and DataSF has no distinct real parcel for this block yet. See the Accuracy note.",
    "has_record_file": true,
-   "last_verified": "2026-09-21",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -31457,9 +31647,11 @@
     },
     {
      "key": "phase_status",
-     "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible",
+     "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
      "sources": [
-      "src-port-2023-10"
+      "src-port-2023-10",
+      "src-port-2026-06-11a",
+      "src-port-min-2026-06-09"
      ]
     }
    ],
@@ -31917,7 +32109,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Mission Rock Block D2: in June 2026 the Port approved up to $10 million for Phase 2 pre-development, with a potential construction start in summer or fall 2027.",
+     "source": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_rock_block_d2",
+      "slug": "mission-rock-block-d2",
+      "name": "Mission Rock Block D2",
+      "permalink": "https://craneandshore.org/parcels/mission-rock-block-d2/",
+      "api": "https://craneandshore.org/api/v1/records/mission-rock-block-d2.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -32133,7 +32356,7 @@
    ],
    "notes": "Approximate polygon for a block of the Mission Rock Design Controls' Land Use Plan (dated April 24, 2018), unbuilt: the Port's June 2026 Phase 2 update says its two tracks 'position Phase 2 to begin construction as early as 2027' (an expected start, not an event), and DataSF has no distinct real parcel for this block yet. See the accuracy caveat.",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -32890,9 +33113,11 @@
     },
     {
      "key": "phase_status",
-     "value": "Phase 2 submittal delivered December 2022, then decelerated in 2023 as infeasible",
+     "value": "Phase 2 submittal delivered December 2022, then decelerated in 2023 as infeasible; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
      "sources": [
-      "src-port-2023-10"
+      "src-port-2023-10",
+      "src-port-2026-06-11a",
+      "src-port-min-2026-06-09"
      ]
     }
    ],
@@ -33240,7 +33465,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Mission Rock Block H: in June 2026 the Port approved up to $10 million for Phase 2 pre-development, with a potential construction start in summer or fall 2027.",
+     "source": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)",
+     "sources": [
+      {
+       "title": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_rock_block_h",
+      "slug": "mission-rock-block-h",
+      "name": "Mission Rock Block H",
+      "permalink": "https://craneandshore.org/parcels/mission-rock-block-h/",
+      "api": "https://craneandshore.org/api/v1/records/mission-rock-block-h.json"
+     },
+     "site": {
+      "slug": "mission-rock",
+      "name": "Mission Rock",
+      "short": "Mission Rock",
+      "url": "https://craneandshore.org/sites/mission-rock/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -33423,7 +33679,7 @@
    ],
    "notes": "Approximate polygon for a block of the Mission Rock Design Controls' Land Use Plan (dated April 24, 2018), unbuilt: the Port's June 2026 Phase 2 update says its two tracks 'position Phase 2 to begin construction as early as 2027' (an expected start, not an event), and DataSF has no distinct real parcel for this block yet. See the accuracy note.",
    "has_record_file": true,
-   "last_verified": "2026-09-20",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -61992,8 +62248,8 @@
      "status": "open",
      "opened": "2022",
      "closed": null,
-     "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building",
-     "unit_or_address": "Building 101",
+     "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building; https://rh.com/us/en/sanfrancisco/restaurant",
+     "unit_or_address": "Building 101, 590 20th St",
      "record": {
       "id": "pier70_building_101",
       "slug": "pier-70-building-101-bethlehem-steel-hq",
@@ -62015,7 +62271,7 @@
      "status": "open",
      "opened": "2022",
      "closed": null,
-     "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building",
+     "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building; https://rh.com/us/en/sanfrancisco",
      "unit_or_address": "Building 101 (The Gallery at the Historic Bethlehem Steel Building)",
      "record": {
       "id": "pier70_building_101",
@@ -100294,7 +100550,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Insomnia Cookies at 1215 4th Street is now sourced to the chain's own store finder, which lists it as its Mission Bay store, in place of a Yelp page.",
+     "source": "Insomnia Cookies, store finder (https://insomniacookies.com/findaninsomnia)",
+     "sources": [
+      {
+       "title": "Insomnia Cookies, store finder (https://insomniacookies.com/findaninsomnia)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_strata",
+      "slug": "strata-at-mission-bay",
+      "name": "Strata at Mission Bay",
+      "permalink": "https://craneandshore.org/parcels/strata-at-mission-bay/",
+      "api": "https://craneandshore.org/api/v1/records/strata-at-mission-bay.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -100445,8 +100732,8 @@
      "status": "open",
      "opened": null,
      "closed": null,
-     "source": "https://www.yelp.com/biz/insomnia-cookies-san-francisco-3",
-     "unit_or_address": "1215 4th St (Strata at Mission Bay)",
+     "source": "https://insomniacookies.com/findaninsomnia",
+     "unit_or_address": "1215 4th St (Strata at Mission Bay; \"Mission Bay SF\" in the chain's store finder)",
      "record": {
       "id": "mission_bay_strata",
       "slug": "strata-at-mission-bay",

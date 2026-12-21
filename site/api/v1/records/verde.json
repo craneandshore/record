@@ -610,43 +610,6 @@
     "relation": "tracked"
    },
    {
-    "date": "2022",
-    "date_label": "~2022",
-    "status": null,
-    "status_label": null,
-    "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $116.2M construction loan from Wells Fargo originated in 2022; the article could not be read when this record was checked, so the amount, lender and year are unconfirmed",
-    "expected": false,
-    "approximate": true,
-    "sources": [
-     {
-      "id": "src-cpe-2026-07",
-      "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
-      "publisher": "Commercial Property Executive",
-      "date": "2026-07-14",
-      "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
-      "accessed": "2026-09-17"
-     }
-    ],
-    "source": "Commercial Property Executive, 2026-07-14",
-    "origin": "record",
-    "category": "milestone",
-    "category_label": "Milestone",
-    "record": {
-     "id": "8719C001",
-     "slug": "verde",
-     "name": "Verde",
-     "permalink": "https://craneandshore.org/parcels/verde/",
-     "api": "https://craneandshore.org/api/v1/records/verde.json"
-    },
-    "site": {
-     "slug": "mission-rock",
-     "name": "Mission Rock",
-     "short": "Mission Rock",
-     "url": "https://craneandshore.org/sites/mission-rock/"
-    },
-    "relation": "tracked"
-   },
-   {
     "date": "2022-03",
     "date_label": "Mar 2022",
     "status": "under_construction",
@@ -936,29 +899,22 @@
      "url": "https://craneandshore.org/sites/mission-rock/"
     },
     "relation": "tracked"
-   },
+   }
+  ],
+  "changes": [
    {
-    "date": "2026-07",
-    "date_label": "~Jul 2026",
-    "status": null,
-    "status_label": null,
-    "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $117.8M loan from Ares Management, described there as refinancing the earlier construction loan; the article could not be read when this record was checked, so the amount, lender and what it replaced are unconfirmed, and the month shown is the article's publication month, not a closing date",
-    "expected": false,
-    "approximate": true,
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Two loans reported by a trade publication that we could not read are no longer shown as dated events; they remain listed as an open question.",
+    "source": "Crane & Shore editorial review",
     "sources": [
      {
-      "id": "src-cpe-2026-07",
-      "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
-      "publisher": "Commercial Property Executive",
-      "date": "2026-07-14",
-      "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
-      "accessed": "2026-09-17"
+      "title": "Crane & Shore editorial review"
      }
     ],
-    "source": "Commercial Property Executive, 2026-07-14",
-    "origin": "record",
-    "category": "milestone",
-    "category_label": "Milestone",
+    "category": "correction",
+    "category_label": "Correction",
     "record": {
      "id": "8719C001",
      "slug": "verde",
@@ -972,10 +928,11 @@
      "short": "Mission Rock",
      "url": "https://craneandshore.org/sites/mission-rock/"
     },
-    "relation": "tracked"
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
-  "changes": [],
   "images": [
    {
     "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -1016,7 +973,7 @@
    }
   ],
   "open_questions": [
-   "Commercial Property Executive's July 14, 2026 article (the only source for the $116.2 million Wells Fargo construction loan and the $117.8 million Ares Management loan) refused access on 2026-10-12, and a second page listed in a web search for the same loan (traded.co) did too, so neither amount, lender nor what the Ares loan replaced is confirmed by a page read here.",
+   "Financing: a Commercial Property Executive article of July 14, 2026 reports a $116.2 million Wells Fargo construction loan from 2022 and a $117.8 million Ares Management loan refinancing it. Neither that article nor any other source confirming the amounts, lenders or dates could be read, so the loans are not shown on the timeline.",
    "Jobs Housing Equivalency Fee subsidy received by Parcel F: the Port's September 2019 budget report lists a minimum of 75.6 ($ millions) for Parcel F when it was planned with 106 below-market units (it has 59), and says the residential projects \"will request a proportionate share of the JHEF when the residential building foundations have been completed\"; no source read gives the amount actually paid to Parcel F.",
    "Construction cost: no source read states one. DBI permit 201910073784 carries a $99,907,840 estimated and revised cost, which is a filed permit valuation rather than a cost, and the only financing figure is the reported $116.2 million Wells Fargo loan, which is unconfirmed (see the first question).",
    "Exact TCO date: the Port's October 2023 memo projected a June 2024 TCO, and its April 2024 memo said Parcel F \"is expected to receive a Temporary Certificate of Occupancy (TCO) in May\" with move-ins in June 2024 (both are projections); no document read gives the date the TCO was issued.",
@@ -1210,7 +1167,7 @@
   ],
   "notes": "Verde, 1070 Bridgeview Way -- Mission Rock Parcel F (per the Port's April 2024 and March 2025 memos, the developer's 2019 Phase 1 submittal, and SF YIMBY's 'Mission Rock Parcel F' tag), 254-unit Studio Gang-designed residential tower at 1070 Bridgeview Way; leasing announced April 2024 (SF YIMBY 2024-04-26), open to new residents since June 2024 (SF YIMBY 2024-09-04)",
   "has_record_file": true,
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "tenants": [
    {
     "slug": "arsicault-bakery-mission-rock",

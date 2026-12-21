@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 1152,
+ "count": 1150,
  "milestones": [
   {
    "date": "1885",
@@ -27322,43 +27322,6 @@
   {
    "date": "2022",
    "date_label": "~2022",
-   "status": null,
-   "status_label": null,
-   "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $116.2M construction loan from Wells Fargo originated in 2022; the article could not be read when this record was checked, so the amount, lender and year are unconfirmed",
-   "expected": false,
-   "approximate": true,
-   "sources": [
-    {
-     "id": "src-cpe-2026-07",
-     "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
-     "publisher": "Commercial Property Executive",
-     "date": "2026-07-14",
-     "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
-     "accessed": "2026-09-17"
-    }
-   ],
-   "source": "Commercial Property Executive, 2026-07-14",
-   "origin": "record",
-   "category": "milestone",
-   "category_label": "Milestone",
-   "record": {
-    "id": "8719C001",
-    "slug": "verde",
-    "name": "Verde",
-    "permalink": "https://craneandshore.org/parcels/verde/",
-    "api": "https://craneandshore.org/api/v1/records/verde.json"
-   },
-   "site": {
-    "slug": "mission-rock",
-    "name": "Mission Rock",
-    "short": "Mission Rock",
-    "url": "https://craneandshore.org/sites/mission-rock/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2022",
-   "date_label": "~2022",
    "status": "complete",
    "status_label": "Complete",
    "text": "Uber Headquarters at 1455 3rd St: ArchDaily's project page gives 'Year: 2022' under the label 'Completion year of this architecture project' for the two-building headquarters (published September 4, 2023; a year only, no month given). The permit completion event is dated 2021-04-01 and the Assessor year built is 2021, so the sources disagree",
@@ -40179,43 +40142,6 @@
     "name": "Building G",
     "permalink": "https://craneandshore.org/parcels/building-g/",
     "api": "https://craneandshore.org/api/v1/records/building-g.json"
-   },
-   "site": {
-    "slug": "mission-rock",
-    "name": "Mission Rock",
-    "short": "Mission Rock",
-    "url": "https://craneandshore.org/sites/mission-rock/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2026-07",
-   "date_label": "~Jul 2026",
-   "status": null,
-   "status_label": null,
-   "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $117.8M loan from Ares Management, described there as refinancing the earlier construction loan; the article could not be read when this record was checked, so the amount, lender and what it replaced are unconfirmed, and the month shown is the article's publication month, not a closing date",
-   "expected": false,
-   "approximate": true,
-   "sources": [
-    {
-     "id": "src-cpe-2026-07",
-     "title": "Exclusive: Tishman Speyer mixed-use lands $118M refi (Verde at Mission Rock)",
-     "publisher": "Commercial Property Executive",
-     "date": "2026-07-14",
-     "url": "https://www.commercialsearch.com/news/exclusive-tishman-speyer-mixed-use-lands-118m-refi/",
-     "accessed": "2026-09-17"
-    }
-   ],
-   "source": "Commercial Property Executive, 2026-07-14",
-   "origin": "record",
-   "category": "milestone",
-   "category_label": "Milestone",
-   "record": {
-    "id": "8719C001",
-    "slug": "verde",
-    "name": "Verde",
-    "permalink": "https://craneandshore.org/parcels/verde/",
-    "api": "https://craneandshore.org/api/v1/records/verde.json"
    },
    "site": {
     "slug": "mission-rock",

@@ -987,6 +987,36 @@
   "changes": [
    {
     "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Sven Ceramics' studio store is in Suite 275 of Building 12, 1070 Maryland Street, according to the studio's own site; the record had taken the suite from a business registration.",
+    "source": "Sven Ceramics, home page (https://svenceramics.com/)",
+    "sources": [
+     {
+      "title": "Sven Ceramics, home page (https://svenceramics.com/)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "4114010",
+     "slug": "historic-building-12",
+     "name": "Historic Building 12",
+     "permalink": "https://craneandshore.org/parcels/historic-building-12/",
+     "api": "https://craneandshore.org/api/v1/records/historic-building-12.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
     "kind": "added",
     "kind_label": "Added",
     "text": "The SF Chronicle reported on November 10, 2026 that Wrecking Ball Coffee Roasters has leased 4,200 square feet in Building 12 for its roasting hub, coffee lab and café, which its co-owner expects to open in summer 2027, and that Building 12 is now 90% leased.",
@@ -1420,8 +1450,8 @@
     "status": "open",
     "opened": null,
     "closed": null,
-    "source": "https://pier70sf.com/directory/sven-ceramics/",
-    "unit_or_address": "1070 Maryland St (Building 12); Ste 275 per DataSF business registration",
+    "source": "https://pier70sf.com/directory/sven-ceramics/; https://svenceramics.com/",
+    "unit_or_address": "1070 Maryland St, Suite 275 (Building 12; studio store open weekends per its own site)",
     "record": {
      "id": "4114010",
      "slug": "historic-building-12",

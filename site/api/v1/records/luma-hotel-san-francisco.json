@@ -325,7 +325,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Trevino Wine Bar's hours now come from its own site: Monday to Thursday 5 to 9 pm, Friday and Saturday 5 to 10 pm. The record had given the hotel's older listing, Tuesday to Saturday from 5 pm.",
+    "source": "Trevino, home page (https://www.trevinosf.com/)",
+    "sources": [
+     {
+      "title": "Trevino, home page (https://www.trevinosf.com/)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "8715008",
+     "slug": "luma-hotel-san-francisco",
+     "name": "LUMA Hotel San Francisco",
+     "permalink": "https://craneandshore.org/parcels/luma-hotel-san-francisco/",
+     "api": "https://craneandshore.org/api/v1/records/luma-hotel-san-francisco.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [],
   "open_questions": [
    "Hospitality Net's opening announcement (cited in the map note) could not be read (access refused); its release is listed with the date July 4, 2022, which could not be checked. The opening month comes from Potrero View alone (article dated September 2022: 'In June, LUMA Hotel opened').",
@@ -398,7 +429,7 @@
     "status": "open",
     "opened": "2023-01",
     "closed": null,
-    "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/",
+    "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/; https://www.cavanasf.com/",
     "unit_or_address": "100 Channel St (LUMA Hotel, 17th floor rooftop)",
     "record": {
      "id": "8715008",
@@ -421,8 +452,8 @@
     "status": "open",
     "opened": null,
     "closed": null,
-    "source": "https://www.lumahotels.com/san-francisco/dine/",
-    "unit_or_address": "100 Channel St (LUMA Hotel; hotel page lists Tuesday - Saturday from 5:00 pm)",
+    "source": "https://www.trevinosf.com/; https://www.lumahotels.com/san-francisco/dine/",
+    "unit_or_address": "100 Channel St (inside the LUMA Hotel; its own site lists Monday to Thursday 5 to 9 pm, Friday and Saturday 5 to 10 pm)",
     "record": {
      "id": "8715008",
      "slug": "luma-hotel-san-francisco",

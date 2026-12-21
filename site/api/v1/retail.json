@@ -14,7 +14,7 @@
    "status": "open",
    "opened": "2025-09",
    "closed": null,
-   "source": "https://hoodline.com/2025/09/che-fico-team-huge-waterfront-spot-via-aurelia-155-tasting-menus-tableside-theatrics-oracle-park-views/; https://www.ktvu.com/news/sfs-via-aurelia-restaurant-latest-open-fast-growing-mission-rock-development; https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/",
+   "source": "https://hoodline.com/2025/09/che-fico-team-huge-waterfront-spot-via-aurelia-155-tasting-menus-tableside-theatrics-oracle-park-views/; https://www.ktvu.com/news/sfs-via-aurelia-restaurant-latest-open-fast-growing-mission-rock-development; https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/; https://www.viaaureliasf.com/",
    "unit_or_address": "300 Toni Stone Xing (Visa Building G ground floor)",
    "record": {
     "id": "8719A008",
@@ -313,7 +313,7 @@
    "status": "open",
    "opened": "2022",
    "closed": null,
-   "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building",
+   "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building; https://rh.com/us/en/sanfrancisco",
    "unit_or_address": "Building 101 (The Gallery at the Historic Bethlehem Steel Building)",
    "record": {
     "id": "pier70_building_101",
@@ -336,8 +336,8 @@
    "status": "open",
    "opened": "2022",
    "closed": null,
-   "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building",
-   "unit_or_address": "Building 101",
+   "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building; https://rh.com/us/en/sanfrancisco/restaurant",
+   "unit_or_address": "Building 101, 590 20th St",
    "record": {
     "id": "pier70_building_101",
     "slug": "pier-70-building-101-bethlehem-steel-hq",
@@ -382,8 +382,8 @@
    "status": "open",
    "opened": null,
    "closed": null,
-   "source": "https://pier70sf.com/directory/sven-ceramics/",
-   "unit_or_address": "1070 Maryland St (Building 12); Ste 275 per DataSF business registration",
+   "source": "https://pier70sf.com/directory/sven-ceramics/; https://svenceramics.com/",
+   "unit_or_address": "1070 Maryland St, Suite 275 (Building 12; studio store open weekends per its own site)",
    "record": {
     "id": "4114010",
     "slug": "historic-building-12",
@@ -727,7 +727,7 @@
    "status": "open",
    "opened": "2023-01",
    "closed": null,
-   "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/",
+   "source": "https://theperfectspotsf.com/2023/02/24/latin-vibes-tunes-cocktails-food-with-stunning-sf-views-at-new-rooftop-bar-cavana/; https://www.lumahotels.com/san-francisco/dine/; https://www.cavanasf.com/",
    "unit_or_address": "100 Channel St (LUMA Hotel, 17th floor rooftop)",
    "record": {
     "id": "8715008",
@@ -773,8 +773,8 @@
    "status": "open",
    "opened": null,
    "closed": null,
-   "source": "https://www.lumahotels.com/san-francisco/dine/",
-   "unit_or_address": "100 Channel St (LUMA Hotel; hotel page lists Tuesday - Saturday from 5:00 pm)",
+   "source": "https://www.trevinosf.com/; https://www.lumahotels.com/san-francisco/dine/",
+   "unit_or_address": "100 Channel St (inside the LUMA Hotel; its own site lists Monday to Thursday 5 to 9 pm, Friday and Saturday 5 to 10 pm)",
    "record": {
     "id": "8715008",
     "slug": "luma-hotel-san-francisco",
@@ -911,8 +911,8 @@
    "status": "open",
    "opened": null,
    "closed": null,
-   "source": "https://www.yelp.com/biz/insomnia-cookies-san-francisco-3",
-   "unit_or_address": "1215 4th St (Strata at Mission Bay)",
+   "source": "https://insomniacookies.com/findaninsomnia",
+   "unit_or_address": "1215 4th St (Strata at Mission Bay; \"Mission Bay SF\" in the chain's store finder)",
    "record": {
     "id": "mission_bay_strata",
     "slug": "strata-at-mission-bay",

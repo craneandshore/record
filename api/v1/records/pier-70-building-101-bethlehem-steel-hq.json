@@ -1057,8 +1057,8 @@
     "status": "open",
     "opened": "2022",
     "closed": null,
-    "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building",
-    "unit_or_address": "Building 101",
+    "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building; https://rh.com/us/en/sanfrancisco/restaurant",
+    "unit_or_address": "Building 101, 590 20th St",
     "record": {
      "id": "pier70_building_101",
      "slug": "pier-70-building-101-bethlehem-steel-hq",
@@ -1080,7 +1080,7 @@
     "status": "open",
     "opened": "2022",
     "closed": null,
-    "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building",
+    "source": "https://ir.rh.com/news-events/detail/18/rh-announces-the-opening-of-rh-san-francisco-the-gallery-at-the-historic-bethlehem-steel-building; https://rh.com/us/en/sanfrancisco",
     "unit_or_address": "Building 101 (The Gallery at the Historic Bethlehem Steel Building)",
     "record": {
      "id": "pier70_building_101",

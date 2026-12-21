@@ -257,11 +257,11 @@
       ]
     },
     {
-      "key": "entitled_rehabilitation",
-      "value": "Light industrial, restaurant, retail and exhibition rehabilitation with Anchor Brewing as primary tenant; size: sources differ (261,000 or 242,500 gsf)",
+      "key": "rehabilitation_analyzed_in_eir",
+      "value": "The 2017 Draft EIR analyzed a rehabilitation of Pier 48 for industrial use, 'specifically analyzed as a proposed brewery use' (its plans show Anchor Brewing signage), with restaurant, retail, tour and exhibition uses in about 242,500 gsf of the roughly 261,000 gsf pier; a project analyzed in environmental review, not a lease or an approved plan naming a tenant",
       "sources": [
-        "src-hre-2016",
-        "src-eir-ch2"
+        "src-eir-ch2",
+        "src-hre-2016"
       ]
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "key": "current_use",
-      "value": "Interim parking and special events under a 2018 ten-year lease to China Basin Ballpark Company, LLC (Giants affiliate)",
+      "value": "Marketed by Giants Enterprises as an event venue of over 200,000 sq ft (page read Dec 21, 2026). In 2018 the Board of Supervisors approved a ten-year interim lease to the Giants affiliate China Basin Ballpark Company, LLC 'to allow the current uses in Pier 48, including parking and special events, to continue' (Resolution 43-18); no later document read confirms that lease is still in force",
       "sources": [
         "src-bos-r43-18",
         "src-giants-ent-pier48",
@@ -316,18 +316,6 @@
       "license_note": "Figure reproduced in the Historic Resource Evaluation, an appendix to the Mission Rock EIR, a CEQA-mandated public environmental review document published by SF Planning. Read 2026-09-18.",
       "appeal": 4,
       "appeal_note": "Sharp, well-composed 1930 exterior view of the Pier 48 bulkhead building, showing its Tudor/Gothic Revival gables, flagpole and two period automobiles parked out front."
-    },
-    {
-      "path": "data/manual/images/pier48_valley_2013.jpg",
-      "kind": "document",
-      "taken": "2013",
-      "credit": "Pier 48 'valley' looking east, 2013, Christopher VerPlanck; Figure 13 of the Historic Resource Evaluation (EIR Appendix 3-1, public record)",
-      "license": "public-record",
-      "source_url": "https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Appendix%203-1_HistoricResourcesEvaluation.pdf",
-      "license_evidence": "https://sfplanning.s3.amazonaws.com/sfmea/MissionRock_Appendix%203-1_HistoricResourcesEvaluation.pdf",
-      "license_note": "Figure reproduced in the Historic Resource Evaluation, an appendix to the Mission Rock EIR, a CEQA-mandated public environmental review document published by SF Planning. Read 2026-09-18.",
-      "appeal": 3,
-      "appeal_note": "Clear, well-lit view straight down the open-air 'valley' between Sheds A and B, but the frame is mostly empty pavement and sky with only a parked truck at the edge, so it reads as a plain documentary shot rather than a striking one."
     },
     {
       "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -509,11 +497,10 @@
     "Whether the Port Commission Resolution 18-10 rent-credit terms for capital repairs were ever exercised.",
     "Images: no rendering of the entitled rehabilitation is hosted; none appears in the public-record documents read (the 2013 Anchor Brewing scheme was never published as a Port or Planning figure).",
     "No source read gives a planned start date for the current Pier 48 rehabilitation. It was announced for the Anchor Brewing scheme in February 2013 (ENR, February 28, 2013: \"Construction, beginning late 2014\"), and the Port's January 26, 2018 staff report makes a rehabilitation conditional on \"the parties' development of a feasible pier use plan\".",
-    "Images: the 2013 photo of the 'valley' is HRE Figure 13, credited to Christopher VerPlanck, the HRE's author; the HRE states no reuse licence for it, so its 'public-record' licence label is Crane & Shore's own judgment and is unconfirmed.",
     "Whether Pier 48's current condition would need substructure pile repair or seismic work before a rehabilitation: no Port document read states the pier's present condition. The 2016 historic resource evaluation says the north apron and the east end of the south apron \"are severely deteriorated and therefore closed to public access\" and records a partial seismic retrofit of the substructure in 2002, and the EIR says \"Seismic upgrades ... are necessary in order to support the proposed uses at Pier 48\" (replacing 675 apron piles); both describe the Anchor Brewing scheme, not a current plan.",
     "Pier 48 dimensions: the 2016 historic resource evaluation (HRE) says the pier was originally to have been a much longer pier (the HRE gives no length), drastically shortened to 623 ft because of a mud-filled 'valley' 800 ft offshore; the 1924-26 Biennial Report quoted in the HRE announced Pier 48 as 610 ft long and 376 ft wide (the 1,200-ft figure in that passage is Pier 45's).",
     "Current use of Pier 48: the 10-year lease approved in 2018 to China Basin Ballpark Company, LLC covers up to about 212,000 sq ft; no later document confirming the lease is still in force was found. Giants Enterprises (whose office is 24 Willie Mays Plaza) markets Pier 48 as a 200,000+ sq ft venue for up to 10,000 people.",
     "Status of the Pier 48 rehabilitation: the Port's Mission Rock project page (read 2026-09-24) still lists 'Historic rehabilitation of Pier 48' among what Mission Rock 'will be'; no Phase Submittal including Pier 48 was found in the documents read. The Port's January 2018 staff report says a rehabilitation may proceed 'based on the parties' development of a feasible pier use plan and practicability in relation to the buildout of the remainder of the Project' and that staff and the sponsor would work with state and federal preservation offices to qualify it for historic tax credits (the report notes pending federal tax reform threatened them); no later source on the tax credits was found."
   ],
-  "last_verified": "2026-09-24"
+  "last_verified": "2026-12-21"
 }

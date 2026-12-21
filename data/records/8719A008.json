@@ -311,7 +311,8 @@
         "src-sfyimby-2022-03",
         "src-sfexaminer-2024-09",
         "src-hoodline-2025-12",
-        "src-ktvu-2025-10"
+        "src-sfstandard-2026-01",
+        "src-viaaurelia-site"
       ]
     },
     {
@@ -697,6 +698,28 @@
       "date": "2026-09-09",
       "url": "https://www.einpresswire.com/article/940776227",
       "accessed": "2026-10-12"
+    },
+    {
+      "id": "src-viaaurelia-site",
+      "title": "Via Aurelia (restaurant's own site: reservations, menus)",
+      "publisher": "Via Aurelia (own material)",
+      "url": "https://www.viaaureliasf.com/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-sfstandard-2026-01",
+      "title": "Quik Dog opens at Mission Rock",
+      "publisher": "The San Francisco Standard",
+      "date": "2026-01-09",
+      "url": "https://sfstandard.com/2026/01/09/quik-dog-mission-rock-trick-dog-oracle-park-chase-center/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-properfood-tsc",
+      "title": "Toni Stone Crossing (Mission Rock) location page, with hours (updated Oct 23, 2026)",
+      "publisher": "Proper Food (own material)",
+      "url": "https://properfood.com/toni-stone-crossing-mission-rock-san-francisco-ca-94158/",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
@@ -721,11 +744,10 @@
     "Fieldwork taproom opening: the company's press release (dateline July 28, 2026) announces the \"grand opening\" for \"Saturday, July 26\" and also says the taproom \"officially opens to the public on Monday, July 26\"; July 26, 2026 was a Sunday, so the day is not settled. A later company release (EIN Presswire, September 9, 2026) says Fieldwork Mission Rock \"has been welcoming guests since its soft opening earlier this summer\" and that it \"will celebrate the official grand opening of its Mission Rock taproom September 25–27\". This record shows only that the taproom was open to the public by late July 2026, per the company. An official grand opening on September 25-27 is not shown as an event: both releases are announcements, and no source written after those dates has been read.",
     "Images: no 'before' photo is hosted (the parcel was part of the Seawall Lot 337 surface parking lot before Mission Rock construction; no source read dates the end of parking use) and no rendering is hosted because the architects' renderings are not openly licensed; they are reachable through the architect sources listed here.",
     "Visa's exact move-in date: the Port's Oct 2023 and April 2024 memos give expected occupancy (1Q24, April 2024); the earliest post-event sources read are Visa's June 2024 announcement (per SF Examiner) and SF YIMBY on Sept 5, 2024.",
-    "Tenants shown open on old sources (Via Aurelia, Proper Food) rest on sources dated Oct 2025 and Sept 2024 respectively; not re-confirmed since.",
     "Date of the Phase 1 submittal: the Port Commission documents (Item 8B, 2023-10-06; Item 12A, 2025-03-07) say \"On April 4, 2019, Developer submitted to the Port its 'Phase Submittal' for 'Phase 1' of the Project\"; the developer's Phase 1 Overview (Port Commission Item 11D, Attachment 1, submitted 2019-07-02) says \"The Phase 1 submittal (submitted on December 4, 2018 and revised on April 24, 2019)\". The sources do not agree, so the milestone is dated to April 2019, the one month both name, and neither day is shown.",
     "A business registration for Cybersource at 300 Toni Stone Xing exists since 2024-06-06 (Cybersource Corporation, no end date, DataSF Registered Business Locations); no source read shows an office open there, so Cybersource is not listed as a tenant. Searches found no page that names Cybersource in this building."
   ],
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "mission-rock-phase1-horizontal-2019",
     "mission-rock-phase1-horizontal-2021",

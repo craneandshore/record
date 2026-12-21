@@ -186,9 +186,11 @@
     },
     {
       "key": "phase_status",
-      "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible",
+      "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
       "sources": [
-        "src-port-2023-10"
+        "src-port-2023-10",
+        "src-port-2026-06-11a",
+        "src-port-min-2026-06-09"
       ]
     }
   ],
@@ -407,7 +409,7 @@
     "Parking spaces at Block D2: the EIR gives about 2,300, with up to 700 more in a possible below-grade garage under Mission Rock Square; the DDA describes 3,000 structured spaces project-wide to serve the project and ballpark patrons.",
     "Area of Block D2: the 97,498 sq ft (2.24 acres) figure is for Block D as a single block, from the March 2012 proposal's parcel table; that table predates the 2018 Design Controls' D1/D2 division and gives no D1/D2 split."
   ],
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "mission-rock-phase2-predevelopment-2026"
   ]

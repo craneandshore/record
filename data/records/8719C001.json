@@ -77,15 +77,6 @@
       "approximate": false
     },
     {
-      "date": "2022",
-      "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $116.2M construction loan from Wells Fargo originated in 2022; the article could not be read when this record was checked, so the amount, lender and year are unconfirmed",
-      "sources": [
-        "src-cpe-2026-07"
-      ],
-      "expected": false,
-      "approximate": true
-    },
-    {
       "date": "2022-03",
       "status": "under_construction",
       "text": "Construction starts (the Port says it started in March 2022 'due to the unique financial structure of the project, including the payment of Jobs Housing Equivalency Fees by the office projects to subsidize the below-market rate housing')",
@@ -153,15 +144,6 @@
       ],
       "expected": false,
       "approximate": false
-    },
-    {
-      "date": "2026-07",
-      "text": "Commercial Property Executive (article dated July 14, 2026) is the only source for a $117.8M loan from Ares Management, described there as refinancing the earlier construction loan; the article could not be read when this record was checked, so the amount, lender and what it replaced are unconfirmed, and the month shown is the article's publication month, not a closing date",
-      "sources": [
-        "src-cpe-2026-07"
-      ],
-      "expected": false,
-      "approximate": true
     },
     {
       "date": "2020-10-26",
@@ -627,7 +609,7 @@
     }
   ],
   "open_questions": [
-    "Commercial Property Executive's July 14, 2026 article (the only source for the $116.2 million Wells Fargo construction loan and the $117.8 million Ares Management loan) refused access on 2026-10-12, and a second page listed in a web search for the same loan (traded.co) did too, so neither amount, lender nor what the Ares loan replaced is confirmed by a page read here.",
+    "Financing: a Commercial Property Executive article of July 14, 2026 reports a $116.2 million Wells Fargo construction loan from 2022 and a $117.8 million Ares Management loan refinancing it. Neither that article nor any other source confirming the amounts, lenders or dates could be read, so the loans are not shown on the timeline.",
     "Jobs Housing Equivalency Fee subsidy received by Parcel F: the Port's September 2019 budget report lists a minimum of 75.6 ($ millions) for Parcel F when it was planned with 106 below-market units (it has 59), and says the residential projects \"will request a proportionate share of the JHEF when the residential building foundations have been completed\"; no source read gives the amount actually paid to Parcel F.",
     "Construction cost: no source read states one. DBI permit 201910073784 carries a $99,907,840 estimated and revised cost, which is a filed permit valuation rather than a cost, and the only financing figure is the reported $116.2 million Wells Fargo loan, which is unconfirmed (see the first question).",
     "Exact TCO date: the Port's October 2023 memo projected a June 2024 TCO, and its April 2024 memo said Parcel F \"is expected to receive a Temporary Certificate of Occupancy (TCO) in May\" with move-ins in June 2024 (both are projections); no document read gives the date the TCO was issued.",
@@ -644,7 +626,7 @@
     "Total square footage of Verde, by source: 314,508 total per the 2019 Port appraisal table; 287,000 per a Yield Pro article of April 30, 2024 reposted by Mitsui Fudosan America; 330,000 per SF YIMBY (March 2022); 315,000 per the 2026 refinancing report, whose page was unreadable, so that figure is unconfirmed.",
     "LEED rating of Verde: Mission Rock's April 2024 release (via Yield Pro) and Studio Gang's undated page, written after June 2024, both say \"targeting\" LEED Gold; the 2026 refinancing report is cited as calling it certified, but that page was unreadable, so certification is unconfirmed."
   ],
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "mission-rock-phase1-horizontal-2019",
     "mission-rock-phase1-horizontal-2021",

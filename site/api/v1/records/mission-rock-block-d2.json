@@ -125,9 +125,11 @@
    },
    {
     "key": "phase_status",
-    "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible",
+    "value": "Phase 2 submittal delivered December 2022; decelerated in 2023 as infeasible; in June 2026 the Port Commission approved up to $10 million of Port Capital for Phase 2 pre-development (Resolution 26-34), with a potential construction start in summer or fall 2027 on the Port staff's schedule",
     "sources": [
-     "src-port-2023-10"
+     "src-port-2023-10",
+     "src-port-2026-06-11a",
+     "src-port-min-2026-06-09"
     ]
    }
   ],
@@ -585,7 +587,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Mission Rock Block D2: in June 2026 the Port approved up to $10 million for Phase 2 pre-development, with a potential construction start in summer or fall 2027.",
+    "source": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)",
+    "sources": [
+     {
+      "title": "Port of San Francisco, Port Commission Item 11A, June 2026 (https://www.sfport.com/sites/default/files/2026-06/item_11a_mission_rock_phase_2_update_and_port_capital.pdf), p.6; Port Commission minutes, June 9, 2026 (https://www.sfport.com/media/11337/download?inline)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_rock_block_d2",
+     "slug": "mission-rock-block-d2",
+     "name": "Mission Rock Block D2",
+     "permalink": "https://craneandshore.org/parcels/mission-rock-block-d2/",
+     "api": "https://craneandshore.org/api/v1/records/mission-rock-block-d2.json"
+    },
+    "site": {
+     "slug": "mission-rock",
+     "name": "Mission Rock",
+     "short": "Mission Rock",
+     "url": "https://craneandshore.org/sites/mission-rock/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_rock_aerial_2026.jpg",
@@ -801,7 +834,7 @@
   ],
   "notes": "Approximate polygon for a block of the Mission Rock Design Controls' Land Use Plan (dated April 24, 2018), unbuilt: the Port's June 2026 Phase 2 update says its two tracks 'position Phase 2 to begin construction as early as 2027' (an expected start, not an event), and DataSF has no distinct real parcel for this block yet. See the accuracy caveat.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",
