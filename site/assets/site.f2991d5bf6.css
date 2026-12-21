@@ -1225,6 +1225,31 @@ sup.cites a { text-decoration: none; }
   .page-head-lead .page-head-text > .gallery-lead { grid-column: 2; grid-row: 1 / span 8; align-self: start; margin-top: 0; }
 }
 
+/* Lead photo size (owner, 2026-12-21: "photo looks tiny and not placed elegantly" on /parcels/chase-center/).
+   It was a 320 x 190 px strip beside a summary column twice its height, and on a phone a 190 px band that cut
+   the top and bottom off the picture. Now the photo keeps a 4:3 frame (object-fit still crops to its focus box)
+   and its column grows with the screen: up to 560 px wide on a desktop. On a wide screen it also stays in view
+   while the summary beside it scrolls, so it never leaves a blank column under it. */
+.page-head-lead .site-lead-page img { height: auto; aspect-ratio: 4 / 3; max-height: none; }
+/* A phone keeps a flatter 3:2 frame: 239 px tall at 390, 49 px more than before, so the summary moves down that much. */
+@media (max-width: 719px) { .page-head-lead .site-lead-page img { aspect-ratio: 3 / 2; } }
+@media (min-width: 720px) {
+  .page-head-lead .page-head-text { grid-template-columns: minmax(0, 1fr) minmax(280px, 40%); column-gap: 40px; }
+}
+@media (min-width: 1100px) {
+  .page-head-lead .page-head-text { grid-template-columns: minmax(0, 1fr) minmax(360px, 560px); column-gap: 48px; }
+  .page-head-lead .page-head-text > .gallery-lead { position: sticky; top: 24px; }
+}
+/* On a wide screen the photo starts level with the summary, not with the breadcrumbs (owner, 2026-12-21): the
+   title, status and What's next run the full width above it, and dense packing lets the summary take the row
+   the photo starts on. Phones are untouched: one column, in markup order. */
+@media (min-width: 720px) {
+  .page-head-lead .page-head-text { grid-auto-flow: row dense; }
+  .page-head-lead .page-head-text:has(> .gallery-lead) > :not(.gallery-lead, .gallery-lead ~ *) { grid-column: 1 / -1; }
+  .page-head-lead .page-head-text > .gallery-lead { grid-row: auto / span 8; margin-top: 16px; }
+  .page-head-lead .page-head-text > .whats-next { max-width: 760px; }
+}
+
 /* What's next (PH-08): three lines and "More" (app.js adds the button only when the text is longer), and the
    date's label as a chip of its own: it qualifies the date, so it must never read as the end of the sentence. */
 .whats-next-body.is-clamped:not(.is-open) { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
