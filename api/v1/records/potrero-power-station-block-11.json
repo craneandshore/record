@@ -50,7 +50,7 @@
     "accuracy_caveat": "The outline is Assessor lot 4232021, so its edges are recorded lot lines, not a trace. That this is the lot of Block 11 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 2,908 m2 against the lot's 2,776 m2; 77% of the trace lies inside the lot and the trace covers 81% of it). No document read ties the lot number to it. A building may sit back from the lot lines. Block 11 is not yet built (design under review as of the March 2025 annual compliance report).",
     "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4232021 (recorded 2022-08-30; mapped 2023-12-01; active); cross-checked against Potrero Power Station Design for Development Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
     "why_no_real_parcel": "No single Assessor lot is documented as Block 11. Lot 4232021 (active) matches its location, shape and size, so its outline is Assessor lot 4232021; the identification is Crane & Shore's inference, as the accuracy note says.",
-    "regulatory_context": "Flat 130 ft max height per Figure 6.2.3 of the final D4D (the colour-coded height label). The D4D's Permitted Uses table (Table 3.1.1) shows Non-Retail Sales and Services (including office), Laboratory and Life Science uses permitted (subject to the table's note 13) and Residential not permitted here. Blocks 11 and 12 together are described as approximately 430,000 sq ft of office by the project's MEP engineer (Meyers+ Engineers project page, a consultant's own material, not a Planning document). The Meyers+ page and the June 7, 2020 pre-application community meeting slides list Herzog & de Meuron + Adamson Associates as architect for Blocks 11, 12 and 15. No construction-start source found."
+    "regulatory_context": "145 ft max height under Planning Code Figure 249.87-2 as amended by Ordinance No. 209-26 (BOS File 260770), in effect since November 13, 2026 by our count (the ordinance takes effect on the 31st day after its October 13, 2026 enactment); the final D4D's Figure 6.2.3 gave 130 ft before that. The enacted use table (Planning Code Table 249.87-1) permits Non-Retail Sales and Service (including office), Laboratory and Life Science uses and does not permit Residential here, as the D4D's Permitted Uses table (Table 3.1.1) did. Blocks 11 and 12 together are described as approximately 430,000 sq ft of office by the project's MEP engineer (Meyers+ Engineers project page, a consultant's own material, not a Planning document). The Meyers+ page and the June 7, 2020 pre-application community meeting slides list Herzog & de Meuron + Adamson Associates as architect for Blocks 11, 12 and 15. No construction-start source found."
    }
   },
   "centroid": {
@@ -67,8 +67,10 @@
    },
    {
     "key": "height_ft",
-    "value": "130 ft until the 2026 amendment takes effect (adopted D4D, Figure 6.2.3)",
+    "value": "145 ft since November 13, 2026, by our count (Ordinance No. 209-26, Figure 249.87-2); 130 ft under the adopted 2020 Design for Development",
     "sources": [
+     "src-legistar-260724-final",
+     "src-legistar-260770-final",
      "src-d4d-final-fig623"
     ]
    },
@@ -614,7 +616,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 11's height limit is now 145 feet, under the Potrero Power Station zoning changes enacted on October 13, 2026, which took effect on November 13, 2026 by our count. This record still gave the earlier 130-foot limit as current.",
+    "source": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+    "sources": [
+     {
+      "title": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_block_11",
+     "slug": "potrero-power-station-block-11",
+     "name": "Potrero Power Station Block 11",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",

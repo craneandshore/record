@@ -50,7 +50,7 @@
     "accuracy_caveat": "The outline is Assessor lot 4232023, so its edges are recorded lot lines, not a trace. That this is the lot of Block 12 is Crane & Shore's own inference from location, shape and size (our earlier trace of the D4D figure measured 2,940 m2 against the lot's 2,645 m2; 77% of the trace lies inside the lot and the trace covers 85% of it). No document read ties the lot number to it. A building may sit back from the lot lines. Block 12 is not yet built, which is consistent with the 2024 annual compliance report (March 2025), which says vertical applications are under review for Blocks 11 and 12.",
     "digitized_from": "DataSF Assessor parcels (acdm-wktn), lot 4232023 (recorded 2022-08-30; mapped 2023-12-01; active); cross-checked against Potrero Power Station Design for Development Figure 6.2.3 - Building Height Plan (printed p.245, PDF p.247).",
     "why_no_real_parcel": "No single Assessor lot is documented as Block 12. Lot 4232023 (active) matches its location, shape and size, so its outline is Assessor lot 4232023; the identification is Crane & Shore's inference, as the accuracy note says.",
-    "regulatory_context": "Flat 100 ft max height per Figure 6.2.3. Paired with Block 11 on the project's MEP engineer's page (Meyers+), which describes the two blocks together as about 430,000 sq ft of office with below-grade parking (see that entry for the combined GSF estimate); the final D4D's Table 3.1.1 permits laboratory and life-science uses on Block 12, but no cited source calls the pair a life-science campus. No construction-start source found; the 2024 annual compliance report (March 2025) says vertical applications for Blocks 11 and 12 were under review."
+    "regulatory_context": "123 ft max height (115 ft if the building is majority non-residential, the figure's Note 2) under Planning Code Figure 249.87-2 as amended by Ordinance No. 209-26 (BOS File 260770), in effect since November 13, 2026 by our count (the ordinance takes effect on the 31st day after its October 13, 2026 enactment); the final D4D's Figure 6.2.3 gave 100 ft before that. The enacted use table (Planning Code Table 249.87-1) now permits residential use here (P(15)), which the D4D did not. Paired with Block 11 on the project's MEP engineer's page (Meyers+), which describes the two blocks together as about 430,000 sq ft of office with below-grade parking (see that entry for the combined GSF estimate); the final D4D's Table 3.1.1 permits laboratory and life-science uses on Block 12, but no cited source calls the pair a life-science campus. No construction-start source found; the 2024 annual compliance report (March 2025) says vertical applications for Blocks 11 and 12 were under review."
    }
   },
   "centroid": {
@@ -60,19 +60,19 @@
   "facts": [
    {
     "key": "use",
-    "value": "Office and laboratory/life science permitted; residential not permitted in the adopted rules (a 2026 amendment, enacted Oct 13, 2026 per Legistar, would allow it; the final ordinances say 'This ordinance shall become effective on the 31st day after enactment', November 13, 2026 by our count, a legal date computed by us; the enacted use rules are not yet checked against this record)",
+    "value": "Office, laboratory and life science; residential permitted since November 13, 2026, by our count (Ordinance No. 209-26, Table 249.87-1: 'P(15)'), not under the 2020 rules",
     "sources": [
      "src-legistar-260724-final",
      "src-legistar-260770-final",
-     "src-d4d-final-table311",
-     "src-bos-digest3-260770",
-     "src-bos-ver3-260770"
+     "src-d4d-final-table311"
     ]
    },
    {
     "key": "height_ft",
-    "value": "100 ft until the 2026 amendment takes effect (adopted D4D, Figure 6.2.3)",
+    "value": "123 ft since November 13, 2026, by our count, or 115 ft if majority non-residential (Ordinance No. 209-26, Figure 249.87-2); 100 ft before",
     "sources": [
+     "src-legistar-260724-final",
+     "src-legistar-260770-final",
      "src-d4d-final-fig623"
     ]
    },
@@ -601,7 +601,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 12's height limit is now 123 feet, or 115 feet if the building is mostly non-residential, and residential use is now permitted there, under the Potrero Power Station zoning changes enacted on October 13, 2026, which took effect on November 13, 2026 by our count. This record still gave the earlier 100-foot limit and no residential use as current.",
+    "source": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+    "sources": [
+     {
+      "title": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_block_12",
+     "slug": "potrero-power-station-block-12",
+     "name": "Potrero Power Station Block 12",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-12/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-12.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -643,7 +674,7 @@
   "open_questions": [
    "No design review approval or construction-start date found for Block 12; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
    "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 177,000 sq ft of commercial space for Block 12 and 219,000 for Block 11 (about 396,000 together, plus PDR, retail and other uses); no source reconciles the two figures.",
-   "The Chronicle's July 2026 report of a proposed +23 ft height increase and added residential flexibility is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 12 \"123'\" with a 115 ft limit for a majority non-residential building (File 260770 'Leg Final' attachment, p. 29), the 23 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). The enacted use rules (residential on Block 12) have not yet been checked against this record, so its use fact still shows the adopted rule.",
+   "The Chronicle's July 2026 report of a proposed +23 ft height increase and added residential flexibility is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 12 \"123'\" with a 115 ft limit for a majority non-residential building (File 260770 'Leg Final' attachment, p. 29), the 23 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). The enacted use table (Table 249.87-1, p. 14 of the same attachment) changes Block 12's Residential entry from 'NP' to 'P(15)', so residential use is permitted.",
    "Whether Blocks 11 and 12 are described as a life-science campus anywhere: the Meyers+ page, which pairs them, describes about 430,000 sq ft of office (its list of uses for the wider project includes laboratory), and the 2024 annual compliance report treats them together in a single 'Blocks 11 and 12 Design Review Application' without calling them a life-science campus; the D4D permits laboratory/life-science use on Block 12, and the Chronicle (July 29, 2026) quotes developer Enrique Landa saying all commercial parcels can be 'all PDR, all offices, all life sciences or all labs', but no cited source says that is the plan for Block 12.",
    "Corrected 2026-10-06 (accuracy audit, October 2026): the July 2026 Development Agreement amendment request was shown as an expected event after it had been made and heard; it is now shown as having happened, with the Planning Commission's unanimous approval (SF Standard, August 3, 2026). Update 2026-10-12: the Board of Supervisors passed the amendment package on first reading on Sept 29, 2026 (see milestones). Update 2026-10-17: Legistar lists the package as approved by the Mayor and enacted on Oct 13, 2026 (Enactment Nos. 208-26 and 209-26; page read Oct 17, 2026); the Board's final passage on Oct 6, 2026 (Ayes: 11) is shown by the Clerk of the Board's certificate in each file's 'Leg Final' attachment (File 260724 attachment pp. 11-12; File 260770 attachment pp. 58-59), although the Legistar web page's 10/6/2026 history row carries no action text."
   ],

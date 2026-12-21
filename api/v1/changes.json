@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 41,
+ "count": 52,
  "changes": [
   {
    "date": "2026-12-21",
@@ -1174,6 +1174,325 @@
     "url": "https://craneandshore.org/sites/mission-bay/"
    },
    "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Rec and Park's project page now expects construction on the Mission Creek Park South Extension (parcels P2 and P8) to begin in mid-2027; it had said late 2026 or early 2027, as this record showed. The opening is still to be determined.",
+   "source": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)",
+   "sources": [
+    {
+     "title": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_creek_park",
+    "slug": "mission-creek-park",
+    "name": "Mission Creek Park",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Rec and Park's project page now expects construction on the Mission Creek Park South Extension, which includes P2, to begin in mid-2027; it had said late 2026 or early 2027, as this record showed. The opening is still to be determined.",
+   "source": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)",
+   "sources": [
+    {
+     "title": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_p2_creek_channel",
+    "slug": "mission-creek-park-south-extension-parcel-p2",
+    "name": "Mission Creek Park South Extension, Parcel P2",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Rec and Park's project page now expects construction on the Mission Creek Park South Extension, which includes P8, to begin in mid-2027; it had said late 2026 or early 2027, as this record showed. The opening is still to be determined.",
+   "source": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)",
+   "sources": [
+    {
+     "title": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_p8_open_space",
+    "slug": "mission-creek-park-south-extension-parcel-p8",
+    "name": "Mission Creek Park South Extension, Parcel P8",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p8/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p8.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "This record gave the Port's land at the Power Station as 2.9 acres, the figure in the 2018 Draft EIR and the Port's 2020 memo. The ordinance approving the amended development agreement, passed in October 2026, replaces it with about 2.7 acres in three pieces: about 1.6 acres of shoreline, 1.0 acre along 23rd Street and less than 0.1 acre near the northeast corner.",
+   "source": "SF Board of Supervisors, File 260724, Ordinance No. 208-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Ordinance No. 208-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "prequel_park_power_station_subarea",
+    "slug": "prequel-park",
+    "name": "Prequel Park",
+    "permalink": "https://craneandshore.org/parcels/prequel-park/",
+    "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The timeline no longer shows Prequel Park opening in 2027. ICA SF's page for its art space in the Stack now gives 'Opening 2028' in its date field while its text still says 2027, and the Port and press reports give dates in 2027. Because the sources disagree, no opening date is shown; the open questions list them all.",
+   "source": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
+   "sources": [
+    {
+     "title": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "prequel_park_power_station_subarea",
+    "slug": "prequel-park",
+    "name": "Prequel Park",
+    "permalink": "https://craneandshore.org/parcels/prequel-park/",
+    "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "ICA SF's page for its planned art space in the Stack now gives two dates: 'Opening 2028' in its date field and 'In 2027' in its text. This record quoted 'Opening Fall 2027'. It now shows both, and an open question lists every source's date.",
+   "source": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
+   "sources": [
+    {
+     "title": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_the_stack",
+    "slug": "the-stack-unit-3-smokestack",
+    "name": "The Stack (Unit 3 smokestack)",
+    "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+    "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 11's height limit is now 145 feet, under the Potrero Power Station zoning changes enacted on October 13, 2026, which took effect on November 13, 2026 by our count. This record still gave the earlier 130-foot limit as current.",
+   "source": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_11",
+    "slug": "potrero-power-station-block-11",
+    "name": "Potrero Power Station Block 11",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 12's height limit is now 123 feet, or 115 feet if the building is mostly non-residential, and residential use is now permitted there, under the Potrero Power Station zoning changes enacted on October 13, 2026, which took effect on November 13, 2026 by our count. This record still gave the earlier 100-foot limit and no residential use as current.",
+   "source": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260770, Ordinance No. 209-26 as finally passed ('Leg Final' attachment) (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_12",
+    "slug": "potrero-power-station-block-12",
+    "name": "Potrero Power Station Block 12",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-12/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-12.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "This record dated the Port Commission's Resolution 20-07 on Parcel A to February 11, 2020. The certificate printed on the resolution gives that date, but the Commission's minutes record the vote on February 25, 2020, so the timeline now shows February 2020 and an open question gives both.",
+   "source": "Port of San Francisco, Item 12B (Feb 7, 2020) with Resolution 20-07 (https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, Feb 25, 2020 (https://www.sfport.com/media/5772/download?inline)",
+   "sources": [
+    {
+     "title": "Port of San Francisco, Item 12B (Feb 7, 2020) with Resolution 20-07 (https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf); Port Commission minutes, Feb 25, 2020 (https://www.sfport.com/media/5772/download?inline)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "pier70_a",
+    "slug": "pier-70-parcel-a",
+    "name": "Pier 70 Parcel A",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "This record still called OCII's request for proposals for Block 12 West forthcoming. OCII issued it on November 19, 2026, for about 220 to 265 affordable rental homes with no local public funding, with proposals due January 14, 2027. The October 6, 2026 vote now appears once on the timeline, as the vote that took place.",
+   "source": "Office of Community Investment and Infrastructure, Mission Bay South Block 12 West Request for Proposals, issued Nov 19, 2026 (https://sfocii.org/files/2026-11/MBS%2012W%20RFP_FINAL_111926.pdf)",
+   "sources": [
+    {
+     "title": "Office of Community Investment and Infrastructure, Mission Bay South Block 12 West Request for Proposals, issued Nov 19, 2026 (https://sfocii.org/files/2026-11/MBS%2012W%20RFP_FINAL_111926.pdf)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "8710006",
+    "slug": "mission-bay-south-block-12-west",
+    "name": "Mission Bay South Block 12 West",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-12-west/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-12-west.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The opening lines of the Mission Bay, Pier 70 and Potrero site pages were older than the home page's. They now report the OCII Commission's October 6, 2026 vote on Block 12 West and OCII's November 2026 request for proposals there, the Port Commission's November 10, 2026 extension at Pier 70, and every source's timing for UCSF's building at the Power Station, which differ.",
+   "source": "OCII Commission minutes, Oct 6, 2026 (https://sfocii.org/files/minutes/2026-10/20261006_OCII%20Minutes.pdf); Port of San Francisco, Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)",
+   "sources": [
+    {
+     "title": "OCII Commission minutes, Oct 6, 2026 (https://sfocii.org/files/minutes/2026-10/20261006_OCII%20Minutes.pdf); Port of San Francisco, Item 10B, Nov 6, 2026 (https://www.sfport.com/sites/default/files/2026-11/item_10b_pier_70_down_market_delay_extension.pdf); San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": null,
+   "site": null,
+   "relation": null,
    "permalink": "https://craneandshore.org/changes/#record",
    "batch": null
   },

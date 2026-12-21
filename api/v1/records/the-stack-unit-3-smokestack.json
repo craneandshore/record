@@ -99,7 +99,7 @@
    },
    {
     "key": "planned_interim_use",
-    "value": "Proposed temporary art gallery in Prequel Park (developer, May 2025); ICA SF lists 'Opening Fall 2027' (expected)",
+    "value": "Proposed temporary art gallery in Prequel Park; ICA SF's page gives 'Opening 2028' in its date field and 'In 2027' in its text",
     "sources": [
      "src-chronicle-2025-05",
      "src-ica-2025-10-28",
@@ -284,7 +284,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "ICA SF's page for its planned art space in the Stack now gives two dates: 'Opening 2028' in its date field and 'In 2027' in its text. This record quoted 'Opening Fall 2027'. It now shows both, and an open question lists every source's date.",
+    "source": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
+    "sources": [
+     {
+      "title": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_the_stack",
+     "slug": "the-stack-unit-3-smokestack",
+     "name": "The Stack (Unit 3 smokestack)",
+     "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+     "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_stack_deir_2018.jpg",
@@ -338,8 +369,9 @@
   ],
   "open_questions": [
    "The Stack's construction date differs between sources. The 2018 Draft EIR gives 1965 (Table 4.D-1, source line 'San Francisco Planning Department HRER, 2018', lists the Boiler Stack as 1965; section 4.D: 'both constructed in 1965'; project description, section 2.D.4: 'Boiler Stack (ca. 1965)'). The Chronicle (May 22, 2025) says 'a remnant of the retired power plant built in 1962' and SF YIMBY (Oct 24, 2025) says 'the retired 1962-built power plant'; neither gives the Stack's own year. The final Design for Development says PG&E added Unit 3 'in the 1960s' and captions a '1964 photo of Unit 3 and the Stack'. The DEIR says the Third Street Industrial District was documented in 2008 with a period of significance ending in 1958, and that the 2018 historic resource evaluation extended it to 1965, adding the Stack and Unit 3. This dossier gives the DEIR's date as the DEIR's and does not choose between the sources.",
-   "ICA SF's press release (Oct 28, 2025) says it will launch a public art initiative at 'The Stack at Prequel Park' in 2027, turning the Stack into 'a vertical gallery', and its exhibition page says 'Opening Fall 2027'. The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025 and that the developer hopes to open the park in the first quarter of 2027 (page 2) or the third quarter of 2027 (page 4). No source says whether that authorization covers opening the Stack itself to visitors. The DataSF building-permit applications for Prequel Park (202512051053, 202512051066, 202512081182) were all 'filed' with no issued date in the data read on 2026-10-12, and none of their descriptions mentions the Stack.",
-   "Structural condition: the 2018 Draft EIR (Mitigation Measure M-CR-5e) says a preservation plan 'shall include stabilization of the Boiler Stack prior to construction' only 'If deemed necessary upon further condition assessment of the resource'; no condition assessment was found. Ownership: the DEIR describes the Power Station sub-area as 'currently owned by the project sponsor' but does not say which lot holds the Stack, and no source read says who owns the Stack's parcel today. Landmark status: the DEIR says the Stack is a contributor to the Third Street Industrial District and 'is not considered to be individually significant'; no source read shows an individual landmark designation."
+   "ICA SF plans to turn the Stack into 'a vertical gallery' (press release, Oct 28, 2025). The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025. No source says whether that authorization covers opening the Stack itself to visitors. The DataSF building-permit applications for Prequel Park (202512051053, 202512051066, 202512081182) were all 'filed' with no issued date in the data read on 2026-10-12, and none of their descriptions mentions the Stack.",
+   "Structural condition: the 2018 Draft EIR (Mitigation Measure M-CR-5e) says a preservation plan 'shall include stabilization of the Boiler Stack prior to construction' only 'If deemed necessary upon further condition assessment of the resource'; no condition assessment was found. Ownership: the DEIR describes the Power Station sub-area as 'currently owned by the project sponsor' but does not say which lot holds the Stack, and no source read says who owns the Stack's parcel today. Landmark status: the DEIR says the Stack is a contributor to the Third Street Industrial District and 'is not considered to be individually significant'; no source read shows an individual landmark designation.",
+   "When the Stack will open to visitors is not settled, because the sources disagree. ICA SF's exhibition page (read December 21, 2026) gives two dates: its text says 'In 2027, ICA SF will come home to Dogpatch to launch a landmark public art initiative at The Stack at Prequel Park' and quotes the developer, 'We simply can’t wait to re-open Dogpatch’s waterfront with ICA SF in 2027', while its date field reads 'Opening 2028'. ICA SF's press release (October 28, 2025) says 'In 2027, ICA SF will come home to Dogpatch'. For Prequel Park, which the Stack anchors, the Port Commission's Calendar Item 10A memo (November 14, 2025) says the developer hopes to open the park 'in the first quarter of 2027' (p. 2) or 'in the third quarter of 2027' (p. 4), and the San Francisco Chronicle (May 22, 2025) says it 'could open by the first quarter of 2027'. All of these are expected dates."
   ],
   "sources": [
    {
@@ -411,10 +443,11 @@
    },
    {
     "id": "src-ica-stack",
-    "title": "The Stack at Power Station (exhibition page: 'Opening Fall 2027')",
+    "title": "The Stack at Power Station (exhibition page: date field 'Opening 2028'; text 'In 2027, ICA SF will come home to Dogpatch')",
     "publisher": "Institute of Contemporary Art San Francisco",
     "url": "https://www.icasf.org/exhibitions/97-the-stack-at-power-station",
-    "accessed": "2026-10-12"
+    "accessed": "2026-12-21",
+    "note": "The page shows no publication date."
    }
   ],
   "notes": "Traced from Figure 6.2.3 of the final D4D (Feb 26, 2020), which marks the Stack with a point symbol, not a footprint; the polygon was rebuilt 2026-09-16 to follow a feature seen in satellite imagery, so it is not a surveyed footprint -- see the accuracy note. Status 'existing': the D4D, the 2018 Draft EIR and the Chronicle (May 2025) describe a standing, retained Stack. Use 'entertainment': Table 3.1.1 permits only Retail Sales/Services and Entertainment, Arts and Recreation uses on The Stack.",

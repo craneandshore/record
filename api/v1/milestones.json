@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 1152,
+ "count": 1150,
  "milestones": [
   {
    "date": "1885",
@@ -11667,11 +11667,11 @@
      "publisher": "Port of San Francisco",
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
-     "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "date": "2020-02-07",
+     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
     }
    ],
-   "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-11",
+   "source": "Port of San Francisco, 2017-09-22; Port of San Francisco, 2020-02-07",
    "origin": "record",
    "category": "status",
    "category_label": "Status",
@@ -12921,11 +12921,11 @@
      "publisher": "Port of San Francisco",
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
-     "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "date": "2020-02-07",
+     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
     }
    ],
-   "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-11",
+   "source": "San Francisco Board of Supervisors, 2017-11-15; Port of San Francisco, 2020-02-07",
    "origin": "record",
    "category": "milestone",
    "category_label": "Milestone",
@@ -15934,8 +15934,8 @@
      "publisher": "Port of San Francisco",
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
-     "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "date": "2020-02-07",
+     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
     },
     {
      "id": "src-port-11a-2026",
@@ -15948,7 +15948,7 @@
      "overview": true
     }
    ],
-   "source": "Port of San Francisco, 2020-02-11; Port of San Francisco, 2026-08-07",
+   "source": "Port of San Francisco, 2020-02-07; Port of San Francisco, 2026-08-07",
    "origin": "record",
    "category": "milestone",
    "category_label": "Milestone",
@@ -19096,11 +19096,11 @@
      "publisher": "Port of San Francisco",
      "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
      "accessed": "2026-09-17",
-     "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
+     "date": "2020-02-07",
+     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
     }
    ],
-   "source": "Port of San Francisco, 2020-02-11",
+   "source": "Port of San Francisco, 2020-02-07",
    "origin": "record",
    "category": "milestone",
    "category_label": "Milestone",
@@ -21808,6 +21808,52 @@
    "date_label": "~Feb 2020",
    "status": null,
    "status_label": null,
+   "text": "Port Commission Resolution 20-07: Parcel A appraised at $66,000,000 for a 99-year prepaid lease (Down Market Threshold $12,867,392); Brookfield agrees to shorten the Parcel A closing period from 410 to 180 days and to tie its Parcel A and E2 options together. Port documents give two adoption dates for the resolution, February 11, 2020 (the certificate printed at its end in the Item 12B packet) and February 25, 2020 (the Commission's minutes of that meeting), so only the month is shown; see open questions",
+   "expected": false,
+   "approximate": true,
+   "sources": [
+    {
+     "id": "src-port-12b-2020",
+     "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
+     "publisher": "Port of San Francisco",
+     "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
+     "accessed": "2026-09-17",
+     "date": "2020-02-07",
+     "note": "Memo dated Feb 7, 2020. The certificate printed on the attached Resolution 20-07 says it was adopted at the Commission's meeting of February 11, 2020; the Commission's minutes of February 25, 2020 record Resolution No. 20-07 as adopted that day (see open questions)."
+    },
+    {
+     "id": "src-port-minutes-2020-02-25",
+     "title": "Port Commission minutes, February 25, 2020 (item 13A, Resolution No. 20-07)",
+     "publisher": "Port of San Francisco / Port Commission",
+     "url": "https://www.sfport.com/media/5772/download?inline",
+     "accessed": "2026-12-21",
+     "date": "2020-02-25"
+    }
+   ],
+   "source": "Port of San Francisco, 2020-02-07; Port of San Francisco / Port Commission, 2020-02-25",
+   "origin": "record",
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "pier70_a",
+    "slug": "pier-70-parcel-a",
+    "name": "Pier 70 Parcel A",
+    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2020-02",
+   "date_label": "~Feb 2020",
+   "status": null,
+   "status_label": null,
    "text": "Port Commission Resolution 20-07 authorizes offering Brookfield a 99-year lease option on E2 at the appraised value of $5,000,000, below the $11,280,135 Down Market Threshold, in exchange for tying it to the Parcel A option and a faster Parcel A closing. Port documents give two adoption dates, February 11, 2020 (the certificate printed on the resolution) and February 25, 2020 (the Commission's minutes of that meeting), so only the month is shown; see open questions",
    "expected": false,
    "approximate": true,
@@ -21877,44 +21923,6 @@
     "name": "Pier 70 Building 21 (Substation No. 5)",
     "permalink": "https://craneandshore.org/parcels/pier-70-building-21-substation-no-5/",
     "api": "https://craneandshore.org/api/v1/records/pier-70-building-21-substation-no-5.json"
-   },
-   "site": {
-    "slug": "pier-70",
-    "name": "Pier 70",
-    "short": "Pier 70",
-    "url": "https://craneandshore.org/sites/pier-70/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2020-02-11",
-   "date_label": "Feb 11, 2020",
-   "status": null,
-   "status_label": null,
-   "text": "Port Commission Resolution 20-07: Parcel A appraised at $66,000,000 for a 99-year prepaid lease (Down Market Threshold $12,867,392); Brookfield agrees to shorten the Parcel A closing period from 410 to 180 days and to tie its Parcel A and E2 options together",
-   "expected": false,
-   "approximate": false,
-   "sources": [
-    {
-     "id": "src-port-12b-2020",
-     "title": "Port Commission staff report, Item 12B, and Resolution 20-07: 99-year ground lease option for Parcel E2 at the appraised value of $5,000,000 (185 Maryland St; Block 4116 Lot 008), tied to Parcel A",
-     "publisher": "Port of San Francisco",
-     "url": "https://www.sfport.com/sites/default/files/Documents/Item%2012B%20Pier%2070%20Parcels%20E2%20and%20A.pdf",
-     "accessed": "2026-09-17",
-     "date": "2020-02-11",
-     "note": "Memo dated Feb 7, 2020; resolution adopted Feb 11, 2020."
-    }
-   ],
-   "source": "Port of San Francisco, 2020-02-11",
-   "origin": "record",
-   "category": "milestone",
-   "category_label": "Milestone",
-   "record": {
-    "id": "pier70_a",
-    "slug": "pier-70-parcel-a",
-    "name": "Pier 70 Parcel A",
-    "permalink": "https://craneandshore.org/parcels/pier-70-parcel-a/",
-    "api": "https://craneandshore.org/api/v1/records/pier-70-parcel-a.json"
    },
    "site": {
     "slug": "pier-70",
@@ -38223,139 +38231,6 @@
   {
    "date": "2026",
    "date_label": "~2026",
-   "status": null,
-   "status_label": null,
-   "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
-   "expected": true,
-   "approximate": true,
-   "sources": [
-    {
-     "id": "src-rp-mcp-south",
-     "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Late 2026 / Early 2027; Open to the Public, TBD)",
-     "publisher": "San Francisco Recreation and Parks Department",
-     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-     "accessed": "2026-10-17"
-    },
-    {
-     "id": "src-rp-mcp-update-2025-07",
-     "title": "Mission Creek Park South Extension Project | Project update, July 2025",
-     "publisher": "San Francisco Recreation and Parks Department (News Flash)",
-     "date": "2025-07-30",
-     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=2355",
-     "accessed": "2026-10-17"
-    }
-   ],
-   "source": "San Francisco Recreation and Parks Department; San Francisco Recreation and Parks Department (News Flash), 2025-07-30",
-   "origin": "record",
-   "category": "coming_up",
-   "category_label": "Coming up",
-   "record": {
-    "id": "mission_bay_creek_park",
-    "slug": "mission-creek-park",
-    "name": "Mission Creek Park",
-    "permalink": "https://craneandshore.org/parcels/mission-creek-park/",
-    "api": "https://craneandshore.org/api/v1/records/mission-creek-park.json"
-   },
-   "site": {
-    "slug": "mission-bay",
-    "name": "Mission Bay",
-    "short": "Mission Bay",
-    "url": "https://craneandshore.org/sites/mission-bay/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2026",
-   "date_label": "~2026",
-   "status": null,
-   "status_label": null,
-   "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
-   "expected": true,
-   "approximate": true,
-   "sources": [
-    {
-     "id": "src-rp-mcp-south",
-     "title": "Mission Creek Park South Extension Project (project page)",
-     "publisher": "San Francisco Recreation and Parks Department",
-     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-     "accessed": "2026-10-10"
-    },
-    {
-     "id": "src-rp-mcp-update-2025-07",
-     "title": "Mission Creek Park South Extension Project | Project update, July 2025",
-     "publisher": "San Francisco Recreation and Parks Department (News Flash)",
-     "date": "2025-07-30",
-     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=2355",
-     "accessed": "2026-10-10"
-    }
-   ],
-   "source": "San Francisco Recreation and Parks Department; San Francisco Recreation and Parks Department (News Flash), 2025-07-30",
-   "origin": "record",
-   "category": "coming_up",
-   "category_label": "Coming up",
-   "record": {
-    "id": "mission_bay_p2_creek_channel",
-    "slug": "mission-creek-park-south-extension-parcel-p2",
-    "name": "Mission Creek Park South Extension, Parcel P2",
-    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
-    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
-   },
-   "site": {
-    "slug": "mission-bay",
-    "name": "Mission Bay",
-    "short": "Mission Bay",
-    "url": "https://craneandshore.org/sites/mission-bay/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2026",
-   "date_label": "~2026",
-   "status": null,
-   "status_label": null,
-   "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
-   "expected": true,
-   "approximate": true,
-   "sources": [
-    {
-     "id": "src-rp-mcp-south",
-     "title": "Mission Creek Park South Extension Project (project page)",
-     "publisher": "San Francisco Recreation and Parks Department",
-     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-     "accessed": "2026-10-13",
-     "note": "The page shows no publication or update date. Read 2026-10-13; no date recorded."
-    },
-    {
-     "id": "src-rp-mcp-update-2025-07",
-     "title": "Mission Creek Park South Extension Project | Project update, July 2025",
-     "publisher": "San Francisco Recreation and Parks Department (News Flash)",
-     "date": "2025-07-30",
-     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=2355",
-     "accessed": "2026-10-10"
-    }
-   ],
-   "source": "San Francisco Recreation and Parks Department; San Francisco Recreation and Parks Department (News Flash), 2025-07-30",
-   "origin": "record",
-   "category": "coming_up",
-   "category_label": "Coming up",
-   "record": {
-    "id": "mission_bay_p8_open_space",
-    "slug": "mission-creek-park-south-extension-parcel-p8",
-    "name": "Mission Creek Park South Extension, Parcel P8",
-    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p8/",
-    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p8.json"
-   },
-   "site": {
-    "slug": "mission-bay",
-    "name": "Mission Bay",
-    "short": "Mission Bay",
-    "url": "https://craneandshore.org/sites/mission-bay/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2026",
-   "date_label": "~2026",
    "status": "planned",
    "status_label": "Planned",
    "text": "Construction expected to begin in fall 2026",
@@ -43042,71 +42917,9 @@
   {
    "date": "2026-10-06",
    "date_label": "Oct 6, 2026",
-   "status": "planned",
-   "status_label": "Planned",
-   "text": "OCII Commission scheduled to consider authorizing the Block 12 West MOU with FOCIL-MB (about 265 affordable and 270 market-rate units; Resolution No. 23-2026) at its October 6, 2026 meeting. The August 13, 2026 CAC deck had targeted September 2026; the item was not on the September 1 agenda and the September 15 meeting was cancelled. The outcome is the next milestone.",
-   "expected": true,
-   "approximate": false,
-   "sources": [
-    {
-     "id": "src-ocii-agenda-1006",
-     "title": "OCII Commission Agenda, October 6, 2026 (item 5(c), Block 12 West MOU, Resolution No. 23-2026)",
-     "publisher": "OCII (primary city agency document)",
-     "date": "2026-10-06",
-     "url": "https://sfocii.org/files/agenda/2026-10/20261006_Agenda_6.pdf",
-     "accessed": "2026-10-06"
-    },
-    {
-     "id": "src-ocii-cancel-0915",
-     "title": "OCII Commission cancellation notice, September 15, 2026 meeting",
-     "publisher": "OCII (primary city agency document)",
-     "date": "2026-09",
-     "url": "https://sfocii.org/files/cancellation/2026-09/20260915_Agenda%20-%20Cancellation_0.pdf",
-     "accessed": "2026-10-06"
-    },
-    {
-     "id": "src-ocii-cac-2026",
-     "title": "Mission Bay South Block 12 West Memorandum of Understanding and Request for Proposals for Affordable Housing (CAC presentation slides)",
-     "publisher": "OCII (primary city agency document, presented to the Mission Bay CAC)",
-     "date": "2026-08-13",
-     "url": "https://sfocii.org/files/2026-08/Item%202%20-%20MBS%2012%20West%20MOU%20and%20RFP.pdf",
-     "accessed": "2026-09-18",
-     "overview": true
-    },
-    {
-     "id": "src-ocii-res-23-2026",
-     "title": "OCII Commission Resolution No. 23-2026 (copy headed 'Adopted October 6, 2026'; certification line unsigned; PDF created October 5, 2026), Block 12 West MOU with FOCIL-MB, LLC",
-     "publisher": "OCII (primary city agency document)",
-     "date": "2026-10-06",
-     "url": "https://sfocii.org/files/inline-files/2026023.pdf",
-     "accessed": "2026-10-18"
-    }
-   ],
-   "source": "OCII (primary city agency document), 2026-10-06; OCII (primary city agency document), 2026-09; OCII (primary city agency document, presented to the Mission Bay CAC), 2026-08-13; OCII (primary city agency document), 2026-10-06",
-   "origin": "record",
-   "category": "coming_up",
-   "category_label": "Coming up",
-   "record": {
-    "id": "8710006",
-    "slug": "mission-bay-south-block-12-west",
-    "name": "Mission Bay South Block 12 West",
-    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-12-west/",
-    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-12-west.json"
-   },
-   "site": {
-    "slug": "mission-bay",
-    "name": "Mission Bay",
-    "short": "Mission Bay",
-    "url": "https://craneandshore.org/sites/mission-bay/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2026-10-06",
-   "date_label": "Oct 6, 2026",
    "status": null,
    "status_label": null,
-   "text": "OCII Commission adopts Resolution No. 23-2026, authorizing a Memorandum of Understanding with FOCIL-MB, LLC for Block 12 West (agenda item 5(c)). The minutes of the October 6, 2026 meeting record that \"it was voted by five commissioners\" that the resolution \"be adopted\" (p. 5; printed in capitals, given here in normal case). The minutes' own heading for the item (p. 4) and the resolution itself print No. 23-2026; only the adoption line prints 22-2026. This is the vote on the MOU, not an entitlement or a start of construction.",
+   "text": "OCII Commission adopts Resolution No. 23-2026, authorizing a Memorandum of Understanding with FOCIL-MB, LLC for Block 12 West (agenda item 5(c)). The minutes of the October 6, 2026 meeting record that \"it was voted by five commissioners\" that the resolution \"be adopted\" (p. 5; printed in capitals, given here in normal case). The minutes' own heading for the item (p. 4) and the resolution itself print No. 23-2026; only the adoption line prints 22-2026. The August 13, 2026 advisory committee deck had listed 'Next Steps: September 2026'; the item was not on the September 1 agenda and the September 15 meeting was cancelled. This is the vote on the MOU, not an entitlement or a start of construction.",
    "expected": false,
    "approximate": false,
    "sources": [
@@ -43133,9 +42946,34 @@
      "date": "2026-10-06",
      "url": "https://sfocii.org/files/agenda/2026-10/20261006_Agenda_6.pdf",
      "accessed": "2026-10-06"
+    },
+    {
+     "id": "src-ocii-cac-2026",
+     "title": "Mission Bay South Block 12 West Memorandum of Understanding and Request for Proposals for Affordable Housing (CAC presentation slides)",
+     "publisher": "OCII (primary city agency document, presented to the Mission Bay CAC)",
+     "date": "2026-08-13",
+     "url": "https://sfocii.org/files/2026-08/Item%202%20-%20MBS%2012%20West%20MOU%20and%20RFP.pdf",
+     "accessed": "2026-09-18",
+     "overview": true
+    },
+    {
+     "id": "src-ocii-agenda-0901",
+     "title": "OCII Commission Agenda, September 1, 2026 (does not include a Block 12 West MOU item)",
+     "publisher": "OCII (primary city agency document)",
+     "date": "2026-09-01",
+     "url": "https://sfocii.org/files/agenda/2026-08/20260901_Agenda.pdf",
+     "accessed": "2026-09-18"
+    },
+    {
+     "id": "src-ocii-cancel-0915",
+     "title": "OCII Commission cancellation notice, September 15, 2026 meeting",
+     "publisher": "OCII (primary city agency document)",
+     "date": "2026-09",
+     "url": "https://sfocii.org/files/cancellation/2026-09/20260915_Agenda%20-%20Cancellation_0.pdf",
+     "accessed": "2026-10-06"
     }
    ],
-   "source": "OCII (primary city agency document), 2026-10-06; OCII (primary city agency document), 2026-10-06; OCII (primary city agency document), 2026-10-06",
+   "source": "OCII (primary city agency document), 2026-10-06; OCII (primary city agency document), 2026-10-06; OCII (primary city agency document), 2026-10-06; OCII (primary city agency document, presented to the Mission Bay CAC), 2026-08-13; OCII (primary city agency document), 2026-09-01; OCII (primary city agency document), 2026-09",
    "origin": "record",
    "category": "milestone",
    "category_label": "Milestone",
@@ -45604,6 +45442,51 @@
   {
    "date": "2027",
    "date_label": "~2027",
+   "status": null,
+   "status_label": null,
+   "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+   "expected": true,
+   "approximate": true,
+   "sources": [
+    {
+     "id": "src-rp-mcp-south",
+     "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Mid 2027; Open to the Public, TBD)",
+     "publisher": "San Francisco Recreation and Parks Department",
+     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
+     "accessed": "2026-12-21",
+     "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
+    },
+    {
+     "id": "src-rp-mcp-update-2025-07",
+     "title": "Mission Creek Park South Extension Project | Project update, July 2025",
+     "publisher": "San Francisco Recreation and Parks Department (News Flash)",
+     "date": "2025-07-30",
+     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=2355",
+     "accessed": "2026-10-17"
+    }
+   ],
+   "source": "San Francisco Recreation and Parks Department; San Francisco Recreation and Parks Department (News Flash), 2025-07-30",
+   "origin": "record",
+   "category": "coming_up",
+   "category_label": "Coming up",
+   "record": {
+    "id": "mission_bay_creek_park",
+    "slug": "mission-creek-park",
+    "name": "Mission Creek Park",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2027",
+   "date_label": "~2027",
    "status": "complete",
    "status_label": "Complete",
    "text": "Completion of the ferry landing is expected by the end of 2027.",
@@ -45637,6 +45520,96 @@
     "url": "https://craneandshore.org/sites/mission-bay/"
    },
    "relation": "adjacent"
+  },
+  {
+   "date": "2027",
+   "date_label": "~2027",
+   "status": null,
+   "status_label": null,
+   "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+   "expected": true,
+   "approximate": true,
+   "sources": [
+    {
+     "id": "src-rp-mcp-south",
+     "title": "Mission Creek Park South Extension Project (project page)",
+     "publisher": "San Francisco Recreation and Parks Department",
+     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
+     "accessed": "2026-12-21",
+     "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
+    },
+    {
+     "id": "src-rp-mcp-update-2025-07",
+     "title": "Mission Creek Park South Extension Project | Project update, July 2025",
+     "publisher": "San Francisco Recreation and Parks Department (News Flash)",
+     "date": "2025-07-30",
+     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=2355",
+     "accessed": "2026-10-10"
+    }
+   ],
+   "source": "San Francisco Recreation and Parks Department; San Francisco Recreation and Parks Department (News Flash), 2025-07-30",
+   "origin": "record",
+   "category": "coming_up",
+   "category_label": "Coming up",
+   "record": {
+    "id": "mission_bay_p2_creek_channel",
+    "slug": "mission-creek-park-south-extension-parcel-p2",
+    "name": "Mission Creek Park South Extension, Parcel P2",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2027",
+   "date_label": "~2027",
+   "status": null,
+   "status_label": null,
+   "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+   "expected": true,
+   "approximate": true,
+   "sources": [
+    {
+     "id": "src-rp-mcp-south",
+     "title": "Mission Creek Park South Extension Project (project page)",
+     "publisher": "San Francisco Recreation and Parks Department",
+     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
+     "accessed": "2026-12-21",
+     "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
+    },
+    {
+     "id": "src-rp-mcp-update-2025-07",
+     "title": "Mission Creek Park South Extension Project | Project update, July 2025",
+     "publisher": "San Francisco Recreation and Parks Department (News Flash)",
+     "date": "2025-07-30",
+     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=2355",
+     "accessed": "2026-10-10"
+    }
+   ],
+   "source": "San Francisco Recreation and Parks Department; San Francisco Recreation and Parks Department (News Flash), 2025-07-30",
+   "origin": "record",
+   "category": "coming_up",
+   "category_label": "Coming up",
+   "record": {
+    "id": "mission_bay_p8_open_space",
+    "slug": "mission-creek-park-south-extension-parcel-p8",
+    "name": "Mission Creek Park South Extension, Parcel P8",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p8/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p8.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
   },
   {
    "date": "2027",
@@ -45840,67 +45813,6 @@
     "name": "Potrero Power Station Block 11",
     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
-   },
-   "site": {
-    "slug": "potrero",
-    "name": "Potrero Power Station",
-    "short": "Potrero Station",
-    "url": "https://craneandshore.org/sites/potrero/"
-   },
-   "relation": "tracked"
-  },
-  {
-   "date": "2027",
-   "date_label": "~2027",
-   "status": "complete",
-   "status_label": "Complete",
-   "text": "Public opening targeted: memo p.2 'first quarter of 2027', memo p.4 'third quarter of 2027'; Chronicle 'by the first quarter of 2027'; Potrero View 'early 2027'; ICA SF exhibition 'Opening Fall 2027'",
-   "expected": true,
-   "approximate": true,
-   "sources": [
-    {
-     "id": "src-port-memo-10a",
-     "title": "Port Commission memo, Calendar Item 10A (Nov 14, 2025): amendment to Lease L-16662 to allow interim open space improvements (Prequel Park); with Resolution No. 25-70 adopted Nov 18, 2025; Exhibits 1-3",
-     "publisher": "Port of San Francisco",
-     "date": "2025-11-14",
-     "url": "https://www.sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf",
-     "accessed": "2026-09-17",
-     "overview": true
-    },
-    {
-     "id": "src-chron-2025-05-22",
-     "title": "Exclusive: S.F. developer to build waterfront park with gardens, amphitheater in emerging neighborhood (Laura Waxmann)",
-     "publisher": "San Francisco Chronicle",
-     "date": "2025-05-22",
-     "url": "https://www.sfchronicle.com/realestate/article/power-station-park-sf-20339020.php",
-     "accessed": "2026-09-17"
-    },
-    {
-     "id": "src-pv-2025-10",
-     "title": "Power Station Coming to Life (Jessica Zimmer)",
-     "publisher": "Potrero View",
-     "date": "2025-10",
-     "url": "https://www.potreroview.net/power-station-coming-to-life/",
-     "accessed": "2026-09-17"
-    },
-    {
-     "id": "src-ica-stack",
-     "title": "The Stack at Power Station (exhibition page: 'Opening Fall 2027', 'Prequel Park at the Power Station, 23rd & Maryland Streets')",
-     "publisher": "ICA SF (project partner's own material)",
-     "url": "https://www.icasf.org/exhibitions/97-the-stack-at-power-station",
-     "accessed": "2026-09-17"
-    }
-   ],
-   "source": "Port of San Francisco, 2025-11-14; San Francisco Chronicle, 2025-05-22; Potrero View, 2025-10; ICA SF (project partner's own material)",
-   "origin": "record",
-   "category": "coming_up",
-   "category_label": "Coming up",
-   "record": {
-    "id": "prequel_park_power_station_subarea",
-    "slug": "prequel-park",
-    "name": "Prequel Park",
-    "permalink": "https://craneandshore.org/parcels/prequel-park/",
-    "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
    },
    "site": {
     "slug": "potrero",

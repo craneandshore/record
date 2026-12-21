@@ -31,7 +31,7 @@
   "positions": [],
   "address": null,
   "address_sources": [],
-  "summary": "A waterfront park along Mission Creek in Mission Bay (SF Rec & Park lists it as Mission Creek Park (North and South), bordered by Berry Street to the north and west and Channel Street to the south, ending at 3rd Street), labeled P2 and P3 -- and, for its amphitheater feature, P1 -- on OCII's current Mission Bay South open-space page; its P1 segment was among the first Mission Bay parks to open (2002, per SF Rec & Park's Workshop 3 timeline). The San Francisco Recreation and Park Department assumed management and maintenance of the park on July 1, 2023. The 'complete' status describes the built park; the P8 land and the not-yet-built part of P2 inside the mapped shape are the planned Mission Creek Park South Extension, which Rec and Park's page lists as 'Construction begins, Late 2026 / Early 2027' (an expected date). No source checked gives the surrounding park landscaping's own original construction or opening date, as distinct from the separately dated Mission Creek Park Pavilion within it (see that record).",
+  "summary": "A waterfront park along Mission Creek in Mission Bay (SF Rec & Park lists it as Mission Creek Park (North and South), bordered by Berry Street to the north and west and Channel Street to the south, ending at 3rd Street), labeled P2 and P3 -- and, for its amphitheater feature, P1 -- on OCII's current Mission Bay South open-space page; its P1 segment was among the first Mission Bay parks to open (2002, per SF Rec & Park's Workshop 3 timeline). The San Francisco Recreation and Park Department assumed management and maintenance of the park on July 1, 2023. The 'complete' status describes the built park; the P8 land and the not-yet-built part of P2 inside the mapped shape are the planned Mission Creek Park South Extension, which Rec and Park's page lists as 'Construction begins, Mid 2027' (an expected date). No source checked gives the surrounding park landscaping's own original construction or opening date, as distinct from the separately dated Mission Creek Park Pavilion within it (see that record).",
   "summary_sources": [
    "src-sfrecpark-creekpark",
    "src-ocii-openspace-page",
@@ -44,7 +44,7 @@
    "display": "fill",
    "display_reason": null,
    "notes": {
-    "accuracy_caveat": "The status covers the built park only -- 'complete' describes the built Mission Creek Park (P1, P3 and the Huffaker Park part of P2). The P8 land and the part of P2 not yet built, which this shape also includes, belong to the Mission Creek Park South Extension (Parcels 2 and 8): SF Rec & Park's project page lists 'Construction begins, Late 2026 / Early 2027' and 'Open to the Public, TBD' for it. Those are expected dates; no source read says construction has started. See the separate P2 and P8 records, which show that land as existing and planned. HIGH CONFIDENCE -- real, community-surveyed OSM polygon (matches SF Rec & Park's own facility listing). Other OSM ways (579664205 further east, and 27369705) may cover parts of this same park; they are not cited and had not been checked as of September 2026; this feature uses the single most detailed, currently-tagged way covering the park's main extent along Mission Creek's south bank. A later revision could merge the full multi-segment shoreline extent. Updated 2026-09-20: now a MultiPolygon that also includes P1, P2 and P8's geometry (P1 a separate segment further northeast along the creek; P2/P8 real scraps of land not contiguous with this record's original OSM shape; no source read says which bank of the creek each piece is on). Each sub-piece keeps its own sourcing/confidence as documented in its own original record (P1, P2, P8) -- this union does not upgrade their confidence to this record's own 'HIGH CONFIDENCE, real OSM' rating. Crane & Shore reads lot 3810006 (16,093 m2, active, Channel St 202) as covering both P1 and the already built Huffaker Park part of P2, and lot 8710002 (16,398 m2, active, recorded 1999-09-21) as covering the part of P2 not yet constructed and P5 (which has no shape of its own on this map). Lot 3810006 overlaps this record by 13,647 m2 and lot 8710002 by 7,854 m2; the shape here (an OpenStreetMap park outline unioned with P1, P2 and P8) is kept.",
+    "accuracy_caveat": "The status covers the built park only -- 'complete' describes the built Mission Creek Park (P1, P3 and the Huffaker Park part of P2). The P8 land and the part of P2 not yet built, which this shape also includes, belong to the Mission Creek Park South Extension (Parcels 2 and 8): SF Rec & Park's project page lists 'Construction begins, Mid 2027' and 'Open to the Public, TBD' for it (read December 21, 2026). Those are expected dates; no source read says construction has started. See the separate P2 and P8 records, which show that land as existing and planned. HIGH CONFIDENCE -- real, community-surveyed OSM polygon (matches SF Rec & Park's own facility listing). Other OSM ways (579664205 further east, and 27369705) may cover parts of this same park; they are not cited and had not been checked as of September 2026; this feature uses the single most detailed, currently-tagged way covering the park's main extent along Mission Creek's south bank. A later revision could merge the full multi-segment shoreline extent. Updated 2026-09-20: now a MultiPolygon that also includes P1, P2 and P8's geometry (P1 a separate segment further northeast along the creek; P2/P8 real scraps of land not contiguous with this record's original OSM shape; no source read says which bank of the creek each piece is on). Each sub-piece keeps its own sourcing/confidence as documented in its own original record (P1, P2, P8) -- this union does not upgrade their confidence to this record's own 'HIGH CONFIDENCE, real OSM' rating. Crane & Shore reads lot 3810006 (16,093 m2, active, Channel St 202) as covering both P1 and the already built Huffaker Park part of P2, and lot 8710002 (16,398 m2, active, recorded 1999-09-21) as covering the part of P2 not yet constructed and P5 (which has no shape of its own on this map). Lot 3810006 overlaps this record by 13,647 m2 and lot 8710002 by 7,854 m2; the shape here (an OpenStreetMap park outline unioned with P1, P2 and P8) is kept.",
     "digitized_from": "OpenStreetMap (way 56656116, leisure=park, sfrecpark.org facility page)"
    }
   },
@@ -137,20 +137,21 @@
     "relation": "tracked"
    },
    {
-    "date": "2026",
-    "date_label": "~2026",
+    "date": "2027",
+    "date_label": "~2027",
     "status": null,
     "status_label": null,
-    "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+    "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
     "expected": true,
     "approximate": true,
     "sources": [
      {
       "id": "src-rp-mcp-south",
-      "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Late 2026 / Early 2027; Open to the Public, TBD)",
+      "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Mid 2027; Open to the Public, TBD)",
       "publisher": "San Francisco Recreation and Parks Department",
       "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-      "accessed": "2026-10-17"
+      "accessed": "2026-12-21",
+      "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
      },
      {
       "id": "src-rp-mcp-update-2025-07",
@@ -181,7 +182,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Rec and Park's project page now expects construction on the Mission Creek Park South Extension (parcels P2 and P8) to begin in mid-2027; it had said late 2026 or early 2027, as this record showed. The opening is still to be determined.",
+    "source": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)",
+    "sources": [
+     {
+      "title": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_creek_park",
+     "slug": "mission-creek-park",
+     "name": "Mission Creek Park",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -289,10 +321,11 @@
    },
    {
     "id": "src-rp-mcp-south",
-    "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Late 2026 / Early 2027; Open to the Public, TBD)",
+    "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Mid 2027; Open to the Public, TBD)",
     "publisher": "San Francisco Recreation and Parks Department",
     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-    "accessed": "2026-10-17"
+    "accessed": "2026-12-21",
+    "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
    },
    {
     "id": "src-sfrecpark-workshop3-2025",

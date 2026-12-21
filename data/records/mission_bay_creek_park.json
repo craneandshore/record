@@ -3,7 +3,7 @@
   "names": [
     "Mission Creek Park"
   ],
-  "summary": "A waterfront park along Mission Creek in Mission Bay (SF Rec & Park lists it as Mission Creek Park (North and South), bordered by Berry Street to the north and west and Channel Street to the south, ending at 3rd Street), labeled P2 and P3 -- and, for its amphitheater feature, P1 -- on OCII's current Mission Bay South open-space page; its P1 segment was among the first Mission Bay parks to open (2002, per SF Rec & Park's Workshop 3 timeline). The San Francisco Recreation and Park Department assumed management and maintenance of the park on July 1, 2023. The 'complete' status describes the built park; the P8 land and the not-yet-built part of P2 inside the mapped shape are the planned Mission Creek Park South Extension, which Rec and Park's page lists as 'Construction begins, Late 2026 / Early 2027' (an expected date). No source checked gives the surrounding park landscaping's own original construction or opening date, as distinct from the separately dated Mission Creek Park Pavilion within it (see that record).",
+  "summary": "A waterfront park along Mission Creek in Mission Bay (SF Rec & Park lists it as Mission Creek Park (North and South), bordered by Berry Street to the north and west and Channel Street to the south, ending at 3rd Street), labeled P2 and P3 -- and, for its amphitheater feature, P1 -- on OCII's current Mission Bay South open-space page; its P1 segment was among the first Mission Bay parks to open (2002, per SF Rec & Park's Workshop 3 timeline). The San Francisco Recreation and Park Department assumed management and maintenance of the park on July 1, 2023. The 'complete' status describes the built park; the P8 land and the not-yet-built part of P2 inside the mapped shape are the planned Mission Creek Park South Extension, which Rec and Park's page lists as 'Construction begins, Mid 2027' (an expected date). No source checked gives the surrounding park landscaping's own original construction or opening date, as distinct from the separately dated Mission Creek Park Pavilion within it (see that record).",
   "summary_sources": [
     "src-sfrecpark-creekpark",
     "src-ocii-openspace-page",
@@ -33,9 +33,8 @@
       "approximate": false
     },
     {
-      "date": "2026",
-      "window_end": "2027",
-      "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+      "date": "2027",
+      "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
       "sources": [
         "src-rp-mcp-south",
         "src-rp-mcp-update-2025-07"
@@ -143,10 +142,11 @@
     },
     {
       "id": "src-rp-mcp-south",
-      "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Late 2026 / Early 2027; Open to the Public, TBD)",
+      "title": "Mission Creek Park South Extension Project (Estimated Project Schedule: Construction begins, Mid 2027; Open to the Public, TBD)",
       "publisher": "San Francisco Recreation and Parks Department",
       "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-      "accessed": "2026-10-17"
+      "accessed": "2026-12-21",
+      "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
     },
     {
       "id": "src-sfrecpark-workshop3-2025",

@@ -8,7 +8,7 @@
     "Mission Creek Park South Extension -- P2 segment",
     "P2"
   ],
-  "summary": "P2 is one of two parcels (P2 and P8) of the planned Mission Creek Park South Extension; Rec and Park's schematic design keeps the existing Huffaker Park and expands the existing community garden at P2's west end, and the department's page gives construction as starting late 2026 or early 2027.",
+  "summary": "P2 is one of two parcels (P2 and P8) of the planned Mission Creek Park South Extension; Rec and Park's schematic design keeps the existing Huffaker Park and expands the existing community garden at P2's west end, and the department's page gives construction as starting in mid-2027 (an expected date).",
   "summary_sources": [
     "src-rp-mcp-south",
     "src-rp-schematic-p2p8"
@@ -27,9 +27,8 @@
       "approximate": false
     },
     {
-      "date": "2026",
-      "window_end": "2027",
-      "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+      "date": "2027",
+      "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
       "sources": [
         "src-rp-mcp-south",
         "src-rp-mcp-update-2025-07"
@@ -83,7 +82,8 @@
       "title": "Mission Creek Park South Extension Project (project page)",
       "publisher": "San Francisco Recreation and Parks Department",
       "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-      "accessed": "2026-10-10"
+      "accessed": "2026-12-21",
+      "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
     },
     {
       "id": "src-rp-schematic-p2p8",
@@ -112,7 +112,7 @@
     {"id": "src-hoodline-2018", "title": "Life on a Houseboat Is Mostly Ups, Few Downs", "publisher": "Hoodline", "date": "2018-04-06", "url": "https://hoodline.com/2018/04/life-on-a-houseboat-is-mostly-ups-few-downs/", "accessed": "2026-10-18"}
   ],
   "open_questions": [
-    "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected late 2026 or early 2027), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read.",
+    "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read.",
     "The schematic design is undated; its one dated item is a plan sheet of June 23, 2006, so the 'existing' conditions it describes are as of an unknown (probably 2000s) date. The only dated source that shows a Huffaker Park in use is Hoodline, April 6, 2018 (\"getting involved at nearby Huffaker Park\"), which does not say where the park is and does not mention the community garden; no source read dates the garden. The February 10, 2022 Citizens Advisory Committee overview deck could not be read (connection reset) and is not cited.",
     "No construction cost, opening date, designer or contractor was found."
   ],

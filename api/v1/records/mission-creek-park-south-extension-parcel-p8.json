@@ -34,7 +34,7 @@
   "positions": [],
   "address": null,
   "address_sources": [],
-  "summary": "P8 is one of two parcels (P2 and P8) of the planned Mission Creek Park South Extension, which San Francisco Recreation and Parks says OCII and the Mission Bay Development Group are responsible for developing; the department's page gives construction as starting late 2026 or early 2027 and the opening date as to be determined.",
+  "summary": "P8 is one of two parcels (P2 and P8) of the planned Mission Creek Park South Extension, which San Francisco Recreation and Parks says OCII and the Mission Bay Development Group are responsible for developing; the department's page gives construction as starting in mid-2027 (an expected date) and the opening date as to be determined.",
   "summary_sources": [
    "src-rp-mcp-south"
   ],
@@ -156,11 +156,11 @@
     "relation": "tracked"
    },
    {
-    "date": "2026",
-    "date_label": "~2026",
+    "date": "2027",
+    "date_label": "~2027",
     "status": null,
     "status_label": null,
-    "text": "Construction expected to begin 'Late 2026 / Early 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page, which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
+    "text": "Construction expected to begin 'Mid 2027' for the Mission Creek Park South Extension (parcels P2 and P8), per Rec and Park's project page ('Estimated Project Schedule: Construction begins, Mid 2027'), which gives the public opening as 'TBD'; a July 2025 update said construction was expected to begin in 2026 with an 18-month duration",
     "expected": true,
     "approximate": true,
     "sources": [
@@ -169,8 +169,8 @@
       "title": "Mission Creek Park South Extension Project (project page)",
       "publisher": "San Francisco Recreation and Parks Department",
       "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-      "accessed": "2026-10-13",
-      "note": "The page shows no publication or update date. Read 2026-10-13; no date recorded."
+      "accessed": "2026-12-21",
+      "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
      },
      {
       "id": "src-rp-mcp-update-2025-07",
@@ -201,10 +201,41 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Rec and Park's project page now expects construction on the Mission Creek Park South Extension, which includes P8, to begin in mid-2027; it had said late 2026 or early 2027, as this record showed. The opening is still to be determined.",
+    "source": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)",
+    "sources": [
+     {
+      "title": "SF Recreation and Parks Department, Mission Creek Park South Extension Project page (https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_p8_open_space",
+     "slug": "mission-creek-park-south-extension-parcel-p8",
+     "name": "Mission Creek Park South Extension, Parcel P8",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p8/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p8.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [],
   "open_questions": [
-   "No source read gives a construction start date more specific than 'Late 2026 / Early 2027' or any opening date (the page says 'TBD'). As of 2026-10-10 the pages read do not say construction has started.",
+   "No source read gives a construction start date more specific than 'Mid 2027' or any opening date (the page says 'TBD'). As of 2026-12-21 the pages read do not say construction has started.",
    "No construction cost or budget amount was found; the page says only that the project is fully funded through OCII.",
    "The Rec and Park schematic design is undated; its one dated item is a plan sheet of June 23, 2006. The February 10, 2022 Citizens Advisory Committee overview deck linked from the project page could not be read (connection reset) and is not cited.",
    "Designer and contractor for P8 were not found. The schematic design names Catellus and the San Francisco Redevelopment Agency as partners but it is not a statement of who is designing or building the current version.",
@@ -216,8 +247,8 @@
     "title": "Mission Creek Park South Extension Project (project page)",
     "publisher": "San Francisco Recreation and Parks Department",
     "url": "https://sfrecpark.org/1833/Mission-Creek-Park-South-Extension-Proje",
-    "accessed": "2026-10-13",
-    "note": "The page shows no publication or update date. Read 2026-10-13; no date recorded."
+    "accessed": "2026-12-21",
+    "note": "The page shows no publication or update date. Read 2026-12-21: 'Estimated Project Schedule Construction begins , Mid 2027 Open to the Public , TBD'."
    },
    {
     "id": "src-rp-mcp-update-2025-07",

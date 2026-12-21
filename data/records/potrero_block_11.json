@@ -137,8 +137,10 @@
     },
     {
       "key": "height_ft",
-      "value": "130 ft until the 2026 amendment takes effect (adopted D4D, Figure 6.2.3)",
+      "value": "145 ft since November 13, 2026, by our count (Ordinance No. 209-26, Figure 249.87-2); 130 ft under the adopted 2020 Design for Development",
       "sources": [
+        "src-legistar-260724-final",
+        "src-legistar-260770-final",
         "src-d4d-final-fig623"
       ]
     },
@@ -381,7 +383,7 @@
     }
   ],
   "details": [
-    {"text": "2026 height amendment for Block 11: the enacted height map (BOS File 260770 'Leg Final' attachment, p. 29, Figure 249.87-2) labels Block 11 \"145'\"; the Sept 28, 2026 draft Design for Development labelled it \"145' Maximum\" (Appendix A.10) and the adopted D4D's Appendix A.10 labels it \"130' Maximum\". The map is read from the rendered page (Leg Final, p. 29, Figure 249.87-2 'Building Heights Maximum'; its legend reads 'Maximum Height/ Maximum Base Height'); the PDF's text layer for the map is unreliable, so the labels were read by eye. The Board finally passed the ordinance on Oct 6, 2026 and Legistar lists it enacted on Oct 13, 2026. The ordinance takes effect on the 31st day after enactment ('This ordinance shall become effective on the 31st day after enactment', File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from the Oct 13, 2026 enactment that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text. Until then the adopted 130 ft limit applies.", "sources": ["src-legistar-260724-final", "src-legistar-260770-final", "src-bos-da-draft-092826", "src-d4d-final-fig623"]},
+    {"text": "2026 height amendment for Block 11: the enacted height map (BOS File 260770 'Leg Final' attachment, p. 29, Figure 249.87-2) labels Block 11 \"145'\"; the Sept 28, 2026 draft Design for Development labelled it \"145' Maximum\" (Appendix A.10) and the adopted D4D's Appendix A.10 labels it \"130' Maximum\". The map is read from the rendered page (Leg Final, p. 29, Figure 249.87-2 'Building Heights Maximum'; its legend reads 'Maximum Height/ Maximum Base Height'); the PDF's text layer for the map is unreliable, so the labels were read by eye. The Board finally passed the ordinance on Oct 6, 2026 and Legistar lists it enacted on Oct 13, 2026. The ordinance takes effect on the 31st day after enactment ('This ordinance shall become effective on the 31st day after enactment', File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from the Oct 13, 2026 enactment that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text. Before that date the adopted 130 ft limit applied.", "sources": ["src-legistar-260724-final", "src-legistar-260770-final", "src-bos-da-draft-092826", "src-d4d-final-fig623"]},
     {"text": "Floor area of Block 11, further detail: Meyers+ describes the Blocks 11 and 12 office space as having below-grade parking, and the October 7, 2020 Phase 1 approval lists Block 11 with 5,000 sq ft retail, 6,000 PDR, 6,000 childcare and about 48,500 accessory parking besides its commercial space.", "sources": ["src-meyersplus", "src-phase1-2020"]}
   ],
   "open_questions": [

@@ -4,14 +4,15 @@
     "Block 12 West",
     "385 Channel St"
   ],
-  "summary": "Block 12 West -- the 1.6-acre parcel that OCII's August 2026 presentation calls the last remaining development parcel in Mission Bay South (listed as vacant land in the 2015 property management plan) -- is the subject of an MOU between OCII and landowner FOCIL-MB LLC to subdivide the site into a roughly 1.16-acre, ~265-unit 100%-affordable project (up to 90 ft) and a roughly 0.43-acre, ~270-unit market-rate project with inclusionary affordable units (up to 250 ft); on October 6, 2026 the OCII Commission voted to adopt Resolution No. 23-2026, authorizing the MOU (agenda item 5(c); five commissioners voted yes per the minutes). The MOU is only a first step: the minutes record the Executive Director saying the Commission was \"just agreeing to talk\" and was \"in the beginning of the planning process\".",
+  "summary": "Block 12 West -- the 1.6-acre parcel that OCII's August 2026 presentation calls the last remaining development parcel in Mission Bay South (listed as vacant land in the 2015 property management plan) -- is the subject of an MOU between OCII and landowner FOCIL-MB LLC to subdivide the site into a roughly 1.16-acre, ~265-unit 100%-affordable project (up to 90 ft) and a roughly 0.43-acre, ~270-unit market-rate project with inclusionary affordable units (up to 250 ft); on October 6, 2026 the OCII Commission voted to adopt Resolution No. 23-2026, authorizing the MOU (agenda item 5(c); five commissioners voted yes per the minutes). The MOU is only a first step: the minutes record the Executive Director saying the Commission was \"just agreeing to talk\" and was \"in the beginning of the planning process\". On November 19, 2026 OCII issued a request for proposals for the affordable half, targeting about 220 to 265 rental homes for moderate- to very-low-income households with no local public funding; proposals are due January 14, 2027.",
   "summary_sources": [
     "src-ocii-cac-2026",
     "src-mb-lrpmp-2015",
     "src-ocii-agenda-0901",
     "src-ocii-agenda-1006",
     "src-ocii-res-23-2026",
-    "src-ocii-minutes-1006"
+    "src-ocii-minutes-1006",
+    "src-ocii-12w-rfp-2026-11"
   ],
   "milestones": [
     {
@@ -48,25 +49,14 @@
     {
       "date": "2026-10-06",
       "event": "ocii-mbs-block12w-mou-2026",
-      "status": "planned",
-      "text": "OCII Commission scheduled to consider authorizing the Block 12 West MOU with FOCIL-MB (about 265 affordable and 270 market-rate units; Resolution No. 23-2026) at its October 6, 2026 meeting. The August 13, 2026 CAC deck had targeted September 2026; the item was not on the September 1 agenda and the September 15 meeting was cancelled. The outcome is the next milestone.",
-      "sources": [
-        "src-ocii-agenda-1006",
-        "src-ocii-cancel-0915",
-        "src-ocii-cac-2026",
-        "src-ocii-res-23-2026"
-      ],
-      "expected": true,
-      "approximate": false
-    },
-    {
-      "date": "2026-10-06",
-      "event": "ocii-mbs-block12w-mou-2026",
-      "text": "OCII Commission adopts Resolution No. 23-2026, authorizing a Memorandum of Understanding with FOCIL-MB, LLC for Block 12 West (agenda item 5(c)). The minutes of the October 6, 2026 meeting record that \"it was voted by five commissioners\" that the resolution \"be adopted\" (p. 5; printed in capitals, given here in normal case). The minutes' own heading for the item (p. 4) and the resolution itself print No. 23-2026; only the adoption line prints 22-2026. This is the vote on the MOU, not an entitlement or a start of construction.",
+      "text": "OCII Commission adopts Resolution No. 23-2026, authorizing a Memorandum of Understanding with FOCIL-MB, LLC for Block 12 West (agenda item 5(c)). The minutes of the October 6, 2026 meeting record that \"it was voted by five commissioners\" that the resolution \"be adopted\" (p. 5; printed in capitals, given here in normal case). The minutes' own heading for the item (p. 4) and the resolution itself print No. 23-2026; only the adoption line prints 22-2026. The August 13, 2026 advisory committee deck had listed 'Next Steps: September 2026'; the item was not on the September 1 agenda and the September 15 meeting was cancelled. This is the vote on the MOU, not an entitlement or a start of construction.",
       "sources": [
         "src-ocii-minutes-1006",
         "src-ocii-res-23-2026",
-        "src-ocii-agenda-1006"
+        "src-ocii-agenda-1006",
+        "src-ocii-cac-2026",
+        "src-ocii-agenda-0901",
+        "src-ocii-cancel-0915"
       ],
       "expected": false,
       "approximate": false
@@ -168,9 +158,10 @@
     },
     {
       "key": "developer",
-      "value": "Not yet selected for either half of the split parcel; OCII references a forthcoming RFP for the affordable-housing half",
+      "value": "Not yet selected for either half; OCII issued a request for proposals for the affordable half on November 19, 2026 (proposals due January 14, 2027)",
       "sources": [
-        "src-ocii-cac-2026"
+        "src-ocii-cac-2026",
+        "src-ocii-12w-rfp-2026-11"
       ]
     },
     {
