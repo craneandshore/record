@@ -1,11 +1,11 @@
 {
  "api_version": "0",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 1150,
+ "count": 1154,
  "milestones": [
   {
    "date": "1885",
@@ -45367,6 +45367,150 @@
     "name": "Mission Bay South Block 16A",
     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16a/",
     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16a.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "status": null,
+   "status_label": null,
+   "text": "Crane & Shore's founder finds the site still a fenced parking lot, with no construction under way (site visit; Crane & Shore's own observation, not a published source)",
+   "expected": false,
+   "approximate": false,
+   "sources": [
+    {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "source": "Crane & Shore, 2026-12-21",
+   "origin": "record",
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "8711029B",
+    "slug": "mission-bay-south-block-4-east",
+    "name": "Mission Bay South Block 4 East",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "status": null,
+   "status_label": null,
+   "text": "Crane & Shore's founder finds work on the walkway still under way (site visit; Crane & Shore's own observation, not a published source)",
+   "expected": false,
+   "approximate": false,
+   "sources": [
+    {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "source": "Crane & Shore, 2026-12-21",
+   "origin": "record",
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "8719004",
+    "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+    "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+    "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+    "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "status": null,
+   "status_label": null,
+   "text": "Crane & Shore's founder finds the roundabout fully planted, with no sign naming a park (site visit; Crane & Shore's own observation, not a published source)",
+   "expected": false,
+   "approximate": false,
+   "sources": [
+    {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "source": "Crane & Shore, 2026-12-21",
+   "origin": "record",
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "mission_bay_p10_roundabout_island",
+    "slug": "mission-bay-open-space-parcel-p10",
+    "name": "Mission Bay Open Space Parcel P10",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p10/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p10.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "status": null,
+   "status_label": null,
+   "text": "Crane & Shore's founder finds the drawn P2 outline takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (site visit; Crane & Shore's own observation, not a published source)",
+   "expected": false,
+   "approximate": false,
+   "sources": [
+    {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "source": "Crane & Shore, 2026-12-21",
+   "origin": "record",
+   "category": "milestone",
+   "category_label": "Milestone",
+   "record": {
+    "id": "mission_bay_p2_creek_channel",
+    "slug": "mission-creek-park-south-extension-parcel-p2",
+    "name": "Mission Creek Park South Extension, Parcel P2",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
    },
    "site": {
     "slug": "mission-bay",

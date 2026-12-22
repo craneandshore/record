@@ -6,7 +6,7 @@ Crane & Shore covers four sites on San Francisco's central waterfront: Mission R
 
 Two levels of confidence: "parcel" records sit on a real DataSF Assessor parcel; "approximate" records are traced from adopted planning figures and carry their own accuracy note. Nothing is fabricated: a missing date or status means no source supports one. Crane & Shore takes no money from any developer, landowner or agency whose sites it covers.
 
-Record as of 2026-12-21. Terms: https://craneandshore.org/terms/
+Record as of 2026-12-22. Terms: https://craneandshore.org/terms/
 
 ## Machine-readable data (static JSON, no key)
 

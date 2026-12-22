@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -5068,6 +5068,7 @@
     }
    ],
    "open_questions": [
+    "Blue Bottle Coffee at 300 Toni Stone Crossing, Suite E: Hoodline (November 2025) announced the cafe. On December 21, 2026 Google Maps listed both Blue Bottle and Proper Food at the building as open, as checked by Crane & Shore's founder; that is a map listing, not a dated report, so Blue Bottle is still shown as announced until a source dated after its opening is found.",
     "Whether the building is Visa's global headquarters or its market support center: Bisnow (2019-11-06) headlined \"Visa Will Move Global HQ\" to Mission Rock and the Port's October 2023 memo says \"Parcel G will serve as Visa's global headquarters\"; SF YIMBY (2024-09-05) says \"Though once expected to serve as the Global Headquarters for Visa, the building is currently operating as the Visa's Market Support Center\", and Fieldwork's September 9, 2026 release calls it \"the new commercial tower that is home to Visa's Market Support Center\". The SF Examiner (2024-09-04) reports Visa's June 2024 announcement that it had located its \"headquarters and global market support center\" there. Visa's own June 7, 2024 company post uses both terms (subtitle \"Visa's New Headquarters and Market Support Center\"; \"our new HQ\"). Visa's FY2024 annual report (Form 10-K) could not be read (sec.gov refused access). Also, no source gives the date Visa signed its lease: Bisnow (2019) says \"Visa will lease\", and the Port's April 5, 2024 memo says the office space \"is 100% leased to Visa\".",
     "Construction cost and Visa's lease term and rent: not disclosed in anything read (Bisnow gave no term).",
     "Vertical construction start date: SF YIMBY says early summer 2021; the Port's December 2021 update says the site was 'approximately one year into' Phase 1 construction. No groundbreaking date found.",
@@ -12707,6 +12708,42 @@
      "relation": "tracked"
     },
     {
+     "date": "2026-12-21",
+     "date_label": "Dec 21, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "Crane & Shore's founder finds the site still a fenced parking lot, with no construction under way (site visit; Crane & Shore's own observation, not a published source)",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-cs-visit-2026-12-21",
+       "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+       "publisher": "Crane & Shore",
+       "date": "2026-12-21",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "Crane & Shore, 2026-12-21",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "8711029B",
+      "slug": "mission-bay-south-block-4-east",
+      "name": "Mission Bay South Block 4 East",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
+    },
+    {
      "date": "2027",
      "date_label": "~2027",
      "status": "under_construction",
@@ -12869,6 +12906,36 @@
      "date": "2026-12-21",
      "kind": "added",
      "kind_label": "Added",
+     "text": "Our site visit on Dec 21, 2026 found Block 4 East still a fenced parking lot, with no construction under way.",
+     "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+     "sources": [
+      {
+       "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+      }
+     ],
+     "category": "coverage",
+     "category_label": "Coverage",
+     "record": {
+      "id": "8711029B",
+      "slug": "mission-bay-south-block-4-east",
+      "name": "Mission Bay South Block 4 East",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "added",
+     "kind_label": "Added",
      "text": "A November 2026 invitation to bid for Phase I says the project has been awarded to the Swinerton|Rubecon Joint Venture and that the trades are bid on a schedule with an April 2027 notice to proceed, an expected date. Phase I is one 16-story tower of 165 homes, all affordable.",
      "source": "Swinerton|Rubecon Joint Venture, Invitation to Bid, MB4E Phase I Bid Package IV, Nov 17, 2026, posted by OCII (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)",
      "sources": [
@@ -12914,7 +12981,7 @@
     "Construction start and completion dates are all expected dates, not events. The developer's own project site (mb4e.com, undated) gives Phase I construction start Q1 2027 and completion Q2 2029, Phase II start Q1 2028 and completion Q3 2030, pending financing. OCII's schedules of performance (Exhibit L to Resolutions 03-2026 and 04-2026) give estimated Notice to Proceed of February 2027 (Phase I) and February 2028 (Phase II) and estimated Certificate of Final Completion and Occupancy of July 2029 and October 2030.",
     "Two of the February 2026 resolutions name the Phase I borrower \"Mission Bay 4 Associates, L.P.\" (Resolution No. 02-2026's recital on the concurrent Phase I loan, and the resolving clause of Resolution No. 03-2026), apparently a slip; the September 2024 staff memo, the operative clause of Resolution No. 02-2026 and the loan agreement in Exhibit A to Resolution No. 03-2026 name it \"Mission Bay 4 East Associates, L.P.\", the name used here.",
     "No public official's or community group's stated position on the project as a whole has been found and sourced. OCII's September 2024 staff memo records that OCII staff presented the recommended developer to the Mission Bay Citizens Advisory Committee on May 9, 2024 and \"the MB CAC had no objections\".",
-    "OCII's September 2024 staff memo and its attached RFQ say the site \"is currently in use as a temporary parking lot without any structures\" and \"is currently serving as a surface parking lot\", with termination of the parking operator's lease \"anticipated for early 2027\"; these are 2024 statements, and Crane & Shore's own on-site observation of a parking lot on 2026-09-13 is not a published source. No cited document says whether the project is administratively separate from the Giants/Tishman Speyer Mission Rock masterplan; the memo mentions only modeling \"bulk and tower separation restrictions similar to those applied to the Mission Rock project\".",
+    "OCII's September 2024 staff memo and its attached RFQ say the site \"is currently in use as a temporary parking lot without any structures\" and \"is currently serving as a surface parking lot\", with termination of the parking operator's lease \"anticipated for early 2027\"; these are 2024 statements, and Crane & Shore's own on-site observation of a parking lot on 2026-09-13 is not a published source. No cited document says whether the project is administratively separate from the Giants/Tishman Speyer Mission Rock masterplan; the memo mentions only modeling \"bulk and tower separation restrictions similar to those applied to the Mission Rock project\". On December 21, 2026 Crane & Shore's founder found it still a fenced parking lot, with no construction under way (our own observation).",
     "A City Spring 2026 development forecast was cited for the same schedule, but its document is no longer available at the published address and could not be read; the construction start dates rest on the developer's own site (mb4e.com: Phase I Q1 2027, Phase II Q1 2028, pending financing)."
    ],
    "sources": [
@@ -12991,6 +13058,13 @@
      "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
     },
     {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "sfyimby.com/2025/06/renderings-revealed-for-23-story-affordable-housing-in-mission-bay-san-francisco.html",
      "url": "https://sfyimby.com/2025/06/renderings-revealed-for-23-story-affordable-housing-in-mission-bay-san-francisco.html"
@@ -12998,7 +13072,7 @@
    ],
    "notes": "Mission Bay South Block 4 East -- 398-unit, 100% affordable (30-95% AMI per SF YIMBY, 2025) two-phase development (Phase I: 165 units/16 stories on the southern half of the block, facing China Basin and Third Streets; Phase II: 233 units/23 stories on the northern half, facing Mission Rock and Third Streets, per the 2026 OCII Notice of Exemption), plus an approximately 1,253 sq ft ground-floor retail space (same Notice of Exemption; SF YIMBY's 2025 article gave 1,280 sq ft), at 1290 3rd St (DataSF Parcels) on the block bounded by Mission Rock, Third and China Basin Streets. Developed by Curtis Development + Bayview Senior Services under SF's Office of Community Investment and Infrastructure (OCII) in the Mission Bay South Redevelopment Project Area. No cited source describes it as part of, or administratively separate from, the Giants/Tishman Speyer Mission Rock masterplan (the Verde/Canyon rows above), though it sits next to that area and faces a street named Mission Rock St. Site use: Crane & Shore observed a surface parking lot here on the ground (2026-09-13); OCII's September 2024 staff memo and its attached RFQ also describe the site as a surface/temporary parking lot (a 2024 statement). Construction: the developer's project site (mb4e.com) lists Phase I construction start Q1 2027 and Phase II Q1 2028, pending financing, with bid packages through Q3 2026; a City Spring 2026 development forecast was cited for the same schedule, but its document is no longer available at the published address and could not be read. Not under vertical construction as of 2026-09-13 (Crane & Shore's own observation), despite likely visible fencing/site-prep activity. NOTE: added after Crane & Shore's own on-the-ground observation of this lot; the other facts were checked against OCII commission exhibits, the Notice of Exemption and DataSF parcel records. (mb4e.com; sfyimby.com/2025/06/renderings-revealed-for-23-story-affordable-housing-in-mission-bay-san-francisco.html)",
    "has_record_file": true,
-   "last_verified": "2026-09-29",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -17639,9 +17713,76 @@
       "url": "https://craneandshore.org/sites/mission-bay/"
      },
      "relation": "tracked"
+    },
+    {
+     "date": "2026-12-21",
+     "date_label": "Dec 21, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "Crane & Shore's founder finds work on the walkway still under way (site visit; Crane & Shore's own observation, not a published source)",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-cs-visit-2026-12-21",
+       "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+       "publisher": "Crane & Shore",
+       "date": "2026-12-21",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "Crane & Shore, 2026-12-21",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "8719004",
+      "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+      "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+      "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+      "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "added",
+     "kind_label": "Added",
+     "text": "Our site visit on Dec 21, 2026 found work on the walkway between Blocks 9 and 9A still under way.",
+     "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+     "sources": [
+      {
+       "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+      }
+     ],
+     "category": "coverage",
+     "category_label": "Coverage",
+     "record": {
+      "id": "8719004",
+      "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+      "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+      "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+      "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/owner_20261027_101734.jpg",
@@ -17657,7 +17798,7 @@
     }
    ],
    "open_questions": [
-    "No source read gives a construction start date, an opening date or an expected completion date for this walkway. The status rests on Crane & Shore's own photograph of October 27, 2026.",
+    "No source read gives a construction start date, an opening date or an expected completion date for this walkway. The status rests on Crane & Shore's own observations: a photograph of October 27, 2026, and a site visit on December 21, 2026 that found work still under way.",
     "The April 2024 resolution says that, apart from Bridgeview Way between Blocks 9 and 9A 'depicted as Lot B', 'All development including infrastructure and open space within the Major Phase is complete or imminently under construction'. It does not say when work on Lot B was to start, and no source read says what is being built there now.",
     "The name rests on OCII's description of Bridgeview Way Lot B as 'a private mid-block Vara corridor, between Blocks 9 and 9A' (Resolution No. 08-2024) and the developer's plan sheets headed '9/9A Midblock (Bridgeview Way)'; no source read calls it a paseo. No source read says Assessor lot 8719004 is Lot B."
    ],
@@ -17695,6 +17836,13 @@
      "accessed": "2026-10-27"
     },
     {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "data.sf.gov/resource/acdm-wktn.json?blklot=8719004",
      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8719004"
@@ -17702,7 +17850,7 @@
    ],
    "notes": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A), 406 China Basin St -- the walkway between Mission Bay South Block 9 (8719003, HomeRise, 410 China Basin St) and Block 9A (8719008, 400 China Basin St): OCII's Resolution No. 08-2024 (adopted April 16, 2024) calls it Lot B of Bridgeview Way, 'a private mid-block Vara corridor, between Blocks 9 and 9A', and approved a design that removes local vehicular access and adds removable bollards for emergency vehicle access. Not the Mission Rock paseo north of Toni Stone Crossing, about 350 m north, which is a separate record (8719A007). Its own real Assessor lot, 8719004 (active; DataSF lists it as 406 China Basin St, recorded 2005-05-31). Under construction on Oct 27, 2026, per the founder's own photograph that day, taken from China Basin St looking north: a chain-link fence, a mini excavator and graded ground with utility stubs and survey stakes. The photograph is Crane & Shore's own observation, not a published source; no source read gives a construction start date, an opening date or an expected completion. Added 2026-10-27.",
    "has_record_file": true,
-   "last_verified": "2026-10-27",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -117514,6 +117662,42 @@
      "relation": "tracked"
     },
     {
+     "date": "2026-12-21",
+     "date_label": "Dec 21, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "Crane & Shore's founder finds the drawn P2 outline takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (site visit; Crane & Shore's own observation, not a published source)",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-cs-visit-2026-12-21",
+       "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+       "publisher": "Crane & Shore",
+       "date": "2026-12-21",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "Crane & Shore, 2026-12-21",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "mission_bay_p2_creek_channel",
+      "slug": "mission-creek-park-south-extension-parcel-p2",
+      "name": "Mission Creek Park South Extension, Parcel P2",
+      "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+      "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
+    },
+    {
      "date": "2027",
      "date_label": "~2027",
      "status": null,
@@ -117560,6 +117744,36 @@
     }
    ],
    "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "added",
+     "kind_label": "Added",
+     "text": "Our site visit on Dec 21, 2026 found Huffaker Park, fenced empty ground and a community garden inside the outline drawn for P2, and no park construction under way.",
+     "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+     "sources": [
+      {
+       "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+      }
+     ],
+     "category": "coverage",
+     "category_label": "Coverage",
+     "record": {
+      "id": "mission_bay_p2_creek_channel",
+      "slug": "mission-creek-park-south-extension-parcel-p2",
+      "name": "Mission Creek Park South Extension, Parcel P2",
+      "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+      "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
     {
      "date": "2026-12-21",
      "kind": "correction",
@@ -117616,7 +117830,7 @@
     }
    ],
    "open_questions": [
-    "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read.",
+    "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read. On December 21, 2026 Crane & Shore's founder found the outline drawn here takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (our own observation); the founder understands the garden will move when construction starts, but no published source read says so.",
     "The schematic design is undated; its one dated item is a plan sheet of June 23, 2006, so the 'existing' conditions it describes are as of an unknown (probably 2000s) date. The only dated source that shows a Huffaker Park in use is Hoodline, April 6, 2018 (\"getting involved at nearby Huffaker Park\"), which does not say where the park is and does not mention the community garden; no source read dates the garden. The February 10, 2022 Citizens Advisory Committee overview deck could not be read (connection reset) and is not cited.",
     "No construction cost, opening date, designer or contractor was found."
    ],
@@ -117662,6 +117876,13 @@
      "accessed": "2026-10-18"
     },
     {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf"
@@ -117674,7 +117895,7 @@
    ],
    "notes": "OCII plan parcel P2. Runs along the near (south/west) bank of Mission Creek between the creek and Channel St, from about where P8 hands off near the Mission Bay Circle roundabout, northeast toward the creek bend. Sources: OCII's Dec 2019 Mission Bay Land Use Map, which labels P2 on the south bank of Mission Creek (the label is in its text layer; colour and exact position were not re-checked), and SF Recreation and Park's Mission Creek Park South Extension project page, which says Parcels 2 and 8 will be a park along Mission Bay Drive and Channel Street that Rec and Park will own and operate. Today it holds the existing Huffaker Park path and a community garden, which Rec and Park's schematic design for the project says will be preserved and incorporated, with the path's paving brought up to city standards. Construction is expected to begin 'Mid 2027' per Rec and Park's project page (read December 21, 2026) (an expected date; the same page gives the opening as 'TBD', and no source read says construction has started). The 'existing' status describes only what stands there today, the Huffaker Park path and garden: the planned park on P2 and P8 is not built, OCII's Nov 14, 2024 CAC update map labels 'Mission Creek Park P2 & P8 coming soon' and shades it as planned park, and whether the whole parcel counts as an existing park is not clear from the sources read.",
    "has_record_file": true,
-   "last_verified": "2026-10-19",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -119286,9 +119507,76 @@
       "url": "https://craneandshore.org/sites/mission-bay/"
      },
      "relation": "tracked"
+    },
+    {
+     "date": "2026-12-21",
+     "date_label": "Dec 21, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "Crane & Shore's founder finds the roundabout fully planted, with no sign naming a park (site visit; Crane & Shore's own observation, not a published source)",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-cs-visit-2026-12-21",
+       "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+       "publisher": "Crane & Shore",
+       "date": "2026-12-21",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "Crane & Shore, 2026-12-21",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "mission_bay_p10_roundabout_island",
+      "slug": "mission-bay-open-space-parcel-p10",
+      "name": "Mission Bay Open Space Parcel P10",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p10/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p10.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "added",
+     "kind_label": "Added",
+     "text": "Our site visit on Dec 21, 2026 found the Mission Bay Circle roundabout fully planted, with no sign naming a park.",
+     "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+     "sources": [
+      {
+       "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+      }
+     ],
+     "category": "coverage",
+     "category_label": "Coverage",
+     "record": {
+      "id": "mission_bay_p10_roundabout_island",
+      "slug": "mission-bay-open-space-parcel-p10",
+      "name": "Mission Bay Open Space Parcel P10",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p10/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p10.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -119350,7 +119638,7 @@
     "EPA's July 2012 brownfields fact sheet names \"Mission Bay Park P10\" (Subgrant 4, $760,000) for \"the construction of Park P10 and Mission Bay Circle\" and carries the photo caption \"Landscaping and hardscaping enhance the look of Mission Bay Park P10\"; it gives no start or completion year. EPA's November 4, 2011 advisory announces a tour \"to celebrate the completion of Mission Bay Drive and Circle\", while Bay Crossings (December 2011) calls Mission Bay Circle \"a landscaped turnaround that will eventually serve as a gateway\" and says a new road \"will open in early-to-mid 2012\"; those two sources differ on how finished the Circle was in November 2011. No source read dates the start or completion of the park itself.",
     "Who built and who holds it: the City's September 22, 2023 draft Mission Bay parks agreement (recital D) lists P10, P11 and P11A among the parks 'completed and accepted' and managed by OCII under its ground lease, and section 5(j) says they 'are not being accepted by RPD, and will remain public rights of way under the jurisdiction of PW' (Public Works), with any CFD funds used by RPD to maintain them on PW's behalf or passed to PW. Recital C says the master developer (Catellus and its successors) was obliged to develop the Mission Bay parks; no source read says who built these three parcels. The Port's October 6, 2023 memo says the Board would need to vacate the public right-of-way status on the park parcels, and the Board's December 5, 2023 resolution (File 231132) approved the agreement and said Port and RPD expected to seek the jurisdictional transfer by a separate ordinance in early 2024. No signed agreement, transfer ordinance or later source on these three parcels was found, so Public Works is the holder per the draft only.",
     "As of 2026-09-29, no source read dates the start or completion of Park P10 itself. The July 2012 EPA fact sheet (undated construction, 'projected' workers) and the Nov 2011 EPA advisory (completion of 'Mission Bay Drive and Circle') do not separate the island; the earlier '2010 under construction' milestone had no source for its year and was removed, and the Nov 2011 milestone's 'under construction' status was removed because the EPA advisory contradicts it.",
-    "Whether Park P10 is only the roundabout's center island is unconfirmed: EPA's fact sheet gives $760,000 for 'the construction of Park P10 and Mission Bay Circle' together, which looks large for an island alone. The 'landscaped with grass and trees' description rests on Crane & Shore's reading of satellite imagery, not a document."
+    "Whether Park P10 is only the roundabout's center island is unconfirmed: EPA's fact sheet gives $760,000 for 'the construction of Park P10 and Mission Bay Circle' together, which looks large for an island alone. The 'landscaped with grass and trees' description rests on Crane & Shore's reading of satellite imagery, not a document. On December 21, 2026 Crane & Shore's founder found the roundabout fully planted and no sign naming a park (our own observation); that does not settle whether the 40,292 sq ft OCII lists for P10 includes land beyond the island."
    ],
    "sources": [
     {
@@ -119417,11 +119705,18 @@
      "date": "2023-10-06",
      "url": "https://www.sfport.com/media/9124/download",
      "accessed": "2026-10-13"
+    },
+    {
+     "id": "src-cs-visit-2026-12-21",
+     "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+     "publisher": "Crane & Shore",
+     "date": "2026-12-21",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "Center island of the 'Mission Bay Circle' roundabout, matching plan label P10 on OCII's December 2019 Mission Bay Land Use Map; EPA's July 2012 fact sheet names 'Park P10 and Mission Bay Circle' together. Described as landscaped with grass and trees from Crane & Shore's reading of satellite imagery (no document cited for that detail); the roundabout's own median (P11A) and connector strip (P11) are tracked separately.",
    "has_record_file": true,
-   "last_verified": "2026-09-22",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",

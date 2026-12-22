@@ -37,6 +37,16 @@
       "expected": false,
       "approximate": false,
       "date_kind": "observed"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Crane & Shore's founder finds work on the walkway still under way (site visit; Crane & Shore's own observation, not a published source)",
+      "sources": [
+        "src-cs-visit-2026-12-21"
+      ],
+      "expected": false,
+      "approximate": false,
+      "date_kind": "observed"
     }
   ],
   "costs": [],
@@ -86,12 +96,19 @@
       "date": "2026-10-27",
       "url": "https://github.com/craneandshore/record/blob/main/data/manual/images/mission_bay/owner_20261027_101734.jpg",
       "accessed": "2026-10-27"
+    },
+    {
+      "id": "src-cs-visit-2026-12-21",
+      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+      "publisher": "Crane & Shore",
+      "date": "2026-12-21",
+      "accessed": "2026-12-21"
     }
   ],
   "open_questions": [
-    "No source read gives a construction start date, an opening date or an expected completion date for this walkway. The status rests on Crane & Shore's own photograph of October 27, 2026.",
+    "No source read gives a construction start date, an opening date or an expected completion date for this walkway. The status rests on Crane & Shore's own observations: a photograph of October 27, 2026, and a site visit on December 21, 2026 that found work still under way.",
     "The April 2024 resolution says that, apart from Bridgeview Way between Blocks 9 and 9A 'depicted as Lot B', 'All development including infrastructure and open space within the Major Phase is complete or imminently under construction'. It does not say when work on Lot B was to start, and no source read says what is being built there now.",
     "The name rests on OCII's description of Bridgeview Way Lot B as 'a private mid-block Vara corridor, between Blocks 9 and 9A' (Resolution No. 08-2024) and the developer's plan sheets headed '9/9A Midblock (Bridgeview Way)'; no source read calls it a paseo. No source read says Assessor lot 8719004 is Lot B."
   ],
-  "last_verified": "2026-10-27"
+  "last_verified": "2026-12-21"
 }

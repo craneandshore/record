@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -1055,6 +1055,7 @@
    }
   ],
   "open_questions": [
+   "Blue Bottle Coffee at 300 Toni Stone Crossing, Suite E: Hoodline (November 2025) announced the cafe. On December 21, 2026 Google Maps listed both Blue Bottle and Proper Food at the building as open, as checked by Crane & Shore's founder; that is a map listing, not a dated report, so Blue Bottle is still shown as announced until a source dated after its opening is found.",
    "Whether the building is Visa's global headquarters or its market support center: Bisnow (2019-11-06) headlined \"Visa Will Move Global HQ\" to Mission Rock and the Port's October 2023 memo says \"Parcel G will serve as Visa's global headquarters\"; SF YIMBY (2024-09-05) says \"Though once expected to serve as the Global Headquarters for Visa, the building is currently operating as the Visa's Market Support Center\", and Fieldwork's September 9, 2026 release calls it \"the new commercial tower that is home to Visa's Market Support Center\". The SF Examiner (2024-09-04) reports Visa's June 2024 announcement that it had located its \"headquarters and global market support center\" there. Visa's own June 7, 2024 company post uses both terms (subtitle \"Visa's New Headquarters and Market Support Center\"; \"our new HQ\"). Visa's FY2024 annual report (Form 10-K) could not be read (sec.gov refused access). Also, no source gives the date Visa signed its lease: Bisnow (2019) says \"Visa will lease\", and the Port's April 5, 2024 memo says the office space \"is 100% leased to Visa\".",
    "Construction cost and Visa's lease term and rent: not disclosed in anything read (Bisnow gave no term).",
    "Vertical construction start date: SF YIMBY says early summer 2021; the Port's December 2021 update says the site was 'approximately one year into' Phase 1 construction. No groundbreaking date found.",

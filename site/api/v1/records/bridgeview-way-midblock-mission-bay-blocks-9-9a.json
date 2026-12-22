@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -130,9 +130,76 @@
      "url": "https://craneandshore.org/sites/mission-bay/"
     },
     "relation": "tracked"
+   },
+   {
+    "date": "2026-12-21",
+    "date_label": "Dec 21, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Crane & Shore's founder finds work on the walkway still under way (site visit; Crane & Shore's own observation, not a published source)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-cs-visit-2026-12-21",
+      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+      "publisher": "Crane & Shore",
+      "date": "2026-12-21",
+      "accessed": "2026-12-21"
+     }
+    ],
+    "source": "Crane & Shore, 2026-12-21",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "8719004",
+     "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+     "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+     "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+     "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "Our site visit on Dec 21, 2026 found work on the walkway between Blocks 9 and 9A still under way.",
+    "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+    "sources": [
+     {
+      "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+     }
+    ],
+    "category": "coverage",
+    "category_label": "Coverage",
+    "record": {
+     "id": "8719004",
+     "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+     "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+     "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+     "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/owner_20261027_101734.jpg",
@@ -148,7 +215,7 @@
    }
   ],
   "open_questions": [
-   "No source read gives a construction start date, an opening date or an expected completion date for this walkway. The status rests on Crane & Shore's own photograph of October 27, 2026.",
+   "No source read gives a construction start date, an opening date or an expected completion date for this walkway. The status rests on Crane & Shore's own observations: a photograph of October 27, 2026, and a site visit on December 21, 2026 that found work still under way.",
    "The April 2024 resolution says that, apart from Bridgeview Way between Blocks 9 and 9A 'depicted as Lot B', 'All development including infrastructure and open space within the Major Phase is complete or imminently under construction'. It does not say when work on Lot B was to start, and no source read says what is being built there now.",
    "The name rests on OCII's description of Bridgeview Way Lot B as 'a private mid-block Vara corridor, between Blocks 9 and 9A' (Resolution No. 08-2024) and the developer's plan sheets headed '9/9A Midblock (Bridgeview Way)'; no source read calls it a paseo. No source read says Assessor lot 8719004 is Lot B."
   ],
@@ -186,6 +253,13 @@
     "accessed": "2026-10-27"
    },
    {
+    "id": "src-cs-visit-2026-12-21",
+    "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+    "publisher": "Crane & Shore",
+    "date": "2026-12-21",
+    "accessed": "2026-12-21"
+   },
+   {
     "id": null,
     "title": "data.sf.gov/resource/acdm-wktn.json?blklot=8719004",
     "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8719004"
@@ -193,7 +267,7 @@
   ],
   "notes": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A), 406 China Basin St -- the walkway between Mission Bay South Block 9 (8719003, HomeRise, 410 China Basin St) and Block 9A (8719008, 400 China Basin St): OCII's Resolution No. 08-2024 (adopted April 16, 2024) calls it Lot B of Bridgeview Way, 'a private mid-block Vara corridor, between Blocks 9 and 9A', and approved a design that removes local vehicular access and adds removable bollards for emergency vehicle access. Not the Mission Rock paseo north of Toni Stone Crossing, about 350 m north, which is a separate record (8719A007). Its own real Assessor lot, 8719004 (active; DataSF lists it as 406 China Basin St, recorded 2005-05-31). Under construction on Oct 27, 2026, per the founder's own photograph that day, taken from China Basin St looking north: a chain-link fence, a mini excavator and graded ground with utility stubs and survey stakes. The photograph is Crane & Shore's own observation, not a published source; no source read gives a construction start date, an opening date or an expected completion. Added 2026-10-27.",
   "has_record_file": true,
-  "last_verified": "2026-10-27",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

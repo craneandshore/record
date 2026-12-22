@@ -36,6 +36,16 @@
       ],
       "expected": false,
       "approximate": true
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Crane & Shore's founder finds the roundabout fully planted, with no sign naming a park (site visit; Crane & Shore's own observation, not a published source)",
+      "sources": [
+        "src-cs-visit-2026-12-21"
+      ],
+      "expected": false,
+      "approximate": false,
+      "date_kind": "observed"
     }
   ],
   "costs": [],
@@ -167,6 +177,13 @@
       "date": "2023-10-06",
       "url": "https://www.sfport.com/media/9124/download",
       "accessed": "2026-10-13"
+    },
+    {
+      "id": "src-cs-visit-2026-12-21",
+      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+      "publisher": "Crane & Shore",
+      "date": "2026-12-21",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
@@ -176,7 +193,7 @@
     "EPA's July 2012 brownfields fact sheet names \"Mission Bay Park P10\" (Subgrant 4, $760,000) for \"the construction of Park P10 and Mission Bay Circle\" and carries the photo caption \"Landscaping and hardscaping enhance the look of Mission Bay Park P10\"; it gives no start or completion year. EPA's November 4, 2011 advisory announces a tour \"to celebrate the completion of Mission Bay Drive and Circle\", while Bay Crossings (December 2011) calls Mission Bay Circle \"a landscaped turnaround that will eventually serve as a gateway\" and says a new road \"will open in early-to-mid 2012\"; those two sources differ on how finished the Circle was in November 2011. No source read dates the start or completion of the park itself.",
     "Who built and who holds it: the City's September 22, 2023 draft Mission Bay parks agreement (recital D) lists P10, P11 and P11A among the parks 'completed and accepted' and managed by OCII under its ground lease, and section 5(j) says they 'are not being accepted by RPD, and will remain public rights of way under the jurisdiction of PW' (Public Works), with any CFD funds used by RPD to maintain them on PW's behalf or passed to PW. Recital C says the master developer (Catellus and its successors) was obliged to develop the Mission Bay parks; no source read says who built these three parcels. The Port's October 6, 2023 memo says the Board would need to vacate the public right-of-way status on the park parcels, and the Board's December 5, 2023 resolution (File 231132) approved the agreement and said Port and RPD expected to seek the jurisdictional transfer by a separate ordinance in early 2024. No signed agreement, transfer ordinance or later source on these three parcels was found, so Public Works is the holder per the draft only.",
     "As of 2026-09-29, no source read dates the start or completion of Park P10 itself. The July 2012 EPA fact sheet (undated construction, 'projected' workers) and the Nov 2011 EPA advisory (completion of 'Mission Bay Drive and Circle') do not separate the island; the earlier '2010 under construction' milestone had no source for its year and was removed, and the Nov 2011 milestone's 'under construction' status was removed because the EPA advisory contradicts it.",
-    "Whether Park P10 is only the roundabout's center island is unconfirmed: EPA's fact sheet gives $760,000 for 'the construction of Park P10 and Mission Bay Circle' together, which looks large for an island alone. The 'landscaped with grass and trees' description rests on Crane & Shore's reading of satellite imagery, not a document."
+    "Whether Park P10 is only the roundabout's center island is unconfirmed: EPA's fact sheet gives $760,000 for 'the construction of Park P10 and Mission Bay Circle' together, which looks large for an island alone. The 'landscaped with grass and trees' description rests on Crane & Shore's reading of satellite imagery, not a document. On December 21, 2026 Crane & Shore's founder found the roundabout fully planted and no sign naming a park (our own observation); that does not settle whether the 40,292 sq ft OCII lists for P10 includes land beyond the island."
   ],
-  "last_verified": "2026-09-22"
+  "last_verified": "2026-12-21"
 }

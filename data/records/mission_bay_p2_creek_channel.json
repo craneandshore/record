@@ -35,6 +35,16 @@
       ],
       "expected": true,
       "approximate": true
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Crane & Shore's founder finds the drawn P2 outline takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (site visit; Crane & Shore's own observation, not a published source)",
+      "sources": [
+        "src-cs-visit-2026-12-21"
+      ],
+      "expected": false,
+      "approximate": false,
+      "date_kind": "observed"
     }
   ],
   "costs": [],
@@ -130,12 +140,19 @@
       "url": "https://sfocii.org/sites/default/files/inline-files/02%20Mission%20Bay.pdf",
       "accessed": "2026-10-10"
     },
-    {"id": "src-hoodline-2018", "title": "Life on a Houseboat Is Mostly Ups, Few Downs", "publisher": "Hoodline", "date": "2018-04-06", "url": "https://hoodline.com/2018/04/life-on-a-houseboat-is-mostly-ups-few-downs/", "accessed": "2026-10-18"}
+    {"id": "src-hoodline-2018", "title": "Life on a Houseboat Is Mostly Ups, Few Downs", "publisher": "Hoodline", "date": "2018-04-06", "url": "https://hoodline.com/2018/04/life-on-a-houseboat-is-mostly-ups-few-downs/", "accessed": "2026-10-18"},
+    {
+      "id": "src-cs-visit-2026-12-21",
+      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+      "publisher": "Crane & Shore",
+      "date": "2026-12-21",
+      "accessed": "2026-12-21"
+    }
   ],
   "open_questions": [
-    "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read.",
+    "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read. On December 21, 2026 Crane & Shore's founder found the outline drawn here takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (our own observation); the founder understands the garden will move when construction starts, but no published source read says so.",
     "The schematic design is undated; its one dated item is a plan sheet of June 23, 2006, so the 'existing' conditions it describes are as of an unknown (probably 2000s) date. The only dated source that shows a Huffaker Park in use is Hoodline, April 6, 2018 (\"getting involved at nearby Huffaker Park\"), which does not say where the park is and does not mention the community garden; no source read dates the garden. The February 10, 2022 Citizens Advisory Committee overview deck could not be read (connection reset) and is not cited.",
     "No construction cost, opening date, designer or contractor was found."
   ],
-  "last_verified": "2026-10-19"
+  "last_verified": "2026-12-21"
 }

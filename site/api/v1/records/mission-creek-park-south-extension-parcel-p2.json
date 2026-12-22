@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -171,6 +171,42 @@
     "relation": "tracked"
    },
    {
+    "date": "2026-12-21",
+    "date_label": "Dec 21, 2026",
+    "status": null,
+    "status_label": null,
+    "text": "Crane & Shore's founder finds the drawn P2 outline takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (site visit; Crane & Shore's own observation, not a published source)",
+    "expected": false,
+    "approximate": false,
+    "sources": [
+     {
+      "id": "src-cs-visit-2026-12-21",
+      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+      "publisher": "Crane & Shore",
+      "date": "2026-12-21",
+      "accessed": "2026-12-21"
+     }
+    ],
+    "source": "Crane & Shore, 2026-12-21",
+    "origin": "record",
+    "category": "milestone",
+    "category_label": "Milestone",
+    "record": {
+     "id": "mission_bay_p2_creek_channel",
+     "slug": "mission-creek-park-south-extension-parcel-p2",
+     "name": "Mission Creek Park South Extension, Parcel P2",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked"
+   },
+   {
     "date": "2027",
     "date_label": "~2027",
     "status": null,
@@ -217,6 +253,36 @@
    }
   ],
   "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "added",
+    "kind_label": "Added",
+    "text": "Our site visit on Dec 21, 2026 found Huffaker Park, fenced empty ground and a community garden inside the outline drawn for P2, and no park construction under way.",
+    "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+    "sources": [
+     {
+      "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+     }
+    ],
+    "category": "coverage",
+    "category_label": "Coverage",
+    "record": {
+     "id": "mission_bay_p2_creek_channel",
+     "slug": "mission-creek-park-south-extension-parcel-p2",
+     "name": "Mission Creek Park South Extension, Parcel P2",
+     "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+     "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
    {
     "date": "2026-12-21",
     "kind": "correction",
@@ -273,7 +339,7 @@
    }
   ],
   "open_questions": [
-   "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read.",
+   "What stands on P2 today? Rec and Park's schematic design describes an existing Huffaker Park (path to be kept, paving to be brought up to city standards) and an existing community garden of 11,500 square feet at P2, but the planned Mission Creek Park South Extension on P2 and P8 is not built (construction expected to begin in mid-2027, per Rec and Park's project page), and OCII's 2015 plan lists P2 as 'Vacant Lot/Land'. Whether the whole parcel counts as an existing park is not clear from the sources read. On December 21, 2026 Crane & Shore's founder found the outline drawn here takes in Huffaker Park, fenced empty ground and a community garden, with no park construction under way (our own observation); the founder understands the garden will move when construction starts, but no published source read says so.",
    "The schematic design is undated; its one dated item is a plan sheet of June 23, 2006, so the 'existing' conditions it describes are as of an unknown (probably 2000s) date. The only dated source that shows a Huffaker Park in use is Hoodline, April 6, 2018 (\"getting involved at nearby Huffaker Park\"), which does not say where the park is and does not mention the community garden; no source read dates the garden. The February 10, 2022 Citizens Advisory Committee overview deck could not be read (connection reset) and is not cited.",
    "No construction cost, opening date, designer or contractor was found."
   ],
@@ -319,6 +385,13 @@
     "accessed": "2026-10-18"
    },
    {
+    "id": "src-cs-visit-2026-12-21",
+    "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+    "publisher": "Crane & Shore",
+    "date": "2026-12-21",
+    "accessed": "2026-12-21"
+   },
+   {
     "id": null,
     "title": "sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
     "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf"
@@ -331,7 +404,7 @@
   ],
   "notes": "OCII plan parcel P2. Runs along the near (south/west) bank of Mission Creek between the creek and Channel St, from about where P8 hands off near the Mission Bay Circle roundabout, northeast toward the creek bend. Sources: OCII's Dec 2019 Mission Bay Land Use Map, which labels P2 on the south bank of Mission Creek (the label is in its text layer; colour and exact position were not re-checked), and SF Recreation and Park's Mission Creek Park South Extension project page, which says Parcels 2 and 8 will be a park along Mission Bay Drive and Channel Street that Rec and Park will own and operate. Today it holds the existing Huffaker Park path and a community garden, which Rec and Park's schematic design for the project says will be preserved and incorporated, with the path's paving brought up to city standards. Construction is expected to begin 'Mid 2027' per Rec and Park's project page (read December 21, 2026) (an expected date; the same page gives the opening as 'TBD', and no source read says construction has started). The 'existing' status describes only what stands there today, the Huffaker Park path and garden: the planned park on P2 and P8 is not built, OCII's Nov 14, 2024 CAC update map labels 'Mission Creek Park P2 & P8 coming soon' and shades it as planned park, and whether the whole parcel counts as an existing park is not clear from the sources read.",
   "has_record_file": true,
-  "last_verified": "2026-10-19",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

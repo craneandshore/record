@@ -127,6 +127,16 @@
       ],
       "expected": false,
       "approximate": false
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Crane & Shore's founder finds the site still a fenced parking lot, with no construction under way (site visit; Crane & Shore's own observation, not a published source)",
+      "sources": [
+        "src-cs-visit-2026-12-21"
+      ],
+      "expected": false,
+      "approximate": false,
+      "date_kind": "observed"
     }
   ],
   "costs": [
@@ -318,6 +328,13 @@
       "accessed": "2026-12-21",
       "date": "2026-11-17",
       "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
+    },
+    {
+      "id": "src-cs-visit-2026-12-21",
+      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
+      "publisher": "Crane & Shore",
+      "date": "2026-12-21",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
@@ -351,8 +368,8 @@
     "Construction start and completion dates are all expected dates, not events. The developer's own project site (mb4e.com, undated) gives Phase I construction start Q1 2027 and completion Q2 2029, Phase II start Q1 2028 and completion Q3 2030, pending financing. OCII's schedules of performance (Exhibit L to Resolutions 03-2026 and 04-2026) give estimated Notice to Proceed of February 2027 (Phase I) and February 2028 (Phase II) and estimated Certificate of Final Completion and Occupancy of July 2029 and October 2030.",
     "Two of the February 2026 resolutions name the Phase I borrower \"Mission Bay 4 Associates, L.P.\" (Resolution No. 02-2026's recital on the concurrent Phase I loan, and the resolving clause of Resolution No. 03-2026), apparently a slip; the September 2024 staff memo, the operative clause of Resolution No. 02-2026 and the loan agreement in Exhibit A to Resolution No. 03-2026 name it \"Mission Bay 4 East Associates, L.P.\", the name used here.",
     "No public official's or community group's stated position on the project as a whole has been found and sourced. OCII's September 2024 staff memo records that OCII staff presented the recommended developer to the Mission Bay Citizens Advisory Committee on May 9, 2024 and \"the MB CAC had no objections\".",
-    "OCII's September 2024 staff memo and its attached RFQ say the site \"is currently in use as a temporary parking lot without any structures\" and \"is currently serving as a surface parking lot\", with termination of the parking operator's lease \"anticipated for early 2027\"; these are 2024 statements, and Crane & Shore's own on-site observation of a parking lot on 2026-09-13 is not a published source. No cited document says whether the project is administratively separate from the Giants/Tishman Speyer Mission Rock masterplan; the memo mentions only modeling \"bulk and tower separation restrictions similar to those applied to the Mission Rock project\".",
+    "OCII's September 2024 staff memo and its attached RFQ say the site \"is currently in use as a temporary parking lot without any structures\" and \"is currently serving as a surface parking lot\", with termination of the parking operator's lease \"anticipated for early 2027\"; these are 2024 statements, and Crane & Shore's own on-site observation of a parking lot on 2026-09-13 is not a published source. No cited document says whether the project is administratively separate from the Giants/Tishman Speyer Mission Rock masterplan; the memo mentions only modeling \"bulk and tower separation restrictions similar to those applied to the Mission Rock project\". On December 21, 2026 Crane & Shore's founder found it still a fenced parking lot, with no construction under way (our own observation).",
     "A City Spring 2026 development forecast was cited for the same schedule, but its document is no longer available at the published address and could not be read; the construction start dates rest on the developer's own site (mb4e.com: Phase I Q1 2027, Phase II Q1 2028, pending financing)."
   ],
-  "last_verified": "2026-09-29"
+  "last_verified": "2026-12-21"
 }

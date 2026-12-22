@@ -1,11 +1,11 @@
 {
  "api_version": "0",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 94,
+ "count": 98,
  "changes": [
   {
    "date": "2026-12-21",
@@ -1011,6 +1011,126 @@
     "name": "Pier 70",
     "short": "Pier 70",
     "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "Our site visit on Dec 21, 2026 found Block 4 East still a fenced parking lot, with no construction under way.",
+   "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+   "sources": [
+    {
+     "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
+   "record": {
+    "id": "8711029B",
+    "slug": "mission-bay-south-block-4-east",
+    "name": "Mission Bay South Block 4 East",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "Our site visit on Dec 21, 2026 found work on the walkway between Blocks 9 and 9A still under way.",
+   "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+   "sources": [
+    {
+     "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
+   "record": {
+    "id": "8719004",
+    "slug": "bridgeview-way-midblock-mission-bay-blocks-9-9a",
+    "name": "Bridgeview Way midblock, Mission Bay (Blocks 9–9A)",
+    "permalink": "https://craneandshore.org/parcels/bridgeview-way-midblock-mission-bay-blocks-9-9a/",
+    "api": "https://craneandshore.org/api/v1/records/bridgeview-way-midblock-mission-bay-blocks-9-9a.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "Our site visit on Dec 21, 2026 found Huffaker Park, fenced empty ground and a community garden inside the outline drawn for P2, and no park construction under way.",
+   "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+   "sources": [
+    {
+     "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
+   "record": {
+    "id": "mission_bay_p2_creek_channel",
+    "slug": "mission-creek-park-south-extension-parcel-p2",
+    "name": "Mission Creek Park South Extension, Parcel P2",
+    "permalink": "https://craneandshore.org/parcels/mission-creek-park-south-extension-parcel-p2/",
+    "api": "https://craneandshore.org/api/v1/records/mission-creek-park-south-extension-parcel-p2.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "Our site visit on Dec 21, 2026 found the Mission Bay Circle roundabout fully planted, with no sign naming a park.",
+   "source": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)",
+   "sources": [
+    {
+     "title": "Crane & Shore site visit, Dec 21, 2026 (founder's own observation)"
+    }
+   ],
+   "category": "coverage",
+   "category_label": "Coverage",
+   "record": {
+    "id": "mission_bay_p10_roundabout_island",
+    "slug": "mission-bay-open-space-parcel-p10",
+    "name": "Mission Bay Open Space Parcel P10",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-open-space-parcel-p10/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-open-space-parcel-p10.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
    },
    "relation": "tracked",
    "permalink": "https://craneandshore.org/changes/#record",
