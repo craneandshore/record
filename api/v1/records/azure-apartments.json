@@ -181,8 +181,7 @@
    }
   ],
   "open_questions": [
-   "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details given in this record's other notes (developer, architect, unit count, year built) were left out of the summary where that source didn't state them. Not yet researched: no milestones, costs or facts.",
-   "Opening month for Azure Apartments is not sourced: the only readable press item (Aug 2014 topping-out release) forecasts 'Opening in Spring of 2015', the operator page (equityapartments.com) could not be checked, and the DataSF Assessor roll gives only year built 2015.",
+   "Opening month for Azure Apartments is not sourced: the only readable press item (Aug 2014 topping-out release) forecasts 'Opening in Spring of 2015', and the DataSF Assessor roll gives only year built 2015.",
    "DBI's completion date for the construction permit is Dec 11, 2015, on the same block and lot as this record (8711/013). It is a permit date, not an opening date; the Assessor roll's year built of 2015 is consistent with it."
   ],
   "sources": [
@@ -213,7 +212,7 @@
   ],
   "notes": "Azure Apartments, 690 Long Bridge St -- a 16-story, 273-unit rental apartment tower (234,825 sq ft and year built 2015 per the DataSF Assessor tax roll; the developer's August 2014 press release gives 396,200 sq ft for the development, a figure not reconciled with the Assessor's), developed by Equity Residential with Nibbi Brothers as general contractor, architect HKS with NC2 Studio (interiors) and Cliff Lowe Associates (landscape). The same release forecast an opening in spring 2015; no post-opening source was read.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

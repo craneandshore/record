@@ -5,7 +5,7 @@
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 127,
+ "count": 137,
  "changes": [
   {
    "date": "2026-12-21",
@@ -3252,6 +3252,295 @@
    "record": null,
    "site": null,
    "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Open questions on about 110 records were rewritten for readers. Notes about our own research process were removed; no facts changed.",
+   "source": "Crane & Shore editorial review",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial review"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": null,
+   "site": null,
+   "relation": null,
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Mission Bay School: an open question saying no image is hosted is corrected; the record shows our own photo and wider views.",
+   "source": "Crane & Shore editorial review",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial review"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "8709025",
+    "slug": "mission-bay-school",
+    "name": "Mission Bay School",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-school/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-school.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Mission Bay building record: the image note now says the photos shown are of the wider area, not that none is hosted.",
+   "source": "Crane & Shore editorial review",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial review"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "8719003",
+    "slug": "mission-bay-south-block-9",
+    "name": "Mission Bay South Block 9",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-9/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-9.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Chase Center: an outdated note saying no openly licensed image was found is removed; the record hosts licensed photos.",
+   "source": "Crane & Shore editorial review",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial review"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_chase_center",
+    "slug": "chase-center",
+    "name": "Chase Center",
+    "permalink": "https://craneandshore.org/parcels/chase-center/",
+    "api": "https://craneandshore.org/api/v1/records/chase-center.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "255 Berry: the open question now says the outline is Assessor lot 8708009, not an OpenStreetMap drawing.",
+   "source": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json)",
+   "sources": [
+    {
+     "title": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_255_berry",
+    "slug": "255-berry",
+    "name": "255 Berry",
+    "permalink": "https://craneandshore.org/parcels/255-berry/",
+    "api": "https://craneandshore.org/api/v1/records/255-berry.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Hoedown Yard: the lot-number question is answered: DataSF lists lot 4110/008A and no lot 4711/008A.",
+   "source": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json?blklot=4110008A)",
+   "sources": [
+    {
+     "title": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json?blklot=4110008A)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "pier70_hdy1_2",
+    "slug": "pier-70-hoedown-yard-1-2-hdy1-2",
+    "name": "Pier 70 Hoedown Yard 1/2 (HDY1/2)",
+    "permalink": "https://craneandshore.org/parcels/pier-70-hoedown-yard-1-2-hdy1-2/",
+    "api": "https://craneandshore.org/api/v1/records/pier-70-hoedown-yard-1-2-hdy1-2.json"
+   },
+   "site": {
+    "slug": "pier-70",
+    "name": "Pier 70",
+    "short": "Pier 70",
+    "url": "https://craneandshore.org/sites/pier-70/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Power Station Park: delivery now follows the 2026 amended agreement (East with Block 8 or 12, West with Block 7 or 11).",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_power_station_park",
+    "slug": "power-station-park",
+    "name": "Power Station Park",
+    "permalink": "https://craneandshore.org/parcels/power-station-park/",
+    "api": "https://craneandshore.org/api/v1/records/power-station-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Waterfront park: The Point's delivery trigger under the 2026 amended agreement is now stated; the other parks are unchanged.",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_waterfront_park",
+    "slug": "waterfront-park",
+    "name": "Waterfront Park",
+    "permalink": "https://craneandshore.org/parcels/waterfront-park/",
+    "api": "https://craneandshore.org/api/v1/records/waterfront-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Humboldt Street Plaza: the 2026 amended agreement keeps it in Phase 2 behind the 3 million sq ft trigger.",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_humboldt_street_plaza",
+    "slug": "humboldt-street-plaza",
+    "name": "Humboldt Street Plaza",
+    "permalink": "https://craneandshore.org/parcels/humboldt-street-plaza/",
+    "api": "https://craneandshore.org/api/v1/records/humboldt-street-plaza.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Louisiana Paseo: the 2026 amended agreement keeps it in Phase 1 with Block 15.",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_louisiana_paseo",
+    "slug": "louisiana-paseo",
+    "name": "Louisiana Paseo",
+    "permalink": "https://craneandshore.org/parcels/louisiana-paseo/",
+    "api": "https://craneandshore.org/api/v1/records/louisiana-paseo.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
    "permalink": "https://craneandshore.org/changes/#record",
    "batch": null
   },

@@ -179,8 +179,7 @@
     "Unit count differs: 263 (DBI, architecture database) versus 267 (SF Highrises; 267 Assessor unit parcels counted).",
     "Architect rests on a sales-agent page and the architecture database (both secondary); no OCII, Planning or architect source read.",
     "Groundbreaking date not found (the DBI permit's first construction document date, 2013-12-06, is not a groundbreaking).",
-    "A Business Times article cited by the architecture database ('Bosa prepares next Mission Bay site', March 2013) could not be read (blocked); not relied on.",
     "No OCII design-review or commission item for Block 12 East was located."
   ],
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-21"
 }

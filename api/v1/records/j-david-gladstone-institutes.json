@@ -287,8 +287,8 @@
    "Status of the expansion announced in 2023 (200,000 to 275,000 sq ft at 1650 Owens) was not confirmed: it was reported as expected to finish by 2026, but Gladstone's own March 25, 2026 release describes new lab space at 1450 Owens Street (opening early 2027) and says space will become available at 1650 Owens when two institutes relocate; it does not say the 1650 Owens expansion was built. Re-check before relying on either.",
    "Architect and construction cost of the original 2004 building: no source found as of 2026-09-21.",
    "The November 2003 Regents item mentioning Gladstone as 'now under construction' is about a neighboring parking-garage project, not Gladstone's own budget or design approval -- it corroborates a construction-in-progress date but is not Gladstone's own Regents record (Gladstone is a UCSF-affiliated independent nonprofit, not a Regents capital project, so no Regents budget/design item for it was expected or searched for beyond this passing mention).",
-   "As of 2026-09-29: the ~105,000 sq ft figure earlier attached to the 1650 Owens expansion is the size of the 1450 Owens lease announced in March 2026, not the expansion at 1650 Owens (about 75,000 sq ft per SF YIMBY, 2023). UCSF's December 2004 dedication page could not be checked; Gladstone's own 2026 release says the 1650 Owens building says \"Gladstone moved into its current Mission Bay headquarters in 2004\", which supports the year but not the month.",
-   "Corrected 2026-10-06 (accuracy audit, October 2026): the December 2004 dedication month rests only on UCSF's news story (ucsf.edu/news/2004/12/101217), which could not be read when this was checked; an archived copy exists (Wayback: http://web.archive.org/web/20260611130207/https://www.ucsf.edu/news/2004/12/101217/gladstone-institutes-dedicate-mission-bay-research-building). The completion milestone and summary now give 2004, which Gladstone's own history page states."
+   "The expansion at 1650 Owens is about 75,000 sq ft per SF YIMBY (2023); the ~105,000 sq ft figure is the size of the 1450 Owens lease announced in March 2026. Gladstone's own 2026 release says \"Gladstone moved into its current Mission Bay headquarters in 2004\", which supports the year but not a month.",
+   "A December 2004 dedication month rests only on UCSF's news story (ucsf.edu/news/2004/12/101217), which is not among the sources read; the record gives 2004, which Gladstone's own history page states."
   ],
   "sources": [
    {
@@ -361,7 +361,7 @@
   ],
   "notes": "A ~$160M expansion at this address (200,000 to 275,000 sq ft, about 75,000 sq ft added) was announced in February 2023 with completion then expected by 2026 (SF YIMBY); not confirmed complete, so not reflected in the status.",
   "has_record_file": true,
-  "last_verified": "2026-09-21",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

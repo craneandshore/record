@@ -290,7 +290,7 @@
    }
   ],
   "open_questions": [
-   "No post-opening source was read: the March 2016 opening rests on Potrero View's February 2016 announcement ('opens next month'), the permit closeout and the Assessor year built. Kaiser's own facility page redirected in a loop and could not be read.",
+   "No source written after the opening was found: the March 2016 opening rests on Potrero View's February 2016 announcement ('opens next month'), the permit closeout and the Assessor year built.",
    "The STUDIOS Architecture project page (cited in the map note for architect, 220,000 sq ft, Whiting-Turner, LEED Platinum and the purchase by Kaiser) was not found when requested, so architect, contractor, LEED rating and the sale are not recorded here.",
    "The developer (map note says Alexandria Real Estate Equities, citing its 3Q14 supplemental) is not named in the pages read: that supplemental lists other Owens Street addresses but not 1600 Owens. One SocketSite (2013) reader comment calls it \"a developer building which was already approved by the planning commission and building department\"; the comment does not name the developer, and comments are not a source. No source read says Kaiser bought the building.",
    "Kaiser's sale price and date, and the construction start date, are not stated in any source read.",
@@ -347,7 +347,7 @@
   ],
   "notes": "Kaiser Permanente San Francisco Mission Bay Medical Offices, 1600 Owens St -- a 9-to-10-story outpatient medical office building (sources disagree: STUDIOS Architecture's own project page says nine stories with 220,000 sq ft; Potrero View also says nine stories, while the DataSF Assessor tax roll says 10 stories and gives property_area 250,884 sq ft, likely including garage/below-grade area; Potrero View cites 200,000 sq ft) with primary care, OB/GYN, pediatrics, dermatology, orthopedics, optical and occupational health -- no emergency department. Built speculatively by developer Alexandria Real Estate Equities, architect STUDIOS Architecture, design-build general contractor Whiting-Turner; STUDIOS Architecture's project page says Kaiser Permanente \"purchased the project\" from that speculative development; the sale date, price and seller are not stated in any source read here. Completed 2016 (STUDIOS); Potrero View reported in February 2016 that the offices would open in March 2016 (a pre-opening announcement; no post-opening source read). LEED rating also disputed (STUDIOS claims Platinum; Potrero View says Gold) and left unresolved. Blklot 8709020 confirmed via DataSF's Assessor Parcels dataset and Historical Secured Property Tax Roll (property_location '1600 OWENS ST', use_code COMO/property_class OMD, year_property_built 2016); zoning_district 'MISSION BAY REDEVELOPMENT' (MB-RA) in DataSF's Assessor parcel data confirms the Mission Bay South project area.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

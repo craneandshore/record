@@ -1084,7 +1084,7 @@
    "The C2A affordable project's unit count beyond 'at least 100', its cost and its financing are all listed as TBD by the developer; no MOHCD loan approval or Port ground lease for C2A was found.",
    "The 2017 approvals counted 320+ stand-alone affordable units across three sites (C1B, C2A, Parcel K South); the 2026 report holds the minimum at 327 and says the parties are evaluating higher unit yields, but no per-site split was published.",
    "The developer page cited for C2A (Chinatown CDC's 'In Development' list) does not name Parcel C2A; that the 'Pier 70' entry is the C2A project is inferred from the Port's Aug 2026 report naming the same developers for Parcel C2A. A Port or MOHCD document naming C2A and the unit count would settle it.",
-   "Corrected 2026-10-06 (accuracy audit, October 2026): the 2042 'completion expected' milestone was removed. 2042 is the original 2017 outside date for the whole project's Phase 3, which its own basis note said is not a completion forecast for this Phase 1 parcel, and the Port's August 2026 Item 11A says the developer's deadlines were tolled and proposes new phase timelines; no source gives C2 a completion year.",
+   "No source gives C2 a completion year: 2042 is the original 2017 outside date for the whole project's Phase 3, not a completion forecast for this Phase 1 parcel, and the Port's August 2026 Item 11A says the developer's deadlines were tolled and proposes new phase timelines.",
    "Affordable units on Parcel C2: the developer's page calls it an 'inclusionary housing project' and lists funding sources, development cost and construction type as TBD, and square footage as 'TBD- estimated 98,400'."
   ],
   "sources": [
@@ -1218,7 +1218,7 @@
   ],
   "notes": "Parcel C2 of the Pier 70 Design for Development, shown as the union of Assessor lots 4113002 and 4113003 (see the accuracy note). Status planned: Port Item 11A (Aug 2026) says construction of Phase 1 vertical projects and parks has not moved forward.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

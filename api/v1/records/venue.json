@@ -198,9 +198,9 @@
   ],
   "open_questions": [
    "The construction year is given as 2014 by the DataSF Assessor roll (year built 2014 from the 2016 roll on) and by RentCafe's listing text, and DBI's permit is recorded complete on 2014-10-01; no source read gives a different year. The Assessor rolls through 2015 show no year built and no units for this lot. Precise month of completion is not sourced.",
-   "Developer/architect not confirmed from any source checked as of 2026-09-29.",
+   "No source read names the developer or architect.",
    "No opening date found for Joe & The Juice (1155 4th St): checked its own location page for a firm date; Crane & Shore's retail listing also has no opening date for it.",
-   "The RentCafe listing could not be checked again on 2026-09-29, so the Sares Regis Management attribution, the unit mix and RentCafe's 'Building constructed in 2014' text could not be re-confirmed; the 2014 year is independently supported by the Assessor roll and the DBI permit completed 2014-10-01."
+   "The Sares Regis Management attribution, the unit mix and RentCafe's 'Building constructed in 2014' text come from a RentCafe listing last read before September 29, 2026; the 2014 year is independently supported by the Assessor roll and the DBI permit completed 2014-10-01."
   ],
   "sources": [
    {
@@ -253,7 +253,7 @@
   ],
   "notes": "The real, notable Edwin M. Lee Apartments (per SF YIMBY, May 2021: 118 units, about 123,700 sq ft, 62 units for formerly unhoused veterans and 56 for families, at 1150 3rd St, one block away) was investigated for this record but its address point sits ~37m (our own measurement) from this footprint's edge -- close enough to be the nearest available DataSF footprint, but not confidently its own separate outline in the building-footprint data checked. Left out rather than guessed; it should be re-checked with a dedicated satellite/plan comparison.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [
    {
     "slug": "joe-and-the-juice-venue",

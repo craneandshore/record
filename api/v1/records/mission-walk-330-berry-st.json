@@ -202,7 +202,7 @@
    "Precise completion month in 2009 is not sourced beyond the bare Assessor year.",
    "DataSF Assessor's own use_code/unit-count fields for this specific parcel (Single Family Residential, 0 units, 2 stories) look like a condo common-element or garage lot rather than the full building, while listing sites describe a larger residential building at this address; not reconciled here.",
    "Unit count: SocketSite (October 27, 2008) says 131 below-market-rate condos \"will compose Mission Walk (330/335 Berry Street)\" (25 one-, 82 two- and 24 three-bedroom units), but San Francisco Condo Market describes 330 Berry St as \"a 41-unit condominium building\" and 335 Berry St as \"a 39-unit condominium building\", 80 units in all, which is fewer than 131. Which figure describes the two buildings is not settled by any source read: the 131 may include units elsewhere in the Mission Walk program (a 2023 city memo lists 131 units on Blocks N4-A and N4-A2), or the listing site's counts may be incomplete.",
-   "Developer/architect not confirmed from any source checked as of 2026-09-29.",
+   "No source read names the developer or architect.",
    "Whether the 131 BMR units were actually allocated by the scheduled January 28, 2009 lottery, and which program they were sold under, are not stated by any source checked: SocketSite's post announces the lottery and names neither the program nor the Redevelopment Agency."
   ],
   "sources": [
@@ -278,7 +278,7 @@
   ],
   "notes": "This footprint's east edge originally overlapped the already-tracked Arterra building (300 Berry St) in DataSF's own footprint layer -- the two buildings sit immediately adjacent/share a party wall. Trimmed to the non-overlapping remainder rather than guessed; the true shared boundary could later be re-verified against a site plan or higher-resolution imagery. Year built 2009 per the Assessor's roll and sanfranciscocondomarket.com (a secondary listing site). The unit count is unsettled: that site lists 41 units, but the Assessor's 2025 roll has 64 condominium lots at 330 Berry, and SocketSite (October 27, 2008) reports 131 below-market-rate condos for 330 and 335 Berry together; the sources are not reconciled. The DataSF Assessor unit fields for the parcel look like a common-element lot (see the open questions on this record).",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

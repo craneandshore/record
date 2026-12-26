@@ -474,7 +474,6 @@
    "Which blocks the December 2022 Phase 2 Submittal covers is not stated in the Port memos read; only the Phase 2 parking garage is named.",
    "The Port's January 26, 2018 staff report (Table 3, DDA Major Terms) describes the DDA's outside date for commencing construction of each later Phase as 'the earlier of 5 years after completion of vertical construction of the prior Phase or 14 years after the Entitlement Date for Phase 2, 20 years after the Entitlement Date for Phase 3, and 25 years after the Entitlement Date for Phase 4'. These are legal deadlines, not forecasts. The DDA text itself was not read, so no calendar date is derived here.",
    "No cost, developer capital or land-value figure exists for this block; the Port says Phase 2 appraisals are deferred until the market supports the minimum land values.",
-   "Images: no rendering specific to this block exists in the public-record documents read (the Design Controls give only diagrammatic envelopes), and the 2026 aerial serves as the 'before'/'now' view of the parking lot it sits in.",
    "No expected-completion date could be sourced for Block E. The Mission Rock Design Controls (208 pages, checked in full) contain no phasing schedule at all. The Draft EIR's illustrative phasing (April 2017) placed Block E in Area 3 (2019-2022), a different scheme from the DDA's four Phases, and no document read states which DDA Phase includes Block E. The DDA text itself (Board File 180092, adopted by the Board of Supervisors as Resolution 42-18 on February 13, 2018) was not read, so its Land Use Table and Schedule of Performance target dates are not cited here. Phase 2 was found 'not currently financially feasible' in October 2023, per this record's own milestones. No later Port memo, Design Controls revision or news source gives a revised target year for Phase 3 or for the Project's full buildout, so no basis (record, phase or project) supports an expected-completion date for this block.",
    "The Design Controls approval is numbered Resolution 18-04 in the Port's January 26, 2018 staff report (a request) and Resolution 18-05 in its September 20, 2019 memo; the adopted resolution itself was not read.",
    "Which blocks Phase 2 covers is not stated in the Port's June 5, 2026 report either, so this block's phase is not sourced from it.",
@@ -590,7 +589,7 @@
   ],
   "notes": "Approximate polygon for a block in the Mission Rock Design Controls (Figure 1.1 Land Use Plan; Appendix C) -- planned, with no Assessor lot of its own yet (it lies within undivided lot 8719A006, DataSF Parcels, recorded 2020-06-12). No source read shows construction on it: the Port's June 5, 2026 report says Phase 1 was completed in 2025 and Phase 2 could begin construction as early as 2027, and it does not name this block. See the accuracy note for this shape.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

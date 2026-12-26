@@ -239,7 +239,7 @@
   "open_questions": [
    "No source found states when Block 18A research space will be built, by whom, or how large: UCSF's June 2025 deck lists the use and says it has no building plans at Mission Bay right now.",
    "Whether the temporary shuttle yard of 2016-2018 is still the block's use in 2026 is not stated in any document read.",
-   "The 2014 Long Range Development Plan itself could not be read when this was checked (UCSF Real Estate pages returned a block page); its Block 18A use comes from UCSF's 2025 deck.",
+   "Block 18A's use comes from UCSF's 2025 presentation; the 2014 Long Range Development Plan itself is not among the sources read.",
    "The 18A/18B boundary and the 'A/B' naming come from the OCII land use map and UCSF's deck; no source read gives a dimensioned boundary.",
    "The OCII land use map labels the parcel 18A (colour fill is graphic, not read as text).",
    "Timing of Block 18A: UCSF's June 12, 2025 Mission Bay CAC presentation says 'No building plans at Mission Bay right now'; the only date in it, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block.",
@@ -282,7 +282,7 @@
   ],
   "notes": "No building on this site as of UCSF's June 2025 CAC deck ('Undeveloped parcels remaining'; 'Block 18A - Research'); vehicles fill the block in USDA NAIP imagery (viewed 2026-09-29), an imagery observation no cited document states. The block is south of Nelson Rising Lane and east of the Owens St curve; in UCSF's map, 18B (future parking garage) lies between it and 18C to the east. The OCII plan's Dec 2019 Land Use Map colors this block for UCSF (no use type given); UCSF's deck designates it Research. No source found for a specific project, developer, or timeline.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

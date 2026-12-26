@@ -676,7 +676,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Louisiana Paseo: the 2026 amended agreement keeps it in Phase 1 with Block 15.",
+    "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)",
+    "sources": [
+     {
+      "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file, Exhibit M-1-1 Phasing Table (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_louisiana_paseo",
+     "slug": "louisiana-paseo",
+     "name": "Louisiana Paseo",
+     "permalink": "https://craneandshore.org/parcels/louisiana-paseo/",
+     "api": "https://craneandshore.org/api/v1/records/louisiana-paseo.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_power_station_park_d4d_fig4251.jpg",
@@ -716,14 +747,13 @@
    }
   ],
   "open_questions": [
-   "No construction start or completion date found through 2026-09-17; delivery is tied to Block 15 (Station A), whose construction start is not documented in the sources read beyond the 2024 brick stabilization. No expected-completion date is shown for the paseo (see the 2026-10-06 correction below).",
+   "No construction start or completion date has been reported; delivery is tied to Block 15 (Station A), whose construction start is not documented in the sources read beyond the 2024 brick stabilization.",
    "No cost figure found for the paseo.",
    "The DEIR describes the paseo as 'adjacent to Blocks 6 and 10' (2018 block numbering); the D4D/Design Review place it between Block 15 and Blocks 7/11. Block renumbering between DEIR and D4D not traced.",
    "The Phase 1 application calls it 'Louisiana Plaza' at 0.63 acres versus 0.7 acres elsewhere; whether this is a scope change or a measurement difference is not stated.",
    "Design review submittal date discrepancy ('3.23.20' in annual reports vs March 23, 2021 in the staff memo) as for Power Station Park.",
-   "Corrected 2026-10-06 (accuracy audit, October 2026): the 2029 expected completion was removed. It rested only on October 2020 forecasts (the Phase 1 approval's 2020-2029 development schedule and SocketSite's October 9, 2020 block table), which its own basis note called stale; no current source gives Louisiana Paseo a completion year, and none is shown until one is sourced. The same pattern was removed from Humboldt Street Plaza on 2026-09-29.",
    "Landscape architect of Louisiana Paseo: the design review plan sheets dated 7.29.21 carry a 'plural' logo with the address 2724 17th Street, San Francisco (image only; the firm is not named in text), and CMG's Potrero Power Station project page lists 'Affiliated Landscape Architect Plural Studio' for the project as a whole; the D4D credits CMG Landscape Architecture on its figures.",
-   "No source published since October 2025 was found that describes Louisiana Paseo itself; the summary rests on the March 2025 annual compliance report and the June 2022 design review approval."
+   "The amended development agreement's Phasing Table (Ord. 208-26, File 260724; Exhibit M-1-1 of the Sept 28, 2026 version on file) keeps Louisiana Paseo in Phase 1 with Block 15. Apart from that table, no source published since October 2025 describes the paseo itself; the summary rests on the March 2025 annual compliance report and the June 2022 design review approval."
   ],
   "sources": [
    {
@@ -862,11 +892,19 @@
     "url": "https://sfplanning.org/sites/default/files/documents/citywide/potreropower_D4D_final.pdf",
     "accessed": "2026-09-22",
     "date": "2020-02-26"
+   },
+   {
+    "id": "src-bos-da-draft-092826",
+    "title": "DRAFT Amended and Restated Development Agreement, \"JAL Draft 9.28.2026\", with exhibits including Exhibit M-1 Phasing Plan (attachment to BOS File 260724)",
+    "publisher": "SF Board of Supervisors (Legistar)",
+    "date": "2026-09-28",
+    "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B",
+    "accessed": "2026-12-21"
    }
   ],
   "notes": "Louisiana Paseo of the Potrero Power Station Design for Development, shown as part of Assessor lots 4232011 and 4232012 (see the accuracy note). Newly added 2026-09-16; previously mentioned only in passing in other blocks' notes, never tracked as its own feature. Status 'planned': design review approved (annual reports: 8/3/21; memo June 2022) and no construction reported as of the March 2025 annual report. Use 'park': the final D4D treats it as open space (Section 4.25).",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

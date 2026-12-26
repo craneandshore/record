@@ -92,8 +92,7 @@
   ],
   "open_questions": [
    "No source read gives a construction date for Stack Plaza.",
-   "The shape on the map is built from Assessor lot 4175028, Block 9's south edge and neighbouring shapes, not traced from the Design for Development's drawing of the plaza (Figure 4.21.2), so its outline may differ by tens of metres; at about 0.45 acre it is smaller than the 0.6 acre SF Planning lists.",
-   "The plaza was previously named only inside the Waterfront Park record."
+   "The shape on the map is built from Assessor lot 4175028, Block 9's south edge and neighbouring shapes, not traced from the Design for Development's drawing of the plaza (Figure 4.21.2), so its outline may differ by tens of metres; at about 0.45 acre it is smaller than the 0.6 acre SF Planning lists."
   ],
   "sources": [
    {
@@ -120,7 +119,7 @@
   ],
   "notes": "Added 2026-10-11 as its own record; it was previously only named inside Waterfront Park's record. Status 'planned': no source read gives a construction date.",
   "has_record_file": true,
-  "last_verified": "2026-10-11",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

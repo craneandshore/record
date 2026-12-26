@@ -350,9 +350,9 @@
   "open_questions": [
    "Precise month of completion/first occupancy in 2017 is not sourced beyond the bare Assessor year and RentCafe's 'Building constructed in 2017' listing text; a claim of an April 9, 2017 opening date was found only on an unrelated commercial blog (not a real-estate or news outlet) and was not used.",
    "Trade press names The Integral Group as developer under its 'EVIVA' platform, and The Registry (news.theregistrysf.com) has an article announcing a groundbreaking ceremony for the project, but that article's date and details are behind a paywall and were not verified, so are not cited here.",
-   "No source checked as of 2026-09-29 confirms the architect.",
-   "The sale is reported two ways. GID's press release of August 8, 2017 says GID \"has acquired Eviva at Mission Bay\" and gives no closing date; The Registry reported on August 16, 2017 that GID bought the complex for $86.25 million \"according to sources aware of the transaction\", and on November 7, 2017 that the Oregon Public Employees Retirement Fund \"has acquired\" it for the same $86.25 million. The sources read do not say how the two reports relate, who holds title, or when the sale closed (added 2026-10-12).",
-   "No source read says when construction started or gives a status for 2015-2016. DataSF records permit 201312265046 only as 'complete' (completed 2017-06-15), with the permit filed 2013-12-26, issued 2015-02-19 and its first construction document issued 2015-05-20; the timeline therefore shows no status between the filing and the 2017 completion rather than 'planned' (corrected 2026-10-12)."
+   "No source read names the architect.",
+   "The sale is reported two ways. GID's press release of August 8, 2017 says GID \"has acquired Eviva at Mission Bay\" and gives no closing date; The Registry reported on August 16, 2017 that GID bought the complex for $86.25 million \"according to sources aware of the transaction\", and on November 7, 2017 that the Oregon Public Employees Retirement Fund \"has acquired\" it for the same $86.25 million. The sources read do not say how the two reports relate, who holds title, or when the sale closed.",
+   "No source read says when construction started or gives a status for 2015-2016. DataSF records permit 201312265046 as 'complete' (completed 2017-06-15), with the permit filed 2013-12-26, issued 2015-02-19 and its first construction document issued 2015-05-20, so the timeline shows no status between the filing and the 2017 completion."
   ],
   "sources": [
    {
@@ -486,7 +486,7 @@
   ],
   "notes": "Mission Bay by Windsor, 360 Berry St -- apartment community (1-2 bed/1-2 bath units per current listings). Real, distinct parcel from the already-tracked Edgewater (355 Berry St, blklot 8707003) -- on 2026-09-19 this record had wrongly concluded these were the same building (a 99.6% footprint-overlap check against the wrong candidate geometry) and folded Windsor's real extent into Edgewater's own record as an unexplained 'open-land strip' near I-280; this was later corrected (they are two separate buildings on distinct Assessor parcels), and the real DataSF Assessor parcel boundary confirms it: blklot 8704004 at 360 Berry St, 96.7% overlapping the very shape wrongly placed under Edgewater. Uses the real Assessor parcel boundary rather than an OSM footprint since no distinct OSM building outline was found for it.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

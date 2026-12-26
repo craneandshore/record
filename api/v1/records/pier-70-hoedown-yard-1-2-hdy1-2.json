@@ -466,7 +466,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Hoedown Yard: the lot-number question is answered: DataSF lists lot 4110/008A and no lot 4711/008A.",
+    "source": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json?blklot=4110008A)",
+    "sources": [
+     {
+      "title": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json?blklot=4110008A)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "pier70_hdy1_2",
+     "slug": "pier-70-hoedown-yard-1-2-hdy1-2",
+     "name": "Pier 70 Hoedown Yard 1/2 (HDY1/2)",
+     "permalink": "https://craneandshore.org/parcels/pier-70-hoedown-yard-1-2-hdy1-2/",
+     "api": "https://craneandshore.org/api/v1/records/pier-70-hoedown-yard-1-2-hdy1-2.json"
+    },
+    "site": {
+     "slug": "pier-70",
+     "name": "Pier 70",
+     "short": "Pier 70",
+     "url": "https://craneandshore.org/sites/pier-70/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/pier70_d4d_fig_6_4_2_building_height.jpg",
@@ -522,7 +553,7 @@
   "open_questions": [
    "Whether the City has exercised its option to buy the Hoedown Yard from PG&E: no source read says. The Port's August 2026 Item 11A (p.2) still describes the yard as 'approximately 3 acres owned by PG&E'. The financing district itself was formed in 2018 (see the milestones).",
    "The Port's 2026 proposed phasing plan (Item 11A, Exhibit A, p.8) shows the Hoedown Yard parcels (HDY1/2 and HDY3) outside every phase outline, since they are not part of the 28-Acre Project, so no phase is recorded here. Parcel K South, by contrast, sits inside the Phase 2B outline.",
-   "Assessor block/lot for the yard is given as 4120/002 and 4711/008A in the 2017 memo but 4120/002 and 4110/008A in the D4D; one is a typo, unresolved.",
+   "Assessor block/lot for the yard: the 2017 memo gives 4120/002 and 4711/008A, and the D4D gives 4120/002 and 4110/008A. DataSF's Assessor parcels list an active lot 4110/008A (1021 Illinois St) and no lot 4711/008A, so the memo's 4711 appears to be a typo.",
    "No basis for an expected-completion date was found: the Port's Aug 3, 2017 staff report (Item 11A, p.21, DDA major terms) says 'Parcel K North and the Hoedown Yard, while in the SUD, are not part of the Project', so the Hoedown Yard is a separate transaction from the 28-Acre Project; the Port's 2026 proposed phasing plan shows it outside every phase outline; no source read gives a schedule for the City's PG&E purchase option, so this record stays undated rather than borrow the 28-Acre Project's buildout target.",
    "Size of the Hoedown Yard: the D4D gives approximately 3.6 acres and the DDA terms 'approximately 3-acre', in both cases including a 0.2-acre unbuilt Michigan Street right-of-way easement."
   ],
@@ -616,7 +647,7 @@
   ],
   "notes": "Approximate polygon for a real, D4D-adopted parcel -- see the accuracy caveat.",
   "has_record_file": true,
-  "last_verified": "2026-10-12",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

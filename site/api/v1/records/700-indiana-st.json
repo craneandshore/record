@@ -241,7 +241,6 @@
   "images": [],
   "open_questions": [
    "Two different named appeal bodies appear in sources on this project: the Board of Supervisors (which heard and rejected the CEQA exemption appeal, resolved 2024-09-24, the event recorded above) and a separate Board of Appeals item (Appeal No. 24-040, continued to a Nov 13, 2024 hearing) whose subject and outcome could not be confirmed -- not established here whether it is the same matter under a different docket or a genuinely separate appeal.",
-   "No construction start date or building permit has been found as of 2026-09-28; status is recorded as planned rather than under_construction pending better evidence.",
    "The gross square footage is given as 70,650 (Board of Supervisors agenda, September 24, 2024) and as 72,349 (CEQA Notice of Exemption and Motion M24-089; SF YIMBY, February 2025, says around 72,350); both are kept in facts rather than resolved to one number. The height figures agree once rooftop equipment is counted (48 ft north side, 54 ft with equipment).",
    "The $40,000,000 estimated construction cost is from secondary reporting only, not independently confirmed against a primary Planning or permit document.",
    "Tenant: SF YIMBY (February 2025) names MBC BioLabs with Dewey Land Company as responsible for the application; no source read states that a lease has been signed. MBC BioLabs' flagship campus is at 953 Indiana St, which SF YIMBY calls close to the site.",
@@ -327,7 +326,7 @@
   ],
   "notes": "Developer: Dewey Land Company (purchased the site 2022 for $15M). Applicant and operator: MBC BioLabs (the project would provide laboratory, office, conference and community rental space for biotechnology startups; no source read names a single end tenant). Architect: MBH Architects.",
   "has_record_file": true,
-  "last_verified": "2026-09-28",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

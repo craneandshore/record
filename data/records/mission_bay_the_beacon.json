@@ -130,8 +130,8 @@
     "The permits do not use the name 'The Beacon'; the link from the name to 250 and 260 King St rests on the OpenStreetMap addr:housename tag cited in About this shape and on SFHighrises and Afi + Associates, which both give 250 and 260 King St.",
     "No construction start date or opening month found; the permit completed date is a closeout date, not an occupancy date.",
     "The building permit for 260 King St has status 'reinstated' in the Department of Building Inspection data; the meaning is not explained in the data.",
-    "The AT&T store at 236 King St is shown as closed on the strength of a Yelp listing that showed it closed as of March 2025 (that is when the listing was seen, not when the store closed); the listing could not be read again (access refused on 2026-10-12) and no other page about the store was found. No opening or closing date is known. The address is assigned to The Beacon by Crane & Shore; the listing does not name the building.",
-    "Update 2026-10-12, completion year: readable sources conflict. The Department of Building Inspection's data records both new-construction permits as completed on 2004-10-06 and the Assessor roll gives year built 2004 for 593 of 595 lots on King St, while SFHighrises (a listing site) says \"Year Built: 2003\". A permit closeout can follow occupancy, so 2003 is not ruled out and 2004 is not confirmed as the opening year; the timeline shows only the 2004-10 permit closeout, not a 2003 date.",
+    "The AT&T store at 236 King St is shown as closed on the strength of a Yelp listing that showed it closed as of March 2025 (that is when the listing was seen, not when the store closed); no other page about the store was found. No opening or closing date is known. The address is assigned to The Beacon by Crane & Shore; the listing does not name the building.",
+    "Completion year: sources conflict. The Department of Building Inspection's data records both new-construction permits as completed on 2004-10-06 and the Assessor roll gives year built 2004 for 593 of 595 lots on King St, while SFHighrises (a listing site) says \"Year Built: 2003\". A permit closeout can follow occupancy, so 2003 is not ruled out and 2004 is not confirmed as the opening year; the timeline shows only the 2004-10 permit closeout, not a 2003 date.",
     "Unit count of The Beacon: permits propose 279 (250 King St) and 307 (260 King St) dwelling units, 586 together; two listing sites give 595 residential units. The counts are not reconciled."
   ],
   "images": [
@@ -147,5 +147,5 @@
       "caption": "Corner building with glass and white facades and a Safeway at street level, seen across a tree-lined street."
     }
   ],
-  "last_verified": "2026-10-12"
+  "last_verified": "2026-12-21"
 }

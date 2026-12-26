@@ -121,7 +121,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "255 Berry: the open question now says the outline is Assessor lot 8708009, not an OpenStreetMap drawing.",
+    "source": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json)",
+    "sources": [
+     {
+      "title": "DataSF, Assessor parcels (https://data.sf.gov/resource/acdm-wktn.json)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_255_berry",
+     "slug": "255-berry",
+     "name": "255 Berry",
+     "permalink": "https://craneandshore.org/parcels/255-berry/",
+     "api": "https://craneandshore.org/api/v1/records/255-berry.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/owner_20260923_102159.jpg",
@@ -165,8 +196,7 @@
    }
   ],
   "open_questions": [
-   "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details given in this record's other notes (developer, architect, unit count, year built) were left out of the summary where that source didn't state them. Not yet researched: no milestones, costs or facts.",
-   "DBI files the permit under block 8708, lot 004. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+   "DBI files the permit under block 8708, lot 004, an earlier block and lot. The outline is today's Assessor lot 8708009, so the permit's block and lot do not join to the record."
   ],
   "sources": [
    {
@@ -191,7 +221,7 @@
   ],
   "notes": "99 lofts and condominium units and the architect (McLarand Vasquez Emsiek & Partners) per Signature Development Group's project page; the OSM relation itself gives only building=yes.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

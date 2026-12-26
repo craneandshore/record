@@ -198,8 +198,7 @@
    }
   ],
   "open_questions": [
-   "Crane & Shore's own field photos are shown on this record. Its summary is limited to what its cited source was re-read to confirm on 2026-09-27; fuller details shown in this record's map notes (developer, architect, unit count, year built) were left out where that source didn't state them. Not yet researched: no milestones, costs or facts.",
-   "DBI files the permit under block 8707, lot 001. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+   "DBI files the permit under block 8707, lot 001, an earlier block and lot. The outline is today's Assessor lot 8707009, so the permit's block and lot do not join to the record."
   ],
   "sources": [
    {
@@ -236,7 +235,7 @@
   ],
   "notes": "Developers Opus West and Phoenix Property Company per SocketSite (May 5, 2006).",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

@@ -264,8 +264,8 @@
    }
   ],
   "open_questions": [
-   "SF YIMBY's April 2022 article describes the City and Mayor 'celebrating the inauguration' of the development. It does not say 'dedication' or 'completed', gives no event date and uses the future tense ('will bring 152 units' is 'develoment'), so the April 2022 milestone uses the article's publication date (2022-04-05) as an approximate month and is not a construction-completion or first-occupancy date.",
-   "Mercy Housing's own project page describes an application lottery conducted December 15, 2020, suggesting the building was substantially ready for leasing well before the April 2022 event -- but no source found as of 2026-09-29 gives an exact construction-completion or move-in date, so that earlier date is not used as the milestone."
+   "SF YIMBY's April 2022 article describes the City and Mayor 'celebrating the inauguration' of the development. It does not say 'dedication' or 'completed', gives no event date and describes the project in the future tense ('will bring 152 units'), so the April 2022 milestone uses the article's publication date (2022-04-05) as an approximate month and is not a construction-completion or first-occupancy date.",
+   "Mercy Housing's own project page describes an application lottery conducted December 15, 2020, suggesting the building was substantially ready for leasing well before the April 2022 event but no source read gives an exact construction-completion or move-in date, so that earlier date is not used as the milestone."
   ],
   "sources": [
    {
@@ -321,7 +321,7 @@
   ],
   "notes": "No opening date is confirmed: the only dated source read is SF YIMBY's article published April 5, 2022, which reports the City and Mayor celebrating the new housing but does not give the date of the event; unit-mix figures (studio-5BR) not verified against a primary developer source.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

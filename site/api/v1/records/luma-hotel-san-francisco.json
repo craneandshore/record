@@ -359,7 +359,7 @@
   ],
   "images": [],
   "open_questions": [
-   "Hospitality Net's opening announcement (cited in the map note) could not be read (access refused); its release is listed with the date July 4, 2022, which could not be checked. The opening month comes from Potrero View alone (article dated September 2022: 'In June, LUMA Hotel opened').",
+   "The opening month comes from Potrero View alone (article dated September 2022: 'In June, LUMA Hotel opened'); a Hospitality Net release listed with the date July 4, 2022 is not confirmed by any source read.",
    "The hotel's June 28, 2022 opening release says 'Designed by Cole Martinez Curtis & Associates' but does not say what part of the design that covers; the architect named by Potrero View and the San Francisco Chronicle is Hornberger + Worstell, and no source read names an interior designer.",
    "Construction cost, and why the opening moved from the 2020 target to 2022, are not stated in any source read.",
    "The Department of Building Inspection shows the new-construction permit completed on 2024-05-07, long after the June 2022 opening; this is a permit closeout date and is not used as the completion date."
@@ -420,7 +420,7 @@
   ],
   "notes": "LUMA Hotel San Francisco, 100 Channel St (at the corner of Channel and 3rd Streets, per Hoodline's 2018 groundbreaking report) -- a 299-room independent hotel with a rooftop bar on its 17th floor (the 2018 groundbreaking coverage gave 16 stories, Hoodline, or 17, SF Chronicle), developed by SOMA Hotel, a Stanford Hotel affiliate (Hoodline, 2018), architect Hornberger + Worstell with Cole Martinez Curtis & Associates (named as designer in the hotel's June 2022 opening release), opened June 2022 as Mission Bay's first hotel. Confirmed inside the Mission Bay South project area: this parcel's zoning district in DataSF's Assessor parcel data is 'MISSION BAY REDEVELOPMENT' (zoning code MB-RA), and it sits on the Mission Bay South side of the Channel St boundary in DataSF's official redevelopment-area layer.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [
    {
     "slug": "cavana-luma",

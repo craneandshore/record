@@ -88,8 +88,7 @@
     }
   ],
   "open_questions": [
-    "This record was created on 2026-09-27 to host Crane & Shore's own field photos. Its summary is limited to what its cited source was re-read to confirm that day; fuller details already in Crane & Shore's map notes for this building (developer, architect, unit count, year built) were left out where that source didn't state them. Not yet researched: no milestones, costs or facts.",
-    "DBI files the permit under block 8704, lot 001. This record is drawn from OpenStreetMap rather than an Assessor parcel, so the block and lot are not a join to the record."
+    "DBI files the permit under block 8704, lot 001, an earlier block and lot. The outline is today's Assessor lot 8704008, so the permit's block and lot do not join to the record."
   ],
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-21"
 }

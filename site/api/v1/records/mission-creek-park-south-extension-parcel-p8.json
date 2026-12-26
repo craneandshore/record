@@ -235,11 +235,10 @@
   ],
   "images": [],
   "open_questions": [
-   "No source read gives a construction start date more specific than 'Mid 2027' or any opening date (the page says 'TBD'). As of 2026-12-21 the pages read do not say construction has started.",
+   "No source read gives a construction start date more specific than 'Mid 2027' or any opening date (the page says 'TBD'). No source read says construction has started.",
    "No construction cost or budget amount was found; the page says only that the project is fully funded through OCII.",
-   "The Rec and Park schematic design is undated; its one dated item is a plan sheet of June 23, 2006. The February 10, 2022 Citizens Advisory Committee overview deck linked from the project page could not be read (connection reset) and is not cited.",
-   "Designer and contractor for P8 were not found. The schematic design names Catellus and the San Francisco Redevelopment Agency as partners but it is not a statement of who is designing or building the current version.",
-   "Status 'planned' matches the sources read (project page schedule and the 2015 plan's 'Vacant Lot/Land' category), but no source read says in so many words that the P8 parcel is undeveloped today."
+   "The Rec and Park schematic design is undated; its one dated item is a plan sheet of June 23, 2006.",
+   "Designer and contractor for P8 were not found. The schematic design names Catellus and the San Francisco Redevelopment Agency as partners but it is not a statement of who is designing or building the current version."
   ],
   "sources": [
    {
@@ -287,7 +286,7 @@
   ],
   "notes": "Mission Creek Park South Extension Project, P8 segment (see P2's row in the block inventory for the project's other parcel). Design principles per the schematic: respect the Mission Creek Harbor Association community, relocate/expand the existing community garden, add teaching and perennial gardens, meadow planting and native shrub berms partially under the freeway. Project manager: Monica Scott (SF Rec & Park), monica.scott@sfgov.org, as listed on the project page on 2026-09-29. Extended 2026-09-20 to a fuller P8 extent drawn by Crane & Shore: the roundabout-side lawn plus the freeway-median strips and turf beside the proposed Pump Station No. 4 site between the I-280 ramps, west of the roundabout.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "MultiPolygon",

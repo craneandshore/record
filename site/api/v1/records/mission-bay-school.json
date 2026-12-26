@@ -585,6 +585,36 @@
     "relation": "tracked",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Mission Bay School: an open question saying no image is hosted is corrected; the record shows our own photo and wider views.",
+    "source": "Crane & Shore editorial review",
+    "sources": [
+     {
+      "title": "Crane & Shore editorial review"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "8709025",
+     "slug": "mission-bay-school",
+     "name": "Mission Bay School",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-school/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-school.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [
@@ -649,9 +679,8 @@
    "Full-build-out (2032) enrollment capacity is reported differently: SFUSD's August 7, 2026 press release says the school will \"grow to a 550-student elementary school serving Pre-K through 5th grade\", SF Standard (August 6, 2026) says more than 400 students, and 2022 pre-construction reports said up to 550 and 600. The district's own figure is 550.",
    "Project cost is reported two ways: SF Standard (August 6, 2026) says the school \"was built under a $95.4 million construction contract\" (it does not name the parties; SFUSD's August 7, 2026 release names McCarthy Building Companies and DLR Group as its delivery partners), while The Registry (August 6, 2026) calls the project a \"$129 million design-build effort\" and the SF Chronicle (August 17, 2026) \"the nearly $130 million project\". No source read breaks down the difference.",
    "No SFUSD document names a square-footage figure officially; the 81,800/82,000 sq ft figures come from trade press, not the district itself.",
-   "No openly licensed image was found; none is hosted here.",
-   "CORRECTED 2026-09-24: the 2032-08 grade-growth milestone (school growing one grade per year to full TK-5) was tagged with a 'planned' status, which the site's timeline read as the whole record reverting to pre-construction 'planned' status for any date past August 2032 -- even though the school is already built and open. The same error had been found on 'Prequel Park (Power Station sub-area)', and every record was then checked for the same pattern, which found this one. That milestone describes enrollment growth, not a change in construction status, so it should never have carried a status at all; the status was removed. The milestone's date, text and sources are unchanged.",
-   "The school site's transfer: SFUSD's August 7, 2026 press release says \"The land parcel was formally transferred from UCSF to SFUSD in 2022, although the plan for a school in Mission Bay has been in the works since 1998\" (an event year stated by the district; no day is given). No source was found for a 1988 set-aside, so that was removed on 2026-09-29. No exact construction-completion date was found: SFUSD scheduled completion by January 2026 and the SF Chronicle (August 17, 2026) says construction wrapped up late last year; [Updated 2026-10-12: the first day of school, Monday, August 17, 2026, is now confirmed from a readable source written the same day, after the event: the SF Chronicle (Aug 17, 2026) reports \"A brand-new school had opened. Nearly 200 San Francisco students poured into Mission Bay School\" and describes the first day of class there.]",
+   "No openly licensed photo of the school from a published source was found; the images shown are Crane & Shore's own photo and views of the wider area.",
+   "The school site's transfer: SFUSD's August 7, 2026 press release says \"The land parcel was formally transferred from UCSF to SFUSD in 2022, although the plan for a school in Mission Bay has been in the works since 1998\" (an event year stated by the district; no day is given). No exact construction-completion date was found: SFUSD scheduled completion by January 2026, and the SF Chronicle (August 17, 2026) says construction wrapped up late in 2025.",
    "Fourth floor of Mission Bay School: SF Standard (August 6, 2026) says the 'Mission Bay Hub' STEM program draws students from six high schools; SF Chronicle (August 17, 2026) says about 90 students from five high schools are enrolled this year, with capacity at 120 (the sources may count different things). In 2022 it was described as a STEM-focused linked learning hub preparing students for careers in health, bioscience and STEM fields."
   ],
   "sources": [
@@ -775,7 +804,7 @@
   ],
   "notes": "Mission Bay School, 1415 Owens St (SFUSD) -- a four-story TK-5 public school (Mission Bay's first public elementary school; SF Standard calls it SFUSD's first new school in about a decade), designed by DLR Group and built by McCarthy Building Companies under a reported $95.4 million construction contract (SF Standard, Aug 2026). SFUSD scheduled construction to be completed by January 2026 (Oct 2025 announcement); the SF Chronicle (Aug 17, 2026) says construction wrapped up late last year, with no exact date. Ribbon cutting Aug 6, 2026; first students (pre-K/TK/K, with grades phasing in through 2032) in August 2026 (sfusd.edu; sfstandard.com).",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",
