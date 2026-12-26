@@ -1,39 +1,39 @@
 {
  "snapshot_version": "0",
  "api_version": "0",
- "date": "2026-12-22",
- "commit": "2cb30867d13bc214dd4e5e56c1058e94fcdb953d",
+ "date": "2026-12-26",
+ "commit": "c329bd30da8288234c727b39b6c9e593d65002b7",
  "tree": "clean",
- "records_sha256": "aa328d21eb040b0309cdcd5e095f68e7302013bd0f0b98f65bc7e025b4990d59",
- "llms_sha256": "d617b90f6ab59dbe680c6b530a876ad75b40e8c3af650404bc4381f0e8baa513",
+ "records_sha256": "4aee28758934f0ad55a8a529d0e18d604df2fff0eb38049e3c5c906fba7aa90a",
+ "llms_sha256": "a6c45bcaa0386437e77265e6e729ab516bb66ab6f84cecc28f8bad134a289a0c",
  "record_count": 187,
  "files": {
   "api/v1/records.json": {
-   "sha256": "aa328d21eb040b0309cdcd5e095f68e7302013bd0f0b98f65bc7e025b4990d59",
-   "bytes": 5597695
+   "sha256": "4aee28758934f0ad55a8a529d0e18d604df2fff0eb38049e3c5c906fba7aa90a",
+   "bytes": 5635655
   },
   "api/v1/sites.json": {
-   "sha256": "a02a26822618eae420d997ceaabd45b28e0f7ac8e6ca9d9d8b8de967bb4430fe",
+   "sha256": "4e1603589b7a7915190c0a077537783d67957efe6c3da3e5f71bec7b1238479c",
    "bytes": 71951
   },
   "api/v1/milestones.json": {
-   "sha256": "43235e0c455301e28fd0653187a62d7c9524c353c56e1e340c18166a7741831d",
-   "bytes": 2088200
+   "sha256": "6a1dbb23e1b22a37842ad5e57e57ae77f78ece055c07306ba887f352010b60c8",
+   "bytes": 2078043
   },
   "api/v1/changes.json": {
-   "sha256": "8dbb2ea9e69966a0c892fd6f071b833236d527b2b8501f2aacacfcd389ef0316",
-   "bytes": 138739
+   "sha256": "f8f656df88d80749adf9181d4377b9a418da8a9ae8c8278c9468febe99226900",
+   "bytes": 175499
   },
   "api/v1/feed.xml": {
-   "sha256": "dbb5f8cc96860d09dcc72b37a420bf464cfca6ec4bbacff5b8b1fe7acb3f60c1",
-   "bytes": 120253
+   "sha256": "d9f10b7bea34f13a7a290be682247668d9ae1ba8f4cddc04ad140336bf1e8c70",
+   "bytes": 120709
   },
   "api/v1/pierandpoint.sqlite": {
-   "sha256": "5a3f0b9095f8622c2677eb27a3e727b38a9ee82ee58bdeb046a86645654fc2c5",
-   "bytes": 3575808
+   "sha256": "67889bd801b13146842cf6d357b65ab4387ccc161b54ef3edef816065f18a3e0",
+   "bytes": 3616768
   },
   "llms.txt": {
-   "sha256": "d617b90f6ab59dbe680c6b530a876ad75b40e8c3af650404bc4381f0e8baa513",
+   "sha256": "a6c45bcaa0386437e77265e6e729ab516bb66ab6f84cecc28f8bad134a289a0c",
    "bytes": 48126
   }
  },
@@ -44,52 +44,6 @@
  "verify": "https://github.com/craneandshore/record/blob/main/docs/verify.md",
  "note": "commit is git HEAD when this build ran, in the private pipeline repository; it is not itself published. records_sha256 and llms_sha256 are the hashes craneandshore/record's attest workflow signs on publish; reproduce them by rebuilding this commit with PP_TODAY=date.",
  "signature": null,
- "recent_publishes": [
-  {
-   "date": "2026-12-21",
-   "commit": "cfe62d562e37bc4380873c850215b908d154feac",
-   "tree": "10881be2714d5e5dc37fa07572dbe02855c03983",
-   "records_sha256": "0f26139322658ab588154d7c16f1c96bcdb04baf26a675d412c419bac475aeca",
-   "llms_sha256": "1737ad3b95835848cf0c762b09e848a54b496bfba68cf21809560715aa219562",
-   "records": "187",
-   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-cfe62d5.sigstore.json"
-  },
-  {
-   "date": "2026-12-21",
-   "commit": "386a1a146cb20b23b388a2a603dc661d68758822",
-   "tree": "8be81d23bf06feb1a9ea2ea756590b22ae260939",
-   "records_sha256": "e92232c5642cd26d95e5bca2ab266d10273172483bd4f8dadc0f5a9ded7ac1ec",
-   "llms_sha256": "1737ad3b95835848cf0c762b09e848a54b496bfba68cf21809560715aa219562",
-   "records": "187",
-   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-386a1a1.sigstore.json"
-  },
-  {
-   "date": "2026-12-21",
-   "commit": "534ed863520cbdb43632876311c1b29880fa7a0b",
-   "tree": "56e28ec75305123b579068e535cb64d44d40645b",
-   "records_sha256": "f6d8e003136033103b02ae2ddcd3a372811ce6896e4def4612cadf755f8e3551",
-   "llms_sha256": "1737ad3b95835848cf0c762b09e848a54b496bfba68cf21809560715aa219562",
-   "records": "187",
-   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-534ed86.sigstore.json"
-  },
-  {
-   "date": "2026-12-21",
-   "commit": "0242ab629c33c0d00dbd47d03f57eb7ab448ff05",
-   "tree": "15baaea65e86fd489e2e4aea3056bb58e5fc96c1",
-   "records_sha256": "9280b655447f6bbff2881570e30ebfdb880919b09901ad7b5cb6ed1524acc632",
-   "llms_sha256": "1737ad3b95835848cf0c762b09e848a54b496bfba68cf21809560715aa219562",
-   "records": "187",
-   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-0242ab6.sigstore.json"
-  },
-  {
-   "date": "2026-12-21",
-   "commit": "83a89ee0fba85d5981c5638078cf9aac9d4499ba",
-   "tree": "4f15ec94a681630b696ed3945bd8a6161fe38e27",
-   "records_sha256": "f20eeb25e3ad66eb7322c050f297748c46e251118fe25d42ac182c55a0c839c4",
-   "llms_sha256": "385606b526b8871ad2901f0de0242c26d22d7c353a4f4e50a88ae31fb3904387",
-   "records": "187",
-   "bundle": "https://github.com/craneandshore/record/blob/main/attestations/2026-12-21-83a89ee.sigstore.json"
-  }
- ],
- "recent_publishes_status": "ok"
+ "recent_publishes": null,
+ "recent_publishes_status": "ledger unavailable at build time"
 }

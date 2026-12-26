@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -383,22 +383,22 @@
     "relation": "tracked"
    },
    {
-    "date": "2026-01",
-    "date_label": "~Jan 2026",
+    "date": "2025",
+    "date_label": "2025",
     "status": null,
     "status_label": null,
-    "text": "SFUSD's announcement (posted October 10, 2025) says 'Construction at the school is scheduled to be completed by January 2026'; this is a scheduled date announced in advance, not a completion event, and no completion report was found",
-    "expected": false,
-    "approximate": true,
+    "text": "Construction of the school building wrapped up in late 2025, per the SF Chronicle of August 17, 2026 ('As construction of the four-story building wrapped up late last year'); SFUSD had scheduled completion by January 2026",
+    "expected": true,
+    "approximate": false,
     "sources": [
      {
-      "title": "https://www.sfusd.edu/announcements/2025-10-10-mission-bay-school-opens-august-2026"
+      "title": "https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php"
      }
     ],
-    "source": "https://www.sfusd.edu/announcements/2025-10-10-mission-bay-school-opens-august-2026",
+    "source": "https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php",
     "origin": "csv",
-    "category": "milestone",
-    "category_label": "Milestone",
+    "category": "coming_up",
+    "category_label": "Coming up",
     "record": {
      "id": "8709025",
      "slug": "mission-bay-school",
@@ -555,7 +555,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Construction of the Mission Bay School building wrapped up in late 2025, the SF Chronicle reported; SFUSD had scheduled it for January 2026.",
+    "source": "San Francisco Chronicle, Aug 17, 2026 (https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Aug 17, 2026 (https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "8709025",
+     "slug": "mission-bay-school",
+     "name": "Mission Bay School",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-school/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-school.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",

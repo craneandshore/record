@@ -1,11 +1,11 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
  "terms": "https://craneandshore.org/terms/",
- "count": 98,
+ "count": 127,
  "changes": [
   {
    "date": "2026-12-21",
@@ -1920,6 +1920,306 @@
    "date": "2026-12-21",
    "kind": "correction",
    "kind_label": "Correction",
+   "text": "Block 4 East's building permits were issued in June (Phase I) and September 2026 (Phase II). A November 2026 bid invitation names the contractor and puts Phase I's construction start at April 2027.",
+   "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512161871; ...=202512172072); OCII-posted invitation to bid (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)",
+   "sources": [
+    {
+     "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512161871; ...=202512172072); OCII-posted invitation to bid (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "8711029B",
+    "slug": "mission-bay-south-block-4-east",
+    "name": "Mission Bay South Block 4 East",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "An unsourced cost figure (about $76 million) was removed from this record. No source read gives the total development cost.",
+   "source": "Crane & Shore editorial review",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial review"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "8711505",
+    "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+    "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+    "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+    "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Construction of the Mission Bay School building wrapped up in late 2025, the SF Chronicle reported; SFUSD had scheduled it for January 2026.",
+   "source": "San Francisco Chronicle, Aug 17, 2026 (https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Aug 17, 2026 (https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "8709025",
+    "slug": "mission-bay-school",
+    "name": "Mission Bay School",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-school/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-school.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The future Mission Bay Commons park has a design team (CMG Landscape Architecture and TS Studio, with Rec and Park), which previewed concept designs on Oct 27, 2026.",
+   "source": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)",
+   "sources": [
+    {
+     "title": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_commons_p12",
+    "slug": "mission-bay-commons-p12-sff-soccer-and-fitness-court",
+    "name": "Mission Bay Commons P12: SFF Soccer and Fitness Court",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p12-sff-soccer-and-fitness-court/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p12-sff-soccer-and-fitness-court.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The future Mission Bay Commons park has a design team (CMG Landscape Architecture and TS Studio, with Rec and Park), which previewed concept designs on Oct 27, 2026.",
+   "source": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)",
+   "sources": [
+    {
+     "title": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_commons_p13",
+    "slug": "mission-bay-commons-p13-community-garden-and-spark-social-sf",
+    "name": "Mission Bay Commons P13: Community Garden and SPARK Social SF",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p13-community-garden-and-spark-social-sf/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p13-community-garden-and-spark-social-sf.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The future Mission Bay Commons park has a design team (CMG Landscape Architecture and TS Studio, with Rec and Park), which previewed concept designs on Oct 27, 2026.",
+   "source": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)",
+   "sources": [
+    {
+     "title": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_commons_interim_west",
+    "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+    "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "P16's 2010 opening stays on this record's timeline as context, but no longer marks this lawn complete, because which park segment it is is unconfirmed.",
+   "source": "Crane & Shore editorial review",
+   "sources": [
+    {
+     "title": "Crane & Shore editorial review"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_commons",
+    "slug": "mission-bay-commons",
+    "name": "Mission Bay Commons",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-commons/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-commons.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "UCSF said in May 2026 that Block 15's parking lot closed in fall 2025 and that the block will serve UCSF parking and construction of the neighbouring Block 16. No date for housing is given.",
+   "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+   "sources": [
+    {
+     "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_block_15a",
+    "slug": "mission-bay-south-block-15a",
+    "name": "Mission Bay South Block 15A",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15a/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15a.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "kind_label": "Added",
+   "text": "UCSF said in May 2026 that Block 15's parking lot closed in fall 2025 and that the block will serve UCSF parking and construction of the neighbouring Block 16. No date for housing is given.",
+   "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+   "sources": [
+    {
+     "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_block_15b",
+    "slug": "mission-bay-south-block-15b",
+    "name": "Mission Bay South Block 15B",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15b/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15b.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "UCSF's May 2026 schedule for the Ear & Hearing Institute on Block 16A expected construction to start in November 2026 and finish in summer 2029, with occupancy in early 2030.",
+   "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+   "sources": [
+    {
+     "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "mission_bay_block_16a",
+    "slug": "mission-bay-south-block-16a",
+    "name": "Mission Bay South Block 16A",
+    "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16a/",
+    "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16a.json"
+   },
+   "site": {
+    "slug": "mission-bay",
+    "name": "Mission Bay",
+    "short": "Mission Bay",
+    "url": "https://craneandshore.org/sites/mission-bay/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
    "text": "Gus's Community Market now also cites the store's own weekly ad for May 28 to June 3, 2026, which lists its Mission Bay store at 1101 4th St.",
    "source": "Gus's Community Market weekly ad, May 28 to June 3, 2026 (https://gussmarket.com/wp-content/uploads/2026/05/GussMarket_Weekly-5.28.26-1.pdf)",
    "sources": [
@@ -2175,6 +2475,576 @@
     "name": "Prequel Park",
     "permalink": "https://craneandshore.org/parcels/prequel-park/",
     "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 1's expected completion in 2031 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_1",
+    "slug": "potrero-power-station-block-1",
+    "name": "Potrero Power Station Block 1",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-1/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-1.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 3's expected completion in 2031 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_3",
+    "slug": "potrero-power-station-block-3",
+    "name": "Potrero Power Station Block 3",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-3/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-3.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 4's expected completion in 2029 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_4",
+    "slug": "potrero-power-station-block-4",
+    "name": "Potrero Power Station Block 4",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-4/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-4.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 5's expected completion in 2034 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_5",
+    "slug": "potrero-power-station-block-5",
+    "name": "Potrero Power Station Block 5",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 11's expected completion in 2027 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_11",
+    "slug": "potrero-power-station-block-11",
+    "name": "Potrero Power Station Block 11",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-11/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-11.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 12's expected completion in 2029 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_12",
+    "slug": "potrero-power-station-block-12",
+    "name": "Potrero Power Station Block 12",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-12/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-12.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 13's expected completion in 2035 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_13",
+    "slug": "potrero-power-station-block-13",
+    "name": "Potrero Power Station Block 13",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-13/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-13.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 14's expected completion in 2030 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+   "source": "SocketSite, Oct 9, 2020 (cited on each record)",
+   "sources": [
+    {
+     "title": "SocketSite, Oct 9, 2020 (cited on each record)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_14",
+    "slug": "potrero-power-station-block-14",
+    "name": "Potrero Power Station Block 14",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-14/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-14.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 8's construction was expected to start in fall 2026, but its site permit had not been issued by Dec 21, 2026, and no groundbreaking is reported. The 2028 completion, a 2020 forecast, is no longer shown.",
+   "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622)",
+   "sources": [
+    {
+     "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_8",
+    "slug": "potrero-power-station-block-8",
+    "name": "Potrero Power Station Block 8",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-8/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-8.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 5's page now leads with the rules in force since Nov 13, 2026: up to 228 ft (220 ft if mostly non-residential), with lab, life science and a listed set of light-industrial uses permitted and data centers not.",
+   "source": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_5",
+    "slug": "potrero-power-station-block-5",
+    "name": "Potrero Power Station Block 5",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 9's limit of one rooftop bar no longer applies under the rules in force since Nov 13, 2026. A city permit issued June 25, 2026 covers a structural retrofit of an existing power-plant building on the block.",
+   "source": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353); DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353); DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_9",
+    "slug": "potrero-power-station-block-9",
+    "name": "Potrero Power Station Block 9",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-9/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-9.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Prequel Park: as of Dec 19, 2026 the park's landscape permit was still filed, a cafe-shell permit was approved but not issued, and a retrofit permit on Block 9 was issued in June. No construction start is reported.",
+   "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json)",
+   "sources": [
+    {
+     "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "prequel_park_power_station_subarea",
+    "slug": "prequel-park",
+    "name": "Prequel Park",
+    "permalink": "https://craneandshore.org/parcels/prequel-park/",
+    "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The Stack: as of Dec 19, 2026 the park's landscape permit was still filed, a cafe-shell permit was approved but not issued, and a retrofit permit on Block 9 was issued in June. No construction start is reported. ICA SF now lists the Stack's opening as 2028.",
+   "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json); ICA SF (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
+   "sources": [
+    {
+     "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json); ICA SF (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_the_stack",
+    "slug": "the-stack-unit-3-smokestack",
+    "name": "The Stack (Unit 3 smokestack)",
+    "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+    "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "The UCSF building on Block 2 is slated for completion in January 2030, the SF Chronicle reported in November 2026; earlier reports gave 2028 to 2030.",
+   "source": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "4175027",
+    "slug": "block-2",
+    "name": "Block 2",
+    "permalink": "https://craneandshore.org/parcels/block-2/",
+    "api": "https://craneandshore.org/api/v1/records/block-2.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "San Francisco extended its freeze on new data centers to nearly a year in November 2026, and the Planning Department reported no pending data-center applications.",
+   "source": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_1215_michigan_data_center",
+    "slug": "1215-michigan-st",
+    "name": "1215 Michigan St",
+    "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+    "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "adjacent",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "That Block 7B is the first project to use CalHFA's Bond Recycling Program as its main debt is the developer's own description (2023), not an established fact.",
+   "source": "San Francisco Chronicle, Oct 12, 2023 (https://www.sfchronicle.com/realestate/article/potrero-hill-power-station-18420028.php)",
+   "sources": [
+    {
+     "title": "San Francisco Chronicle, Oct 12, 2023 (https://www.sfchronicle.com/realestate/article/potrero-hill-power-station-18420028.php)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "4232020",
+    "slug": "sophie-maxwell-building",
+    "name": "Sophie Maxwell Building",
+    "permalink": "https://craneandshore.org/parcels/sophie-maxwell-building/",
+    "api": "https://craneandshore.org/api/v1/records/sophie-maxwell-building.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 1's phase and library option now follow the amended development agreement enacted in October 2026: it stays in Phase 2, and the library option space can go on any block.",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_1",
+    "slug": "potrero-power-station-block-1",
+    "name": "Potrero Power Station Block 1",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-1/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-1.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 5 is now shown in Phase 2, moved from Phase 3 by the amended development agreement enacted in October 2026.",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_5",
+    "slug": "potrero-power-station-block-5",
+    "name": "Potrero Power Station Block 5",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+   },
+   "site": {
+    "slug": "potrero",
+    "name": "Potrero Power Station",
+    "short": "Potrero Power Station",
+    "url": "https://craneandshore.org/sites/potrero/"
+   },
+   "relation": "tracked",
+   "permalink": "https://craneandshore.org/changes/#record",
+   "batch": null
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "correction",
+   "kind_label": "Correction",
+   "text": "Block 13 is shown in Phase 3 of the amended development agreement enacted in October 2026.",
+   "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+   "sources": [
+    {
+     "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+    }
+   ],
+   "category": "correction",
+   "category_label": "Correction",
+   "record": {
+    "id": "potrero_block_13",
+    "slug": "potrero-power-station-block-13",
+    "name": "Potrero Power Station Block 13",
+    "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-13/",
+    "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-13.json"
    },
    "site": {
     "slug": "potrero",

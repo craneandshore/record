@@ -38,9 +38,10 @@
     },
     {
       "date": "2025-08",
-      "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date; no source read says whether a team was selected)",
+      "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date). By October 2026 Mission Bay Development Group was 'working with the design team of San Francisco Recreation and Park, CMG Landscape Architecture, and TS Studio' on the Commons park at P12, P13 and P15, and held a community meeting on October 27, 2026 to preview preliminary concept designs (Rec and Park, posted October 16, 2026)",
       "sources": [
-        "src-rpd-futureparks"
+        "src-rpd-futureparks",
+        "src-rpd-news-2026-10-16"
       ],
       "expected": false,
       "approximate": true
@@ -134,6 +135,14 @@
       "publisher": "SFF Soccer",
       "url": "https://sffsoccer.com/about",
       "accessed": "2026-10-24"
+    },
+    {
+      "id": "src-rpd-news-2026-10-16",
+      "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+      "publisher": "San Francisco Recreation and Park Department",
+      "date": "2026-10-16",
+      "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+      "accessed": "2026-12-21"
     }
   ],
   "open_questions": [
@@ -144,7 +153,7 @@
     "The schedule differs between sources and is not resolved: Rec and Park's project page gives \"Construction begins, Late 2028\" and \"Open to the Public, Early 2030\" but also says the remaining parks \"are anticipated to be complete by 2028\", and slide 9 of OCII's November 14, 2024 update reads \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\". All of these are expected dates.",
     "The OCII November 2024 deck's timeline (slide 9) is an image with no text layer; it was read on 2026-10-12 from a rendering of the slide. It gives \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\", which differ from Rec and Park's later page (construction beginning late 2028, opening early 2030)."
   ],
-  "last_verified": "2026-10-24",
+  "last_verified": "2026-12-21",
   "planned_change": {
     "text": "Renovation of the interim-use parcels into a permanent park is planned",
     "sources": [

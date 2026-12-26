@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -33,13 +33,15 @@
   "positions": [],
   "address": "420 23rd Street",
   "address_sources": [],
-  "summary": "Herzog & de Meuron-designed building at 420 23rd Street (Assessor address 249 Craig Ln), Block 2 of Potrero Power Station, for UCSF outpatient healthcare including a proton therapy center, laboratory space and ground-floor retail; construction started August 2025.",
+  "summary": "Herzog & de Meuron-designed building at 420 23rd Street (Assessor address 249 Craig Ln), Block 2 of Potrero Power Station, for UCSF outpatient healthcare including a proton therapy center, laboratory space and ground-floor retail; construction started August 2025. The SF Chronicle (Nov 6, 2026) reported it slated for completion in January 2030; earlier reports gave a phased opening from 2028 and completion by 2029 or 2030.",
   "summary_sources": [
    "src-block2-approval-2026",
    "src-sfyimby-2025-08",
    "src-bisnow-2025-05",
    "src-chronicle-2026-07",
-   "src-datasf-parcels-2026-09-29"
+   "src-datasf-parcels-2026-09-29",
+   "src-chron-mockup-2026-11",
+   "src-sfyimby-2026-02"
   ],
   "shape": {
    "kind": "parcel",
@@ -697,6 +699,36 @@
     "relation": "tracked",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "The UCSF building on Block 2 is slated for completion in January 2030, the SF Chronicle reported in November 2026; earlier reports gave 2028 to 2030.",
+    "source": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "4175027",
+     "slug": "block-2",
+     "name": "Block 2",
+     "permalink": "https://craneandshore.org/parcels/block-2/",
+     "api": "https://craneandshore.org/api/v1/records/block-2.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [
@@ -899,7 +931,7 @@
   ],
   "notes": "Block 2, 420 23rd Street (Assessor address 249 Craig Ln) -- Herzog & de Meuron-designed UCSF life sciences/cancer research building; foundation excavation underway Feb 2026, overall completion expected by 2030, per the project team (sfyimby.com/2026/02/excavation-work-underway-for-potrero-power-station-block-2-san-francisco.html). CORRECTED 2026-09-16: this row previously pointed to blklot 4232022 (151 Humboldt St), added on a text-match to this same article's mention of 'Block 2' without checking geometry. The D4D's Figure 6.2.3 places Block 2 west of Block 3, fronting Craig Lane -- blklot 4232022's real Assessor geometry instead sits about 125 m away (about 74 m south and 101 m east of 4175027, centroid to centroid), roughly where the diagram's Block 8 is, with no visible construction activity there in satellite imagery. blklot 4175027 (active parcel, address 249 Craig Ln, recorded 2022-08-30) sits exactly where the diagram places Block 2, and its boundary precisely outlines a real excavation pit with visible crane/equipment in current satellite imagery -- a strong match to this article's 'excavation underway' description. The '151 Humboldt St' address from the original (wrong) row could not be independently reconfirmed against this corrected parcel and may itself have been an error; flagging rather than asserting it. blklot 4232022's own true identity is still unconfirmed and is NOT claimed to be any other specific numbered block here.",
   "has_record_file": true,
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

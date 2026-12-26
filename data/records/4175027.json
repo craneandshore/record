@@ -5,13 +5,15 @@
     "UCSF Clinical and Life Sciences Building",
     "Potrero Power Station Block 2"
   ],
-  "summary": "Herzog & de Meuron-designed building at 420 23rd Street (Assessor address 249 Craig Ln), Block 2 of Potrero Power Station, for UCSF outpatient healthcare including a proton therapy center, laboratory space and ground-floor retail; construction started August 2025.",
+  "summary": "Herzog & de Meuron-designed building at 420 23rd Street (Assessor address 249 Craig Ln), Block 2 of Potrero Power Station, for UCSF outpatient healthcare including a proton therapy center, laboratory space and ground-floor retail; construction started August 2025. The SF Chronicle (Nov 6, 2026) reported it slated for completion in January 2030; earlier reports gave a phased opening from 2028 and completion by 2029 or 2030.",
   "summary_sources": [
     "src-block2-approval-2026",
     "src-sfyimby-2025-08",
     "src-bisnow-2025-05",
     "src-chronicle-2026-07",
-    "src-datasf-parcels-2026-09-29"
+    "src-datasf-parcels-2026-09-29",
+    "src-chron-mockup-2026-11",
+    "src-sfyimby-2026-02"
   ],
   "milestones": [
     {
@@ -451,7 +453,7 @@
     "Floor area of the building, by source: the Design Review approval (Feb 2026) gives approx. 685 sf retail, 89,476 sf laboratory and 187,819 sf Institutional Healthcare (Non-Hospital); SF YIMBY (Aug 2025, citing Sept 2024 plans) gives 188,550 sf institutional healthcare, 89,680 sf laboratory and 685 sf retail; SF YIMBY (Feb 2026) gives 285,500 sf occupiable floor area in total (182,650 institutional healthcare, 102,200 lab, ~700 retail); Bisnow (May 2025) gives ~300,000 sf overall.",
     "Ground lease structure: as announced in May 2025 (Bisnow), the California IBank would sell more than half a billion dollars in tax-exempt bonds to Goldman Sachs and lend the proceeds to the nonprofit Campus Facilities Improvement Association, which would ground-lease from the Regents of the University of California and sublease to Associate Capital, which would build out the site. This is the planned structure; no closing or pricing document has been found."
   ],
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "permits": [
     {
       "permit_number": "202511129357",

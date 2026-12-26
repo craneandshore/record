@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -229,7 +229,7 @@
     "date_label": "May 6, 2026",
     "status": "planned",
     "status_label": "Planned",
-    "text": "The University of California approves the Mission Bay Block 16A Building (Notice of Determination: 153,600 gross sq ft, five above-ground levels with the fifth shelled, donor-developed, for clinical care and research on ear and hearing disorders; location Block 16A and a portion of Block 16B); UCSF's release, republished on May 7, 2026 (Australian time) and giving no approval date, says the Regents approved the Bakar Ear & Hearing Institute. The two are matched here on use, building form and timing; no document read names both",
+    "text": "The University of California approves the Mission Bay Block 16A Building (Notice of Determination: 153,600 gross sq ft, five above-ground levels with the fifth shelled, donor-developed, for clinical care and research on ear and hearing disorders; location Block 16A and a portion of Block 16B); UCSF's release, republished on May 7, 2026 (Australian time) and giving no approval date, says the Regents approved the Bakar Ear & Hearing Institute. UCSF's own May 14, 2026 presentation to the Mission Bay Citizens Advisory Committee is titled 'Block 16A Ear & Hearing Institute'",
     "expected": false,
     "approximate": false,
     "sources": [
@@ -255,9 +255,17 @@
       "publisher": "UCSF News",
       "date": "2026-05",
       "url": "https://www.ucsf.edu/news/2026/05/431886"
+     },
+     {
+      "id": "src-ucsf-cac-2026-05",
+      "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+      "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+      "date": "2026-05-14",
+      "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+      "accessed": "2026-12-21"
      }
     ],
-    "source": "University of California, Physical & Environmental Planning, 2026-05-06; Mirage News (originating organization: UCSF), 2026-05-07; UCSF News, 2026-05",
+    "source": "University of California, Physical & Environmental Planning, 2026-05-06; Mirage News (originating organization: UCSF), 2026-05-07; UCSF News, 2026-05; UCSF, via the Office of Community Investment and Infrastructure (OCII), 2026-05-14",
     "origin": "record",
     "category": "milestone",
     "category_label": "Milestone",
@@ -426,14 +434,43 @@
     "relation": "tracked",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "UCSF's May 2026 schedule for the Ear & Hearing Institute on Block 16A expected construction to start in November 2026 and finish in summer 2029, with occupancy in early 2030.",
+    "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+    "sources": [
+     {
+      "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_block_16a",
+     "slug": "mission-bay-south-block-16a",
+     "name": "Mission Bay South Block 16A",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16a/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16a.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [],
   "open_questions": [
    "UCSF's own news page for the Regents approval (ucsf.edu) could not be read when this was checked (access blocked); the release is cited through Mirage News' republication, which labels itself a public release from the originating organization.",
-   "No document read says in so many words that the 'Mission Bay Block 16A Building' in the Notice of Determination is the Bakar Ear & Hearing Institute; the match rests on ear-and-hearing use, five levels and donor funding, and on timing: the Notice of Determination gives the approval date as May 6, 2026, while the release (as republished) gives no approval date and appeared on May 7, 2026 (Australian time).",
    "Addendum #6 to the 2014 Long Range Development Plan EIR (named in the Notice of Determination, which gives no date for it) and the Regents item are on UCSF Real Estate's reports page, which could not be read when this was checked; no cost was read.",
-   "Construction start: the only source found is SF YIMBY (December 18, 2026: \"Work has officially started\"), which gives no start date; no UCSF announcement or groundbreaking date has been found. The 2029 completion and 2030 occupancy are forecasts (UCSF's, repeated by SF YIMBY). SF YIMBY's same article also says \"Construction is expected to last around three months\", which does not fit its own late-2029 finish.",
+   "Construction start: UCSF's May 2026 community-meeting schedule (slide dated April 8, 2026) expected mobilization in October 2026, construction start in November 2026, completion in summer 2029 and occupancy in Q1 2030; SF YIMBY (December 18, 2026) reports 'Work has officially started' without a date. These are expected dates; no groundbreaking date has been found.",
    "The map's 16A/16B split is a bisection, while the project takes all of 16A plus 'a portion of Block 16B' (Notice of Determination); the footprint's exact extent on 16B is not stated.",
    "Whether any other use is planned for the rest of Block 16A: none stated. The OCII land use map shows 16A as a UCSF parcel (colour fill is graphic, not read as text).",
    "UCSF News (May 2026, ucsf.edu/news/2026/05/431886) is listed as a source for the approval but could not be read (access refused). An SF Chronicle article on the approval has also been cited, but its title and address were not recorded, so it is not listed as a source."
@@ -501,11 +538,19 @@
     "url": "https://sfyimby.com/2026/12/construction-starts-on-ucsf-medical-facility-mission-bay-san-francisco.html",
     "accessed": "2026-12-21",
     "date": "2026-12-18"
+   },
+   {
+    "id": "src-ucsf-cac-2026-05",
+    "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+    "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+    "date": "2026-05-14",
+    "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+    "accessed": "2026-12-21"
    }
   ],
   "notes": "No building on this site as of UCSF's June 2025 CAC deck ('Undeveloped parcels remaining'; 'Block 16A & B - Research'); in USDA NAIP imagery (viewed 2026-09-29) the block reads as open graded ground with no visible parked cars, an imagery observation no cited document states. The OCII plan's Dec 2019 Land Use Map designates this block for UCSF (no use type given). This record's milestones list a May 2026 UC Regents approval of the UCSF Bakar Ear & Hearing Institute at Fifth Street and Nelson Rising Lane, citing a UCSF News page that could not be checked on 2026-09-29; the University of California's Notice of Determination (May 6, 2026) for the 'Mission Bay Block 16A Building' names its location as 'Block 16A and a portion of Block 16B', and UCSF's release places the institute on Fifth Street at Nelson Rising Lane; no document read names both, so that they are the same project rests on the matching approval date, use and building form.",
   "has_record_file": true,
-  "last_verified": "2026-10-10",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

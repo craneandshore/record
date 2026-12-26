@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -272,7 +272,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "An unsourced cost figure (about $76 million) was removed from this record. No source read gives the total development cost.",
+    "source": "Crane & Shore editorial review",
+    "sources": [
+     {
+      "title": "Crane & Shore editorial review"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "8711505",
+     "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+     "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+     "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+     "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -331,7 +362,7 @@
   ],
   "open_questions": [
    "Precise month of 2019 completion / certificate of occupancy not found; DataSF's Assessor tax roll records no year built for this parcel (block/lot 8711505), per this record's parcel notes.",
-   "Total development cost (this record's parcel notes cite ~$76M from unspecified reporting) has not been independently re-sourced.",
+   "No source read gives the total development cost.",
    "No source written after September 2016 reports that the 1300 Fourth Street groundbreaking happened then; SocketSite's August 2016 report gave it as planned.",
    "Happy Lemon (1320 4th St) and SomiSomi (1350 4th St) are not listed as tenants. Happy Lemon's own store directory lists \"#1996 SF MISSION BAY, CA 1320 4th St\", but the page is undated, and the City's business registry shows Happy Lemon registrations at that address since 2019 under three owners, one administratively closed. SomiSomi has a City business registration at 1350 4th St since February 18, 2025; registration is not an opening, and no source read shows either storefront's opening date.",
    "Contractor: at the May 17, 2016 OCII Commission meeting, staff said Nibbi Bros. 'would be working on Mission Bay 6 East and 3 East starting within 9-12 months'. The minutes do not say Nibbi had been awarded or put under contract for 6 East, and the 9-12 month start differs from the late summer 2016 construction start staff gave for this project."
@@ -396,9 +427,9 @@
     "url": "https://data.sf.gov/resource/wv5m-vpq2.json"
    }
   ],
-  "notes": "1300 Fourth Street (Mission Bay South Block 6 East) -- 142 affordable apartments plus a manager's unit, owned by Tenderloin Neighborhood Development Corporation (TNDC) per Ventura Partners (SocketSite, 2016, names TNDC as the units' manager), designed by Mithun Solomon and Studio VARA, ~$76M cost. Serves households up to 50% of Area Median Income, with 20% of units reserved for formerly homeless families; includes a mews of 12 townhomes and 10 flats facing a mid-block walkway (up to three stories along the western edge) and up to seven ground-floor commercial spaces fronting 4th St. SocketSite (Aug 2016) reported construction slated to commence in late September 2016 and take two years (a forecast; no report of the groundbreaking itself found); Ventura Partners, its commercial property manager, lists the project as completed in 2019; DataSF's Assessor tax roll lists blklot 8711505 as 'Multi-Family Residential' with no year built recorded. OCII's 2016 resolutions give the whole 143-unit development the address 626 Mission Bay Boulevard North; the Assessor lists the separate parcel 8711506 as 626 Mission Bay Bl, Commercial Retail (not part of this parcel). DataSF's own Building Footprints layer only captures small fragments of this building's roof (a handful of small fragments, a few over 100 sq m, totaling well under the real footprint) rather than its full mass, confirmed visually against satellite imagery -- so this record uses the real Assessor parcel boundary (a single-building, single-parcel site) rather than the incomplete building-footprint layer, consistent with how every other real-parcel record here is drawn.",
+  "notes": "1300 Fourth Street (Mission Bay South Block 6 East) -- 142 affordable apartments plus a manager's unit, owned by Tenderloin Neighborhood Development Corporation (TNDC) per Ventura Partners (SocketSite, 2016, names TNDC as the units' manager), designed by Mithun Solomon and Studio VARA. Serves households up to 50% of Area Median Income, with 20% of units reserved for formerly homeless families; includes a mews of 12 townhomes and 10 flats facing a mid-block walkway (up to three stories along the western edge) and up to seven ground-floor commercial spaces fronting 4th St. SocketSite (Aug 2016) reported construction slated to commence in late September 2016 and take two years (a forecast; no report of the groundbreaking itself found); Ventura Partners, its commercial property manager, lists the project as completed in 2019; DataSF's Assessor tax roll lists blklot 8711505 as 'Multi-Family Residential' with no year built recorded. OCII's 2016 resolutions give the whole 143-unit development the address 626 Mission Bay Boulevard North; the Assessor lists the separate parcel 8711506 as 626 Mission Bay Bl, Commercial Retail (not part of this parcel). DataSF's own Building Footprints layer only captures small fragments of this building's roof (a handful of small fragments, a few over 100 sq m, totaling well under the real footprint) rather than its full mass, confirmed visually against satellite imagery -- so this record uses the real Assessor parcel boundary (a single-building, single-parcel site) rather than the incomplete building-footprint layer, consistent with how every other real-parcel record here is drawn.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

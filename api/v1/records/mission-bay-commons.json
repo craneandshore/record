@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -55,8 +55,8 @@
    {
     "date": "2010",
     "date_label": "~2010",
-    "status": "complete",
-    "status_label": "Complete",
+    "status": null,
+    "status_label": null,
     "text": "Park P16 opens -- one of the completed eastern segments (P16 and P17) of the Mission Bay Commons strip in OCII's Nov 2024 CAC update legend, labelled \"Completed\" at the east end of the strip on its map; which of the two this record's mapped lawn is, is not confirmed. OCII's November 14, 2024 timeline says \"P16 opens - Mission Bay Commons (2010)\" (and \"1st Mission Bay parks open ... at Mission Bay Commons P17 (2002)\"). An EPA media advisory dated November 4, 2011 (an announcement of a tour, not an opening) calls P16 \"another recently completed Mission Bay park\" and \"the newest segment of the Mission Bay Commons Park system\", funded partly by a DTSC brownfields grant",
     "expected": false,
     "approximate": true,
@@ -80,8 +80,8 @@
     ],
     "source": "US Environmental Protection Agency (archived press release), 2011-11-04; Office of Community Investment and Infrastructure (OCII), 2024-11-14",
     "origin": "record",
-    "category": "status",
-    "category_label": "Status",
+    "category": "milestone",
+    "category_label": "Milestone",
     "record": {
      "id": "mission_bay_commons",
      "slug": "mission-bay-commons",
@@ -98,7 +98,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "P16's 2010 opening stays on this record's timeline as context, but no longer marks this lawn complete, because which park segment it is is unconfirmed.",
+    "source": "Crane & Shore editorial review",
+    "sources": [
+     {
+      "title": "Crane & Shore editorial review"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "mission_bay_commons",
+     "slug": "mission-bay-commons",
+     "name": "Mission Bay Commons",
+     "permalink": "https://craneandshore.org/parcels/mission-bay-commons/",
+     "api": "https://craneandshore.org/api/v1/records/mission-bay-commons.json"
+    },
+    "site": {
+     "slug": "mission-bay",
+     "name": "Mission Bay",
+     "short": "Mission Bay",
+     "url": "https://craneandshore.org/sites/mission-bay/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -245,7 +276,7 @@
   ],
   "notes": "Part of Mission Bay's parks system; open by fall 2010 per Wikipedia's Mission Bay article. OCII's Nov 2024 CAC update cites the 1998 'Design for Development' goals for the Mission Bay Commons as a whole, but no cited source states that this lot was completed as part of the original 1998 plan.",
   "has_record_file": true,
-  "last_verified": "2026-09-29",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

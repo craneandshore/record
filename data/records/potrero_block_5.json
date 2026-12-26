@@ -4,13 +4,14 @@
     "Block 5"
   ],
   "stage_note": "No stage is shown: a stage needs a source that approves this parcel itself, and the approvals on this timeline are for the project as a whole.",
-  "summary": "Planned residential highrise tower on the Potrero Power Station masterplan, up to 220 ft (228 ft on the enacted height map, taking effect Nov 13, 2026 by our count); a July 2026 Development Agreement amendment request sought flexibility to make Block 5 all PDR space (the developer described a possible 'small data center'), and on Sept 18, 2026 the Chronicle reported the developer planned to retract that part of the amendment; the amendment package passed the Board of Supervisors on first reading on Sept 29, 2026, after committee revisions stating that data center uses are not permitted on any block, and the amendment package was enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026); no construction start found to date.",
+  "summary": "Planned residential highrise tower on the Potrero Power Station masterplan, up to 228 ft under the enacted height map in effect since Nov 13, 2026 by our count (220 ft if the building is majority non-residential, and 220 ft under the 2020 rules); a July 2026 Development Agreement amendment request sought flexibility to make Block 5 all PDR space (the developer described a possible 'small data center'), and on Sept 18, 2026 the Chronicle reported the developer planned to retract that part of the amendment; the amendment package passed the Board of Supervisors on first reading on Sept 29, 2026, after committee revisions stating that data center uses are not permitted on any block, and the amendment package was enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026); no construction start found to date.",
   "summary_sources": [
     "src-bos-mods-092826",
     "src-chronicle-2026-07",
     "src-chronicle-2026-09",
     "src-d4d-final-fig623",
-    "src-legistar-260724"
+    "src-legistar-260724",
+    "src-legistar-260770-final"
   ],
   "milestones": [
     {
@@ -77,20 +78,6 @@
       "approximate": false
     },
     {
-      "date": "2034",
-      "status": "complete",
-      "text": "Completion expected: SocketSite's October 2020 schedule table lists Block 5 in Phase 3 with vertical development 2031-2034 (Block 5 is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-      "sources": [
-        "src-socketsite-2020-10",
-        "src-phase1-2020",
-        "src-pc-res21945-2026"
-      ],
-      "expected": true,
-      "approximate": true,
-      "basis": "phase",
-      "basis_note": "Phase 3 in the October 2020 revised phasing, as reported by SocketSite (Oct 9, 2020), whose 'Re-Phase Program, Detailed Construction Schedule' table lists Block 5 vertical development 2031-2034; a 2020 forecast, not a Block 5-specific commitment; the 2026 amendment package passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Enactment Nos. 208-26 and 209-26), and the Planning Commission's July 30, 2026 executive summary (Resolution No. 21945) lists a proposed change to 'Move Block 5 from Development Phase 3 to Development Phase 2' (the enacted text has not yet been checked for this move, so whether it includes it is not confirmed); no source read gives the resulting schedule dates."
-    },
-    {
       "date": "2020-04-21",
       "status": "planned",
       "text": "Board of Supervisors approves the Potrero Power Station project and Development Agreement (Ordinance No. 62-20, Board File 200040), the entitlement covering the adopted Design for Development, whose Land Use Table (Table 3.1.1) lists Block 5; the Development Agreement's own effective date is May 25, 2020, distinct from the D4D's own February 26, 2020 final-document date",
@@ -107,11 +94,10 @@
   "facts": [
     {
       "key": "use",
-      "value": "Residential, Institutional, Retail and Non-Retail Sales/Services permitted, plus limited PDR at lowest floors; Laboratory and Life Science not permitted under the adopted D4D",
+      "value": "Since Nov 13, 2026 (Ordinance No. 209-26, by our count): Residential, Institutional, Retail, Non-Retail Sales/Services, Laboratory and Life Science permitted; listed PDR uses (such as light manufacturing, arts activities, business services and wholesale sales) permitted, other PDR uses not permitted; data center uses not permitted. Under the 2020 rules: limited PDR at the lowest floors only, and Laboratory and Life Science not permitted",
       "sources": [
-        "src-d4d-final-table311",
-        "src-bos-ver3-260770",
-        "src-bos-digest3-260770"
+        "src-legistar-260770-final",
+        "src-d4d-final-table311"
       ]
     },
     {
@@ -140,9 +126,12 @@
     },
     {
       "key": "phasing",
-      "value": "Not listed among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
+      "value": "Phase 2 on the amended development agreement's Phasing Diagram (Exhibit M-2.2 of the Sept 28, 2026 version on file), moved from Phase 3; not among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
       "sources": [
-        "src-annual-2024"
+        "src-annual-2024",
+        "src-bos-da-draft-092826",
+        "src-legistar-260724-final",
+        "src-pc-res21945-2026"
       ]
     }
   ],
@@ -348,14 +337,20 @@
     }
   ],
   "details": [
-    {"text": "Uses permitted on Block 5: the adopted D4D final Table 3.1.1 permits Residential, Institutional, Retail and Non-Retail Sales/Services uses, plus limited PDR uses at the lowest floors (e.g. Light Manufacturing, Arts Activities, Business Services), and marks Laboratory and Life Science uses Not Permitted. The Sept 28, 2026 committee version of the amendment package, which passed the Board on first reading Sept 29, 2026 and which Legistar lists as enacted on Oct 13, 2026 (the enacted text has not yet been checked against this record), marks Laboratory and Life Science as permitted on Block 5.", "sources": ["src-d4d-final-table311", "src-bos-ver3-260770", "src-bos-digest3-260770"]},
+    {
+      "text": "Uses permitted on Block 5. Under the adopted D4D final Table 3.1.1: Residential, Institutional, Retail and Non-Retail Sales/Services, plus limited PDR uses at the lowest floors (e.g. Light Manufacturing, Arts Activities, Business Services); Laboratory and Life Science Not Permitted. Under the enacted Planning Code Table 249.87-1 (Ordinance No. 209-26, BOS File 260770 'Leg Final' attachment, p. 14), in effect since Nov 13, 2026 by our count: Laboratory and Life Science are 'P' (the 'NP' is struck), and the PDR column reads 'P(5)'; note 5 (p. 15) reads 'Automobile Assembly, Agricultural and Beverage Processing 1, Light Manufacturing, Arts Activities, Business Services, Catering, Metal Working, Trade Shop and Wholesale Sales are P. Other PDR Uses are NP.', with no floor limit, and note 6 makes data center uses NP. In July 2026 the developer had sought flexibility to make Block 5 all PDR space; the enacted text permits only the listed PDR uses.",
+      "sources": [
+        "src-d4d-final-table311",
+        "src-legistar-260770-final",
+        "src-chronicle-2026-07"
+      ]
+    },
     {"text": "Enacted heights on Block 5: the enacted height map (BOS File 260770 'Leg Final' attachment, p. 29, Figure 249.87-2) labels Block 5 \"228'/138'\" in its northern zone and \"138'\" in its southern zone, and its Note 1 reads: \"Maximum height limit on Block 5 shall be limited to 220' for the tower and 130' on the southern portion of the building if the building is majority non-Residential use. The maximum width of 111' for the tower only applies to a Residential use.\" The adopted D4D labels the block \"220'/85'\" (Figure 6.2.3). The Sept 28, 2026 revised digest said the podium 'would increase from 85 feet to 130 feet'; the enacted map gives 138 ft for a residential building and 130 ft only in the majority non-residential case. The map is read from the rendered page (Leg Final, p. 29, Figure 249.87-2 'Building Heights Maximum'; its legend reads 'Maximum Height/ Maximum Base Height'); the PDF's text layer for the map is unreliable, so the labels were read by eye. The ordinance's bulk table (p. 32) changes the 'Highrise towers on Blocks 5 and 7' range from 181'-240' to 191'-248'. The ordinance takes effect on the 31st day after enactment ('This ordinance shall become effective on the 31st day after enactment', File 260770 §5(a), p. 56 of its 'Leg Final' attachment; File 260724, p. 10 of its attachment); counted from the Oct 13, 2026 enactment that is November 13, 2026, a legal date computed by Crane & Shore and not printed in the text. Until then the adopted 85 ft base and 220 ft tower apply.", "sources": ["src-legistar-260770-final", "src-legistar-260724-final", "src-bos-digest3-260770"]}
   ],
   "open_questions": [
     "No design review approval or construction-start date found for Block 5; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
-    "The Development Agreement amendment package (BOS Files 260724 and 260770) passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The Clerk of the Board's certificate in each file's 'Leg Final' attachment shows the final passage (File 260724 attachment pp. 11-12; File 260770 attachment pp. 58-59), although the Legistar web page's 10/6/2026 history row carries no action text. The Land Use and Transportation Committee's Sept 28, 2026 revisions state that data center uses are not permitted on any block. Whether Block 5's all-PDR flexibility sought in July survived is not settled by the documents read: the committee-amended ordinance text (Leg Ver3 of File 260770) shows Block 5's PDR column under note (4), which limits the listed PDR uses to the basement, ground floor, 2nd floor and mezzanine and makes other PDR uses not permitted, and shows Laboratory and Life Science as permitted; the Sept 28 draft Design for Development attached to the agreement shows Block 5's PDR column as 'P(5)', whose note lists the same PDR uses as permitted with other PDR uses not permitted and states no floor limit. Neither text permits PDR use without limit. The board packets, which hold the final text sent to the Mayor, were not read.",
-    "Block 5's 2031-2034 window comes from a 2020 press table (SocketSite); no current Block 5 schedule was found. The Planning Commission's July 30, 2026 executive summary lists a proposed move of Block 5 from Development Phase 3 to Phase 2 in the 2026 amendment package, which Legistar lists as enacted on Oct 13, 2026 (the enacted text has not yet been checked for this move, so whether it is in it is not confirmed); the summary gives no new dates.",
+    "Block-specific schedule: no current one was found. The amended development agreement enacted in October 2026 (Ord. 208-26) moves Block 5 from Phase 3 to Phase 2 on its Phasing Diagram but gives no calendar years. The only block schedule read is a 2020 forecast in SocketSite's table (2031-2034), which is no longer shown on the timeline as an expected completion: a six-year-old forecast for a block with no approved design or construction start is not a current date.",
     "Height on Block 5: the enacted map labels the block \"228'/138'\" and \"138'\", with a 220 ft tower and 130 ft southern portion if the building is majority non-residential (File 260770 'Leg Final' attachment, p. 29; effective November 13, 2026 by our count, a legal date computed by Crane & Shore and not printed in the text). Until then the adopted 85 ft base and 220 ft tower apply, read from the colour-coded labels in the D4D's Figure 6.2.3 (\"220'/85'\"; the \"111'MAX\" label is a plan dimension of the tower zone, not a height). How the map's \"138'\" base relates to the digest's 'podium' wording is not stated in the documents read; the Planning Commission's July 30, 2026 executive summary (Resolution No. 21945) proposed an 8 ft increase on blocks with residential uses."
   ],
-  "last_verified": "2026-09-20"
+  "last_verified": "2026-12-21"
 }

@@ -10,7 +10,6 @@
   "milestones": [
     {
       "date": "2010",
-      "status": "complete",
       "text": "Park P16 opens -- one of the completed eastern segments (P16 and P17) of the Mission Bay Commons strip in OCII's Nov 2024 CAC update legend, labelled \"Completed\" at the east end of the strip on its map; which of the two this record's mapped lawn is, is not confirmed. OCII's November 14, 2024 timeline says \"P16 opens - Mission Bay Commons (2010)\" (and \"1st Mission Bay parks open ... at Mission Bay Commons P17 (2002)\"). An EPA media advisory dated November 4, 2011 (an announcement of a tour, not an opening) calls P16 \"another recently completed Mission Bay park\" and \"the newest segment of the Mission Bay Commons Park system\", funded partly by a DTSC brownfields grant",
       "sources": [
         "src-epa-2011-p16",
@@ -136,5 +135,5 @@
     "The Future Parks Project that will rebuild the interim western parcels has expected dates that differ: SF Rec & Park's project page gives construction beginning late 2028 and opening to the public early 2030, yet also says the remaining parks 'are anticipated to be complete by 2028', and OCII's November 14, 2024 update lists 'Transfer to SF Rec Park and Park (end of 2028, upon completion)'. All three are expected dates, not events.",
     "The EPA release (2011-11-04) is a media advisory for a tour, names P16 only and has no location; the opening years (P16 2010, P17 2002) come from slide 9 of OCII's Nov 14, 2024 deck, whose timeline lists them, and the location of P16 and P17 comes from that deck's legend. This record's mapped shape leaves the P-number unconfirmed, so the milestone is stated about the eastern Commons segments, not this exact lawn."
   ],
-  "last_verified": "2026-09-29"
+  "last_verified": "2026-12-21"
 }

@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -560,46 +560,22 @@
      "url": "https://craneandshore.org/sites/potrero/"
     },
     "relation": "tracked"
-   },
+   }
+  ],
+  "changes": [
    {
-    "date": "2027",
-    "date_label": "~2027",
-    "status": "complete",
-    "status_label": "Complete",
-    "text": "Completion expected: Block 11 is part of Phase 1 (per the 2024 annual compliance report's Phase 1 list, Blocks 2, 7, 8, 11, 12, 15); SocketSite's October 2020 'Re-Phase Program, Detailed Construction Schedule' table gives Block 11 vertical development 2025 to 2027 (the same article's text says the first phase would be completed in 2028, and its table runs Block 12 to 2029 and Phase 1 open space to 2029); a 2020 forecast, not a current Block 11 date",
-    "expected": true,
-    "approximate": true,
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 11's expected completion in 2027 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+    "source": "SocketSite, Oct 9, 2020 (cited on each record)",
     "sources": [
      {
-      "id": "src-phase1-2020",
-      "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-      "publisher": "SF Planning",
-      "date": "2020-10-07",
-      "url": "https://sfplanning.org/potrero-power-station",
-      "accessed": "2026-09-20",
-      "overview": true
-     },
-     {
-      "id": "src-socketsite-2020-10",
-      "title": "Revised Timing for Massive Power Plant Redevelopment",
-      "publisher": "SocketSite",
-      "date": "2020-10-09",
-      "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-      "accessed": "2026-09-20"
-     },
-     {
-      "id": "src-annual-2024",
-      "title": "2024 Annual Compliance Report under the Development Agreement for the Potrero Power Station Mixed-Use Development Project",
-      "publisher": "California Barrel Company LLC / Found Middle LP, submitted to SF Planning Department",
-      "date": "2025-03-28",
-      "url": "https://sfplanning.org/potrero-power-station",
-      "accessed": "2026-09-18"
+      "title": "SocketSite, Oct 9, 2020 (cited on each record)"
      }
     ],
-    "source": "SF Planning, 2020-10-07; SocketSite, 2020-10-09; California Barrel Company LLC / Found Middle LP, submitted to SF Planning Department, 2025-03-28",
-    "origin": "record",
-    "category": "coming_up",
-    "category_label": "Coming up",
+    "category": "correction",
+    "category_label": "Correction",
     "record": {
      "id": "potrero_block_11",
      "slug": "potrero-power-station-block-11",
@@ -613,10 +589,10 @@
      "short": "Potrero Power Station",
      "url": "https://craneandshore.org/sites/potrero/"
     },
-    "relation": "tracked"
-   }
-  ],
-  "changes": [
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
    {
     "date": "2026-12-21",
     "kind": "correction",
@@ -719,6 +695,7 @@
   ],
   "open_questions": [
    "No design review approval or construction-start date found for Block 11; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
+   "No current source gives a construction start or completion date for Block 11. SocketSite's October 2020 schedule table gave Block 11 vertical development 2025 to 2027, in Phase 1; that forecast was shown on the timeline as an expected 2027 completion until Dec 21, 2026, and was removed because the block has no approved design or construction start and the Phasing Plan was amended in 2026.",
    "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 219,000 sq ft of commercial space for Block 11 and 177,000 for Block 12 (about 396,000 together, plus retail, PDR, childcare and other uses); no source reconciles the two figures.",
    "The Chronicle's July 2026 report of a proposed +15 ft height increase is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 11 \"145'\" (File 260770 'Leg Final' attachment, p. 29), the 15 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). No construction or design review date for the taller building has been found.",
    "The Power Station financing district's plan (February 2024) lists Block 11 as two lots, APN 4232-021 and 4232-012 (\"all of Lot 11, and Lot Y\" of Final Map No. 10714, 0.92 acres together). This record's outline is lot 4232021 alone. Lot 4232012 is the narrow strip that this site's map shows as part of Louisiana Paseo, following the plan diagrams; no source read says whether the Block 11 building or the paseo will occupy it."

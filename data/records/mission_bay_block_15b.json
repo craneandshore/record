@@ -7,10 +7,11 @@
   "search_aliases": [
     "Mission Bay South Block 15B (UCSF planned)"
   ],
-  "summary": "Block 15B is part of the undeveloped Block 15 at UCSF's Mission Bay North Campus, which UCSF's Long Range Development Plan designates for housing (the 2014 plan's environmental review analysed housing and a relocated child care facility there). UCSF's June 2025 presentation lists it among the 'undeveloped parcels remaining' and says UCSF has 'no building plans at Mission Bay right now'; no project, developer or date is stated in any source found.",
+  "summary": "Block 15B is part of the undeveloped Block 15 at UCSF's Mission Bay North Campus, which UCSF's Long Range Development Plan designates for housing (the 2014 plan's environmental review analysed housing and a relocated child care facility there). UCSF's June 2025 presentation lists it among the 'undeveloped parcels remaining' and says UCSF has 'no building plans at Mission Bay right now'; no project, developer or date is stated in any source found. UCSF said in May 2026 that the block's 325-space surface parking lot closed in fall 2025, that about half of Block 15 will be UCSF-managed parking and the other half will support construction of Block 16, and that preliminary drawings were under way; no housing date is given.",
   "summary_sources": [
     "src-ucsf-cac-2025",
-    "src-lrdp-add3"
+    "src-lrdp-add3",
+    "src-ucsf-cac-2026-05"
   ],
   "milestones": [
     {
@@ -34,10 +35,28 @@
       "approximate": true
     },
     {
+      "date": "2025",
+      "text": "UCSF closes the 325-space surface parking lot on Block 15 ('The 325-space surface parking lot was closed in fall 2025', UCSF's May 14, 2026 presentation, p. 7)",
+      "sources": [
+        "src-ucsf-cac-2026-05"
+      ],
+      "expected": false,
+      "approximate": true
+    },
+    {
       "date": "2025-06-12",
       "text": "UCSF's Mission Bay CAC presentation (meeting date) lists 'Block 15 – Housing' on its slide of 'Undeveloped parcels remaining, and uses per UCSF's Long Range Development Plan'; an earlier slide of the same deck says 'No building plans at Mission Bay right now'",
       "sources": [
         "src-ucsf-cac-2025"
+      ],
+      "expected": false,
+      "approximate": false
+    },
+    {
+      "date": "2026-05-14",
+      "text": "UCSF tells the Mission Bay Citizens Advisory Committee that about half of Block 15 will be used for UCSF-managed parking and the other half will support construction of Block 16 ('parking, laydown, staging, and other activities'); 'Preliminary Drawings currently underway'",
+      "sources": [
+        "src-ucsf-cac-2026-05"
       ],
       "expected": false,
       "approximate": false
@@ -55,8 +74,9 @@
     },
     {
       "key": "timing_stated",
-      "value": "None stated for this block (UCSF, June 12, 2025: 'No building plans at Mission Bay right now')",
+      "value": "No date for housing; UCSF said in May 2026 the parking lot closed in fall 2025 and the block will serve UCSF parking and Block 16 construction",
       "sources": [
+        "src-ucsf-cac-2026-05",
         "src-ucsf-cac-2025"
       ]
     },
@@ -110,6 +130,14 @@
       "date": "2019-12",
       "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
       "accessed": "2026-10-10"
+    },
+    {
+      "id": "src-ucsf-cac-2026-05",
+      "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+      "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+      "date": "2026-05-14",
+      "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+      "accessed": "2026-12-21"
     }
   ],
   "open_questions": [
@@ -118,9 +146,7 @@
     "The A/B split: only OCII's land use map separates 15A from 15B; no source read says how the planned housing divides between them.",
     "OCII's December 2019 Mission Bay Land Use Map labels this parcel; its colour legend has a 'UCSF' category (the map's colour fill is graphic, not text, so the use shown there was not read as text).",
     "Current ground conditions (parked cars noted in this record's notes) come from aerial imagery, not a document, and are not asserted here.",
-    "Timing for Block 15B: the only date in UCSF's June 12, 2025 Mission Bay CAC presentation, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block.",
-    "No source published since October 2025 that could be read was found for this block's status; the summary rests on UCSF's June 2025 presentation. UCSF Real Estate's housing page for July 2026 (realestate.ucsf.edu) could not be read here (blocked), so whether it says anything new about Block 15 is not known.",
-    "No source dated after June 12, 2025 was found that describes plans for this block: a search for a newer UCSF or OCII Mission Bay presentation on October 13, 2026 turned up none. The most recent source is UCSF's June 12, 2025 presentation."
+    "Timing for Block 15B: the only date in UCSF's June 12, 2025 Mission Bay CAC presentation, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block."
   ],
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-21"
 }

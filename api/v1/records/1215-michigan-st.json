@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -56,9 +56,10 @@
   ],
   "address": null,
   "address_sources": [],
-  "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report.",
+  "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report. On Nov 17, 2026 the Chronicle reported that the Board of Supervisors had voted unanimously to turn the city's 45-day freeze on new data centers into a nearly yearlong pause, and that a Planning Department report found no pending data-center applications.",
   "summary_sources": [
-   "src-sfchronicle-2026-09"
+   "src-sfchronicle-2026-09",
+   "src-chron-dc-moratorium-2026-11"
   ],
   "shape": {
    "kind": "approximate",
@@ -182,6 +183,36 @@
     "relation": "adjacent",
     "permalink": "https://craneandshore.org/changes/#record",
     "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "San Francisco extended its freeze on new data centers to nearly a year in November 2026, and the Planning Department reported no pending data-center applications.",
+    "source": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_1215_michigan_data_center",
+     "slug": "1215-michigan-st",
+     "name": "1215 Michigan St",
+     "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+     "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "adjacent",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
   "images": [],
@@ -235,7 +266,7 @@
   ],
   "notes": "Sheedy Drayage, a crane rental and heavy-hauling company, currently operates on the site under owner R.P. Stagg & Co. LLC (as reported by the San Francisco Chronicle; not independently confirmed against a Recorder deed). The Chronicle reported in Sept 2026 that the exact status of any proposal was unclear and that no plans for a data center appeared to have been filed with the city -- see the record file for what's sourced about the proposal itself. Status is 'existing': the site is an operating industrial yard today, and a data center is only a reported possibility, not a plan of record. Use is 'industrial' for the same reason (the Chronicle describes a crane-rental and heavy-hauling yard); on the map it shows under Other, not as a commercial data center.",
   "has_record_file": true,
-  "last_verified": "2026-09-21",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

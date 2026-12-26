@@ -99,20 +99,6 @@
       "approximate": false
     },
     {
-      "date": "2027",
-      "status": "complete",
-      "text": "Completion expected: Block 11 is part of Phase 1 (per the 2024 annual compliance report's Phase 1 list, Blocks 2, 7, 8, 11, 12, 15); SocketSite's October 2020 'Re-Phase Program, Detailed Construction Schedule' table gives Block 11 vertical development 2025 to 2027 (the same article's text says the first phase would be completed in 2028, and its table runs Block 12 to 2029 and Phase 1 open space to 2029); a 2020 forecast, not a current Block 11 date",
-      "sources": [
-        "src-phase1-2020",
-        "src-socketsite-2020-10",
-        "src-annual-2024"
-      ],
-      "expected": true,
-      "approximate": true,
-      "basis": "phase",
-      "basis_note": "Phase 1 in the October 2020 Phase 1 and Phasing Plan Amendment ('Phase 1 Development Schedule: Years 2020 - 2029'); SocketSite (Oct 9, 2020): its text says 'the first phase of development would be completed in 2028' and its schedule table lists Block 11 vertical development 2025 to 2027 (Block 12 2027 to 2029, Phase 1 open space 2025 to 2029, Block 15 2023 to 2026), so the article is not consistent with itself; this milestone uses Block 11's own table row. Soft: a 2020 forecast -- design for Blocks 11/12 was still 'under review' (not approved) as of the March 2025 compliance report, and in July 2026 the developer asked to raise Block 11's height; the Board passed an amended Phasing Plan package (BOS File 260724) on first reading on Sept 29, 2026 and finally on Oct 6, 2026, and Legistar lists it enacted on Oct 13, 2026 (Enactment No. 208-26); its Block 11 timing has not been read here."
-    },
-    {
       "date": "2020-04-21",
       "status": "planned",
       "text": "Board of Supervisors approves the Potrero Power Station project and Development Agreement (Ordinance No. 62-20, Board File 200040), the entitlement covering the adopted Design for Development, whose Land Use Table (Table 3.1.1) lists Block 11 as a development block; the Development Agreement's own effective date is May 25, 2020, distinct from the D4D's own February 26, 2020 final-document date. (Block 11 was later named one of Phase 1's six blocks by the October 2020 Phase 1 Development Phase Application -- a construction-phase assignment, not when it first entered the plan.)",
@@ -423,6 +409,7 @@
   ],
   "open_questions": [
     "No design review approval or construction-start date found for Block 11; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
+    "No current source gives a construction start or completion date for Block 11. SocketSite's October 2020 schedule table gave Block 11 vertical development 2025 to 2027, in Phase 1; that forecast was shown on the timeline as an expected 2027 completion until Dec 21, 2026, and was removed because the block has no approved design or construction start and the Phasing Plan was amended in 2026.",
     "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 219,000 sq ft of commercial space for Block 11 and 177,000 for Block 12 (about 396,000 together, plus retail, PDR, childcare and other uses); no source reconciles the two figures.",
     "The Chronicle's July 2026 report of a proposed +15 ft height increase is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 11 \"145'\" (File 260770 'Leg Final' attachment, p. 29), the 15 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). No construction or design review date for the taller building has been found.",
     "The Power Station financing district's plan (February 2024) lists Block 11 as two lots, APN 4232-021 and 4232-012 (\"all of Lot 11, and Lot Y\" of Final Map No. 10714, 0.92 acres together). This record's outline is lot 4232021 alone. Lot 4232012 is the narrow strip that this site's map shows as part of Louisiana Paseo, following the plan diagrams; no source read says whether the Block 11 building or the paseo will occupy it."

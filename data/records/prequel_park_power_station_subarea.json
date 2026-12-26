@@ -165,10 +165,11 @@
     },
     {
       "date": "2026",
-      "text": "Construction start targeted: memo p.2 says 'first quarter of 2026', memo p.4 says 'third quarter of 2026' (internal inconsistency); ICA SF says 'Construction begins in 2026'. No dated source confirming an actual start was found as of 2026-09-17",
+      "text": "Construction start targeted: memo p.2 says 'first quarter of 2026', memo p.4 says 'third quarter of 2026' (internal inconsistency); ICA SF says 'Construction begins in 2026'. No source reports an actual start; as of DataSF's permit data of Dec 19, 2026 the park's landscape permit (202512051053) was still filed, not issued",
       "sources": [
         "src-port-memo-10a",
-        "src-ica-2025-10-28"
+        "src-ica-2025-10-28",
+        "src-dbi-202512051053"
       ],
       "expected": true,
       "approximate": true,
@@ -566,6 +567,34 @@
       "date": "2026-10-07",
       "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
       "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202512081182",
+      "title": "DBI Building Permits dataset, permit 202512081182 (Prequel Park administration building cafe shell, 1241 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512081182",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202512051053",
+      "title": "DBI Building Permits dataset, permit 202512051053 (Prequel Park landscape and temporary park work, 1241 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051053",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202512051066",
+      "title": "DBI Building Permits dataset, permit 202512051066 (Prequel Park Unit 3 temporary park use, 1241 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051066",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202511250462",
+      "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
@@ -582,7 +611,7 @@
     "Application filing: Chronicle (May 22, 2025) says the application was expected to be filed 'on Thursday'; SF YIMBY (Oct 2025) says 'In May, the developer submitted plans'. No Planning case number found.",
     "Cost: the developer's own $15-20 million estimate (Chronicle, Potrero View) is the only figure for the whole park. DataSF building-permit applications for Prequel Park, all with status 'filed' and no issued date in the data read on 2026-10-12, list estimated costs of $4,000,000 (202512051053, block 9 landscape and exterior work, filed 2026-07-01), $1,500,000 (202512051066, Unit 3, filed 2026-07-01) and $1,500,000 (202512081182, admin building level 1, filed 2026-01-15): about $7.0 million for those three scopes. These are applicants' estimates for permit scopes, not contract values or the cost of the park; no construction contract was found.",
     "BOS File 260724 (Amended and Restated DA; Board of Supervisors final passage Oct 6, 2026, enacted Oct 13, 2026 per Legistar's 'Enactment date') amends the Phasing Plan; whether it changes hotel or interim-park obligations is not stated in the legislative digest, and the draft DA text was not read.",
-    "Has Prequel Park construction started, and has the 2026 start been rescheduled? No dated source confirms that construction has started as of 2026-09-17 (searched sfport.com, sfplanning.org, Chronicle, SF YIMBY, Potrero View, SF Standard, developer site, ICA SF); as of 2026-10-10 no source read reports a groundbreaking or a new start date, and the developer's site still describes the park without reporting construction. DataSF's building-permit data read on 2026-10-12 shows the three Prequel Park applications (202512051053, 202512051066, 202512081182) as 'filed', with no issued date, and the BCDC permit tracker shows only the issuance of Non-Material Amendments 2019.006.02 (September 4, 2026) and 2019.006.03 (November 17, 2026), neither of which is a construction start. The map status of this record is 'planned'.",
+    "Has Prequel Park construction started? No source read reports a groundbreaking or a new start date. In DataSF's building-permit data (as of Dec 19, 2026), the landscape and temporary-park permit (202512051053) and the Unit 3 permit (202512051066) are still 'filed', and the permit for a cafe shell in the administration building (202512081182) was approved on Oct 22, 2026 but has not been issued. A separate permit for a structural retrofit of an existing power-plant building on Block 9 at 1283 Delaware St (202511250462) was issued on June 25, 2026. BCDC's permit tracker lists Non-Material Amendments 2019.006.02 (issued September 4, 2026) and 2019.006.03 (issued November 17, 2026); neither is a construction start.",
     "BCDC amendment 2019.006.02: this record's mapping notes and timeline said it was 'issued June 19, 2025' (corrected 2026-09-29). BCDC's permit tracker gives June 19, 2025 as the date the application was received. The issue date it gives has changed: the tracker as last updated September 24, 2026 gave June 26, 2026, and the tracker as last updated December 16, 2026 gives 'Sep. 4, 2026'. This record follows the newer tracker. The amendment document itself was not found on bcdc.ca.gov, so neither date could be checked against it.",
     "Port memo 10A is internally inconsistent: p.2 says construction start Q1 2026 / opening Q1 2027; p.4 says Q3 2026 / Q3 2027. Both are recorded; the p.4 dates follow the DBI-submittal sentence and are the more detailed statement.",
     "The 'Spring 2026 SF development pipeline' listing ('Potrero Power Station - Prequel Park', developer FIFTH SPACE, scope demolition/grading/utilities/stormwater/landscaping) cited in this record's mapping notes could not be located online; no URL is on file.",
@@ -600,7 +629,7 @@
     "Public Trust Easement: under Resolution 20-12 the option covers approximately 1.97 acres of the developer's lands along the shoreline and in the 23rd Street right-of-way (the Port's Item 13B memo, February 20, 2020: 'approximately 1 acre of shoreline area and approximately 0.97 acres of roadway'). No source read shows the option was signed or recorded.",
     "When Prequel Park will open is not settled, because the sources disagree, so the timeline shows no opening date. The Port Commission's Calendar Item 10A memo (November 14, 2025) says the developer hopes to open it to the public 'starting in the first quarter of 2027' (p. 2) and 'in the third quarter of 2027' (p. 4); the San Francisco Chronicle (May 22, 2025) says it 'could open by the first quarter of 2027'; the Potrero View (October 2025) says 'Associate Capital expects to open the space in early 2027'; ICA SF's press release (October 28, 2025) says 'In 2027, ICA SF will come home to Dogpatch to launch a landmark public art initiative at Prequel Park'. ICA SF's exhibition page for the Stack (read December 21, 2026) gives both years: its text says 'In 2027, ICA SF will come home to Dogpatch' while its date field reads 'Opening 2028'. All of these are expected dates."
   ],
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "site_cost_refs": [
     "potrero-prequel-park-estimate-2025",
     "potrero-port-shoreline-lease-l16662-2025"

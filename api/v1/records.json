@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -9716,7 +9716,7 @@
     },
     {
      "key": "financing",
-     "value": "First project using CalHFA's Bond Recycling Program (recycled prior-year tax-exempt bonds) as primary debt; coordinated with MOHCD, OEWD, JPMorgan Chase; infrastructure via EIFD",
+     "value": "CalHFA's Bond Recycling Program (recycled prior-year tax-exempt bonds) as primary debt (the developer said in 2023 it would be the first project to use the program this way); coordinated with MOHCD, OEWD, JPMorgan Chase; infrastructure via EIFD",
      "sources": [
       "src-chron-2023-10",
       "src-standard-2025-10",
@@ -10856,7 +10856,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "That Block 7B is the first project to use CalHFA's Bond Recycling Program as its main debt is the developer's own description (2023), not an established fact.",
+     "source": "San Francisco Chronicle, Oct 12, 2023 (https://www.sfchronicle.com/realestate/article/potrero-hill-power-station-18420028.php)",
+     "sources": [
+      {
+       "title": "San Francisco Chronicle, Oct 12, 2023 (https://www.sfchronicle.com/realestate/article/potrero-hill-power-station-18420028.php)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "4232020",
+      "slug": "sophie-maxwell-building",
+      "name": "Sophie Maxwell Building",
+      "permalink": "https://craneandshore.org/parcels/sophie-maxwell-building/",
+      "api": "https://craneandshore.org/api/v1/records/sophie-maxwell-building.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/potrero_block7b_rendering_2021.jpg",
@@ -11149,7 +11180,7 @@
    ],
    "notes": "Sophie Maxwell Building, 1212 Maryland St -- 105-unit affordable/workforce housing (50-110% AMI); construction completed Aug 2025 (SF Port Commission memo, Calendar Item 10A, Nov 14 2025, sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf); grand opening and ribbon-cutting Oct 2025 (SF YIMBY, sfyimby.com/2025/10/sophie-maxwell-affordable-housing-opens-in-potrero-power-station-san-francisco.html); first residents moved in from Nov 2025 (Hoodline, hoodline.com/2025/12/s-f-s-new-sophie-maxwell-pads-throw-lifeline-to-city-s-squeezed-middle/)",
    "has_record_file": true,
-   "last_verified": "2026-09-24",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -11215,13 +11246,15 @@
    "positions": [],
    "address": "420 23rd Street",
    "address_sources": [],
-   "summary": "Herzog & de Meuron-designed building at 420 23rd Street (Assessor address 249 Craig Ln), Block 2 of Potrero Power Station, for UCSF outpatient healthcare including a proton therapy center, laboratory space and ground-floor retail; construction started August 2025.",
+   "summary": "Herzog & de Meuron-designed building at 420 23rd Street (Assessor address 249 Craig Ln), Block 2 of Potrero Power Station, for UCSF outpatient healthcare including a proton therapy center, laboratory space and ground-floor retail; construction started August 2025. The SF Chronicle (Nov 6, 2026) reported it slated for completion in January 2030; earlier reports gave a phased opening from 2028 and completion by 2029 or 2030.",
    "summary_sources": [
     "src-block2-approval-2026",
     "src-sfyimby-2025-08",
     "src-bisnow-2025-05",
     "src-chronicle-2026-07",
-    "src-datasf-parcels-2026-09-29"
+    "src-datasf-parcels-2026-09-29",
+    "src-chron-mockup-2026-11",
+    "src-sfyimby-2026-02"
    ],
    "shape": {
     "kind": "parcel",
@@ -11879,6 +11912,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The UCSF building on Block 2 is slated for completion in January 2030, the SF Chronicle reported in November 2026; earlier reports gave 2028 to 2030.",
+     "source": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)",
+     "sources": [
+      {
+       "title": "San Francisco Chronicle, Nov 6, 2026 (https://www.sfchronicle.com/bayarea/article/sf-developer-potrero-power-tiny-building-22516316.php)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "4175027",
+      "slug": "block-2",
+      "name": "Block 2",
+      "permalink": "https://craneandshore.org/parcels/block-2/",
+      "api": "https://craneandshore.org/api/v1/records/block-2.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -12081,7 +12144,7 @@
    ],
    "notes": "Block 2, 420 23rd Street (Assessor address 249 Craig Ln) -- Herzog & de Meuron-designed UCSF life sciences/cancer research building; foundation excavation underway Feb 2026, overall completion expected by 2030, per the project team (sfyimby.com/2026/02/excavation-work-underway-for-potrero-power-station-block-2-san-francisco.html). CORRECTED 2026-09-16: this row previously pointed to blklot 4232022 (151 Humboldt St), added on a text-match to this same article's mention of 'Block 2' without checking geometry. The D4D's Figure 6.2.3 places Block 2 west of Block 3, fronting Craig Lane -- blklot 4232022's real Assessor geometry instead sits about 125 m away (about 74 m south and 101 m east of 4175027, centroid to centroid), roughly where the diagram's Block 8 is, with no visible construction activity there in satellite imagery. blklot 4175027 (active parcel, address 249 Craig Ln, recorded 2022-08-30) sits exactly where the diagram places Block 2, and its boundary precisely outlines a real excavation pit with visible crane/equipment in current satellite imagery -- a strong match to this article's 'excavation underway' description. The '151 Humboldt St' address from the original (wrong) row could not be independently reconfirmed against this corrected parcel and may itself have been an error; flagging rather than asserting it. blklot 4232022's own true identity is still unconfirmed and is NOT claimed to be any other specific numbered block here.",
    "has_record_file": true,
-   "last_verified": "2026-09-24",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -12147,13 +12210,16 @@
      "url": "https://data.sf.gov/resource/acdm-wktn.json?blklot=8711029B"
     }
    ],
-   "summary": "A 398-unit, two-phase affordable housing development at 1290 3rd St on Mission Bay South Block 4-East, bounded by Mission Rock, Third and China Basin Streets, being developed by Curtis Development and Bayview Senior Services (Phase I through Mission Bay 4 East Associates, L.P.; Phase II through Mission Bay 4 East Associates 2, L.P.). OCII authorized an Exclusive Negotiations Agreement with them on September 3, 2024, with a term through September 3, 2027; as of OCII's February 3, 2026 resolutions, the Phase I ground lease and permanent loan agreement were still to be approved. Phase I (165 units, ~160 ft) is on the southern half of the block, facing China Basin St; Phase II (233 units, ~225 ft) is on the northern half, facing Mission Rock St.",
+   "summary": "A 398-unit, two-phase affordable housing development at 1290 3rd St on Mission Bay South Block 4-East, bounded by Mission Rock, Third and China Basin Streets, being developed by Curtis Development and Bayview Senior Services (Phase I through Mission Bay 4 East Associates, L.P.; Phase II through Mission Bay 4 East Associates 2, L.P.). OCII authorized an Exclusive Negotiations Agreement with them on September 3, 2024, with a term through September 3, 2027; as of OCII's February 3, 2026 resolutions, the Phase I ground lease and permanent loan agreement were still to be approved. Phase I (165 units, ~160 ft) is on the southern half of the block, facing China Basin St; Phase II (233 units, ~225 ft) is on the northern half, facing Mission Rock St. DBI issued building permits for Phase I on June 26, 2026 and Phase II on September 9, 2026; a November 2026 invitation to bid names Swinerton|Rubecon Joint Venture as contractor and says Phase I construction starts April 2027.",
    "summary_sources": [
     "src-ocii-memo-2024-09",
     "src-ocii-reso-02-2026",
     "src-noe-2026-0000027",
     "src-ocii-reso-04-2026",
-    "src-datasf-parcels-2026-09-28"
+    "src-datasf-parcels-2026-09-28",
+    "src-dbi-202512161871",
+    "src-dbi-202512172072",
+    "src-mb4e-itb-ph1-2026-11"
    ],
    "shape": {
     "kind": "parcel",
@@ -12748,7 +12814,7 @@
      "date_label": "~2027",
      "status": "under_construction",
      "status_label": "Under construction",
-     "text": "Phase I construction start targeted for early 2027 (Q1 2027 on the schedule), conditional: the developer's own project site says \"Pending financing availability, Phase I of the development—165 apartments—will begin construction in early 2027\". OCII's schedule of performance (Exhibit L to Resolution No. 03-2026) lists an estimated Notice to Proceed of February 2027, with a contractual deadline of August 2027. Both are expected dates.",
+     "text": "Phase I construction start targeted for early 2027 (Q1 2027 on the schedule), conditional: the developer's own project site says \"Pending financing availability, Phase I of the development—165 apartments—will begin construction in early 2027\". OCII's schedule of performance (Exhibit L to Resolution No. 03-2026) lists an estimated Notice to Proceed of February 2027, with a contractual deadline of August 2027. Both are expected dates. A November 2026 invitation to bid puts the start later, at April 2027 ('Construction starts April 2027, with a 23-month construction duration').",
      "expected": true,
      "approximate": true,
      "sources": [
@@ -12766,9 +12832,18 @@
        "date": "2026-02-03",
        "url": "https://sfocii.org/files/2026-01/RESO%2003-2026_Phase%20I_Predev%20Loan%20&%20Exhibit%20A.pdf",
        "accessed": "2026-09-28"
+      },
+      {
+       "id": "src-mb4e-itb-ph1-2026-11",
+       "title": "Invitation to Bid, MB4E Phase I - Bid Package IV (Owner/Developer: Mission Bay 4 East Associates, L.P.), posted on OCII's RFPs, RFQs and Bids page",
+       "publisher": "Swinerton|Rubecon Joint Venture, via the Office of Community Investment and Infrastructure (OCII)",
+       "url": "https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf",
+       "accessed": "2026-12-21",
+       "date": "2026-11-17",
+       "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
       }
      ],
-     "source": "Mission Bay 4 East Associates, L.P.; Office of Community Investment and Infrastructure (OCII), 2026-02-03",
+     "source": "Mission Bay 4 East Associates, L.P.; Office of Community Investment and Infrastructure (OCII), 2026-02-03; Swinerton|Rubecon Joint Venture, via the Office of Community Investment and Infrastructure (OCII), 2026-11-17",
      "origin": "record",
      "category": "coming_up",
      "category_label": "Coming up",
@@ -12961,6 +13036,36 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 4 East's building permits were issued in June (Phase I) and September 2026 (Phase II). A November 2026 bid invitation names the contractor and puts Phase I's construction start at April 2027.",
+     "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512161871; ...=202512172072); OCII-posted invitation to bid (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)",
+     "sources": [
+      {
+       "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512161871; ...=202512172072); OCII-posted invitation to bid (https://sfocii.org/files/2026-11/MBS4E-INVITATION%20TO%20BID_%20PH1%20Round%20IV%2011.17.26.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8711029B",
+      "slug": "mission-bay-south-block-4-east",
+      "name": "Mission Bay South Block 4 East",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-4-east/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-4-east.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [
@@ -12978,7 +13083,7 @@
    "open_questions": [
     "Whether the final parcel map has been recorded: the CEQA Notice of Exemption covers only the tentative map, and DataSF's parcels layer showed lots 8711029A and 8711029B (active) and no new lots for Block 4-East on 2026-10-12, so the Phase I and Phase II lots do not yet exist as separate Assessor parcels.",
     "Affordability figures differ across sources and are not reconciled: the April 2026 CEQA Notice of Exemption says all residential units other than manager units \"will be dedicated to lower-income households (earning no more than 70% of Area Median Income\" (HUD and TCAC basis); the September 2024 ENA staff memo says 30-80% of AMI as defined by MOHCD, with a subset up to 95% MOHCD AMI; the developer's own project site (mb4e.com, undated, and mentioning a July 1, 2026 event) says 35% to approximately 95% of the area's median income. The binding restriction will be the TCAC regulatory agreements, which the Notice of Exemption says are to be recorded before building permits; no recorded agreement was found.",
-    "Construction start and completion dates are all expected dates, not events. The developer's own project site (mb4e.com, undated) gives Phase I construction start Q1 2027 and completion Q2 2029, Phase II start Q1 2028 and completion Q3 2030, pending financing. OCII's schedules of performance (Exhibit L to Resolutions 03-2026 and 04-2026) give estimated Notice to Proceed of February 2027 (Phase I) and February 2028 (Phase II) and estimated Certificate of Final Completion and Occupancy of July 2029 and October 2030.",
+    "Construction start and completion dates are all expected dates, not events. The developer's own project site (mb4e.com, undated) gives Phase I construction start Q1 2027 and completion Q2 2029, Phase II start Q1 2028 and completion Q3 2030, pending financing. OCII's schedules of performance (Exhibit L to Resolutions 03-2026 and 04-2026) give estimated Notice to Proceed of February 2027 (Phase I) and February 2028 (Phase II) and estimated Certificate of Final Completion and Occupancy of July 2029 and October 2030. The November 2026 invitation to bid gives a Phase I start of April 2027, later than the developer site's Q1 2027 and OCII's estimated February 2027 Notice to Proceed.",
     "Two of the February 2026 resolutions name the Phase I borrower \"Mission Bay 4 Associates, L.P.\" (Resolution No. 02-2026's recital on the concurrent Phase I loan, and the resolving clause of Resolution No. 03-2026), apparently a slip; the September 2024 staff memo, the operative clause of Resolution No. 02-2026 and the loan agreement in Exhibit A to Resolution No. 03-2026 name it \"Mission Bay 4 East Associates, L.P.\", the name used here.",
     "No public official's or community group's stated position on the project as a whole has been found and sourced. OCII's September 2024 staff memo records that OCII staff presented the recommended developer to the Mission Bay Citizens Advisory Committee on May 9, 2024 and \"the MB CAC had no objections\".",
     "OCII's September 2024 staff memo and its attached RFQ say the site \"is currently in use as a temporary parking lot without any structures\" and \"is currently serving as a surface parking lot\", with termination of the parking operator's lease \"anticipated for early 2027\"; these are 2024 statements, and Crane & Shore's own on-site observation of a parking lot on 2026-09-13 is not a published source. No cited document says whether the project is administratively separate from the Giants/Tishman Speyer Mission Rock masterplan; the memo mentions only modeling \"bulk and tower separation restrictions similar to those applied to the Mission Rock project\". On December 21, 2026 Crane & Shore's founder found it still a fenced parking lot, with no construction under way (our own observation).",
@@ -13058,6 +13163,20 @@
      "note": "The document carries no printed issue date; the date is the one in its file name and its PDF creation date."
     },
     {
+     "id": "src-dbi-202512161871",
+     "title": "DBI Building Permits dataset, permit 202512161871 (Phase I, 16 stories, 165 units)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512161871",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202512172072",
+     "title": "DBI Building Permits dataset, permit 202512172072 (Phase II, 23 stories, 233 units)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512172072",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": "src-cs-visit-2026-12-21",
      "title": "Crane & Shore site visit, December 21, 2026 (the founder's own observation, not a published source)",
      "publisher": "Crane & Shore",
@@ -13070,7 +13189,7 @@
      "url": "https://sfyimby.com/2025/06/renderings-revealed-for-23-story-affordable-housing-in-mission-bay-san-francisco.html"
     }
    ],
-   "notes": "Mission Bay South Block 4 East -- 398-unit, 100% affordable (30-95% AMI per SF YIMBY, 2025) two-phase development (Phase I: 165 units/16 stories on the southern half of the block, facing China Basin and Third Streets; Phase II: 233 units/23 stories on the northern half, facing Mission Rock and Third Streets, per the 2026 OCII Notice of Exemption), plus an approximately 1,253 sq ft ground-floor retail space (same Notice of Exemption; SF YIMBY's 2025 article gave 1,280 sq ft), at 1290 3rd St (DataSF Parcels) on the block bounded by Mission Rock, Third and China Basin Streets. Developed by Curtis Development + Bayview Senior Services under SF's Office of Community Investment and Infrastructure (OCII) in the Mission Bay South Redevelopment Project Area. No cited source describes it as part of, or administratively separate from, the Giants/Tishman Speyer Mission Rock masterplan (the Verde/Canyon rows above), though it sits next to that area and faces a street named Mission Rock St. Site use: Crane & Shore observed a surface parking lot here on the ground (2026-09-13); OCII's September 2024 staff memo and its attached RFQ also describe the site as a surface/temporary parking lot (a 2024 statement). Construction: the developer's project site (mb4e.com) lists Phase I construction start Q1 2027 and Phase II Q1 2028, pending financing, with bid packages through Q3 2026; a City Spring 2026 development forecast was cited for the same schedule, but its document is no longer available at the published address and could not be read. Not under vertical construction as of 2026-09-13 (Crane & Shore's own observation), despite likely visible fencing/site-prep activity. NOTE: added after Crane & Shore's own on-the-ground observation of this lot; the other facts were checked against OCII commission exhibits, the Notice of Exemption and DataSF parcel records. (mb4e.com; sfyimby.com/2025/06/renderings-revealed-for-23-story-affordable-housing-in-mission-bay-san-francisco.html)",
+   "notes": "Mission Bay South Block 4 East -- 398-unit, 100% affordable (30-95% AMI per SF YIMBY, 2025) two-phase development (Phase I: 165 units/16 stories on the southern half of the block, facing China Basin and Third Streets; Phase II: 233 units/23 stories on the northern half, facing Mission Rock and Third Streets, per the 2026 OCII Notice of Exemption), plus an approximately 1,253 sq ft ground-floor retail space (same Notice of Exemption; SF YIMBY's 2025 article gave 1,280 sq ft), at 1290 3rd St (DataSF Parcels) on the block bounded by Mission Rock, Third and China Basin Streets. Developed by Curtis Development + Bayview Senior Services under SF's Office of Community Investment and Infrastructure (OCII) in the Mission Bay South Redevelopment Project Area. No cited source describes it as part of, or administratively separate from, the Giants/Tishman Speyer Mission Rock masterplan (the Verde/Canyon rows above), though it sits next to that area and faces a street named Mission Rock St. Site use: Crane & Shore observed a surface parking lot here on the ground (2026-09-13); OCII's September 2024 staff memo and its attached RFQ also describe the site as a surface/temporary parking lot (a 2024 statement). Construction: DBI issued new-construction permits for Phase I (202512161871, 16 stories, 165 units) on June 26, 2026 and Phase II (202512172072, 23 stories, 233 units) on September 9, 2026. The developer's project site (mb4e.com) lists Phase I construction start Q1 2027 and Phase II Q1 2028, pending financing; a November 2026 invitation to bid says 'Construction starts April 2027'. Still a fenced parking lot with no construction under way on December 21, 2026 (Crane & Shore's own observation). NOTE: added after Crane & Shore's own on-the-ground observation of this lot; the other facts were checked against OCII commission exhibits, the Notice of Exemption and DataSF parcel records. (mb4e.com; sfyimby.com/2025/06/renderings-revealed-for-23-story-affordable-housing-in-mission-bay-san-francisco.html)",
    "has_record_file": true,
    "last_verified": "2026-12-21",
    "tenants": [],
@@ -18258,22 +18377,22 @@
      "relation": "tracked"
     },
     {
-     "date": "2026-01",
-     "date_label": "~Jan 2026",
+     "date": "2025",
+     "date_label": "2025",
      "status": null,
      "status_label": null,
-     "text": "SFUSD's announcement (posted October 10, 2025) says 'Construction at the school is scheduled to be completed by January 2026'; this is a scheduled date announced in advance, not a completion event, and no completion report was found",
-     "expected": false,
-     "approximate": true,
+     "text": "Construction of the school building wrapped up in late 2025, per the SF Chronicle of August 17, 2026 ('As construction of the four-story building wrapped up late last year'); SFUSD had scheduled completion by January 2026",
+     "expected": true,
+     "approximate": false,
      "sources": [
       {
-       "title": "https://www.sfusd.edu/announcements/2025-10-10-mission-bay-school-opens-august-2026"
+       "title": "https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php"
       }
      ],
-     "source": "https://www.sfusd.edu/announcements/2025-10-10-mission-bay-school-opens-august-2026",
+     "source": "https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php",
      "origin": "csv",
-     "category": "milestone",
-     "category_label": "Milestone",
+     "category": "coming_up",
+     "category_label": "Coming up",
      "record": {
       "id": "8709025",
       "slug": "mission-bay-school",
@@ -18430,7 +18549,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Construction of the Mission Bay School building wrapped up in late 2025, the SF Chronicle reported; SFUSD had scheduled it for January 2026.",
+     "source": "San Francisco Chronicle, Aug 17, 2026 (https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php)",
+     "sources": [
+      {
+       "title": "San Francisco Chronicle, Aug 17, 2026 (https://www.sfchronicle.com/sf/article/s-f-students-return-school-mission-bay-school-22385475.php)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8709025",
+      "slug": "mission-bay-school",
+      "name": "Mission Bay School",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-school/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-school.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -23833,7 +23983,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "An unsourced cost figure (about $76 million) was removed from this record. No source read gives the total development cost.",
+     "source": "Crane & Shore editorial review",
+     "sources": [
+      {
+       "title": "Crane & Shore editorial review"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "8711505",
+      "slug": "1300-fourth-street-mission-bay-south-block-6-east",
+      "name": "1300 Fourth Street (Mission Bay South Block 6 East)",
+      "permalink": "https://craneandshore.org/parcels/1300-fourth-street-mission-bay-south-block-6-east/",
+      "api": "https://craneandshore.org/api/v1/records/1300-fourth-street-mission-bay-south-block-6-east.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -23892,7 +24073,7 @@
    ],
    "open_questions": [
     "Precise month of 2019 completion / certificate of occupancy not found; DataSF's Assessor tax roll records no year built for this parcel (block/lot 8711505), per this record's parcel notes.",
-    "Total development cost (this record's parcel notes cite ~$76M from unspecified reporting) has not been independently re-sourced.",
+    "No source read gives the total development cost.",
     "No source written after September 2016 reports that the 1300 Fourth Street groundbreaking happened then; SocketSite's August 2016 report gave it as planned.",
     "Happy Lemon (1320 4th St) and SomiSomi (1350 4th St) are not listed as tenants. Happy Lemon's own store directory lists \"#1996 SF MISSION BAY, CA 1320 4th St\", but the page is undated, and the City's business registry shows Happy Lemon registrations at that address since 2019 under three owners, one administratively closed. SomiSomi has a City business registration at 1350 4th St since February 18, 2025; registration is not an opening, and no source read shows either storefront's opening date.",
     "Contractor: at the May 17, 2016 OCII Commission meeting, staff said Nibbi Bros. 'would be working on Mission Bay 6 East and 3 East starting within 9-12 months'. The minutes do not say Nibbi had been awarded or put under contract for 6 East, and the 9-12 month start differs from the late summer 2016 construction start staff gave for this project."
@@ -23957,9 +24138,9 @@
      "url": "https://data.sf.gov/resource/wv5m-vpq2.json"
     }
    ],
-   "notes": "1300 Fourth Street (Mission Bay South Block 6 East) -- 142 affordable apartments plus a manager's unit, owned by Tenderloin Neighborhood Development Corporation (TNDC) per Ventura Partners (SocketSite, 2016, names TNDC as the units' manager), designed by Mithun Solomon and Studio VARA, ~$76M cost. Serves households up to 50% of Area Median Income, with 20% of units reserved for formerly homeless families; includes a mews of 12 townhomes and 10 flats facing a mid-block walkway (up to three stories along the western edge) and up to seven ground-floor commercial spaces fronting 4th St. SocketSite (Aug 2016) reported construction slated to commence in late September 2016 and take two years (a forecast; no report of the groundbreaking itself found); Ventura Partners, its commercial property manager, lists the project as completed in 2019; DataSF's Assessor tax roll lists blklot 8711505 as 'Multi-Family Residential' with no year built recorded. OCII's 2016 resolutions give the whole 143-unit development the address 626 Mission Bay Boulevard North; the Assessor lists the separate parcel 8711506 as 626 Mission Bay Bl, Commercial Retail (not part of this parcel). DataSF's own Building Footprints layer only captures small fragments of this building's roof (a handful of small fragments, a few over 100 sq m, totaling well under the real footprint) rather than its full mass, confirmed visually against satellite imagery -- so this record uses the real Assessor parcel boundary (a single-building, single-parcel site) rather than the incomplete building-footprint layer, consistent with how every other real-parcel record here is drawn.",
+   "notes": "1300 Fourth Street (Mission Bay South Block 6 East) -- 142 affordable apartments plus a manager's unit, owned by Tenderloin Neighborhood Development Corporation (TNDC) per Ventura Partners (SocketSite, 2016, names TNDC as the units' manager), designed by Mithun Solomon and Studio VARA. Serves households up to 50% of Area Median Income, with 20% of units reserved for formerly homeless families; includes a mews of 12 townhomes and 10 flats facing a mid-block walkway (up to three stories along the western edge) and up to seven ground-floor commercial spaces fronting 4th St. SocketSite (Aug 2016) reported construction slated to commence in late September 2016 and take two years (a forecast; no report of the groundbreaking itself found); Ventura Partners, its commercial property manager, lists the project as completed in 2019; DataSF's Assessor tax roll lists blklot 8711505 as 'Multi-Family Residential' with no year built recorded. OCII's 2016 resolutions give the whole 143-unit development the address 626 Mission Bay Boulevard North; the Assessor lists the separate parcel 8711506 as 626 Mission Bay Bl, Commercial Retail (not part of this parcel). DataSF's own Building Footprints layer only captures small fragments of this building's roof (a handful of small fragments, a few over 100 sq m, totaling well under the real footprint) rather than its full mass, confirmed visually against satellite imagery -- so this record uses the real Assessor parcel boundary (a single-building, single-parcel site) rather than the incomplete building-footprint layer, consistent with how every other real-parcel record here is drawn.",
    "has_record_file": true,
-   "last_verified": "2026-09-29",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -28472,7 +28653,7 @@
      "date_label": "~2026",
      "status": "planned",
      "status_label": "Planned",
-     "text": "Construction start targeted: memo p.2 says 'first quarter of 2026', memo p.4 says 'third quarter of 2026' (internal inconsistency); ICA SF says 'Construction begins in 2026'. No dated source confirming an actual start was found as of 2026-09-17",
+     "text": "Construction start targeted: memo p.2 says 'first quarter of 2026', memo p.4 says 'third quarter of 2026' (internal inconsistency); ICA SF says 'Construction begins in 2026'. No source reports an actual start; as of DataSF's permit data of Dec 19, 2026 the park's landscape permit (202512051053) was still filed, not issued",
      "expected": true,
      "approximate": true,
      "sources": [
@@ -28492,9 +28673,16 @@
        "date": "2025-10-28",
        "url": "https://www.icasf.org/press/nomadic",
        "accessed": "2026-09-17"
+      },
+      {
+       "id": "src-dbi-202512051053",
+       "title": "DBI Building Permits dataset, permit 202512051053 (Prequel Park landscape and temporary park work, 1241 Delaware St)",
+       "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+       "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051053",
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "Port of San Francisco, 2025-11-14; ICA SF (press release; ICA SF is the developer's programming partner at Prequel Park), 2025-10-28",
+     "source": "Port of San Francisco, 2025-11-14; ICA SF (press release; ICA SF is the developer's programming partner at Prequel Park), 2025-10-28; San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
      "origin": "record",
      "category": "coming_up",
      "category_label": "Coming up",
@@ -28661,6 +28849,36 @@
      "date": "2026-12-21",
      "kind": "correction",
      "kind_label": "Correction",
+     "text": "Prequel Park: as of Dec 19, 2026 the park's landscape permit was still filed, a cafe-shell permit was approved but not issued, and a retrofit permit on Block 9 was issued in June. No construction start is reported.",
+     "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json)",
+     "sources": [
+      {
+       "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "prequel_park_power_station_subarea",
+      "slug": "prequel-park",
+      "name": "Prequel Park",
+      "permalink": "https://craneandshore.org/parcels/prequel-park/",
+      "api": "https://craneandshore.org/api/v1/records/prequel-park.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
      "text": "The timeline no longer shows Prequel Park opening in 2027. ICA SF's page for its art space in the Stack now gives 'Opening 2028' in its date field while its text still says 2027, and the Port and press reports give dates in 2027. Because the sources disagree, no opening date is shown; the open questions list them all.",
      "source": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
      "sources": [
@@ -28752,7 +28970,7 @@
     "Application filing: Chronicle (May 22, 2025) says the application was expected to be filed 'on Thursday'; SF YIMBY (Oct 2025) says 'In May, the developer submitted plans'. No Planning case number found.",
     "Cost: the developer's own $15-20 million estimate (Chronicle, Potrero View) is the only figure for the whole park. DataSF building-permit applications for Prequel Park, all with status 'filed' and no issued date in the data read on 2026-10-12, list estimated costs of $4,000,000 (202512051053, block 9 landscape and exterior work, filed 2026-07-01), $1,500,000 (202512051066, Unit 3, filed 2026-07-01) and $1,500,000 (202512081182, admin building level 1, filed 2026-01-15): about $7.0 million for those three scopes. These are applicants' estimates for permit scopes, not contract values or the cost of the park; no construction contract was found.",
     "BOS File 260724 (Amended and Restated DA; Board of Supervisors final passage Oct 6, 2026, enacted Oct 13, 2026 per Legistar's 'Enactment date') amends the Phasing Plan; whether it changes hotel or interim-park obligations is not stated in the legislative digest, and the draft DA text was not read.",
-    "Has Prequel Park construction started, and has the 2026 start been rescheduled? No dated source confirms that construction has started as of 2026-09-17 (searched sfport.com, sfplanning.org, Chronicle, SF YIMBY, Potrero View, SF Standard, developer site, ICA SF); as of 2026-10-10 no source read reports a groundbreaking or a new start date, and the developer's site still describes the park without reporting construction. DataSF's building-permit data read on 2026-10-12 shows the three Prequel Park applications (202512051053, 202512051066, 202512081182) as 'filed', with no issued date, and the BCDC permit tracker shows only the issuance of Non-Material Amendments 2019.006.02 (September 4, 2026) and 2019.006.03 (November 17, 2026), neither of which is a construction start. The map status of this record is 'planned'.",
+    "Has Prequel Park construction started? No source read reports a groundbreaking or a new start date. In DataSF's building-permit data (as of Dec 19, 2026), the landscape and temporary-park permit (202512051053) and the Unit 3 permit (202512051066) are still 'filed', and the permit for a cafe shell in the administration building (202512081182) was approved on Oct 22, 2026 but has not been issued. A separate permit for a structural retrofit of an existing power-plant building on Block 9 at 1283 Delaware St (202511250462) was issued on June 25, 2026. BCDC's permit tracker lists Non-Material Amendments 2019.006.02 (issued September 4, 2026) and 2019.006.03 (issued November 17, 2026); neither is a construction start.",
     "BCDC amendment 2019.006.02: this record's mapping notes and timeline said it was 'issued June 19, 2025' (corrected 2026-09-29). BCDC's permit tracker gives June 19, 2025 as the date the application was received. The issue date it gives has changed: the tracker as last updated September 24, 2026 gave June 26, 2026, and the tracker as last updated December 16, 2026 gives 'Sep. 4, 2026'. This record follows the newer tracker. The amendment document itself was not found on bcdc.ca.gov, so neither date could be checked against it.",
     "Port memo 10A is internally inconsistent: p.2 says construction start Q1 2026 / opening Q1 2027; p.4 says Q3 2026 / Q3 2027. Both are recorded; the p.4 dates follow the DBI-submittal sentence and are the more detailed statement.",
     "The 'Spring 2026 SF development pipeline' listing ('Potrero Power Station - Prequel Park', developer FIFTH SPACE, scope demolition/grading/utilities/stormwater/landscaping) cited in this record's mapping notes could not be located online; no URL is on file.",
@@ -28915,11 +29133,39 @@
      "date": "2026-10-07",
      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
      "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202512081182",
+     "title": "DBI Building Permits dataset, permit 202512081182 (Prequel Park administration building cafe shell, 1241 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512081182",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202512051053",
+     "title": "DBI Building Permits dataset, permit 202512051053 (Prequel Park landscape and temporary park work, 1241 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051053",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202512051066",
+     "title": "DBI Building Permits dataset, permit 202512051066 (Prequel Park Unit 3 temporary park use, 1241 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051066",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202511250462",
+     "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "Added 2026-09-16 to complement 'Prequel Park (Port sub-area)' -- see the accuracy note for this shape. The shoreline strip of this park is read to be the ground the permanent Waterfront Park is built on when the interim park ends, and Blocks 4 and 9 and Humboldt Street Plaza are built over the rest. Since 2026-10-11 this record covers the whole interim Prequel Park (the Power Station and Port sub-areas together) and is shown over Blocks 4 and 9 and Humboldt Street Plaza until they are built.",
    "has_record_file": true,
-   "last_verified": "2026-09-24",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -67389,7 +67635,7 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "Planned mixed-use block on the Potrero Power Station masterplan with a stepped height envelope up to 180 ft (188 ft on the enacted height map, taking effect Nov 13, 2026 by our count), one of three blocks (with 5 and 13) eligible to host the project's single permitted district parking garage; no design review approval or construction start found. The amended and restated development agreement, which includes Phasing Plan amendments, passed the Board of Supervisors on first reading on Sept 29, 2026 and Legistar lists it enacted on Oct 13, 2026 (Mayor 'APPROVED'); its effect on Block 1's timing has not been read.",
+   "summary": "Planned mixed-use block on the Potrero Power Station masterplan with a stepped height envelope up to 180 ft (188 ft on the enacted height map, taking effect Nov 13, 2026 by our count), one of three blocks (with 5 and 13) eligible to host the project's single permitted district parking garage; no design review approval or construction start found. The amended and restated development agreement, which includes Phasing Plan amendments, passed the Board of Supervisors on first reading on Sept 29, 2026 and Legistar lists it enacted on Oct 13, 2026 (Mayor 'APPROVED'); its Phasing Diagram keeps Block 1 in Phase 2 and gives no calendar years.",
    "summary_sources": [
     "src-d4d-final-fig623",
     "src-annual-2024",
@@ -67436,17 +67682,20 @@
     },
     {
      "key": "phasing",
-     "value": "Phase 2 per the October 7, 2020 Phase 1 approval; not in the 2024 compliance report's Phase 1 list (2, 7, 8, 11, 12, 15)",
+     "value": "Phase 2 on the amended development agreement's Phasing Diagram (Exhibit M-2.2 of the Sept 28, 2026 version on file), as in the October 7, 2020 Phase 1 approval; not in the 2024 compliance report's Phase 1 list (2, 7, 8, 11, 12, 15)",
      "sources": [
       "src-annual-2024",
-      "src-phase1-2020"
+      "src-phase1-2020",
+      "src-bos-da-draft-092826",
+      "src-legistar-260724-final"
      ]
     },
     {
      "key": "public_library_option",
-     "value": "Public Library option space moved here (Phase 2) from Block 15 (Phase 4) by the October 7, 2020 Phase 1 approval; not a committed branch",
+     "value": "The October 7, 2020 Phase 1 approval moved the Public Library option space here from Block 15. The amended development agreement (Exhibit M-1, section 3.3, Sept 28, 2026 version on file) lets it go 'within a completed Building on any Block' or within one mile of the site, with the block named later by the developer; not a committed branch",
      "sources": [
-      "src-phase1-2020"
+      "src-phase1-2020",
+      "src-bos-da-draft-092826"
      ]
     },
     {
@@ -67512,54 +67761,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2031",
-     "date_label": "~2031",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: Block 1 is in Phase 2 of the October 2020 re-phased program; SocketSite's block-by-block schedule for that program shows vertical development on Block 1 from 2029 to 2031; a 2020 forecast that the 2026 Phasing Plan amendments (see below) may have superseded",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 1's expected completion in 2031 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
-      },
-      {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
-      },
-      {
-       "id": "src-legistar-260724",
-       "title": "BOS File 260724: Ordinance approving an Amended and Restated Development Agreement, California Barrel Company LLC, Potrero Power Station (introduced June 30, 2026; Board first reading Sept 29, 2026; Mayor approved and enacted Oct 13, 2026)",
-       "publisher": "SF Board of Supervisors (Legistar)",
-       "date": "2026-10-13",
-       "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8127453&GUID=CC4AC1DD-BF51-4585-86E8-0A5D44AA3745",
-       "accessed": "2026-10-14"
-      },
-      {
-       "id": "src-bos-da-draft-092826",
-       "title": "DRAFT Amended and Restated Development Agreement, \"JAL Draft 9.28.2026\", with exhibits including Exhibit M-1 Phasing Plan (attachment to BOS File 260724)",
-       "publisher": "SF Board of Supervisors (Legistar)",
-       "date": "2026-09-28",
-       "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B",
-       "accessed": "2026-10-12"
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SF Planning, 2020-10-07; SocketSite, 2020-10-09; SF Board of Supervisors (Legistar), 2026-10-13; SF Board of Supervisors (Legistar), 2026-09-28",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_1",
       "slug": "potrero-power-station-block-1",
@@ -67573,10 +67790,41 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 1's phase and library option now follow the amended development agreement enacted in October 2026: it stays in Phase 2, and the library option space can go on any block.",
+     "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+     "sources": [
+      {
+       "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_1",
+      "slug": "potrero-power-station-block-1",
+      "name": "Potrero Power Station Block 1",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-1/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-1.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -67618,7 +67866,7 @@
    "open_questions": [
     "No design review approval or construction-start date found for Block 1; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
     "No source found claiming a specific planned use (e.g., grocery store) beyond the D4D's own generic 'Potential District Parking Garage Location, Potential Grocery Store Location' asterisk notation, which applies to Blocks 1, 5 and 13 collectively, not to Block 1 alone.",
-    "Block-specific schedule: the only one read is the 2020 forecast in SocketSite's table (Block 1 vertical development 2029-2031, Phase 2); no design review approval for Block 1 was found. BOS File 260724 (Amended and Restated Development Agreement, including amendments to its Phasing Plan; passed on first reading Sept 29, 2026; Legistar lists it enacted Oct 13, 2026) may change the phasing; the Sept 28, 2026 draft agreement attached to it (Exhibit M-1 Phasing Plan) gives no calendar year for Block 1, so no newer Block 1 date was found and the expected 2031 completion is a 2020 phase forecast only."
+    "Block-specific schedule: no current one was found. The amended development agreement enacted in October 2026 (Ord. 208-26) keeps Block 1 in Phase 2 on its Phasing Diagram but gives no calendar years. The only block schedule read is a 2020 forecast in SocketSite's table (vertical development 2029-2031), which is no longer shown on the timeline as an expected completion: a six-year-old forecast for a block with no approved design or construction start is not a current date."
    ],
    "sources": [
     {
@@ -67748,7 +67996,7 @@
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (Block 1 is listed in the final D4D's Table 3.1.1, printed p.47) -- see the Accuracy note.",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -67912,38 +68160,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2031",
-     "date_label": "~2031",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: SocketSite's October 2020 schedule table lists Block 3 in Phase 2 with vertical development 2029-2031 (Block 3 is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 3's expected completion in 2031 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
-      },
-      {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SocketSite, 2020-10-09; SF Planning, 2020-10-07",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_3",
       "slug": "potrero-power-station-block-3",
@@ -67957,10 +68189,11 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -68001,7 +68234,7 @@
    ],
    "open_questions": [
     "No design review approval or construction-start date found for Block 3; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
-    "Block 3's 2029-2031 window comes from a 2020 press table (SocketSite); no current Block 3 schedule was found.",
+    "Block 3's 2029-2031 window comes from a 2020 press table (SocketSite); no current Block 3 schedule was found. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026): a six-year-old forecast for a block with no approved design or construction start is not a current date.",
     "No source published since October 2025 was found that describes Block 3 itself; the Port Commission memo of November 2025 and press coverage of July and August 2026 cover the wider project but do not mention Block 3, and the block-specific entries rest on a February 2020 design document and an October 2020 press table."
    ],
    "sources": [
@@ -68090,7 +68323,7 @@
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the Accuracy note. Status 'planned': shown in the final D4D, and SocketSite's October 2020 schedule table lists Block 3 in Phase 2 (vertical development 2029-2031). Use 'commercial': office, laboratory and life science uses are permitted and residential is not (D4D Table 3.1.1).",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -68260,38 +68493,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2029",
-     "date_label": "~2029",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: SocketSite's October 2020 schedule table lists Block 4 in Phase 2 with vertical development 2028-2029 (Block 4 is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 4's expected completion in 2029 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
-      },
-      {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SocketSite, 2020-10-09; SF Planning, 2020-10-07",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_4",
       "slug": "potrero-power-station-block-4",
@@ -68305,10 +68522,11 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -68350,7 +68568,7 @@
    "open_questions": [
     "No design review approval or construction-start date found for Block 4; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
     "The 2024 annual compliance report (p.32) refers to remediation of the Project's 'Tank Farm Area and Block 4' by its contractor Pacific States; it appears to mean this masterplan block, but the report does not define 'Block 4', so it is not used as a source for this record's other facts.",
-    "Block 4's 2028-2029 window comes from a 2020 press table (SocketSite); no current Block 4 schedule was found."
+    "Block 4's 2028-2029 window comes from a 2020 press table (SocketSite); no current Block 4 schedule was found. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026): a six-year-old forecast for a block with no approved design or construction start is not a current date."
    ],
    "sources": [
     {
@@ -68446,7 +68664,7 @@
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy caveat. Status 'planned': shown in the final D4D, and SocketSite's October 2020 schedule table lists Block 4 in Phase 2 (vertical development 2028-2029). Use 'residential': residential is permitted and laboratory/life science are not (D4D Table 3.1.1).",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -68502,13 +68720,14 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "Planned residential highrise tower on the Potrero Power Station masterplan, up to 220 ft (228 ft on the enacted height map, taking effect Nov 13, 2026 by our count); a July 2026 Development Agreement amendment request sought flexibility to make Block 5 all PDR space (the developer described a possible 'small data center'), and on Sept 18, 2026 the Chronicle reported the developer planned to retract that part of the amendment; the amendment package passed the Board of Supervisors on first reading on Sept 29, 2026, after committee revisions stating that data center uses are not permitted on any block, and the amendment package was enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026); no construction start found to date.",
+   "summary": "Planned residential highrise tower on the Potrero Power Station masterplan, up to 228 ft under the enacted height map in effect since Nov 13, 2026 by our count (220 ft if the building is majority non-residential, and 220 ft under the 2020 rules); a July 2026 Development Agreement amendment request sought flexibility to make Block 5 all PDR space (the developer described a possible 'small data center'), and on Sept 18, 2026 the Chronicle reported the developer planned to retract that part of the amendment; the amendment package passed the Board of Supervisors on first reading on Sept 29, 2026, after committee revisions stating that data center uses are not permitted on any block, and the amendment package was enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026); no construction start found to date.",
    "summary_sources": [
     "src-bos-mods-092826",
     "src-chronicle-2026-07",
     "src-chronicle-2026-09",
     "src-d4d-final-fig623",
-    "src-legistar-260724"
+    "src-legistar-260724",
+    "src-legistar-260770-final"
    ],
    "shape": {
     "kind": "approximate",
@@ -68529,11 +68748,10 @@
    "facts": [
     {
      "key": "use",
-     "value": "Residential, Institutional, Retail and Non-Retail Sales/Services permitted, plus limited PDR at lowest floors; Laboratory and Life Science not permitted under the adopted D4D",
+     "value": "Since Nov 13, 2026 (Ordinance No. 209-26, by our count): Residential, Institutional, Retail, Non-Retail Sales/Services, Laboratory and Life Science permitted; listed PDR uses (such as light manufacturing, arts activities, business services and wholesale sales) permitted, other PDR uses not permitted; data center uses not permitted. Under the 2020 rules: limited PDR at the lowest floors only, and Laboratory and Life Science not permitted",
      "sources": [
-      "src-d4d-final-table311",
-      "src-bos-ver3-260770",
-      "src-bos-digest3-260770"
+      "src-legistar-260770-final",
+      "src-d4d-final-table311"
      ]
     },
     {
@@ -68562,9 +68780,12 @@
     },
     {
      "key": "phasing",
-     "value": "Not listed among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
+     "value": "Phase 2 on the amended development agreement's Phasing Diagram (Exhibit M-2.2 of the Sept 28, 2026 version on file), moved from Phase 3; not among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
      "sources": [
-      "src-annual-2024"
+      "src-annual-2024",
+      "src-bos-da-draft-092826",
+      "src-legistar-260724-final",
+      "src-pc-res21945-2026"
      ]
     }
    ],
@@ -68900,46 +69121,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2034",
-     "date_label": "~2034",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: SocketSite's October 2020 schedule table lists Block 5 in Phase 3 with vertical development 2031-2034 (Block 5 is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 5's expected completion in 2034 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
-      },
-      {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
-      },
-      {
-       "id": "src-pc-res21945-2026",
-       "title": "Planning Commission Resolution No. 21945 (July 30, 2026) on the Amended and Restated Development Agreement, with the Planning Department Executive Summary (attached to BOS File 260724 as 'PC Transmittal 082426')",
-       "publisher": "SF Planning Commission / Planning Department",
-       "date": "2026-07-30",
-       "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15807606&GUID=2D132AF3-74D6-4275-8AB9-A23CD4E46247",
-       "accessed": "2026-10-12"
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SocketSite, 2020-10-09; SF Planning, 2020-10-07; SF Planning Commission / Planning Department, 2026-07-30",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_5",
       "slug": "potrero-power-station-block-5",
@@ -68953,10 +69150,71 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 5's page now leads with the rules in force since Nov 13, 2026: up to 228 ft (220 ft if mostly non-residential), with lab, life science and a listed set of light-industrial uses permitted and data centers not.",
+     "source": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+     "sources": [
+      {
+       "title": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_5",
+      "slug": "potrero-power-station-block-5",
+      "name": "Potrero Power Station Block 5",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 5 is now shown in Phase 2, moved from Phase 3 by the amended development agreement enacted in October 2026.",
+     "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+     "sources": [
+      {
+       "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_5",
+      "slug": "potrero-power-station-block-5",
+      "name": "Potrero Power Station Block 5",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -68998,8 +69256,7 @@
    ],
    "open_questions": [
     "No design review approval or construction-start date found for Block 5; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
-    "The Development Agreement amendment package (BOS Files 260724 and 260770) passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The Clerk of the Board's certificate in each file's 'Leg Final' attachment shows the final passage (File 260724 attachment pp. 11-12; File 260770 attachment pp. 58-59), although the Legistar web page's 10/6/2026 history row carries no action text. The Land Use and Transportation Committee's Sept 28, 2026 revisions state that data center uses are not permitted on any block. Whether Block 5's all-PDR flexibility sought in July survived is not settled by the documents read: the committee-amended ordinance text (Leg Ver3 of File 260770) shows Block 5's PDR column under note (4), which limits the listed PDR uses to the basement, ground floor, 2nd floor and mezzanine and makes other PDR uses not permitted, and shows Laboratory and Life Science as permitted; the Sept 28 draft Design for Development attached to the agreement shows Block 5's PDR column as 'P(5)', whose note lists the same PDR uses as permitted with other PDR uses not permitted and states no floor limit. Neither text permits PDR use without limit. The board packets, which hold the final text sent to the Mayor, were not read.",
-    "Block 5's 2031-2034 window comes from a 2020 press table (SocketSite); no current Block 5 schedule was found. The Planning Commission's July 30, 2026 executive summary lists a proposed move of Block 5 from Development Phase 3 to Phase 2 in the 2026 amendment package, which Legistar lists as enacted on Oct 13, 2026 (the enacted text has not yet been checked for this move, so whether it is in it is not confirmed); the summary gives no new dates.",
+    "Block-specific schedule: no current one was found. The amended development agreement enacted in October 2026 (Ord. 208-26) moves Block 5 from Phase 3 to Phase 2 on its Phasing Diagram but gives no calendar years. The only block schedule read is a 2020 forecast in SocketSite's table (2031-2034), which is no longer shown on the timeline as an expected completion: a six-year-old forecast for a block with no approved design or construction start is not a current date.",
     "Height on Block 5: the enacted map labels the block \"228'/138'\" and \"138'\", with a 220 ft tower and 130 ft southern portion if the building is majority non-residential (File 260770 'Leg Final' attachment, p. 29; effective November 13, 2026 by our count, a legal date computed by Crane & Shore and not printed in the text). Until then the adopted 85 ft base and 220 ft tower apply, read from the colour-coded labels in the D4D's Figure 6.2.3 (\"220'/85'\"; the \"111'MAX\" label is a plan dimension of the tower zone, not a height). How the map's \"138'\" base relates to the digest's 'podium' wording is not stated in the documents read; the Planning Commission's July 30, 2026 executive summary (Resolution No. 21945) proposed an 8 ft increase on blocks with residential uses."
    ],
    "sources": [
@@ -69168,7 +69425,7 @@
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy note for this shape. Status 'planned': shown in the final D4D, and SocketSite's October 2020 schedule table lists Block 5 in Phase 3 (vertical development 2031-2034). Use 'mixed': residential, institutional, retail, office and limited PDR uses are permitted (D4D Table 3.1.1).",
    "has_record_file": true,
-   "last_verified": "2026-09-20",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -70468,9 +70725,10 @@
     },
     {
      "key": "rooftop_bar_limit",
-     "value": "One rooftop bar permitted on Block 9 (D4D Table 3.1.1, note 10)",
+     "value": "The 2020 rules allowed only one rooftop bar on Block 9 (D4D Table 3.1.1, note 10); Ordinance No. 209-26 struck that sentence, in effect since Nov 13, 2026 by our count",
      "sources": [
       "src-d4d-final-table311-notes",
+      "src-legistar-260770-final",
       "src-chronicle-2026-07"
      ]
     },
@@ -70624,7 +70882,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 9's limit of one rooftop bar no longer applies under the rules in force since Nov 13, 2026. A city permit issued June 25, 2026 covers a structural retrofit of an existing power-plant building on the block.",
+     "source": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353); DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462)",
+     "sources": [
+      {
+       "title": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353); DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_9",
+      "slug": "potrero-power-station-block-9",
+      "name": "Potrero Power Station Block 9",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-9/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-9.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/potrero_block9_unit3_deir_2018.jpg",
@@ -70674,10 +70963,10 @@
    ],
    "open_questions": [
     "No source found stating a developer, architect, hotel brand/operator, or construction cost for the Block 9 hotel.",
-    "No design review approval or construction-start date found for Block 9; the 2024 annual compliance report's only mention of Block 9 is site photos of 'Block 9 / Unit 3' as of December 2024, with no described construction activity.",
+    "No design review approval or construction-start date found for the Block 9 hotel. DBI issued a permit on June 25, 2026 for work on an existing one-story former power-plant building on Block 9 at 1283 Delaware St: partial interior demolition and a structural retrofit with new foundation piles, a new mat slab and an interior reinforcement wall (permit 202511250462, estimated $1.5 million, proposed use 'museum'). The permit does not mention the hotel.",
     "Whether Unit 3 will ultimately be retained or demolished as part of the hotel project is not settled in any source found; the D4D provides for both configurations.",
     "No current schedule found for the Block 9 hotel. SocketSite's October 2020 schedule table lists Block 9 in Phase 2 with vertical development 2029-2030, but the Chronicle (May 2025) reported the hotel's construction could be a decade away, so no completion year is shown; the earlier 2035 expected-completion milestone was removed on 2026-09-29 because the source refers to a possible construction start about a decade out, not a completion, and to the reporter's words, not the developer's.",
-    "Rooftop bars on Block 9: under the adopted D4D, 'Only one rooftop bar shall be permitted on Block 9' (Table 3.1.1, note 10); note 7 separately allows rooftop bars on Blocks 2, 3, 11, 12 and 15, and on Block 9 'if Block 9 is majority non-residential' (the Block 9 row of the table itself cites note 10, not note 7). The Chronicle (July 29, 2026) describes a rule 'limiting the entire 29-acre development to a single rooftop bar' that the developer asked to eliminate in its 2026 Development Agreement amendment request; the source of that project-wide cap is not identified in the sources found."
+    "Rooftop bars: the adopted D4D said 'Only one rooftop bar shall be permitted on Block 9' (Table 3.1.1, note 10), and the Chronicle (July 29, 2026) described a rule 'limiting the entire 29-acre development to a single rooftop bar' that the developer asked to eliminate. The enacted table (Ordinance No. 209-26, File 260770 'Leg Final' attachment, p. 16) strikes note 10's sentence, so the limit no longer applies from Nov 13, 2026 by our count. No source read says whether the Chronicle's project-wide cap is the same rule as note 10."
    ],
    "sources": [
     {
@@ -70810,11 +71099,18 @@
      "date": "2026-10-07",
      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
      "accessed": "2026-10-18"
+    },
+    {
+     "id": "src-dbi-202511250462",
+     "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy caveat. Status 'planned': the hotel is approved, but the Chronicle (May 2025) reported its construction could be a decade away and an interim park is planned. Use 'mixed': Table 3.1.1 permits residential, hotel and other retail, office and entertainment uses on Block 9.",
    "has_record_file": true,
-   "last_verified": "2026-10-18",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -71423,46 +71719,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2027",
-     "date_label": "~2027",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: Block 11 is part of Phase 1 (per the 2024 annual compliance report's Phase 1 list, Blocks 2, 7, 8, 11, 12, 15); SocketSite's October 2020 'Re-Phase Program, Detailed Construction Schedule' table gives Block 11 vertical development 2025 to 2027 (the same article's text says the first phase would be completed in 2028, and its table runs Block 12 to 2029 and Phase 1 open space to 2029); a 2020 forecast, not a current Block 11 date",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 11's expected completion in 2027 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
-      },
-      {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
-      },
-      {
-       "id": "src-annual-2024",
-       "title": "2024 Annual Compliance Report under the Development Agreement for the Potrero Power Station Mixed-Use Development Project",
-       "publisher": "California Barrel Company LLC / Found Middle LP, submitted to SF Planning Department",
-       "date": "2025-03-28",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-18"
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SF Planning, 2020-10-07; SocketSite, 2020-10-09; California Barrel Company LLC / Found Middle LP, submitted to SF Planning Department, 2025-03-28",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_11",
       "slug": "potrero-power-station-block-11",
@@ -71476,10 +71748,10 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
-    }
-   ],
-   "changes": [
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
     {
      "date": "2026-12-21",
      "kind": "correction",
@@ -71582,6 +71854,7 @@
    ],
    "open_questions": [
     "No design review approval or construction-start date found for Block 11; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
+    "No current source gives a construction start or completion date for Block 11. SocketSite's October 2020 schedule table gave Block 11 vertical development 2025 to 2027, in Phase 1; that forecast was shown on the timeline as an expected 2027 completion until Dec 21, 2026, and was removed because the block has no approved design or construction start and the Phasing Plan was amended in 2026.",
     "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 219,000 sq ft of commercial space for Block 11 and 177,000 for Block 12 (about 396,000 together, plus retail, PDR, childcare and other uses); no source reconciles the two figures.",
     "The Chronicle's July 2026 report of a proposed +15 ft height increase is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 11 \"145'\" (File 260770 'Leg Final' attachment, p. 29), the 15 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). No construction or design review date for the taller building has been found.",
     "The Power Station financing district's plan (February 2024) lists Block 11 as two lots, APN 4232-021 and 4232-012 (\"all of Lot 11, and Lot Y\" of Final Map No. 10714, 0.92 acres together). This record's outline is lot 4232021 alone. Lot 4232012 is the narrow strip that this site's map shows as part of Louisiana Paseo, following the plan diagrams; no source read says whether the Block 11 building or the paseo will occupy it."
@@ -72344,38 +72617,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2029",
-     "date_label": "~2029",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: Block 12 is part of Phase 1 (per the 2024 annual compliance report's Phase 1 list, Blocks 2, 7, 8, 11, 12, 15), whose development schedule runs 2020-2029 under the October 2020 Phase 1 approval; SocketSite's block-by-block table for that program shows Block 12 vertical development 2027-2029",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 12's expected completion in 2029 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
-      },
-      {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SF Planning, 2020-10-07; SocketSite, 2020-10-09",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_12",
       "slug": "potrero-power-station-block-12",
@@ -72389,10 +72646,10 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
-    }
-   ],
-   "changes": [
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
     {
      "date": "2026-12-21",
      "kind": "correction",
@@ -72494,6 +72751,7 @@
    ],
    "open_questions": [
     "No design review approval or construction-start date found for Block 12; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
+    "No current source gives a construction start or completion date for Block 12. SocketSite's October 2020 schedule table gave Block 12 vertical development 2027 to 2029, in Phase 1; that forecast was shown on the timeline as an expected 2029 completion until Dec 21, 2026, and was removed because the block has no approved design or construction start and the Phasing Plan was amended in 2026.",
     "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 177,000 sq ft of commercial space for Block 12 and 219,000 for Block 11 (about 396,000 together, plus PDR, retail and other uses); no source reconciles the two figures.",
     "The Chronicle's July 2026 report of a proposed +23 ft height increase and added residential flexibility is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 12 \"123'\" with a 115 ft limit for a majority non-residential building (File 260770 'Leg Final' attachment, p. 29), the 23 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). The enacted use table (Table 249.87-1, p. 14 of the same attachment) changes Block 12's Residential entry from 'NP' to 'P(15)', so residential use is permitted.",
     "Whether Blocks 11 and 12 are described as a life-science campus anywhere: the Meyers+ page, which pairs them, describes about 430,000 sq ft of office (its list of uses for the wider project includes laboratory), and the 2024 annual compliance report treats them together in a single 'Blocks 11 and 12 Design Review Application' without calling them a life-science campus; the D4D permits laboratory/life-science use on Block 12, and the Chronicle (July 29, 2026) quotes developer Enrique Landa saying all commercial parcels can be 'all PDR, all offices, all life sciences or all labs', but no cited source says that is the plan for Block 12.",
@@ -72789,9 +73047,10 @@
     },
     {
      "key": "phasing",
-     "value": "Not listed among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
+     "value": "Phase 3 on the amended development agreement's Phasing Diagram (Exhibit M-2.2 of the Sept 28, 2026 version on file); not among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
      "sources": [
-      "src-annual-2024"
+      "src-annual-2024",
+      "src-bos-da-draft-092826"
      ]
     },
     {
@@ -72866,46 +73125,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2035",
-     "date_label": "~2035",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: Block 13 is in Phase 3 of the revised phasing, and SocketSite's October 2020 schedule table lists its vertical development 2031-2035 (it is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 13's expected completion in 2035 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
-      },
-      {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
-      },
-      {
-       "id": "src-sfplanning-pps",
-       "title": "Potrero Power Station project page (program elements, approval timeline, implementation milestones)",
-       "publisher": "SF Planning",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-10-18",
-       "note": "The page shows no publication or update date. Read 2026-10-13 and again 2026-10-18; no date recorded."
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SocketSite, 2020-10-09; SF Planning, 2020-10-07; SF Planning",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_13",
       "slug": "potrero-power-station-block-13",
@@ -72919,10 +73154,41 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 13 is shown in Phase 3 of the amended development agreement enacted in October 2026.",
+     "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+     "sources": [
+      {
+       "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_block_13",
+      "slug": "potrero-power-station-block-13",
+      "name": "Potrero Power Station Block 13",
+      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-13/",
+      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-13.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -72965,7 +73231,7 @@
    "open_questions": [
     "No design review approval or construction-start date found for Block 13; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
     "Corrected 2026-09-29: an earlier version of this dossier read the '300'MAX' and '280'MAX' labels on Figure 6.2.3 as heights and reported a conflict with Standard 6.2.2; they are dimension lines (plan extents), and the block's heights are 85 ft and 125 ft, within the midrise range. The D4D's Appendix A.12 is titled 'Block 13 Controls (Low-rise Building)' while Standard 6.2.2 lists Block 13 as midrise (101-145 ft); the difference in labels is unexplained.",
-    "Block 13's 2031-2035 window comes from a 2020 press table (SocketSite) and is contingent on the PG&E switchyard's relocation; no current Block 13 schedule was found.",
+    "Block 13's 2031-2035 window comes from a 2020 press table (SocketSite) and is contingent on the PG&E switchyard's relocation; no current Block 13 schedule was found. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026): a six-year-old forecast for a block with no approved design or construction start is not a current date.",
     "DataSF Parcels lists an active addressed lot (4175499, 1101 Illinois St) over this block's approximate footprint; whether it is PG&E's switchyard parcel is not established, and whether this record's map shape should follow it has not been decided.",
     "Block 13's enacted heights (93 ft and 133 ft, File 260770 'Leg Final' attachment, p. 29) are not yet operative: Block 13 is in the PG&E Sub-Area, and Section 249.87(t) (p. 52) says the zoning controls \"shall not become operative as to the PG&E Sub-Area ... or any portion thereof, until a Notice of Joinder to the Development Agreement has been recorded, or until the PG&E Sub-Area, or any portion thereof, is conveyed to the Developer\" (Section 5(c), p. 56, says the same of the ordinance). The Nov 13, 2026 effective date that applies to the other Potrero blocks does not apply here. Section 249.87(t) is existing text (p. 52), so the adopted 85 ft and 125 ft limits were subject to the same condition and, on the sources read, were never operative on this land. No source read shows a Notice of Joinder recorded or the land conveyed: SF Planning's project page (undated; read Oct 18, 2026) still says the switchyard parcel is \"currently owned and operated by PG&E\" and that build-out \"will depend on the relocation of the switchyard and the property coming within the legal jurisdiction of the Development Agreement\", and File 260724's recital (d) (p. 2) says PG&E \"owns approximately 3.8 acres\" in the PG&E Sub-Area. The County Recorder's records were not searched. The 3.8 acres in that recital differs from the 4.8 acres on SF Planning's page; the difference is not explained in the sources read."
    ],
@@ -73076,11 +73342,19 @@
      "date": "2026-10-07",
      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
      "accessed": "2026-10-18"
+    },
+    {
+     "id": "src-bos-da-draft-092826",
+     "title": "DRAFT Amended and Restated Development Agreement, \"JAL Draft 9.28.2026\", with exhibits including Exhibit M-1 Phasing Plan (attachment to BOS File 260724)",
+     "publisher": "SF Board of Supervisors (Legistar)",
+     "date": "2026-09-28",
+     "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B",
+     "accessed": "2026-10-12"
     }
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy caveat. Status 'planned' is contingent: the D4D's Appendix E says portions of the PG&E Sub-area 'may or may not ultimately be redeveloped', and the SF Planning project page says build-out of the PG&E lands depends on relocating the switchyard; SocketSite (Oct 2020) lists Block 13 in Phase 3. Use 'mixed': residential, retail, office and PDR uses are permitted (D4D Table 3.1.1).",
    "has_record_file": true,
-   "last_verified": "2026-10-19",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -73249,38 +73523,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2030",
-     "date_label": "~2030",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: Block 14 is in Phase 2 of the October 2020 re-phased program; SocketSite's block-by-block schedule for that program shows vertical development on Block 14 from 2029 to 2030, contingent on relocation of PG&E's switchyard",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 14's expected completion in 2030 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+     "source": "SocketSite, Oct 9, 2020 (cited on each record)",
      "sources": [
       {
-       "id": "src-phase1-2020",
-       "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-       "publisher": "SF Planning",
-       "date": "2020-10-07",
-       "url": "https://sfplanning.org/potrero-power-station",
-       "accessed": "2026-09-20",
-       "overview": true
-      },
-      {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-20"
+       "title": "SocketSite, Oct 9, 2020 (cited on each record)"
       }
      ],
-     "source": "SF Planning, 2020-10-07; SocketSite, 2020-10-09",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_14",
       "slug": "potrero-power-station-block-14",
@@ -73294,10 +73552,11 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -73340,7 +73599,7 @@
     "No design review approval or construction-start date found for Block 14; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
     "The October 2026 ordinance redrew the PG&E Sub-Area. BOS File 260770's 'Leg Final' attachment shows the earlier Map 249.87-1 on p. 53 with a diagonal strikethrough, which the ordinance says marks an image proposed for deletion (\"Images proposed for deletion are shown with a diagonal strikethrough and rectangular border\", p. 56); that map shows no Block 14. Its PG&E Sub-area outline runs to the diagonal edge that ends at Craig Lane, the same diagonal that forms Block 14's hypotenuse in the D4D's Figure 6.2.3 (compared by eye), so under the earlier map Block 14 was inside the sub-area, where Section 249.87(t), existing text (p. 52), kept the controls from becoming operative (no source read shows a Notice of Joinder or a conveyance); the D4D's 90 ft label therefore did not apply to it. The replacement on p. 54, a rectangular-bordered image of the kind the ordinance says is proposed for addition (p. 55; it has no caption of its own and sits directly after the struck map), labels \"PG&E Sub-Area\" (printed in capitals) west of Georgia Street and shows Block 14 east of it, outside the sub-area, so the operative-date condition in Section 249.87(t) (p. 52) and Section 5(c) (p. 56) does not apply to Block 14. The 2020 D4D's Figure E.13.4 (printed p. 434) shows the earlier layout in its no-PG&E-Sub-area scenario: it labels the area \"PG&E Sub-area\" and shows no Block 14. Why the sub-area was redrawn is not stated in the sources read. File 260724's recital (d) (p. 2) gives the PG&E Sub-Area as \"approximately 3.8 acres\", against the 4.8 acres in the D4D (Figure 1.2.1, printed p. 12); the difference is not explained.",
     "No source found for a specific intended use of Block 14 beyond the D4D's generic permitted-uses table; it is the smallest block on the site per the D4D's own Land Use Plan figure.",
-    "No block-specific schedule found beyond the 2020 forecast in SocketSite's table (Block 14 vertical development 2029-2030, Phase 2), which depends on PG&E relocating its switchyard; no PG&E relocation date was found."
+    "No block-specific schedule found beyond the 2020 forecast in SocketSite's table (Block 14 vertical development 2029-2030, Phase 2), which depends on PG&E relocating its switchyard; no PG&E relocation date was found. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026): a six-year-old forecast for a block with no approved design or construction start is not a current date."
    ],
    "sources": [
     {
@@ -73437,7 +73696,7 @@
    ],
    "notes": "Approximate polygon for a real, D4D-adopted block (Block 14 is listed in the final D4D's Table 3.1.1, printed p.47) -- see the accuracy caveat.",
    "has_record_file": true,
-   "last_verified": "2026-10-19",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -74632,9 +74891,9 @@
     },
     {
      "key": "construction_status",
-     "value": "not started as of the 2024 compliance report (March 2025); construction expected fall 2026 per the Chronicle (Aug 3, 2026)",
+     "value": "No construction start found: the site permit filed in May 2022 had not been issued as of DataSF's data of Dec 21, 2026; the Chronicle (Aug 3, 2026) had reported construction expected to begin in fall 2026",
      "sources": [
-      "src-ar-2024",
+      "src-dbi-202205194622",
       "src-chron-2026-08"
      ]
     },
@@ -74943,43 +75202,6 @@
      "relation": "tracked"
     },
     {
-     "date": "2026",
-     "date_label": "~2026",
-     "status": "planned",
-     "status_label": "Planned",
-     "text": "Construction expected to begin in fall 2026",
-     "expected": true,
-     "approximate": true,
-     "sources": [
-      {
-       "id": "src-chron-2026-08",
-       "title": "JPMorgan makes $200 million bet that San Francisco's housing freeze is thawing",
-       "publisher": "San Francisco Chronicle",
-       "date": "2026-08-03",
-       "url": "https://www.sfchronicle.com/realestate/article/jpmorgan-housing-san-francisco-22367970.php",
-       "accessed": "2026-09-17"
-      }
-     ],
-     "source": "San Francisco Chronicle, 2026-08-03",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
-     "record": {
-      "id": "potrero_block_8",
-      "slug": "potrero-power-station-block-8",
-      "name": "Potrero Power Station Block 8",
-      "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-8/",
-      "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-8.json"
-     },
-     "site": {
-      "slug": "potrero",
-      "name": "Potrero Power Station",
-      "short": "Potrero Power Station",
-      "url": "https://craneandshore.org/sites/potrero/"
-     },
-     "relation": "tracked"
-    },
-    {
      "date": "2026-08-03",
      "date_label": "Aug 3, 2026",
      "status": "planned",
@@ -75023,45 +75245,22 @@
       "url": "https://craneandshore.org/sites/potrero/"
      },
      "relation": "tracked"
-    },
+    }
+   ],
+   "changes": [
     {
-     "date": "2028",
-     "date_label": "~2028",
-     "status": "complete",
-     "status_label": "Complete",
-     "text": "Completion expected: SocketSite's October 2020 revised-phasing schedule lists Block 8 vertical development 2026-2028 (Phase 1) and SF YIMBY's March 2021 report anticipated completion in 2028; the August 2026 report of JPMorgan financing and a fall 2026 start gives no completion date, and no source since 2021 restates a 2028 completion",
-     "expected": true,
-     "approximate": true,
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "Block 8's construction was expected to start in fall 2026, but its site permit had not been issued by Dec 21, 2026, and no groundbreaking is reported. The 2028 completion, a 2020 forecast, is no longer shown.",
+     "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622)",
      "sources": [
       {
-       "id": "src-socketsite-2020-10",
-       "title": "Revised Timing for Massive Power Plant Redevelopment",
-       "publisher": "SocketSite",
-       "date": "2020-10-09",
-       "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-       "accessed": "2026-09-29"
-      },
-      {
-       "id": "src-yimby-2021-03",
-       "title": "Foster + Partners Design Revealed For Potrero Power Station, Dogpatch, San Francisco",
-       "publisher": "SF YIMBY",
-       "date": "2021-03-01",
-       "url": "https://sfyimby.com/2021/03/foster-partners-design-revealed-for-potrero-power-station-hunters-point-san-francisco.html",
-       "accessed": "2026-09-17"
-      },
-      {
-       "id": "src-chron-2026-08",
-       "title": "JPMorgan makes $200 million bet that San Francisco's housing freeze is thawing",
-       "publisher": "San Francisco Chronicle",
-       "date": "2026-08-03",
-       "url": "https://www.sfchronicle.com/realestate/article/jpmorgan-housing-san-francisco-22367970.php",
-       "accessed": "2026-09-17"
+       "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622)"
       }
      ],
-     "source": "SocketSite, 2020-10-09; SF YIMBY, 2021-03-01; San Francisco Chronicle, 2026-08-03",
-     "origin": "record",
-     "category": "coming_up",
-     "category_label": "Coming up",
+     "category": "correction",
+     "category_label": "Correction",
      "record": {
       "id": "potrero_block_8",
       "slug": "potrero-power-station-block-8",
@@ -75075,10 +75274,11 @@
       "short": "Potrero Power Station",
       "url": "https://craneandshore.org/sites/potrero/"
      },
-     "relation": "tracked"
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
-   "changes": [],
    "images": [
     {
      "path": "data/manual/images/potrero/d4d_p23_land_use_framework.jpg",
@@ -75112,10 +75312,11 @@
     "No construction start found. Searched the 2021-2024 compliance reports, SF YIMBY (Block 8 category, last item March 2022), the Chronicle and SF Standard. The Aug 2026 Chronicle says construction 'is expected to begin in the fall' of 2026; no groundbreaking report yet as of Sept 17, 2026.",
     "An earlier version of this record's map-shape notes cited an unidentified SF OEWD pipeline document (355 units, March 2027 start, about $275M); it could not be located or verified and was removed on 2026-09-29.",
     "No general contractor or ground-lease information for Block 8 in any source found (developer-owned land; no Port lease), and no stated total development cost. DBI new-construction site permit application 202205194622 (151 Humboldt St, '(block 8)', filed May 19, 2022, status 'filed') lists an estimated cost of $175,000,000 (revised cost $175,000,000); that is the figure on the permit application, not a stated development cost. The JPMorgan financing (about $200 million) is a separate figure.",
-    "The 2028 completion figure comes from SocketSite's October 2020 schedule table (Block 8 vertical development 2026-2028) and SF YIMBY's March 2021 report; no source since has restated a completion year for the 342-unit building financed in August 2026, so it is treated as a stale phase forecast rather than a current commitment.",
+    "The 2028 completion figure comes from SocketSite's October 2020 schedule table (Block 8 vertical development 2026-2028) and SF YIMBY's March 2021 report; no source since has restated a completion year for the 342-unit building financed in August 2026, so it is treated as a stale phase forecast rather than a current commitment. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026).",
     "On 2026-09-29 the Foster + Partners rendering previously shown here (sheet G-8-108-PL, PDF page 37 of the Design Review Approval) was removed because the sheet is marked (c) Foster + Partners 2020 and the SB 1214 authorization page grants permission to the Planning Department, not to third parties; the Design Review Approval stays linked in sources.",
     "Has construction of Block 8 begun? As of 2026-10-10 no source read reports a groundbreaking, a start date, or a postponement; the August 2026 Chronicle report that construction is expected to begin in fall 2026 is the latest word found.",
-    "Unit count of Block 8: the San Francisco Chronicle (August 3, 2026) gives 342. Other stated values: 339 in the design review approval (March 2, 2022: 22 studios, 208 one-bed, 74 two-bed, 35 three-bed); 249 in press reports (March-June 2021); approximately 315 in the Phase 1 application (2020); 344 in the 2021 compliance report's LBE section (March 2022); approximately 348 in the 2022-2024 compliance reports."
+    "Unit count of Block 8: the San Francisco Chronicle (August 3, 2026) gives 342. Other stated values: 339 in the design review approval (March 2, 2022: 22 studios, 208 one-bed, 74 two-bed, 35 three-bed); 249 in press reports (March-June 2021); approximately 315 in the Phase 1 application (2020); 344 in the 2021 compliance report's LBE section (March 2022); approximately 348 in the 2022-2024 compliance reports.",
+    "Has construction started? The Chronicle (Aug 3, 2026) reported that construction was expected to begin in fall 2026. In DataSF's building-permit data (as of Dec 21, 2026), the Block 8 site permit (202205194622, filed May 19, 2022, for a 13-story, 342-unit building at 151 Humboldt St) is still 'filed', with no issued date, and no source read reports a groundbreaking."
    ],
    "sources": [
     {
@@ -75255,11 +75456,18 @@
      "date": "2026-10-07",
      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
      "accessed": "2026-10-17"
+    },
+    {
+     "id": "src-dbi-202205194622",
+     "title": "DBI Building Permits dataset, permit 202205194622 (Block 8 site permit, 151 Humboldt St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "Block 8 of the Potrero Power Station Design for Development, shown as Assessor lot 4232022 (see the accuracy note). Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy note for this shape. Status 'planned': not started as of March 2025, and the Chronicle (Aug 3, 2026) expects construction to begin in the fall. Use 'residential': Table 3.1.1 permits residential, and the design review approved a 339-unit residential building.",
    "has_record_file": true,
-   "last_verified": "2026-09-20",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -75827,6 +76035,36 @@
      "date": "2026-12-21",
      "kind": "correction",
      "kind_label": "Correction",
+     "text": "The Stack: as of Dec 19, 2026 the park's landscape permit was still filed, a cafe-shell permit was approved but not issued, and a retrofit permit on Block 9 was issued in June. No construction start is reported. ICA SF now lists the Stack's opening as 2028.",
+     "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json); ICA SF (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
+     "sources": [
+      {
+       "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json); ICA SF (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_the_stack",
+      "slug": "the-stack-unit-3-smokestack",
+      "name": "The Stack (Unit 3 smokestack)",
+      "permalink": "https://craneandshore.org/parcels/the-stack-unit-3-smokestack/",
+      "api": "https://craneandshore.org/api/v1/records/the-stack-unit-3-smokestack.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
      "text": "ICA SF's page for its planned art space in the Stack now gives two dates: 'Opening 2028' in its date field and 'In 2027' in its text. This record quoted 'Opening Fall 2027'. It now shows both, and an open question lists every source's date.",
      "source": "ICA SF, The Stack at Power Station exhibition page (https://www.icasf.org/exhibitions/97-the-stack-at-power-station)",
      "sources": [
@@ -75907,7 +76145,7 @@
    ],
    "open_questions": [
     "The Stack's construction date differs between sources. The 2018 Draft EIR gives 1965 (Table 4.D-1, source line 'San Francisco Planning Department HRER, 2018', lists the Boiler Stack as 1965; section 4.D: 'both constructed in 1965'; project description, section 2.D.4: 'Boiler Stack (ca. 1965)'). The Chronicle (May 22, 2025) says 'a remnant of the retired power plant built in 1962' and SF YIMBY (Oct 24, 2025) says 'the retired 1962-built power plant'; neither gives the Stack's own year. The final Design for Development says PG&E added Unit 3 'in the 1960s' and captions a '1964 photo of Unit 3 and the Stack'. The DEIR says the Third Street Industrial District was documented in 2008 with a period of significance ending in 1958, and that the 2018 historic resource evaluation extended it to 1965, adding the Stack and Unit 3. This dossier gives the DEIR's date as the DEIR's and does not choose between the sources.",
-    "ICA SF plans to turn the Stack into 'a vertical gallery' (press release, Oct 28, 2025). The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025. No source says whether that authorization covers opening the Stack itself to visitors. The DataSF building-permit applications for Prequel Park (202512051053, 202512051066, 202512081182) were all 'filed' with no issued date in the data read on 2026-10-12, and none of their descriptions mentions the Stack.",
+    "ICA SF plans to turn the Stack into 'a vertical gallery' (press release, Oct 28, 2025). Its exhibition page for the Stack now gives the date as 'Opening 2028', while its text still says 'In 2027, ICA SF will come home to Dogpatch'. The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025; no source says whether it covers opening the Stack itself to visitors. In DataSF's building-permit data (as of Dec 19, 2026), the landscape and temporary-park permit (202512051053) and the Unit 3 permit (202512051066) are still 'filed', and the permit for a cafe shell in the administration building (202512081182) was approved on Oct 22, 2026 but has not been issued. A separate permit for a structural retrofit of an existing power-plant building on Block 9 at 1283 Delaware St (202511250462) was issued on June 25, 2026. None of these permits mentions the Stack.",
     "Structural condition: the 2018 Draft EIR (Mitigation Measure M-CR-5e) says a preservation plan 'shall include stabilization of the Boiler Stack prior to construction' only 'If deemed necessary upon further condition assessment of the resource'; no condition assessment was found. Ownership: the DEIR describes the Power Station sub-area as 'currently owned by the project sponsor' but does not say which lot holds the Stack, and no source read says who owns the Stack's parcel today. Landmark status: the DEIR says the Stack is a contributor to the Third Street Industrial District and 'is not considered to be individually significant'; no source read shows an individual landmark designation.",
     "When the Stack will open to visitors is not settled, because the sources disagree. ICA SF's exhibition page (read December 21, 2026) gives two dates: its text says 'In 2027, ICA SF will come home to Dogpatch to launch a landmark public art initiative at The Stack at Prequel Park' and quotes the developer, 'We simply can’t wait to re-open Dogpatch’s waterfront with ICA SF in 2027', while its date field reads 'Opening 2028'. ICA SF's press release (October 28, 2025) says 'In 2027, ICA SF will come home to Dogpatch'. For Prequel Park, which the Stack anchors, the Port Commission's Calendar Item 10A memo (November 14, 2025) says the developer hopes to open the park 'in the first quarter of 2027' (p. 2) or 'in the third quarter of 2027' (p. 4), and the San Francisco Chronicle (May 22, 2025) says it 'could open by the first quarter of 2027'. All of these are expected dates."
    ],
@@ -75986,11 +76224,39 @@
      "url": "https://www.icasf.org/exhibitions/97-the-stack-at-power-station",
      "accessed": "2026-12-21",
      "note": "The page shows no publication date."
+    },
+    {
+     "id": "src-dbi-202512081182",
+     "title": "DBI Building Permits dataset, permit 202512081182 (Prequel Park administration building cafe shell, 1241 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512081182",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202512051053",
+     "title": "DBI Building Permits dataset, permit 202512051053 (Prequel Park landscape and temporary park work, 1241 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051053",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202512051066",
+     "title": "DBI Building Permits dataset, permit 202512051066 (Prequel Park Unit 3 temporary park use, 1241 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051066",
+     "accessed": "2026-12-21"
+    },
+    {
+     "id": "src-dbi-202511250462",
+     "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+     "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+     "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "Traced from Figure 6.2.3 of the final D4D (Feb 26, 2020), which marks the Stack with a point symbol, not a footprint; the polygon was rebuilt 2026-09-16 to follow a feature seen in satellite imagery, so it is not a surveyed footprint -- see the accuracy note. Status 'existing': the D4D, the 2018 Draft EIR and the Chronicle (May 2025) describe a standing, retained Stack. Use 'entertainment': Table 3.1.1 permits only Retail Sales/Services and Entertainment, Arts and Recreation uses on The Stack.",
    "has_record_file": true,
-   "last_verified": "2026-09-20",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -81389,9 +81655,10 @@
    ],
    "address": null,
    "address_sources": [],
-   "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report.",
+   "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report. On Nov 17, 2026 the Chronicle reported that the Board of Supervisors had voted unanimously to turn the city's 45-day freeze on new data centers into a nearly yearlong pause, and that a Planning Department report found no pending data-center applications.",
    "summary_sources": [
-    "src-sfchronicle-2026-09"
+    "src-sfchronicle-2026-09",
+    "src-chron-dc-moratorium-2026-11"
    ],
    "shape": {
     "kind": "approximate",
@@ -81515,6 +81782,36 @@
      "relation": "adjacent",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "San Francisco extended its freeze on new data centers to nearly a year in November 2026, and the Planning Department reported no pending data-center applications.",
+     "source": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)",
+     "sources": [
+      {
+       "title": "San Francisco Chronicle, Nov 17, 2026 (https://www.sfchronicle.com/realestate/article/sf-data-center-ban-extension-anthropic-ipo-22534456.php)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "potrero_1215_michigan_data_center",
+      "slug": "1215-michigan-st",
+      "name": "1215 Michigan St",
+      "permalink": "https://craneandshore.org/parcels/1215-michigan-st/",
+      "api": "https://craneandshore.org/api/v1/records/1215-michigan-st.json"
+     },
+     "site": {
+      "slug": "potrero",
+      "name": "Potrero Power Station",
+      "short": "Potrero Power Station",
+      "url": "https://craneandshore.org/sites/potrero/"
+     },
+     "relation": "adjacent",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [],
@@ -81568,7 +81865,7 @@
    ],
    "notes": "Sheedy Drayage, a crane rental and heavy-hauling company, currently operates on the site under owner R.P. Stagg & Co. LLC (as reported by the San Francisco Chronicle; not independently confirmed against a Recorder deed). The Chronicle reported in Sept 2026 that the exact status of any proposal was unclear and that no plans for a data center appeared to have been filed with the city -- see the record file for what's sourced about the proposal itself. Status is 'existing': the site is an operating industrial yard today, and a data center is only a reported possibility, not a plan of record. Use is 'industrial' for the same reason (the Chronicle describes a crane-rental and heavy-hauling yard); on the map it shows under Other, not as a commercial data center.",
    "has_record_file": true,
-   "last_verified": "2026-09-21",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -85719,8 +86016,8 @@
     {
      "date": "2010",
      "date_label": "~2010",
-     "status": "complete",
-     "status_label": "Complete",
+     "status": null,
+     "status_label": null,
      "text": "Park P16 opens -- one of the completed eastern segments (P16 and P17) of the Mission Bay Commons strip in OCII's Nov 2024 CAC update legend, labelled \"Completed\" at the east end of the strip on its map; which of the two this record's mapped lawn is, is not confirmed. OCII's November 14, 2024 timeline says \"P16 opens - Mission Bay Commons (2010)\" (and \"1st Mission Bay parks open ... at Mission Bay Commons P17 (2002)\"). An EPA media advisory dated November 4, 2011 (an announcement of a tour, not an opening) calls P16 \"another recently completed Mission Bay park\" and \"the newest segment of the Mission Bay Commons Park system\", funded partly by a DTSC brownfields grant",
      "expected": false,
      "approximate": true,
@@ -85744,8 +86041,8 @@
      ],
      "source": "US Environmental Protection Agency (archived press release), 2011-11-04; Office of Community Investment and Infrastructure (OCII), 2024-11-14",
      "origin": "record",
-     "category": "status",
-     "category_label": "Status",
+     "category": "milestone",
+     "category_label": "Milestone",
      "record": {
       "id": "mission_bay_commons",
       "slug": "mission-bay-commons",
@@ -85762,7 +86059,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "P16's 2010 opening stays on this record's timeline as context, but no longer marks this lawn complete, because which park segment it is is unconfirmed.",
+     "source": "Crane & Shore editorial review",
+     "sources": [
+      {
+       "title": "Crane & Shore editorial review"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_commons",
+      "slug": "mission-bay-commons",
+      "name": "Mission Bay Commons",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-commons/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-commons.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/naip_2024_site.jpg",
@@ -85909,7 +86237,7 @@
    ],
    "notes": "Part of Mission Bay's parks system; open by fall 2010 per Wikipedia's Mission Bay article. OCII's Nov 2024 CAC update cites the 1998 'Design for Development' goals for the Mission Bay Commons as a whole, but no cited source states that this lot was completed as part of the original 1998 plan.",
    "has_record_file": true,
-   "last_verified": "2026-09-29",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -86846,7 +87174,7 @@
      "date_label": "~Aug 2025",
      "status": null,
      "status_label": null,
-     "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date; no source read says whether a team was selected)",
+     "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date). By October 2026 Mission Bay Development Group was 'working with the design team of San Francisco Recreation and Park, CMG Landscape Architecture, and TS Studio' on the Commons park at P12, P13 and P15, and held a community meeting on October 27, 2026 to preview preliminary concept designs (Rec and Park, posted October 16, 2026)",
      "expected": false,
      "approximate": true,
      "sources": [
@@ -86857,9 +87185,17 @@
        "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
        "accessed": "2026-10-24",
        "overview": true
+      },
+      {
+       "id": "src-rpd-news-2026-10-16",
+       "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+       "publisher": "San Francisco Recreation and Park Department",
+       "date": "2026-10-16",
+       "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "San Francisco Recreation and Park Department",
+     "source": "San Francisco Recreation and Park Department; San Francisco Recreation and Park Department, 2026-10-16",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -86953,7 +87289,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The future Mission Bay Commons park has a design team (CMG Landscape Architecture and TS Studio, with Rec and Park), which previewed concept designs on Oct 27, 2026.",
+     "source": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)",
+     "sources": [
+      {
+       "title": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_commons_p12",
+      "slug": "mission-bay-commons-p12-sff-soccer-and-fitness-court",
+      "name": "Mission Bay Commons P12: SFF Soccer and Fitness Court",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p12-sff-soccer-and-fitness-court/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p12-sff-soccer-and-fitness-court.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [],
    "open_questions": [
     "No official parcel boundary was found for P12: The outline is the OpenStreetMap park strip named Parklab (way 446183018), cut at Merrimac St along DataSF's street centerline plus 6.8 m; the lines between parcels are drawn from OCII's November 2024 drawing (PDF pp.5 and 17), which is not to scale, not from a survey. This parcel has no Assessor lot of its own: lot 8710003 (17,562 sq m) holds all of P12, but P12 is only about 27% of that lot.",
@@ -86988,6 +87355,14 @@
      "accessed": "2026-10-24"
     },
     {
+     "id": "src-rpd-news-2026-10-16",
+     "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+     "publisher": "San Francisco Recreation and Park Department",
+     "date": "2026-10-16",
+     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "openstreetmap.org/way/446183018",
      "url": "https://www.openstreetmap.org/way/446183018"
@@ -86995,7 +87370,7 @@
    ],
    "notes": "Interim use pending the Mission Bay Future Parks Project; see the record page for the expected schedule and its sources.",
    "has_record_file": true,
-   "last_verified": "2026-10-24",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -87317,7 +87692,7 @@
      "date_label": "~Aug 2025",
      "status": null,
      "status_label": null,
-     "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date; no source read says whether a team was selected)",
+     "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date). By October 2026 Mission Bay Development Group was 'working with the design team of San Francisco Recreation and Park, CMG Landscape Architecture, and TS Studio' on the Commons park at P12, P13 and P15, and held a community meeting on October 27, 2026 to preview preliminary concept designs (Rec and Park, posted October 16, 2026)",
      "expected": false,
      "approximate": true,
      "sources": [
@@ -87328,9 +87703,17 @@
        "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
        "accessed": "2026-10-24",
        "overview": true
+      },
+      {
+       "id": "src-rpd-news-2026-10-16",
+       "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+       "publisher": "San Francisco Recreation and Park Department",
+       "date": "2026-10-16",
+       "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "San Francisco Recreation and Park Department",
+     "source": "San Francisco Recreation and Park Department; San Francisco Recreation and Park Department, 2026-10-16",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -87424,11 +87807,42 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The future Mission Bay Commons park has a design team (CMG Landscape Architecture and TS Studio, with Rec and Park), which previewed concept designs on Oct 27, 2026.",
+     "source": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)",
+     "sources": [
+      {
+       "title": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_commons_p13",
+      "slug": "mission-bay-commons-p13-community-garden-and-spark-social-sf",
+      "name": "Mission Bay Commons P13: Community Garden and SPARK Social SF",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p13-community-garden-and-spark-social-sf/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p13-community-garden-and-spark-social-sf.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [],
    "open_questions": [
     "No official parcel boundary was found for P13: The outline is the OpenStreetMap park strip named Parklab (way 446183018), cut at Merrimac St and 4th St along DataSF's street centerlines plus 6.8 m; the lines between parcels are drawn from OCII's November 2024 drawing (PDF pp.5 and 17), which is not to scale, not from a survey. This parcel has no Assessor lot of its own: lot 8710003 (17,562 sq m) holds about 68% of P13, and P13 is only about 17% of that lot. At Merrimac St the paved crossing is only about 10-11 m wide with the centerline near its east edge, so the P13 edge falls about 2-3 m inside the community garden beds, leaving about 70-100 sq m of them out.",
-    "Which community garden is on P13 is not stated: Rec and Park's page lists an \"Urban Sprouts Community Garden\" among the uses on P12, P13 and P15 without saying which parcel, and OCII's legend says only \"Community Garden\" for P13.",
+    "Which community garden is on P13: Rec and Park's page names one community garden among the uses on P12, P13 and P15, the Urban Sprouts Community Garden, and OCII's legend labels P13 'Community Garden', so the garden on P13 is taken to be Urban Sprouts; no source names the parcel and the garden together.",
     "Which parcel Spark Social SF sits on is given two ways by OCII's deck: the legend (PDF p.17) reads \"P13 Community Garden & SPARK Social SF\", while a survey slide (PDF p.31) reads \"P13 & P15: Food Truck Park with Outdoor Dining (SPARK Social SF & Parklab Gardens)\". This record follows the legend.",
     "No opening date for the community garden was found; the only dates for P13 are the parcel-level pilot start (2016, OCII slide 9) and Spark Social's May 2016 launch on the operator's page.",
     "The schedule differs between sources and is not resolved: Rec and Park's project page gives \"Construction begins, Late 2028\" and \"Open to the Public, Early 2030\" but also says the remaining parks \"are anticipated to be complete by 2028\", and slide 9 of OCII's November 14, 2024 update reads \"Construction (mid-2027 thru 2028)\" and \"Transfer to SF Rec Park and Park (end of 2028, upon completion)\". All of these are expected dates.",
@@ -87459,6 +87873,14 @@
      "accessed": "2026-10-24"
     },
     {
+     "id": "src-rpd-news-2026-10-16",
+     "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+     "publisher": "San Francisco Recreation and Park Department",
+     "date": "2026-10-16",
+     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "openstreetmap.org/way/446183018",
      "url": "https://www.openstreetmap.org/way/446183018"
@@ -87466,7 +87888,7 @@
    ],
    "notes": "Interim use pending the Mission Bay Future Parks Project; see the record page for the expected schedule and its sources.",
    "has_record_file": true,
-   "last_verified": "2026-10-24",
+   "last_verified": "2026-12-21",
    "tenants": [
     {
      "slug": "spark-social-sf",
@@ -87787,7 +88209,7 @@
      "date_label": "~Aug 2025",
      "status": null,
      "status_label": null,
-     "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date; no source read says whether a team was selected)",
+     "text": "Rec and Park reports the Future Parks project moving into design: an RFQ (request for qualifications) 'was released in early August' (reported event) and a design team 'should be selected by mid-October' (an expected date). By October 2026 Mission Bay Development Group was 'working with the design team of San Francisco Recreation and Park, CMG Landscape Architecture, and TS Studio' on the Commons park at P12, P13 and P15, and held a community meeting on October 27, 2026 to preview preliminary concept designs (Rec and Park, posted October 16, 2026)",
      "expected": false,
      "approximate": true,
      "sources": [
@@ -87798,9 +88220,17 @@
        "url": "https://sfrecpark.org/1832/Mission-Bay-Future-Parks-Project",
        "accessed": "2026-10-24",
        "overview": true
+      },
+      {
+       "id": "src-rpd-news-2026-10-16",
+       "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+       "publisher": "San Francisco Recreation and Park Department",
+       "date": "2026-10-16",
+       "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "San Francisco Recreation and Park Department",
+     "source": "San Francisco Recreation and Park Department; San Francisco Recreation and Park Department, 2026-10-16",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -87894,7 +88324,38 @@
      "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "The future Mission Bay Commons park has a design team (CMG Landscape Architecture and TS Studio, with Rec and Park), which previewed concept designs on Oct 27, 2026.",
+     "source": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)",
+     "sources": [
+      {
+       "title": "SF Recreation and Park, News Flash, Oct 16, 2026 (https://sfrecpark.org/CivicAlerts.aspx?AID=3119)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_commons_interim_west",
+      "slug": "mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens",
+      "name": "Mission Bay Commons P15: Parklab Gardens and Stagecoach Greens",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-commons-p15-parklab-gardens-and-stagecoach-greens.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [
     {
      "path": "data/manual/images/mission_bay/owner_20261027_fa90bf20.jpg",
@@ -87933,6 +88394,14 @@
      "accessed": "2026-10-24"
     },
     {
+     "id": "src-rpd-news-2026-10-16",
+     "title": "Mission Bay Future Parks Project | Community meeting on October 27, 6 PM (News Flash, posted October 16, 2026)",
+     "publisher": "San Francisco Recreation and Park Department",
+     "date": "2026-10-16",
+     "url": "https://sfrecpark.org/CivicAlerts.aspx?AID=3119",
+     "accessed": "2026-12-21"
+    },
+    {
      "id": null,
      "title": "openstreetmap.org/way/446183018",
      "url": "https://www.openstreetmap.org/way/446183018"
@@ -87960,7 +88429,7 @@
    ],
    "notes": "Interim use pending the Mission Bay Future Parks Project; see the record page for the expected schedule and its sources.",
    "has_record_file": true,
-   "last_verified": "2026-10-25",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -111019,10 +111488,11 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "Block 15A is part of the undeveloped Block 15 at UCSF's Mission Bay North Campus, which UCSF's Long Range Development Plan designates for housing (the 2014 plan's environmental review analysed housing and a relocated child care facility there). UCSF's June 2025 presentation lists it among the 'undeveloped parcels remaining' and says UCSF has 'no building plans at Mission Bay right now'; no project, developer or date is stated in any source found.",
+   "summary": "Block 15A is part of the undeveloped Block 15 at UCSF's Mission Bay North Campus, which UCSF's Long Range Development Plan designates for housing (the 2014 plan's environmental review analysed housing and a relocated child care facility there). UCSF's June 2025 presentation lists it among the 'undeveloped parcels remaining' and says UCSF has 'no building plans at Mission Bay right now'; no project, developer or date is stated in any source found. UCSF said in May 2026 that the block's 325-space surface parking lot closed in fall 2025, that about half of Block 15 will be UCSF-managed parking and the other half will support construction of Block 16, and that preliminary drawings were under way; no housing date is given.",
    "summary_sources": [
     "src-ucsf-cac-2025",
-    "src-lrdp-add3"
+    "src-lrdp-add3",
+    "src-ucsf-cac-2026-05"
    ],
    "shape": {
     "kind": "approximate",
@@ -111049,8 +111519,9 @@
     },
     {
      "key": "timing_stated",
-     "value": "None stated for this block; UCSF said in June 2025 it has 'No building plans at Mission Bay right now'",
+     "value": "No date for housing; UCSF said in May 2026 the parking lot closed in fall 2025 and the block will serve UCSF parking and Block 16 construction",
      "sources": [
+      "src-ucsf-cac-2026-05",
       "src-ucsf-cac-2025"
      ]
     },
@@ -111180,6 +111651,43 @@
      "relation": "tracked"
     },
     {
+     "date": "2025",
+     "date_label": "~2025",
+     "status": null,
+     "status_label": null,
+     "text": "UCSF closes the 325-space surface parking lot on Block 15 ('The 325-space surface parking lot was closed in fall 2025', UCSF's May 14, 2026 presentation, p. 7)",
+     "expected": false,
+     "approximate": true,
+     "sources": [
+      {
+       "id": "src-ucsf-cac-2026-05",
+       "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+       "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+       "date": "2026-05-14",
+       "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "UCSF, via the Office of Community Investment and Infrastructure (OCII), 2026-05-14",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "mission_bay_block_15a",
+      "slug": "mission-bay-south-block-15a",
+      "name": "Mission Bay South Block 15A",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15a/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15a.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
+    },
+    {
      "date": "2025-06-12",
      "date_label": "Jun 12, 2025",
      "status": null,
@@ -111215,9 +111723,77 @@
       "url": "https://craneandshore.org/sites/mission-bay/"
      },
      "relation": "tracked"
+    },
+    {
+     "date": "2026-05-14",
+     "date_label": "May 14, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "UCSF tells the Mission Bay Citizens Advisory Committee that about half of Block 15 will be used for UCSF-managed parking and the other half will support construction of Block 16 ('parking, laydown, staging, and other activities'); 'Preliminary Drawings currently underway'",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-ucsf-cac-2026-05",
+       "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+       "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+       "date": "2026-05-14",
+       "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "UCSF, via the Office of Community Investment and Infrastructure (OCII), 2026-05-14",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "mission_bay_block_15a",
+      "slug": "mission-bay-south-block-15a",
+      "name": "Mission Bay South Block 15A",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15a/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15a.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "added",
+     "kind_label": "Added",
+     "text": "UCSF said in May 2026 that Block 15's parking lot closed in fall 2025 and that the block will serve UCSF parking and construction of the neighbouring Block 16. No date for housing is given.",
+     "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+     "sources": [
+      {
+       "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_block_15a",
+      "slug": "mission-bay-south-block-15a",
+      "name": "Mission Bay South Block 15A",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15a/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15a.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [],
    "open_questions": [
     "No source found states when Block 15 housing will be built, who will build it, how many units, or whether it is student, faculty or other housing: UCSF's June 2025 deck only lists the use and says it has no building plans at Mission Bay right now.",
@@ -111225,9 +111801,7 @@
     "The A/B split: only OCII's land use map separates 15A from 15B; no source read says how the planned housing divides between them.",
     "OCII's December 2019 Mission Bay Land Use Map labels this parcel; its colour legend has a 'UCSF' category (the map's colour fill is graphic, not text, so the use shown there was not read as text).",
     "Current ground conditions (parked cars noted in this record's notes) come from aerial imagery, not a document, and are not asserted here.",
-    "Timing for Block 15: the only date in UCSF's June 12, 2025 Mission Bay CAC presentation, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block.",
-    "No source published since October 2025 was found for this block's status; the summary rests on UCSF's June 2025 presentation. UCSF's own housing and planning pages could not be read to check for a newer update.",
-    "No source dated after June 12, 2025 was found that describes plans for this block: a search for a newer UCSF or OCII Mission Bay presentation on October 13, 2026 turned up none. The most recent source is UCSF's June 12, 2025 presentation."
+    "Timing for Block 15: the only date in UCSF's June 12, 2025 Mission Bay CAC presentation, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block."
    ],
    "sources": [
     {
@@ -111269,11 +111843,19 @@
      "date": "2019-12",
      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
      "accessed": "2026-10-10"
+    },
+    {
+     "id": "src-ucsf-cac-2026-05",
+     "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+     "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+     "date": "2026-05-14",
+     "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "No building on this site as of UCSF's June 2025 CAC deck ('Undeveloped parcels remaining'); parked cars fill the block in USDA NAIP imagery (viewed 2026-09-29), an imagery observation that no cited document states. The OCII plan's Dec 2019 Land Use Map colors this block 'UCSF' (no use type); UCSF's own June 2025 deck, citing its Long Range Development Plan, lists Block 15 as Housing. No specific project, developer, or timeline was found.",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -111340,10 +111922,11 @@
    "positions": [],
    "address": null,
    "address_sources": [],
-   "summary": "Block 15B is part of the undeveloped Block 15 at UCSF's Mission Bay North Campus, which UCSF's Long Range Development Plan designates for housing (the 2014 plan's environmental review analysed housing and a relocated child care facility there). UCSF's June 2025 presentation lists it among the 'undeveloped parcels remaining' and says UCSF has 'no building plans at Mission Bay right now'; no project, developer or date is stated in any source found.",
+   "summary": "Block 15B is part of the undeveloped Block 15 at UCSF's Mission Bay North Campus, which UCSF's Long Range Development Plan designates for housing (the 2014 plan's environmental review analysed housing and a relocated child care facility there). UCSF's June 2025 presentation lists it among the 'undeveloped parcels remaining' and says UCSF has 'no building plans at Mission Bay right now'; no project, developer or date is stated in any source found. UCSF said in May 2026 that the block's 325-space surface parking lot closed in fall 2025, that about half of Block 15 will be UCSF-managed parking and the other half will support construction of Block 16, and that preliminary drawings were under way; no housing date is given.",
    "summary_sources": [
     "src-ucsf-cac-2025",
-    "src-lrdp-add3"
+    "src-lrdp-add3",
+    "src-ucsf-cac-2026-05"
    ],
    "shape": {
     "kind": "approximate",
@@ -111370,8 +111953,9 @@
     },
     {
      "key": "timing_stated",
-     "value": "None stated for this block (UCSF, June 12, 2025: 'No building plans at Mission Bay right now')",
+     "value": "No date for housing; UCSF said in May 2026 the parking lot closed in fall 2025 and the block will serve UCSF parking and Block 16 construction",
      "sources": [
+      "src-ucsf-cac-2026-05",
       "src-ucsf-cac-2025"
      ]
     },
@@ -111501,6 +112085,43 @@
      "relation": "tracked"
     },
     {
+     "date": "2025",
+     "date_label": "~2025",
+     "status": null,
+     "status_label": null,
+     "text": "UCSF closes the 325-space surface parking lot on Block 15 ('The 325-space surface parking lot was closed in fall 2025', UCSF's May 14, 2026 presentation, p. 7)",
+     "expected": false,
+     "approximate": true,
+     "sources": [
+      {
+       "id": "src-ucsf-cac-2026-05",
+       "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+       "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+       "date": "2026-05-14",
+       "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "UCSF, via the Office of Community Investment and Infrastructure (OCII), 2026-05-14",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "mission_bay_block_15b",
+      "slug": "mission-bay-south-block-15b",
+      "name": "Mission Bay South Block 15B",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15b/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15b.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
+    },
+    {
      "date": "2025-06-12",
      "date_label": "Jun 12, 2025",
      "status": null,
@@ -111536,9 +112157,77 @@
       "url": "https://craneandshore.org/sites/mission-bay/"
      },
      "relation": "tracked"
+    },
+    {
+     "date": "2026-05-14",
+     "date_label": "May 14, 2026",
+     "status": null,
+     "status_label": null,
+     "text": "UCSF tells the Mission Bay Citizens Advisory Committee that about half of Block 15 will be used for UCSF-managed parking and the other half will support construction of Block 16 ('parking, laydown, staging, and other activities'); 'Preliminary Drawings currently underway'",
+     "expected": false,
+     "approximate": false,
+     "sources": [
+      {
+       "id": "src-ucsf-cac-2026-05",
+       "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+       "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+       "date": "2026-05-14",
+       "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+       "accessed": "2026-12-21"
+      }
+     ],
+     "source": "UCSF, via the Office of Community Investment and Infrastructure (OCII), 2026-05-14",
+     "origin": "record",
+     "category": "milestone",
+     "category_label": "Milestone",
+     "record": {
+      "id": "mission_bay_block_15b",
+      "slug": "mission-bay-south-block-15b",
+      "name": "Mission Bay South Block 15B",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15b/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15b.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked"
     }
    ],
-   "changes": [],
+   "changes": [
+    {
+     "date": "2026-12-21",
+     "kind": "added",
+     "kind_label": "Added",
+     "text": "UCSF said in May 2026 that Block 15's parking lot closed in fall 2025 and that the block will serve UCSF parking and construction of the neighbouring Block 16. No date for housing is given.",
+     "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+     "sources": [
+      {
+       "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_block_15b",
+      "slug": "mission-bay-south-block-15b",
+      "name": "Mission Bay South Block 15B",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-15b/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-15b.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
+    }
+   ],
    "images": [],
    "open_questions": [
     "No source found states when Block 15 housing will be built, who will build it, how many units, or whether it is student, faculty or other housing: UCSF's June 2025 deck only lists the use and says it has no building plans at Mission Bay right now.",
@@ -111546,9 +112235,7 @@
     "The A/B split: only OCII's land use map separates 15A from 15B; no source read says how the planned housing divides between them.",
     "OCII's December 2019 Mission Bay Land Use Map labels this parcel; its colour legend has a 'UCSF' category (the map's colour fill is graphic, not text, so the use shown there was not read as text).",
     "Current ground conditions (parked cars noted in this record's notes) come from aerial imagery, not a document, and are not asserted here.",
-    "Timing for Block 15B: the only date in UCSF's June 12, 2025 Mission Bay CAC presentation, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block.",
-    "No source published since October 2025 that could be read was found for this block's status; the summary rests on UCSF's June 2025 presentation. UCSF Real Estate's housing page for July 2026 (realestate.ucsf.edu) could not be read here (blocked), so whether it says anything new about Block 15 is not known.",
-    "No source dated after June 12, 2025 was found that describes plans for this block: a search for a newer UCSF or OCII Mission Bay presentation on October 13, 2026 turned up none. The most recent source is UCSF's June 12, 2025 presentation."
+    "Timing for Block 15B: the only date in UCSF's June 12, 2025 Mission Bay CAC presentation, 'After 2035', is attached to South Campus Phase 2 (hospital, parking), not to this block."
    ],
    "sources": [
     {
@@ -111590,11 +112277,19 @@
      "date": "2019-12",
      "url": "https://sfocii.org/sites/default/files/inline-files/Att%201%20Mission%20Bay%20Land%20Use%20Map.pdf",
      "accessed": "2026-10-10"
+    },
+    {
+     "id": "src-ucsf-cac-2026-05",
+     "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+     "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+     "date": "2026-05-14",
+     "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "No building on the site as of UCSF's June 2025 CAC deck ('Undeveloped parcels remaining'); parked cars fill the block in USDA NAIP imagery (viewed 2026-09-29), an imagery observation that no cited document states. The OCII plan's Dec 2019 Land Use Map colors this block 'UCSF' (no use type); UCSF's own June 2025 deck, citing its Long Range Development Plan, lists Block 15 as Housing. No specific project, developer, or timeline was found.",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",
@@ -111856,7 +112551,7 @@
      "date_label": "May 6, 2026",
      "status": "planned",
      "status_label": "Planned",
-     "text": "The University of California approves the Mission Bay Block 16A Building (Notice of Determination: 153,600 gross sq ft, five above-ground levels with the fifth shelled, donor-developed, for clinical care and research on ear and hearing disorders; location Block 16A and a portion of Block 16B); UCSF's release, republished on May 7, 2026 (Australian time) and giving no approval date, says the Regents approved the Bakar Ear & Hearing Institute. The two are matched here on use, building form and timing; no document read names both",
+     "text": "The University of California approves the Mission Bay Block 16A Building (Notice of Determination: 153,600 gross sq ft, five above-ground levels with the fifth shelled, donor-developed, for clinical care and research on ear and hearing disorders; location Block 16A and a portion of Block 16B); UCSF's release, republished on May 7, 2026 (Australian time) and giving no approval date, says the Regents approved the Bakar Ear & Hearing Institute. UCSF's own May 14, 2026 presentation to the Mission Bay Citizens Advisory Committee is titled 'Block 16A Ear & Hearing Institute'",
      "expected": false,
      "approximate": false,
      "sources": [
@@ -111882,9 +112577,17 @@
        "publisher": "UCSF News",
        "date": "2026-05",
        "url": "https://www.ucsf.edu/news/2026/05/431886"
+      },
+      {
+       "id": "src-ucsf-cac-2026-05",
+       "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+       "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+       "date": "2026-05-14",
+       "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+       "accessed": "2026-12-21"
       }
      ],
-     "source": "University of California, Physical & Environmental Planning, 2026-05-06; Mirage News (originating organization: UCSF), 2026-05-07; UCSF News, 2026-05",
+     "source": "University of California, Physical & Environmental Planning, 2026-05-06; Mirage News (originating organization: UCSF), 2026-05-07; UCSF News, 2026-05; UCSF, via the Office of Community Investment and Infrastructure (OCII), 2026-05-14",
      "origin": "record",
      "category": "milestone",
      "category_label": "Milestone",
@@ -112053,14 +112756,43 @@
      "relation": "tracked",
      "permalink": "https://craneandshore.org/changes/#record",
      "batch": null
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "correction",
+     "kind_label": "Correction",
+     "text": "UCSF's May 2026 schedule for the Ear & Hearing Institute on Block 16A expected construction to start in November 2026 and finish in summer 2029, with occupancy in early 2030.",
+     "source": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)",
+     "sources": [
+      {
+       "title": "UCSF, Mission Bay CAC presentation, May 14, 2026 (https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf)"
+      }
+     ],
+     "category": "correction",
+     "category_label": "Correction",
+     "record": {
+      "id": "mission_bay_block_16a",
+      "slug": "mission-bay-south-block-16a",
+      "name": "Mission Bay South Block 16A",
+      "permalink": "https://craneandshore.org/parcels/mission-bay-south-block-16a/",
+      "api": "https://craneandshore.org/api/v1/records/mission-bay-south-block-16a.json"
+     },
+     "site": {
+      "slug": "mission-bay",
+      "name": "Mission Bay",
+      "short": "Mission Bay",
+      "url": "https://craneandshore.org/sites/mission-bay/"
+     },
+     "relation": "tracked",
+     "permalink": "https://craneandshore.org/changes/#record",
+     "batch": null
     }
    ],
    "images": [],
    "open_questions": [
     "UCSF's own news page for the Regents approval (ucsf.edu) could not be read when this was checked (access blocked); the release is cited through Mirage News' republication, which labels itself a public release from the originating organization.",
-    "No document read says in so many words that the 'Mission Bay Block 16A Building' in the Notice of Determination is the Bakar Ear & Hearing Institute; the match rests on ear-and-hearing use, five levels and donor funding, and on timing: the Notice of Determination gives the approval date as May 6, 2026, while the release (as republished) gives no approval date and appeared on May 7, 2026 (Australian time).",
     "Addendum #6 to the 2014 Long Range Development Plan EIR (named in the Notice of Determination, which gives no date for it) and the Regents item are on UCSF Real Estate's reports page, which could not be read when this was checked; no cost was read.",
-    "Construction start: the only source found is SF YIMBY (December 18, 2026: \"Work has officially started\"), which gives no start date; no UCSF announcement or groundbreaking date has been found. The 2029 completion and 2030 occupancy are forecasts (UCSF's, repeated by SF YIMBY). SF YIMBY's same article also says \"Construction is expected to last around three months\", which does not fit its own late-2029 finish.",
+    "Construction start: UCSF's May 2026 community-meeting schedule (slide dated April 8, 2026) expected mobilization in October 2026, construction start in November 2026, completion in summer 2029 and occupancy in Q1 2030; SF YIMBY (December 18, 2026) reports 'Work has officially started' without a date. These are expected dates; no groundbreaking date has been found.",
     "The map's 16A/16B split is a bisection, while the project takes all of 16A plus 'a portion of Block 16B' (Notice of Determination); the footprint's exact extent on 16B is not stated.",
     "Whether any other use is planned for the rest of Block 16A: none stated. The OCII land use map shows 16A as a UCSF parcel (colour fill is graphic, not read as text).",
     "UCSF News (May 2026, ucsf.edu/news/2026/05/431886) is listed as a source for the approval but could not be read (access refused). An SF Chronicle article on the approval has also been cited, but its title and address were not recorded, so it is not listed as a source."
@@ -112128,11 +112860,19 @@
      "url": "https://sfyimby.com/2026/12/construction-starts-on-ucsf-medical-facility-mission-bay-san-francisco.html",
      "accessed": "2026-12-21",
      "date": "2026-12-18"
+    },
+    {
+     "id": "src-ucsf-cac-2026-05",
+     "title": "UCSF Hearing Institute and Intersection Improvements (Mission Bay CAC, May 14, 2026, Item 2; schedule slide dated 04/08/2026)",
+     "publisher": "UCSF, via the Office of Community Investment and Infrastructure (OCII)",
+     "date": "2026-05-14",
+     "url": "https://sfocii.org/files/2026-05/Item%202%20-%20UCSF%20Hearing%20Institute%20and%20Intersection%20Improvements.pdf",
+     "accessed": "2026-12-21"
     }
    ],
    "notes": "No building on this site as of UCSF's June 2025 CAC deck ('Undeveloped parcels remaining'; 'Block 16A & B - Research'); in USDA NAIP imagery (viewed 2026-09-29) the block reads as open graded ground with no visible parked cars, an imagery observation no cited document states. The OCII plan's Dec 2019 Land Use Map designates this block for UCSF (no use type given). This record's milestones list a May 2026 UC Regents approval of the UCSF Bakar Ear & Hearing Institute at Fifth Street and Nelson Rising Lane, citing a UCSF News page that could not be checked on 2026-09-29; the University of California's Notice of Determination (May 6, 2026) for the 'Mission Bay Block 16A Building' names its location as 'Block 16A and a portion of Block 16B', and UCSF's release places the institute on Fifth Street at Nelson Rising Lane; no document read names both, so that they are the same project rests on the matching approval date, use and building form.",
    "has_record_file": true,
-   "last_verified": "2026-10-10",
+   "last_verified": "2026-12-21",
    "tenants": [],
    "geometry": {
     "type": "Polygon",

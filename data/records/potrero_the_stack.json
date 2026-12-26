@@ -229,6 +229,34 @@
       "url": "https://www.icasf.org/exhibitions/97-the-stack-at-power-station",
       "accessed": "2026-12-21",
       "note": "The page shows no publication date."
+    },
+    {
+      "id": "src-dbi-202512081182",
+      "title": "DBI Building Permits dataset, permit 202512081182 (Prequel Park administration building cafe shell, 1241 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512081182",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202512051053",
+      "title": "DBI Building Permits dataset, permit 202512051053 (Prequel Park landscape and temporary park work, 1241 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051053",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202512051066",
+      "title": "DBI Building Permits dataset, permit 202512051066 (Prequel Park Unit 3 temporary park use, 1241 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202512051066",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "src-dbi-202511250462",
+      "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+      "accessed": "2026-12-21"
     }
   ],
   "details": [
@@ -237,9 +265,9 @@
   ],
   "open_questions": [
     "The Stack's construction date differs between sources. The 2018 Draft EIR gives 1965 (Table 4.D-1, source line 'San Francisco Planning Department HRER, 2018', lists the Boiler Stack as 1965; section 4.D: 'both constructed in 1965'; project description, section 2.D.4: 'Boiler Stack (ca. 1965)'). The Chronicle (May 22, 2025) says 'a remnant of the retired power plant built in 1962' and SF YIMBY (Oct 24, 2025) says 'the retired 1962-built power plant'; neither gives the Stack's own year. The final Design for Development says PG&E added Unit 3 'in the 1960s' and captions a '1964 photo of Unit 3 and the Stack'. The DEIR says the Third Street Industrial District was documented in 2008 with a period of significance ending in 1958, and that the 2018 historic resource evaluation extended it to 1965, adding the Stack and Unit 3. This dossier gives the DEIR's date as the DEIR's and does not choose between the sources.",
-    "ICA SF plans to turn the Stack into 'a vertical gallery' (press release, Oct 28, 2025). The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025. No source says whether that authorization covers opening the Stack itself to visitors. The DataSF building-permit applications for Prequel Park (202512051053, 202512051066, 202512081182) were all 'filed' with no issued date in the data read on 2026-10-12, and none of their descriptions mentions the Stack.",
+    "ICA SF plans to turn the Stack into 'a vertical gallery' (press release, Oct 28, 2025). Its exhibition page for the Stack now gives the date as 'Opening 2028', while its text still says 'In 2027, ICA SF will come home to Dogpatch'. The Port Commission memo (Nov 14, 2025) says the Planning Department issued a temporary use authorization for Prequel Park in June 2025; no source says whether it covers opening the Stack itself to visitors. In DataSF's building-permit data (as of Dec 19, 2026), the landscape and temporary-park permit (202512051053) and the Unit 3 permit (202512051066) are still 'filed', and the permit for a cafe shell in the administration building (202512081182) was approved on Oct 22, 2026 but has not been issued. A separate permit for a structural retrofit of an existing power-plant building on Block 9 at 1283 Delaware St (202511250462) was issued on June 25, 2026. None of these permits mentions the Stack.",
     "Structural condition: the 2018 Draft EIR (Mitigation Measure M-CR-5e) says a preservation plan 'shall include stabilization of the Boiler Stack prior to construction' only 'If deemed necessary upon further condition assessment of the resource'; no condition assessment was found. Ownership: the DEIR describes the Power Station sub-area as 'currently owned by the project sponsor' but does not say which lot holds the Stack, and no source read says who owns the Stack's parcel today. Landmark status: the DEIR says the Stack is a contributor to the Third Street Industrial District and 'is not considered to be individually significant'; no source read shows an individual landmark designation.",
     "When the Stack will open to visitors is not settled, because the sources disagree. ICA SF's exhibition page (read December 21, 2026) gives two dates: its text says 'In 2027, ICA SF will come home to Dogpatch to launch a landmark public art initiative at The Stack at Prequel Park' and quotes the developer, 'We simply can’t wait to re-open Dogpatch’s waterfront with ICA SF in 2027', while its date field reads 'Opening 2028'. ICA SF's press release (October 28, 2025) says 'In 2027, ICA SF will come home to Dogpatch'. For Prequel Park, which the Stack anchors, the Port Commission's Calendar Item 10A memo (November 14, 2025) says the developer hopes to open the park 'in the first quarter of 2027' (p. 2) or 'in the third quarter of 2027' (p. 4), and the San Francisco Chronicle (May 22, 2025) says it 'could open by the first quarter of 2027'. All of these are expected dates."
   ],
-  "last_verified": "2026-09-20"
+  "last_verified": "2026-12-21"
 }

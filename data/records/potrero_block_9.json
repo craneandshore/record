@@ -86,9 +86,10 @@
     },
     {
       "key": "rooftop_bar_limit",
-      "value": "One rooftop bar permitted on Block 9 (D4D Table 3.1.1, note 10)",
+      "value": "The 2020 rules allowed only one rooftop bar on Block 9 (D4D Table 3.1.1, note 10); Ordinance No. 209-26 struck that sentence, in effect since Nov 13, 2026 by our count",
       "sources": [
         "src-d4d-final-table311-notes",
+        "src-legistar-260770-final",
         "src-chronicle-2026-07"
       ]
     },
@@ -255,7 +256,14 @@
       "accessed": "2026-09-29"
     },
     {"id": "src-legistar-260770-final", "title": "BOS File 260770, 'Leg Final' attachment: the ordinance as finally passed, with the Clerk of the Board's certificate (FINALLY PASSED 10/6/2026, Ayes: 11; height map p. 29; effective-date section p. 56; certificate pp. 58-59)", "publisher": "SF Board of Supervisors (Legistar)", "date": "2026-10-07", "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353", "accessed": "2026-10-18"},
-    {"id": "src-legistar-260724-final", "title": "BOS File 260724, 'Leg Final' attachment: the ordinance as finally passed (effective-date section p. 10)", "publisher": "SF Board of Supervisors (Legistar)", "date": "2026-10-07", "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55", "accessed": "2026-10-18"}
+    {"id": "src-legistar-260724-final", "title": "BOS File 260724, 'Leg Final' attachment: the ordinance as finally passed (effective-date section p. 10)", "publisher": "SF Board of Supervisors (Legistar)", "date": "2026-10-07", "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55", "accessed": "2026-10-18"},
+    {
+      "id": "src-dbi-202511250462",
+      "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+      "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+      "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+      "accessed": "2026-12-21"
+    }
   ],
   "details": [
     {"text": "Height limits on Block 9: the D4D final's Figure 6.2.3 shows a separate 'Block 9 Building Configurations' inset with two alternate massings. By its colour-coded labels, 'with Unit 3' is 85 ft, 65 ft and 35 ft plus Unit 3 itself at about 130 ft ('~130''), and 'without Unit 3' is 125 ft and 85 ft. The '177'MAX', '110'MAX' and '102'MAX' labels are dimension lines (plan extents), not heights. Standard 6.2.1 separately states that if Unit 3 is demolished, the height limit for Block 9 would be 125/85 feet.", "sources": ["src-d4d-final-fig623", "src-d4d-final-6.2.1"]},
@@ -264,10 +272,10 @@
   ],
   "open_questions": [
     "No source found stating a developer, architect, hotel brand/operator, or construction cost for the Block 9 hotel.",
-    "No design review approval or construction-start date found for Block 9; the 2024 annual compliance report's only mention of Block 9 is site photos of 'Block 9 / Unit 3' as of December 2024, with no described construction activity.",
+    "No design review approval or construction-start date found for the Block 9 hotel. DBI issued a permit on June 25, 2026 for work on an existing one-story former power-plant building on Block 9 at 1283 Delaware St: partial interior demolition and a structural retrofit with new foundation piles, a new mat slab and an interior reinforcement wall (permit 202511250462, estimated $1.5 million, proposed use 'museum'). The permit does not mention the hotel.",
     "Whether Unit 3 will ultimately be retained or demolished as part of the hotel project is not settled in any source found; the D4D provides for both configurations.",
     "No current schedule found for the Block 9 hotel. SocketSite's October 2020 schedule table lists Block 9 in Phase 2 with vertical development 2029-2030, but the Chronicle (May 2025) reported the hotel's construction could be a decade away, so no completion year is shown; the earlier 2035 expected-completion milestone was removed on 2026-09-29 because the source refers to a possible construction start about a decade out, not a completion, and to the reporter's words, not the developer's.",
-    "Rooftop bars on Block 9: under the adopted D4D, 'Only one rooftop bar shall be permitted on Block 9' (Table 3.1.1, note 10); note 7 separately allows rooftop bars on Blocks 2, 3, 11, 12 and 15, and on Block 9 'if Block 9 is majority non-residential' (the Block 9 row of the table itself cites note 10, not note 7). The Chronicle (July 29, 2026) describes a rule 'limiting the entire 29-acre development to a single rooftop bar' that the developer asked to eliminate in its 2026 Development Agreement amendment request; the source of that project-wide cap is not identified in the sources found."
+    "Rooftop bars: the adopted D4D said 'Only one rooftop bar shall be permitted on Block 9' (Table 3.1.1, note 10), and the Chronicle (July 29, 2026) described a rule 'limiting the entire 29-acre development to a single rooftop bar' that the developer asked to eliminate. The enacted table (Ordinance No. 209-26, File 260770 'Leg Final' attachment, p. 16) strikes note 10's sentence, so the limit no longer applies from Nov 13, 2026 by our count. No source read says whether the Chronicle's project-wide cap is the same rule as note 10."
   ],
-  "last_verified": "2026-10-18"
+  "last_verified": "2026-12-21"
 }

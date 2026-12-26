@@ -3,9 +3,10 @@
   "relation": "adjacent",
   "adjacent_to": "potrero",
   "distance_note": "The San Francisco Chronicle describes the site as \"a block from the massive Dogpatch Power Station redevelopment project, which is transforming 29 acres\"; the article names Fifth Space as that project's developer, and we take it to mean the project this site calls the Potrero Power Station. Our own reckoning by street address (not a sourced figure) is closer to two blocks: the parcel is addressed on Michigan St, while the nearest currently-tracked Potrero Power Station parcel, the Sophie Maxwell Building, is addressed at 1212 Maryland St (both addresses per DataSF Parcels, acdm-wktn), roughly a block and a half to the north across 24th St by our reading of the street grid.",
-  "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report.",
+  "summary": "A 4-acre industrial parcel at 1215 Michigan St, currently home to crane-rental and heavy-hauling firm Sheedy Drayage, that the San Francisco Chronicle reported (Sept 18, 2026) may become a data center. The article's headline says 160,000 square feet; its text says Nestory Park Capital lists a 160,000-square-foot flagship San Francisco project that would rise on 1.6 acres at an undisclosed location, and does not say that size applies to this 4-acre parcel. The Chronicle reported that no plans for a data center appeared to have been filed with the city as of that report. On Nov 17, 2026 the Chronicle reported that the Board of Supervisors had voted unanimously to turn the city's 45-day freeze on new data centers into a nearly yearlong pause, and that a Planning Department report found no pending data-center applications.",
   "summary_sources": [
-    "src-sfchronicle-2026-09"
+    "src-sfchronicle-2026-09",
+    "src-chron-dc-moratorium-2026-11"
   ],
   "milestones": [
     {
@@ -90,5 +91,5 @@
     "Whether the 0.25-acre parcel immediately west (parcel 4241003, also addressed 1215 Michigan St) is part of the same proposal is not stated in the source; left out of this record's geometry pending confirmation.",
     "No named neighborhood group or Dogpatch-specific opposition statement on this project specifically has been found yet, distinct from the citywide data-center moratorium debate."
   ],
-  "last_verified": "2026-09-21"
+  "last_verified": "2026-12-21"
 }

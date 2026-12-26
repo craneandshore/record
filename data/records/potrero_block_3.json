@@ -13,19 +13,6 @@
   ],
   "milestones": [
     {
-      "date": "2031",
-      "status": "complete",
-      "text": "Completion expected: SocketSite's October 2020 schedule table lists Block 3 in Phase 2 with vertical development 2029-2031 (Block 3 is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-      "sources": [
-        "src-socketsite-2020-10",
-        "src-phase1-2020"
-      ],
-      "expected": true,
-      "approximate": true,
-      "basis": "phase",
-      "basis_note": "Phase 2 in the October 2020 revised phasing, as reported by SocketSite (Oct 9, 2020), whose 'Re-Phase Program, Detailed Construction Schedule' table lists Block 3 vertical development 2029-2031; a 2020 forecast now six years old, not a Block 3-specific commitment; no design review or construction start found."
-    },
-    {
       "date": "2020-04-21",
       "status": "planned",
       "text": "Board of Supervisors approves the Potrero Power Station project and Development Agreement (Ordinance No. 62-20, Board File 200040), the entitlement that first names Block 3 as a development block under the adopted Design for Development's Land Use Table; the Development Agreement's own effective date is May 25, 2020, distinct from the D4D's own February 26, 2020 final-document date",
@@ -195,8 +182,8 @@
   ],
   "open_questions": [
     "No design review approval or construction-start date found for Block 3; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
-    "Block 3's 2029-2031 window comes from a 2020 press table (SocketSite); no current Block 3 schedule was found.",
+    "Block 3's 2029-2031 window comes from a 2020 press table (SocketSite); no current Block 3 schedule was found. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026): a six-year-old forecast for a block with no approved design or construction start is not a current date.",
     "No source published since October 2025 was found that describes Block 3 itself; the Port Commission memo of November 2025 and press coverage of July and August 2026 cover the wider project but do not mention Block 3, and the block-specific entries rest on a February 2020 design document and an October 2020 press table."
   ],
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-21"
 }

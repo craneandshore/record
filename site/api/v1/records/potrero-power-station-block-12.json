@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -567,38 +567,22 @@
      "url": "https://craneandshore.org/sites/potrero/"
     },
     "relation": "tracked"
-   },
+   }
+  ],
+  "changes": [
    {
-    "date": "2029",
-    "date_label": "~2029",
-    "status": "complete",
-    "status_label": "Complete",
-    "text": "Completion expected: Block 12 is part of Phase 1 (per the 2024 annual compliance report's Phase 1 list, Blocks 2, 7, 8, 11, 12, 15), whose development schedule runs 2020-2029 under the October 2020 Phase 1 approval; SocketSite's block-by-block table for that program shows Block 12 vertical development 2027-2029",
-    "expected": true,
-    "approximate": true,
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 12's expected completion in 2029 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+    "source": "SocketSite, Oct 9, 2020 (cited on each record)",
     "sources": [
      {
-      "id": "src-phase1-2020",
-      "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-      "publisher": "SF Planning",
-      "date": "2020-10-07",
-      "url": "https://sfplanning.org/potrero-power-station",
-      "accessed": "2026-09-20",
-      "overview": true
-     },
-     {
-      "id": "src-socketsite-2020-10",
-      "title": "Revised Timing for Massive Power Plant Redevelopment",
-      "publisher": "SocketSite",
-      "date": "2020-10-09",
-      "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-      "accessed": "2026-09-20"
+      "title": "SocketSite, Oct 9, 2020 (cited on each record)"
      }
     ],
-    "source": "SF Planning, 2020-10-07; SocketSite, 2020-10-09",
-    "origin": "record",
-    "category": "coming_up",
-    "category_label": "Coming up",
+    "category": "correction",
+    "category_label": "Correction",
     "record": {
      "id": "potrero_block_12",
      "slug": "potrero-power-station-block-12",
@@ -612,10 +596,10 @@
      "short": "Potrero Power Station",
      "url": "https://craneandshore.org/sites/potrero/"
     },
-    "relation": "tracked"
-   }
-  ],
-  "changes": [
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
    {
     "date": "2026-12-21",
     "kind": "correction",
@@ -717,6 +701,7 @@
   ],
   "open_questions": [
    "No design review approval or construction-start date found for Block 12; the most recent primary source found (the 2024 annual compliance report) describes design as 'under review', not approved.",
+   "No current source gives a construction start or completion date for Block 12. SocketSite's October 2020 schedule table gave Block 12 vertical development 2027 to 2029, in Phase 1; that forecast was shown on the timeline as an expected 2029 completion until Dec 21, 2026, and was removed because the block has no approved design or construction start and the Phasing Plan was amended in 2026.",
    "The combined 430,000 sq ft figure for Blocks 11+12 comes from the project's MEP engineer (Meyers+). The Planning Department's October 7, 2020 Phase 1 approval lists approximately 177,000 sq ft of commercial space for Block 12 and 219,000 for Block 11 (about 396,000 together, plus PDR, retail and other uses); no source reconciles the two figures.",
    "The Chronicle's July 2026 report of a proposed +23 ft height increase and added residential flexibility is tied to the Development Agreement and Planning Code amendment package (BOS Files 260724 and 260770), which passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The enacted height map labels Block 12 \"123'\" with a 115 ft limit for a majority non-residential building (File 260770 'Leg Final' attachment, p. 29), the 23 ft the Chronicle reported, effective November 13, 2026 by our count (a legal date computed by Crane & Shore, not printed in the text). The enacted use table (Table 249.87-1, p. 14 of the same attachment) changes Block 12's Residential entry from 'NP' to 'P(15)', so residential use is permitted.",
    "Whether Blocks 11 and 12 are described as a life-science campus anywhere: the Meyers+ page, which pairs them, describes about 430,000 sq ft of office (its list of uses for the wider project includes laboratory), and the 2024 annual compliance report treats them together in a single 'Blocks 11 and 12 Design Review Application' without calling them a life-science campus; the D4D permits laboratory/life-science use on Block 12, and the Chronicle (July 29, 2026) quotes developer Enrique Landa saying all commercial parcels can be 'all PDR, all offices, all life sciences or all labs', but no cited source says that is the plan for Block 12.",

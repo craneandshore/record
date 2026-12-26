@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -223,7 +223,7 @@
    },
    {
     "key": "financing",
-    "value": "First project using CalHFA's Bond Recycling Program (recycled prior-year tax-exempt bonds) as primary debt; coordinated with MOHCD, OEWD, JPMorgan Chase; infrastructure via EIFD",
+    "value": "CalHFA's Bond Recycling Program (recycled prior-year tax-exempt bonds) as primary debt (the developer said in 2023 it would be the first project to use the program this way); coordinated with MOHCD, OEWD, JPMorgan Chase; infrastructure via EIFD",
     "sources": [
      "src-chron-2023-10",
      "src-standard-2025-10",
@@ -1363,7 +1363,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "That Block 7B is the first project to use CalHFA's Bond Recycling Program as its main debt is the developer's own description (2023), not an established fact.",
+    "source": "San Francisco Chronicle, Oct 12, 2023 (https://www.sfchronicle.com/realestate/article/potrero-hill-power-station-18420028.php)",
+    "sources": [
+     {
+      "title": "San Francisco Chronicle, Oct 12, 2023 (https://www.sfchronicle.com/realestate/article/potrero-hill-power-station-18420028.php)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "4232020",
+     "slug": "sophie-maxwell-building",
+     "name": "Sophie Maxwell Building",
+     "permalink": "https://craneandshore.org/parcels/sophie-maxwell-building/",
+     "api": "https://craneandshore.org/api/v1/records/sophie-maxwell-building.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_block7b_rendering_2021.jpg",
@@ -1656,7 +1687,7 @@
   ],
   "notes": "Sophie Maxwell Building, 1212 Maryland St -- 105-unit affordable/workforce housing (50-110% AMI); construction completed Aug 2025 (SF Port Commission memo, Calendar Item 10A, Nov 14 2025, sfport.com/sites/default/files/2025-11/111825_10a_potrero_power_station_lease_amendment_0.pdf); grand opening and ribbon-cutting Oct 2025 (SF YIMBY, sfyimby.com/2025/10/sophie-maxwell-affordable-housing-opens-in-potrero-power-station-san-francisco.html); first residents moved in from Nov 2025 (Hoodline, hoodline.com/2025/12/s-f-s-new-sophie-maxwell-pads-throw-lifeline-to-city-s-squeezed-middle/)",
   "has_record_file": true,
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

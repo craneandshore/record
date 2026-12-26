@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -95,9 +95,10 @@
    },
    {
     "key": "rooftop_bar_limit",
-    "value": "One rooftop bar permitted on Block 9 (D4D Table 3.1.1, note 10)",
+    "value": "The 2020 rules allowed only one rooftop bar on Block 9 (D4D Table 3.1.1, note 10); Ordinance No. 209-26 struck that sentence, in effect since Nov 13, 2026 by our count",
     "sources": [
      "src-d4d-final-table311-notes",
+     "src-legistar-260770-final",
      "src-chronicle-2026-07"
     ]
    },
@@ -251,7 +252,38 @@
     "relation": "tracked"
    }
   ],
-  "changes": [],
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 9's limit of one rooftop bar no longer applies under the rules in force since Nov 13, 2026. A city permit issued June 25, 2026 covers a structural retrofit of an existing power-plant building on the block.",
+    "source": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353); DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462)",
+    "sources": [
+     {
+      "title": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353); DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_block_9",
+     "slug": "potrero-power-station-block-9",
+     "name": "Potrero Power Station Block 9",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-9/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-9.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   }
+  ],
   "images": [
    {
     "path": "data/manual/images/potrero_block9_unit3_deir_2018.jpg",
@@ -301,10 +333,10 @@
   ],
   "open_questions": [
    "No source found stating a developer, architect, hotel brand/operator, or construction cost for the Block 9 hotel.",
-   "No design review approval or construction-start date found for Block 9; the 2024 annual compliance report's only mention of Block 9 is site photos of 'Block 9 / Unit 3' as of December 2024, with no described construction activity.",
+   "No design review approval or construction-start date found for the Block 9 hotel. DBI issued a permit on June 25, 2026 for work on an existing one-story former power-plant building on Block 9 at 1283 Delaware St: partial interior demolition and a structural retrofit with new foundation piles, a new mat slab and an interior reinforcement wall (permit 202511250462, estimated $1.5 million, proposed use 'museum'). The permit does not mention the hotel.",
    "Whether Unit 3 will ultimately be retained or demolished as part of the hotel project is not settled in any source found; the D4D provides for both configurations.",
    "No current schedule found for the Block 9 hotel. SocketSite's October 2020 schedule table lists Block 9 in Phase 2 with vertical development 2029-2030, but the Chronicle (May 2025) reported the hotel's construction could be a decade away, so no completion year is shown; the earlier 2035 expected-completion milestone was removed on 2026-09-29 because the source refers to a possible construction start about a decade out, not a completion, and to the reporter's words, not the developer's.",
-   "Rooftop bars on Block 9: under the adopted D4D, 'Only one rooftop bar shall be permitted on Block 9' (Table 3.1.1, note 10); note 7 separately allows rooftop bars on Blocks 2, 3, 11, 12 and 15, and on Block 9 'if Block 9 is majority non-residential' (the Block 9 row of the table itself cites note 10, not note 7). The Chronicle (July 29, 2026) describes a rule 'limiting the entire 29-acre development to a single rooftop bar' that the developer asked to eliminate in its 2026 Development Agreement amendment request; the source of that project-wide cap is not identified in the sources found."
+   "Rooftop bars: the adopted D4D said 'Only one rooftop bar shall be permitted on Block 9' (Table 3.1.1, note 10), and the Chronicle (July 29, 2026) described a rule 'limiting the entire 29-acre development to a single rooftop bar' that the developer asked to eliminate. The enacted table (Ordinance No. 209-26, File 260770 'Leg Final' attachment, p. 16) strikes note 10's sentence, so the limit no longer applies from Nov 13, 2026 by our count. No source read says whether the Chronicle's project-wide cap is the same rule as note 10."
   ],
   "sources": [
    {
@@ -437,11 +469,18 @@
     "date": "2026-10-07",
     "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
     "accessed": "2026-10-18"
+   },
+   {
+    "id": "src-dbi-202511250462",
+    "title": "DBI Building Permits dataset, permit 202511250462 (Block 9 structural retrofit, 1283 Delaware St)",
+    "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202511250462",
+    "accessed": "2026-12-21"
    }
   ],
   "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy caveat. Status 'planned': the hotel is approved, but the Chronicle (May 2025) reported its construction could be a decade away and an interim park is planned. Use 'mixed': Table 3.1.1 permits residential, hotel and other retail, office and entertainment uses on Block 9.",
   "has_record_file": true,
-  "last_verified": "2026-10-18",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

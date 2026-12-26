@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -187,9 +187,9 @@
    },
    {
     "key": "construction_status",
-    "value": "not started as of the 2024 compliance report (March 2025); construction expected fall 2026 per the Chronicle (Aug 3, 2026)",
+    "value": "No construction start found: the site permit filed in May 2022 had not been issued as of DataSF's data of Dec 21, 2026; the Chronicle (Aug 3, 2026) had reported construction expected to begin in fall 2026",
     "sources": [
-     "src-ar-2024",
+     "src-dbi-202205194622",
      "src-chron-2026-08"
     ]
    },
@@ -498,43 +498,6 @@
     "relation": "tracked"
    },
    {
-    "date": "2026",
-    "date_label": "~2026",
-    "status": "planned",
-    "status_label": "Planned",
-    "text": "Construction expected to begin in fall 2026",
-    "expected": true,
-    "approximate": true,
-    "sources": [
-     {
-      "id": "src-chron-2026-08",
-      "title": "JPMorgan makes $200 million bet that San Francisco's housing freeze is thawing",
-      "publisher": "San Francisco Chronicle",
-      "date": "2026-08-03",
-      "url": "https://www.sfchronicle.com/realestate/article/jpmorgan-housing-san-francisco-22367970.php",
-      "accessed": "2026-09-17"
-     }
-    ],
-    "source": "San Francisco Chronicle, 2026-08-03",
-    "origin": "record",
-    "category": "coming_up",
-    "category_label": "Coming up",
-    "record": {
-     "id": "potrero_block_8",
-     "slug": "potrero-power-station-block-8",
-     "name": "Potrero Power Station Block 8",
-     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-8/",
-     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-8.json"
-    },
-    "site": {
-     "slug": "potrero",
-     "name": "Potrero Power Station",
-     "short": "Potrero Power Station",
-     "url": "https://craneandshore.org/sites/potrero/"
-    },
-    "relation": "tracked"
-   },
-   {
     "date": "2026-08-03",
     "date_label": "Aug 3, 2026",
     "status": "planned",
@@ -578,45 +541,22 @@
      "url": "https://craneandshore.org/sites/potrero/"
     },
     "relation": "tracked"
-   },
+   }
+  ],
+  "changes": [
    {
-    "date": "2028",
-    "date_label": "~2028",
-    "status": "complete",
-    "status_label": "Complete",
-    "text": "Completion expected: SocketSite's October 2020 revised-phasing schedule lists Block 8 vertical development 2026-2028 (Phase 1) and SF YIMBY's March 2021 report anticipated completion in 2028; the August 2026 report of JPMorgan financing and a fall 2026 start gives no completion date, and no source since 2021 restates a 2028 completion",
-    "expected": true,
-    "approximate": true,
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 8's construction was expected to start in fall 2026, but its site permit had not been issued by Dec 21, 2026, and no groundbreaking is reported. The 2028 completion, a 2020 forecast, is no longer shown.",
+    "source": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622)",
     "sources": [
      {
-      "id": "src-socketsite-2020-10",
-      "title": "Revised Timing for Massive Power Plant Redevelopment",
-      "publisher": "SocketSite",
-      "date": "2020-10-09",
-      "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-      "accessed": "2026-09-29"
-     },
-     {
-      "id": "src-yimby-2021-03",
-      "title": "Foster + Partners Design Revealed For Potrero Power Station, Dogpatch, San Francisco",
-      "publisher": "SF YIMBY",
-      "date": "2021-03-01",
-      "url": "https://sfyimby.com/2021/03/foster-partners-design-revealed-for-potrero-power-station-hunters-point-san-francisco.html",
-      "accessed": "2026-09-17"
-     },
-     {
-      "id": "src-chron-2026-08",
-      "title": "JPMorgan makes $200 million bet that San Francisco's housing freeze is thawing",
-      "publisher": "San Francisco Chronicle",
-      "date": "2026-08-03",
-      "url": "https://www.sfchronicle.com/realestate/article/jpmorgan-housing-san-francisco-22367970.php",
-      "accessed": "2026-09-17"
+      "title": "DataSF, Building Permits (https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622)"
      }
     ],
-    "source": "SocketSite, 2020-10-09; SF YIMBY, 2021-03-01; San Francisco Chronicle, 2026-08-03",
-    "origin": "record",
-    "category": "coming_up",
-    "category_label": "Coming up",
+    "category": "correction",
+    "category_label": "Correction",
     "record": {
      "id": "potrero_block_8",
      "slug": "potrero-power-station-block-8",
@@ -630,10 +570,11 @@
      "short": "Potrero Power Station",
      "url": "https://craneandshore.org/sites/potrero/"
     },
-    "relation": "tracked"
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
-  "changes": [],
   "images": [
    {
     "path": "data/manual/images/potrero/d4d_p23_land_use_framework.jpg",
@@ -667,10 +608,11 @@
    "No construction start found. Searched the 2021-2024 compliance reports, SF YIMBY (Block 8 category, last item March 2022), the Chronicle and SF Standard. The Aug 2026 Chronicle says construction 'is expected to begin in the fall' of 2026; no groundbreaking report yet as of Sept 17, 2026.",
    "An earlier version of this record's map-shape notes cited an unidentified SF OEWD pipeline document (355 units, March 2027 start, about $275M); it could not be located or verified and was removed on 2026-09-29.",
    "No general contractor or ground-lease information for Block 8 in any source found (developer-owned land; no Port lease), and no stated total development cost. DBI new-construction site permit application 202205194622 (151 Humboldt St, '(block 8)', filed May 19, 2022, status 'filed') lists an estimated cost of $175,000,000 (revised cost $175,000,000); that is the figure on the permit application, not a stated development cost. The JPMorgan financing (about $200 million) is a separate figure.",
-   "The 2028 completion figure comes from SocketSite's October 2020 schedule table (Block 8 vertical development 2026-2028) and SF YIMBY's March 2021 report; no source since has restated a completion year for the 342-unit building financed in August 2026, so it is treated as a stale phase forecast rather than a current commitment.",
+   "The 2028 completion figure comes from SocketSite's October 2020 schedule table (Block 8 vertical development 2026-2028) and SF YIMBY's March 2021 report; no source since has restated a completion year for the 342-unit building financed in August 2026, so it is treated as a stale phase forecast rather than a current commitment. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026).",
    "On 2026-09-29 the Foster + Partners rendering previously shown here (sheet G-8-108-PL, PDF page 37 of the Design Review Approval) was removed because the sheet is marked (c) Foster + Partners 2020 and the SB 1214 authorization page grants permission to the Planning Department, not to third parties; the Design Review Approval stays linked in sources.",
    "Has construction of Block 8 begun? As of 2026-10-10 no source read reports a groundbreaking, a start date, or a postponement; the August 2026 Chronicle report that construction is expected to begin in fall 2026 is the latest word found.",
-   "Unit count of Block 8: the San Francisco Chronicle (August 3, 2026) gives 342. Other stated values: 339 in the design review approval (March 2, 2022: 22 studios, 208 one-bed, 74 two-bed, 35 three-bed); 249 in press reports (March-June 2021); approximately 315 in the Phase 1 application (2020); 344 in the 2021 compliance report's LBE section (March 2022); approximately 348 in the 2022-2024 compliance reports."
+   "Unit count of Block 8: the San Francisco Chronicle (August 3, 2026) gives 342. Other stated values: 339 in the design review approval (March 2, 2022: 22 studios, 208 one-bed, 74 two-bed, 35 three-bed); 249 in press reports (March-June 2021); approximately 315 in the Phase 1 application (2020); 344 in the 2021 compliance report's LBE section (March 2022); approximately 348 in the 2022-2024 compliance reports.",
+   "Has construction started? The Chronicle (Aug 3, 2026) reported that construction was expected to begin in fall 2026. In DataSF's building-permit data (as of Dec 21, 2026), the Block 8 site permit (202205194622, filed May 19, 2022, for a 13-story, 342-unit building at 151 Humboldt St) is still 'filed', with no issued date, and no source read reports a groundbreaking."
   ],
   "sources": [
    {
@@ -810,11 +752,18 @@
     "date": "2026-10-07",
     "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55",
     "accessed": "2026-10-17"
+   },
+   {
+    "id": "src-dbi-202205194622",
+    "title": "DBI Building Permits dataset, permit 202205194622 (Block 8 site permit, 151 Humboldt St)",
+    "publisher": "San Francisco Department of Building Inspection via DataSF (i98e-djp9)",
+    "url": "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202205194622",
+    "accessed": "2026-12-21"
    }
   ],
   "notes": "Block 8 of the Potrero Power Station Design for Development, shown as Assessor lot 4232022 (see the accuracy note). Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy note for this shape. Status 'planned': not started as of March 2025, and the Chronicle (Aug 3, 2026) expects construction to begin in the fall. Use 'residential': Table 3.1.1 permits residential, and the design review approved a 339-unit residential building.",
   "has_record_file": true,
-  "last_verified": "2026-09-20",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",

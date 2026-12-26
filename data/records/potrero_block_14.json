@@ -13,19 +13,6 @@
   ],
   "milestones": [
     {
-      "date": "2030",
-      "status": "complete",
-      "text": "Completion expected: Block 14 is in Phase 2 of the October 2020 re-phased program; SocketSite's block-by-block schedule for that program shows vertical development on Block 14 from 2029 to 2030, contingent on relocation of PG&E's switchyard",
-      "sources": [
-        "src-phase1-2020",
-        "src-socketsite-2020-10"
-      ],
-      "expected": true,
-      "approximate": true,
-      "basis": "phase",
-      "basis_note": "Phase 2 in the October 7, 2020 Phase 1 and Phasing Plan Amendment approval (Figure 22 'Revised Phasing Plan'); SocketSite's (Oct 9, 2020) 'Re-Phase Program, Detailed Construction Schedule' table gives Block 14 vertical development 2029-2030. A 2020 forecast, not a commitment, and soft: the block lies in the PG&E Sub-area, whose built-out SF Planning says depends on relocation of the switchyard."
-    },
-    {
       "date": "2020-04-21",
       "status": "planned",
       "text": "Board of Supervisors approves the Potrero Power Station project and Development Agreement (Ordinance No. 62-20, Board File 200040), the entitlement covering the adopted Design for Development, whose Land Use Table (Table 3.1.1) lists Block 14; the Development Agreement's own effective date is May 25, 2020, distinct from the D4D's own February 26, 2020 final-document date",
@@ -190,7 +177,7 @@
     "No design review approval or construction-start date found for Block 14; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
     "The October 2026 ordinance redrew the PG&E Sub-Area. BOS File 260770's 'Leg Final' attachment shows the earlier Map 249.87-1 on p. 53 with a diagonal strikethrough, which the ordinance says marks an image proposed for deletion (\"Images proposed for deletion are shown with a diagonal strikethrough and rectangular border\", p. 56); that map shows no Block 14. Its PG&E Sub-area outline runs to the diagonal edge that ends at Craig Lane, the same diagonal that forms Block 14's hypotenuse in the D4D's Figure 6.2.3 (compared by eye), so under the earlier map Block 14 was inside the sub-area, where Section 249.87(t), existing text (p. 52), kept the controls from becoming operative (no source read shows a Notice of Joinder or a conveyance); the D4D's 90 ft label therefore did not apply to it. The replacement on p. 54, a rectangular-bordered image of the kind the ordinance says is proposed for addition (p. 55; it has no caption of its own and sits directly after the struck map), labels \"PG&E Sub-Area\" (printed in capitals) west of Georgia Street and shows Block 14 east of it, outside the sub-area, so the operative-date condition in Section 249.87(t) (p. 52) and Section 5(c) (p. 56) does not apply to Block 14. The 2020 D4D's Figure E.13.4 (printed p. 434) shows the earlier layout in its no-PG&E-Sub-area scenario: it labels the area \"PG&E Sub-area\" and shows no Block 14. Why the sub-area was redrawn is not stated in the sources read. File 260724's recital (d) (p. 2) gives the PG&E Sub-Area as \"approximately 3.8 acres\", against the 4.8 acres in the D4D (Figure 1.2.1, printed p. 12); the difference is not explained.",
     "No source found for a specific intended use of Block 14 beyond the D4D's generic permitted-uses table; it is the smallest block on the site per the D4D's own Land Use Plan figure.",
-    "No block-specific schedule found beyond the 2020 forecast in SocketSite's table (Block 14 vertical development 2029-2030, Phase 2), which depends on PG&E relocating its switchyard; no PG&E relocation date was found."
+    "No block-specific schedule found beyond the 2020 forecast in SocketSite's table (Block 14 vertical development 2029-2030, Phase 2), which depends on PG&E relocating its switchyard; no PG&E relocation date was found. It is no longer shown on the timeline as an expected completion (removed Dec 21, 2026): a six-year-old forecast for a block with no approved design or construction start is not a current date."
   ],
-  "last_verified": "2026-10-19"
+  "last_verified": "2026-12-21"
 }

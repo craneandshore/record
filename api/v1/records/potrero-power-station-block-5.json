@@ -1,6 +1,6 @@
 {
  "api_version": "0",
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "base_url": "https://craneandshore.org",
  "coverage": "Crane & Shore covers four sites on San Francisco's central waterfront: Mission Rock, Mission Bay, Pier 70 and Potrero Power Station. A parcel that is not in this data is outside coverage, not \"no activity\".",
  "docs": "https://craneandshore.org/method/",
@@ -31,13 +31,14 @@
   "positions": [],
   "address": null,
   "address_sources": [],
-  "summary": "Planned residential highrise tower on the Potrero Power Station masterplan, up to 220 ft (228 ft on the enacted height map, taking effect Nov 13, 2026 by our count); a July 2026 Development Agreement amendment request sought flexibility to make Block 5 all PDR space (the developer described a possible 'small data center'), and on Sept 18, 2026 the Chronicle reported the developer planned to retract that part of the amendment; the amendment package passed the Board of Supervisors on first reading on Sept 29, 2026, after committee revisions stating that data center uses are not permitted on any block, and the amendment package was enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026); no construction start found to date.",
+  "summary": "Planned residential highrise tower on the Potrero Power Station masterplan, up to 228 ft under the enacted height map in effect since Nov 13, 2026 by our count (220 ft if the building is majority non-residential, and 220 ft under the 2020 rules); a July 2026 Development Agreement amendment request sought flexibility to make Block 5 all PDR space (the developer described a possible 'small data center'), and on Sept 18, 2026 the Chronicle reported the developer planned to retract that part of the amendment; the amendment package passed the Board of Supervisors on first reading on Sept 29, 2026, after committee revisions stating that data center uses are not permitted on any block, and the amendment package was enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026); no construction start found to date.",
   "summary_sources": [
    "src-bos-mods-092826",
    "src-chronicle-2026-07",
    "src-chronicle-2026-09",
    "src-d4d-final-fig623",
-   "src-legistar-260724"
+   "src-legistar-260724",
+   "src-legistar-260770-final"
   ],
   "shape": {
    "kind": "approximate",
@@ -58,11 +59,10 @@
   "facts": [
    {
     "key": "use",
-    "value": "Residential, Institutional, Retail and Non-Retail Sales/Services permitted, plus limited PDR at lowest floors; Laboratory and Life Science not permitted under the adopted D4D",
+    "value": "Since Nov 13, 2026 (Ordinance No. 209-26, by our count): Residential, Institutional, Retail, Non-Retail Sales/Services, Laboratory and Life Science permitted; listed PDR uses (such as light manufacturing, arts activities, business services and wholesale sales) permitted, other PDR uses not permitted; data center uses not permitted. Under the 2020 rules: limited PDR at the lowest floors only, and Laboratory and Life Science not permitted",
     "sources": [
-     "src-d4d-final-table311",
-     "src-bos-ver3-260770",
-     "src-bos-digest3-260770"
+     "src-legistar-260770-final",
+     "src-d4d-final-table311"
     ]
    },
    {
@@ -91,9 +91,12 @@
    },
    {
     "key": "phasing",
-    "value": "Not listed among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
+    "value": "Phase 2 on the amended development agreement's Phasing Diagram (Exhibit M-2.2 of the Sept 28, 2026 version on file), moved from Phase 3; not among the six Phase 1 blocks (2, 7, 8, 11, 12, 15) named in the 2024 annual compliance report",
     "sources": [
-     "src-annual-2024"
+     "src-annual-2024",
+     "src-bos-da-draft-092826",
+     "src-legistar-260724-final",
+     "src-pc-res21945-2026"
     ]
    }
   ],
@@ -429,46 +432,22 @@
      "url": "https://craneandshore.org/sites/potrero/"
     },
     "relation": "tracked"
-   },
+   }
+  ],
+  "changes": [
    {
-    "date": "2034",
-    "date_label": "~2034",
-    "status": "complete",
-    "status_label": "Complete",
-    "text": "Completion expected: SocketSite's October 2020 schedule table lists Block 5 in Phase 3 with vertical development 2031-2034 (Block 5 is not in the 2024 annual compliance report's Phase 1 list: Blocks 2, 7, 8, 11, 12, 15)",
-    "expected": true,
-    "approximate": true,
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 5's expected completion in 2034 came from a six-year-old press forecast, for a block with no approved design or construction start, so it is no longer shown as a date.",
+    "source": "SocketSite, Oct 9, 2020 (cited on each record)",
     "sources": [
      {
-      "id": "src-socketsite-2020-10",
-      "title": "Revised Timing for Massive Power Plant Redevelopment",
-      "publisher": "SocketSite",
-      "date": "2020-10-09",
-      "url": "https://socketsite.com/archives/2020/10/revised-phasing-for-massive-potrero-power-plant-redevelopment.html",
-      "accessed": "2026-09-20"
-     },
-     {
-      "id": "src-phase1-2020",
-      "title": "Potrero Power Station Phase 1 and Phasing Plan Amendment Applications: Development Phase Approval (October 7, 2020)",
-      "publisher": "SF Planning",
-      "date": "2020-10-07",
-      "url": "https://sfplanning.org/potrero-power-station",
-      "accessed": "2026-09-20",
-      "overview": true
-     },
-     {
-      "id": "src-pc-res21945-2026",
-      "title": "Planning Commission Resolution No. 21945 (July 30, 2026) on the Amended and Restated Development Agreement, with the Planning Department Executive Summary (attached to BOS File 260724 as 'PC Transmittal 082426')",
-      "publisher": "SF Planning Commission / Planning Department",
-      "date": "2026-07-30",
-      "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=15807606&GUID=2D132AF3-74D6-4275-8AB9-A23CD4E46247",
-      "accessed": "2026-10-12"
+      "title": "SocketSite, Oct 9, 2020 (cited on each record)"
      }
     ],
-    "source": "SocketSite, 2020-10-09; SF Planning, 2020-10-07; SF Planning Commission / Planning Department, 2026-07-30",
-    "origin": "record",
-    "category": "coming_up",
-    "category_label": "Coming up",
+    "category": "correction",
+    "category_label": "Correction",
     "record": {
      "id": "potrero_block_5",
      "slug": "potrero-power-station-block-5",
@@ -482,10 +461,71 @@
      "short": "Potrero Power Station",
      "url": "https://craneandshore.org/sites/potrero/"
     },
-    "relation": "tracked"
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 5's page now leads with the rules in force since Nov 13, 2026: up to 228 ft (220 ft if mostly non-residential), with lab, life science and a listed set of light-industrial uses permitted and data centers not.",
+    "source": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)",
+    "sources": [
+     {
+      "title": "SF Board of Supervisors, File 260770 'Leg Final' attachment, Ordinance No. 209-26 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063746&GUID=9EA91A49-BBF9-4471-9EA9-6E7BD33A4353)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_block_5",
+     "slug": "potrero-power-station-block-5",
+     "name": "Potrero Power Station Block 5",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "correction",
+    "kind_label": "Correction",
+    "text": "Block 5 is now shown in Phase 2, moved from Phase 3 by the amended development agreement enacted in October 2026.",
+    "source": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)",
+    "sources": [
+     {
+      "title": "SF Board of Supervisors, File 260724, Amended and Restated Development Agreement, Sept 28, 2026 version on file (https://sfgov.legistar.com/View.ashx?M=F&ID=15965951&GUID=CE9BC28F-E413-4795-87DF-96D83CFCC12B), Exhibit M-1 section 3.3 and Exhibit M-2.2; Leg Final ordinance p. 8 (https://sfgov.legistar.com/View.ashx?M=F&ID=16063745&GUID=68B0CE5F-84C2-4368-BF8D-EEA7D8B92E55)"
+     }
+    ],
+    "category": "correction",
+    "category_label": "Correction",
+    "record": {
+     "id": "potrero_block_5",
+     "slug": "potrero-power-station-block-5",
+     "name": "Potrero Power Station Block 5",
+     "permalink": "https://craneandshore.org/parcels/potrero-power-station-block-5/",
+     "api": "https://craneandshore.org/api/v1/records/potrero-power-station-block-5.json"
+    },
+    "site": {
+     "slug": "potrero",
+     "name": "Potrero Power Station",
+     "short": "Potrero Power Station",
+     "url": "https://craneandshore.org/sites/potrero/"
+    },
+    "relation": "tracked",
+    "permalink": "https://craneandshore.org/changes/#record",
+    "batch": null
    }
   ],
-  "changes": [],
   "images": [
    {
     "path": "data/manual/images/potrero_d4d_final_height_plan_p245.jpg",
@@ -527,8 +567,7 @@
   ],
   "open_questions": [
    "No design review approval or construction-start date found for Block 5; it is not one of the six buildings named in the 2024 annual compliance report's Phase 1 list (Blocks 2, 7, 8, 11, 12, 15), and no later-phase design review approval was found either.",
-   "The Development Agreement amendment package (BOS Files 260724 and 260770) passed the Board of Supervisors on first reading on Sept 29, 2026 and finally on Oct 6, 2026 (11 ayes), and Legistar lists it enacted on Oct 13, 2026 (Legistar: Mayor 'APPROVED'; enactment numbers 208-26 and 209-26; page read Oct 14, 2026). The Clerk of the Board's certificate in each file's 'Leg Final' attachment shows the final passage (File 260724 attachment pp. 11-12; File 260770 attachment pp. 58-59), although the Legistar web page's 10/6/2026 history row carries no action text. The Land Use and Transportation Committee's Sept 28, 2026 revisions state that data center uses are not permitted on any block. Whether Block 5's all-PDR flexibility sought in July survived is not settled by the documents read: the committee-amended ordinance text (Leg Ver3 of File 260770) shows Block 5's PDR column under note (4), which limits the listed PDR uses to the basement, ground floor, 2nd floor and mezzanine and makes other PDR uses not permitted, and shows Laboratory and Life Science as permitted; the Sept 28 draft Design for Development attached to the agreement shows Block 5's PDR column as 'P(5)', whose note lists the same PDR uses as permitted with other PDR uses not permitted and states no floor limit. Neither text permits PDR use without limit. The board packets, which hold the final text sent to the Mayor, were not read.",
-   "Block 5's 2031-2034 window comes from a 2020 press table (SocketSite); no current Block 5 schedule was found. The Planning Commission's July 30, 2026 executive summary lists a proposed move of Block 5 from Development Phase 3 to Phase 2 in the 2026 amendment package, which Legistar lists as enacted on Oct 13, 2026 (the enacted text has not yet been checked for this move, so whether it is in it is not confirmed); the summary gives no new dates.",
+   "Block-specific schedule: no current one was found. The amended development agreement enacted in October 2026 (Ord. 208-26) moves Block 5 from Phase 3 to Phase 2 on its Phasing Diagram but gives no calendar years. The only block schedule read is a 2020 forecast in SocketSite's table (2031-2034), which is no longer shown on the timeline as an expected completion: a six-year-old forecast for a block with no approved design or construction start is not a current date.",
    "Height on Block 5: the enacted map labels the block \"228'/138'\" and \"138'\", with a 220 ft tower and 130 ft southern portion if the building is majority non-residential (File 260770 'Leg Final' attachment, p. 29; effective November 13, 2026 by our count, a legal date computed by Crane & Shore and not printed in the text). Until then the adopted 85 ft base and 220 ft tower apply, read from the colour-coded labels in the D4D's Figure 6.2.3 (\"220'/85'\"; the \"111'MAX\" label is a plan dimension of the tower zone, not a height). How the map's \"138'\" base relates to the digest's 'podium' wording is not stated in the documents read; the Planning Commission's July 30, 2026 executive summary (Resolution No. 21945) proposed an 8 ft increase on blocks with residential uses."
   ],
   "sources": [
@@ -697,7 +736,7 @@
   ],
   "notes": "Approximate polygon for a real, D4D-adopted block (final D4D, Feb 26, 2020: Table 3.1.1 and Figure 6.2.3) -- see the accuracy note for this shape. Status 'planned': shown in the final D4D, and SocketSite's October 2020 schedule table lists Block 5 in Phase 3 (vertical development 2031-2034). Use 'mixed': residential, institutional, retail, office and limited PDR uses are permitted (D4D Table 3.1.1).",
   "has_record_file": true,
-  "last_verified": "2026-09-20",
+  "last_verified": "2026-12-21",
   "tenants": [],
   "geometry": {
    "type": "Polygon",
